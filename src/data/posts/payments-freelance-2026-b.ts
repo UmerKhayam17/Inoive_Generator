@@ -394,6 +394,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "cash-receipt-template",
       "courier-delivery-invoice-template",
       "payment-gateway-pakistan",
       "ecommerce-invoice-shopify-woocommerce",
@@ -601,6 +602,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "order-confirmation-email-template",
       "review-request-templates",
       "thank-you-for-your-payment-message",
       "payment-receipt-template",

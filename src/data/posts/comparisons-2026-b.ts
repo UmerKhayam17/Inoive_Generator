@@ -10,6 +10,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "purchase-register-format",
       "what-is-a-sales-invoice",
       "invoice-vs-bill",
       "accounts-payable-vs-accounts-receivable",

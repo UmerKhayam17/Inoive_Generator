@@ -10,6 +10,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "paid-stamp-on-invoice",
       "proof-of-income-letter",
       "payment-receipt-template",
       "invoice-vs-receipt",
@@ -201,6 +202,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "hardware-store-invoice-template",
       "siding-installation-invoice-template",
       "contractor-invoice-template",
       "handyman-invoice-template",
@@ -543,6 +545,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "delivery-receipt-format",
       "packing-slip-vs-invoice",
       "delivery-challan-format",
       "three-way-match",
@@ -714,6 +717,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "logistics-invoice-template",
       "freight-broker-invoice-template",
       "trucking-invoice-template",
       "bill-of-lading-vs-commercial-invoice",

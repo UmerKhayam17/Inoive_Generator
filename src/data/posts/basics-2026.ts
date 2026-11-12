@@ -342,6 +342,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
     date: "2026-10-24",
     author: "Invoice Creator Editorial Team",
     related: [
+      "advance-payment-receipt",
       "progress-billing",
       "lien-waiver",
       "payment-plan-agreement",
@@ -503,7 +504,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-24",
     author: "Invoice Creator Editorial Team",
-    related: ["invoice-numbering-system", "po-number-on-invoice", "india-e-invoice-limit"],
+    related: ["quotation-number-format", "invoice-numbering-system", "po-number-on-invoice", "india-e-invoice-limit"],
     faqs: [
       {
         q: "Can I use the same invoice reference number twice?",
@@ -827,6 +828,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
     author: "Invoice Creator Editorial Team",
     jurisdiction: "General",
     related: [
+      "invoicing-in-usd-pakistan-india",
       "cross-border-payment-fees",
       "invoice-international-clients",
       "wise-vs-payoneer",

@@ -740,6 +740,7 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "stock-register-format",
       "inventory-turnover-ratio",
       "cost-of-goods-sold",
       "invoice-tracker-spreadsheet",

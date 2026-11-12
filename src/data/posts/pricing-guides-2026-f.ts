@@ -773,6 +773,7 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "interior-design-quotation-format",
       "interior-design-invoice-template",
       "architect-invoice-template",
       "cost-plus-pricing",

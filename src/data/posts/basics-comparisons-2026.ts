@@ -9,7 +9,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["invoice-payment-terms", "invoice-due-date", "net-60-net-90-payment-terms"],
+    related: ["net-7-payment-terms", "invoice-payment-terms", "invoice-due-date", "net-60-net-90-payment-terms"],
     faqs: [
       {
         q: "What does due upon receipt mean on an invoice?",
@@ -173,7 +173,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["customer-loyalty-program-ideas", "early-payment-discount", "itemized-invoice", "sales-tax-on-invoices-us"],
+    related: ["how-to-calculate-invoice-total", "customer-loyalty-program-ideas", "early-payment-discount", "itemized-invoice", "sales-tax-on-invoices-us"],
     faqs: [
       {
         q: "How do you show a discount on an invoice?",
@@ -491,6 +491,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "stationery-shop-bill-format",
       "bakery-invoice-template",
       "purchase-order-template",
       "invoice-vs-sales-order",
@@ -691,7 +692,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
     category: "comparisons",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["invoice-vs-purchase-order", "order-form-template", "proforma-invoice-guide"],
+    related: ["sales-order-template", "invoice-vs-purchase-order", "order-form-template", "proforma-invoice-guide"],
     faqs: [
       {
         q: "What is the main difference between a sales order and an invoice?",
@@ -886,6 +887,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "mobile-shop-bill-format",
       "cash-memo-format",
       "tax-invoice-guide",
       "gst-invoice-guide",

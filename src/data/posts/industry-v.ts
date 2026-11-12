@@ -10,6 +10,7 @@ export const INDUSTRY_POSTS_V: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "printing-quotation-format",
       "screen-printing-invoice-template",
       "graphic-design-invoice-template",
       "estimate-template",
@@ -189,6 +190,7 @@ Client: Brightsmile Dental Group | PO: BSD-221 | Estimate: EST-26-0412 | Job: Fa
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "boutique-invoice-template",
       "embroidery-invoice-template",
       "salon-invoice-template",
       "price-list-template",
@@ -385,6 +387,7 @@ Customer: Marcus Bell, (512) 555-0147</p>
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "manpower-supply-invoice-format",
       "recruiter-invoice-template",
       "timesheet-template",
       "markup-vs-margin",
@@ -744,6 +747,7 @@ Customer: Harbor Freight Brokers LLC, Seattle, WA | PO: HFB-2026-55</p>
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "membership-fee-receipt",
       "personal-trainer-invoice-template",
       "recurring-invoices-guide",
       "yoga-instructor-invoice-template",

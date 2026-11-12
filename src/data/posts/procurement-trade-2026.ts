@@ -9,7 +9,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
     category: "business-finance",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["three-way-match", "touchless-invoice-processing", "duplicate-invoice-payments"],
+    related: ["invoice-approval-request-email", "three-way-match", "touchless-invoice-processing", "duplicate-invoice-payments"],
     faqs: [
       {
         q: "What is an invoice approval workflow?",
@@ -372,7 +372,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
     category: "comparisons",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["procurement-process", "invoice-vs-purchase-order", "purchase-order-template", "three-way-match"],
+    related: ["request-for-quotation-format", "procurement-process", "invoice-vs-purchase-order", "purchase-order-template", "three-way-match"],
     faqs: [
       {
         q: "What is the main difference between a purchase requisition and a purchase order?",

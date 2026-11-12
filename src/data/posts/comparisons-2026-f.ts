@@ -189,7 +189,7 @@ export const COMPARISONS_2026_F_POSTS: PostDraft[] = [
     category: "comparisons",
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
-    related: ["invoice-vs-estimate", "estimate-template", "quotation-format"],
+    related: ["hvac-estimate-template", "invoice-vs-estimate", "estimate-template", "quotation-format"],
     faqs: [
       {
         q: "Is a quote legally binding?",

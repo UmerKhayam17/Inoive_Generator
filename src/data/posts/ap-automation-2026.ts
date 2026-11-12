@@ -211,6 +211,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "duplicate-invoice-copy",
       "customer-overpayment",
       "positive-pay-check-fraud",
       "three-way-match",
@@ -597,6 +598,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "check-supplier-invoice-before-paying",
       "accounts-payable-process",
       "invoice-approval-workflow",
       "invoice-vs-purchase-order",

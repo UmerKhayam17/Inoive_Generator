@@ -647,7 +647,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
     category: "guides",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: ["how-to-create-an-invoice", "how-to-fill-out-an-invoice", "how-to-invoice-a-client"],
+    related: ["invoice-checklist", "how-to-create-an-invoice", "how-to-fill-out-an-invoice", "how-to-invoice-a-client"],
     faqs: [
       {
         q: "What should be written on an invoice?",
@@ -971,6 +971,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "best-invoice-apps",
       "how-to-send-an-invoice-by-text",
       "how-to-send-an-invoice",
       "how-to-invoice-a-client",
@@ -1111,7 +1112,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
     category: "guides",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: ["how-to-write-an-invoice", "freelancer-invoice-guide", "how-to-send-an-invoice"],
+    related: ["please-find-attached-invoice", "how-to-write-an-invoice", "freelancer-invoice-guide", "how-to-send-an-invoice"],
     faqs: [
       {
         q: "How do I invoice a client for the first time?",
@@ -1270,7 +1271,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
     category: "guides",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: ["credit-note-guide", "how-to-correct-an-invoice", "invoice-numbering-system"],
+    related: ["negative-invoice", "credit-note-guide", "how-to-correct-an-invoice", "invoice-numbering-system"],
     faqs: [
       {
         q: "What does it mean to void an invoice?",

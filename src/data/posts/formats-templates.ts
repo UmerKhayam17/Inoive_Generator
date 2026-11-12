@@ -9,7 +9,7 @@ export const FORMAT_TEMPLATE_POSTS: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
-    related: ["invoice-vs-quotation", "invoice-vs-estimate", "proforma-invoice-guide"],
+    related: ["quotation-letter-format", "invoice-vs-quotation", "invoice-vs-estimate", "proforma-invoice-guide"],
     faqs: [
       {
         q: "What is the format of a quotation?",
@@ -154,7 +154,7 @@ export const FORMAT_TEMPLATE_POSTS: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
-    related: ["invoice-vs-bill", "invoice-vs-receipt", "simple-invoice-template"],
+    related: ["grocery-bill-format", "invoice-vs-bill", "invoice-vs-receipt", "simple-invoice-template"],
     faqs: [
       {
         q: "What is the format of a bill?",
@@ -309,6 +309,7 @@ Goods once sold can be exchanged within 7 days with this bill.
     author: "Invoice Creator Editorial Team",
     jurisdiction: "General",
     related: [
+      "gate-pass-format",
       "delivery-note-template",
       "packing-slip-vs-invoice",
       "gst-invoice-guide",
@@ -786,6 +787,7 @@ Bill to: Northpoint Marketing Ltd, Accounts Payable</p>
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
     related: [
+      "convert-invoice-to-pdf",
       "invoice-paper-size",
       "invoice-pdf-print-checklist",
       "blank-invoice-template",
@@ -935,6 +937,7 @@ Bill to: Northpoint Marketing Ltd, Accounts Payable</p>
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
     related: [
+      "invoice-line-item-descriptions",
       "home-inspection-invoice-template",
       "invoice-for-services-rendered",
       "work-order-template",
@@ -1103,6 +1106,7 @@ Bill to: Larkspur Dental Clinic · PO: LDC-4471 · Service dates: 19–21 Octobe
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
     related: [
+      "goods-received-note",
       "order-form-template",
       "purchase-requisition-vs-purchase-order",
       "invoice-vs-purchase-order",
@@ -1447,6 +1451,7 @@ Quote ref: Q-88412 dated 20 October 2026 · Deliver by: 30 October 2026 · Terms
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
     related: [
+      "shipping-invoice-template",
       "packing-list-template",
       "delivery-note-template",
       "consignment-invoice",

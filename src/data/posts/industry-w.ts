@@ -373,6 +373,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "software-development-quotation-template",
       "web-development-invoice-template",
       "app-developer-invoice-template",
       "fixed-price-vs-time-and-materials",
@@ -751,6 +752,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "event-management-quotation-format",
       "event-planner-invoice-template",
       "how-to-start-a-wedding-planning-business",
       "deposit-invoice",

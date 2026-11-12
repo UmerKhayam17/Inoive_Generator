@@ -433,6 +433,7 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "request-missing-invoice-from-supplier",
       "statement-of-account",
       "accounts-payable-process",
       "three-way-match",
@@ -639,6 +640,7 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "flat-fee-invoice",
       "time-and-materials-invoice",
       "milestone-payments",
       "how-to-invoice-for-hourly-work",

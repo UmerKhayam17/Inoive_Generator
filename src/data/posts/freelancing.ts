@@ -10,6 +10,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "freelance-hourly-rate-calculator",
       "video-editing-rates",
       "how-much-to-charge-for-house-cleaning",
       "value-based-pricing",
@@ -168,6 +169,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "freelance-payment-terms",
       "non-compete-agreement",
       "illustrator-invoice-template",
       "how-to-start-a-photography-business",
@@ -897,6 +899,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "invoicing-individual-vs-company",
       "what-is-a-dba",
       "hobby-vs-business",
       "llc-vs-sole-proprietorship",
@@ -1030,6 +1033,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "project-invoice-template",
       "ux-design-invoice-template",
       "web-design-pricing",
       "escrow-payments",
@@ -1172,7 +1176,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
     category: "freelancing",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: ["payment-reminder-emails", "client-not-paying-invoice", "how-to-get-paid-faster"],
+    related: ["friendly-payment-reminder", "payment-reminder-emails", "client-not-paying-invoice", "how-to-get-paid-faster"],
     faqs: [
       {
         q: "How do you politely ask for payment?",

@@ -160,6 +160,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "online-invoicing",
       "honeybook-vs-dubsado",
       "ai-accounting-software",
       "touchless-invoice-processing",
@@ -793,6 +794,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "customer-ledger-format",
       "accounts-payable-aging-report",
       "allowance-for-doubtful-accounts",
       "accounts-receivable-guide",
@@ -1127,6 +1129,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "bookkeeping-for-freelancers",
       "bookkeeper-vs-accountant",
       "bookkeeping-rates",
       "ai-bookkeeping",

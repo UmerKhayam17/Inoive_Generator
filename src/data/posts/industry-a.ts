@@ -10,6 +10,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "construction-quotation-format",
       "excavation-invoice-template",
       "concrete-invoice-template",
       "construction-invoice-guide",
@@ -167,6 +168,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "photography-quotation-template",
       "model-invoice-template",
       "photography-pricing-guide",
       "drone-services-invoice-template",
@@ -329,6 +331,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "cleaning-quote-template",
       "janitorial-invoice-template",
       "window-cleaning-invoice-template",
       "carpet-cleaning-invoice-template",
@@ -775,6 +778,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "plumbing-estimate-template",
       "septic-pumping-invoice-template",
       "hvac-invoice-template",
       "electrician-invoice-template",
@@ -919,6 +923,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "electrical-estimate-template",
       "ev-charger-installation-invoice-template",
       "solar-installation-invoice-template",
       "contractor-invoice-template",
@@ -1066,6 +1071,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "landscaping-estimate-template",
       "lawn-care-invoice-template",
       "fencing-invoice-template",
       "tree-service-invoice-template",

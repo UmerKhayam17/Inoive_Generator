@@ -9,7 +9,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
     category: "design-templates",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["payment-receipt-template", "rent-invoice-template", "invoice-vs-receipt"],
+    related: ["security-deposit-receipt", "payment-receipt-template", "rent-invoice-template", "invoice-vs-receipt"],
     faqs: [
       {
         q: "What should a rent receipt include?",
@@ -320,6 +320,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "job-sheet-template",
       "locksmith-invoice-template",
       "purchase-order-template",
       "estimate-template",
@@ -514,6 +515,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "bid-proposal-template",
       "quote-vs-estimate",
       "veterinary-invoice-template",
       "invoice-vs-estimate",
@@ -682,6 +684,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "car-sale-invoice-template",
       "how-to-sell-a-small-business",
       "invoice-vs-bill-of-sale",
       "invoice-vs-receipt",
@@ -872,6 +875,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "weekly-invoice-template",
       "pay-stub-template",
       "staffing-agency-invoice-template",
       "how-to-invoice-for-hourly-work",

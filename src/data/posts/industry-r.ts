@@ -164,7 +164,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
-    related: ["retainage-invoice", "aia-g702-g703-billing", "lien-waiver"],
+    related: ["pay-when-paid-vs-pay-if-paid", "retainage-invoice", "aia-g702-g703-billing", "lien-waiver"],
     faqs: [
       {
         q: "Who does a subcontractor send an invoice to?",
@@ -640,7 +640,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
-    related: ["freight-invoice", "trucking-invoice-template", "invoice-factoring"],
+    related: ["freight-quote-template", "freight-invoice", "trucking-invoice-template", "invoice-factoring"],
     faqs: [
       {
         q: "What documents should accompany a freight broker invoice?",

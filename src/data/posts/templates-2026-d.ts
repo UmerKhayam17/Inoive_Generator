@@ -353,6 +353,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
     author: "Invoice Creator Editorial Team",
     jurisdiction: "France",
     related: [
+      "french-invoice-template",
       "france-e-invoicing-reform",
       "german-invoice-requirements",
       "invoice-requirements-by-country",
@@ -539,6 +540,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
     author: "Invoice Creator Editorial Team",
     jurisdiction: "Germany",
     related: [
+      "german-invoice-template",
       "germany-e-invoicing-2027",
       "kleinunternehmerregelung",
       "french-invoice-requirements",

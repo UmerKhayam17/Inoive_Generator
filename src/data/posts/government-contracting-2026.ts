@@ -655,6 +655,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
     date: "2026-11-03",
     author: "Invoice Creator Editorial Team",
     related: [
+      "quotation-comparison-format",
       "purchase-requisition-vs-purchase-order",
       "three-way-match",
       "accounts-payable-process",

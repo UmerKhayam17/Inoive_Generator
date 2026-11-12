@@ -353,6 +353,7 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
     author: "Invoice Creator Editorial Team",
     jurisdiction: "United States",
     related: [
+      "how-to-organize-receipts",
       "business-meals-deduction",
       "self-employed-tax-deductions",
       "schedule-c-for-freelancers",

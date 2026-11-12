@@ -391,6 +391,7 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "auto-repair-estimate-template",
       "how-to-start-a-car-wash-business",
       "car-detailing-invoice-template",
       "how-to-start-a-pressure-washing-business",

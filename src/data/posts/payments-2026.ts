@@ -367,7 +367,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
     date: "2026-10-24",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "United Kingdom",
-    related: ["statutory-late-payment-interest", "late-payment-statistics", "overdue-invoice"],
+    related: ["14-days-payment-terms", "statutory-late-payment-interest", "late-payment-statistics", "overdue-invoice"],
     faqs: [
       {
         q: "Does the 60-day payment cap apply to small businesses paying each other?",

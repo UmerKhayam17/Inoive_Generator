@@ -9,7 +9,7 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
     category: "design-templates",
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
-    related: ["packing-slip-vs-invoice", "commercial-invoice-template", "delivery-note-template"],
+    related: ["delivery-order-format", "packing-slip-vs-invoice", "commercial-invoice-template", "delivery-note-template"],
     faqs: [
       {
         q: "Is a packing list the same as a packing slip?",
@@ -358,6 +358,7 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "rate-card-template",
       "map-pricing-policy",
       "upholstery-invoice-template",
       "how-to-price-a-product",
@@ -529,7 +530,7 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
     category: "design-templates",
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
-    related: ["memorandum-of-understanding", "freelance-contract-template", "statement-of-work-template", "invoice-payment-terms"],
+    related: ["quotation-validity-period", "memorandum-of-understanding", "freelance-contract-template", "statement-of-work-template", "invoice-payment-terms"],
     faqs: [
       {
         q: "What is the difference between a service agreement and a statement of work?",

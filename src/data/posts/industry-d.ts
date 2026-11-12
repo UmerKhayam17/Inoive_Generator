@@ -185,6 +185,7 @@ export const INDUSTRY_POSTS_D: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "digital-marketing-quotation-format",
       "how-to-start-a-social-media-marketing-agency",
       "seo-services-invoice-template",
       "ai-automation-agency-invoice-template",

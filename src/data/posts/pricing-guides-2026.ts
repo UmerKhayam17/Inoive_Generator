@@ -825,6 +825,7 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "babysitting-invoice-template",
       "dog-walking-rates",
       "daycare-invoice-template",
       "how-to-set-freelance-rates",

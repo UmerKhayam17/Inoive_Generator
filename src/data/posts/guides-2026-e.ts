@@ -223,6 +223,7 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "digital-khata-vs-invoice-app",
       "how-to-send-an-invoice-by-text",
       "add-payment-link-to-invoice",
       "invoice-international-clients",

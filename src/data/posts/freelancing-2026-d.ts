@@ -10,6 +10,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
     date: "2026-10-28",
     author: "Invoice Creator Editorial Team",
     related: [
+      "how-to-price-your-services",
       "value-proposition-examples",
       "logo-design-pricing",
       "graphic-design-pricing",

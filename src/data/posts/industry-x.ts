@@ -374,6 +374,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "furniture-shop-bill-format",
       "carpentry-invoice-template",
       "artist-commission-invoice-template",
       "upholstery-invoice-template",

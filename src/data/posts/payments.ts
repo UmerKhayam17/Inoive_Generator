@@ -755,6 +755,7 @@ Our bank details never change by email. Call 555-0187 to verify before sending a
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "receipt-book",
       "gift-certificate-template",
       "lien-waiver",
       "payment-confirmation-email",
@@ -925,6 +926,7 @@ Thank you for your payment.</blockquote>
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "past-due-invoice-letter",
       "dunning-process",
       "prompt-payment-act",
       "payment-reminder-emails",
@@ -1224,6 +1226,7 @@ Jordan Lee, Lee Analytics LLC</blockquote>
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "reply-to-invoice-query",
       "freight-invoice",
       "how-to-handle-chargebacks",
       "credit-note-guide",

@@ -197,6 +197,36 @@ import { START_BUSINESS_2026_K_POSTS } from "./posts/start-business-2026-k";
 import { START_BUSINESS_2026_L_POSTS } from "./posts/start-business-2026-l";
 import { HR_POLICIES_2026_POSTS } from "./posts/hr-policies-2026";
 import { HR_COMPLIANCE_2026_POSTS } from "./posts/hr-compliance-2026";
+import { INVOICE_BASICS_2026_A_POSTS } from "./posts/invoice-basics-2026-a";
+import { INVOICE_BASICS_2026_B_POSTS } from "./posts/invoice-basics-2026-b";
+import { INVOICE_BASICS_2026_C_POSTS } from "./posts/invoice-basics-2026-c";
+import { INVOICE_BASICS_2026_D_POSTS } from "./posts/invoice-basics-2026-d";
+import { INVOICE_FORMATS_2026_A_POSTS } from "./posts/invoice-formats-2026-a";
+import { INVOICE_FORMATS_2026_B_POSTS } from "./posts/invoice-formats-2026-b";
+import { INVOICE_FORMATS_2026_C_POSTS } from "./posts/invoice-formats-2026-c";
+import { RECEIPT_FORMATS_2026_A_POSTS } from "./posts/receipt-formats-2026-a";
+import { RECEIPT_FORMATS_2026_B_POSTS } from "./posts/receipt-formats-2026-b";
+import { RECEIPT_FORMATS_2026_C_POSTS } from "./posts/receipt-formats-2026-c";
+import { SHOP_BILLS_2026_A_POSTS } from "./posts/shop-bills-2026-a";
+import { SHOP_BILLS_2026_B_POSTS } from "./posts/shop-bills-2026-b";
+import { SHOP_BILLS_2026_C_POSTS } from "./posts/shop-bills-2026-c";
+import { SHOP_BILLS_2026_D_POSTS } from "./posts/shop-bills-2026-d";
+import { INDUSTRY_INVOICES_2026_W_POSTS } from "./posts/industry-invoices-2026-w";
+import { INDUSTRY_INVOICES_2026_X_POSTS } from "./posts/industry-invoices-2026-x";
+import { QUOTATIONS_2026_A_POSTS } from "./posts/quotations-2026-a";
+import { QUOTATIONS_2026_B_POSTS } from "./posts/quotations-2026-b";
+import { QUOTATIONS_2026_C_POSTS } from "./posts/quotations-2026-c";
+import { QUOTATIONS_2026_D_POSTS } from "./posts/quotations-2026-d";
+import { QUOTATIONS_2026_E_POSTS } from "./posts/quotations-2026-e";
+import { QUOTATIONS_2026_F_POSTS } from "./posts/quotations-2026-f";
+import { ORDERS_RECORDS_2026_A_POSTS } from "./posts/orders-records-2026-a";
+import { ORDERS_RECORDS_2026_B_POSTS } from "./posts/orders-records-2026-b";
+import { INVOICE_EMAILS_2026_A_POSTS } from "./posts/invoice-emails-2026-a";
+import { INVOICE_EMAILS_2026_B_POSTS } from "./posts/invoice-emails-2026-b";
+import { PAYMENT_TERMS_2026_A_POSTS } from "./posts/payment-terms-2026-a";
+import { PAYMENT_TERMS_2026_B_POSTS } from "./posts/payment-terms-2026-b";
+import { INVOICE_TOOLS_2026_A_POSTS } from "./posts/invoice-tools-2026-a";
+import { INVOICE_TOOLS_2026_B_POSTS } from "./posts/invoice-tools-2026-b";
 
 export interface Post {
   slug: string;
@@ -1128,7 +1158,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-09-26",
     author: "Invoice Creator Editorial Team",
-    related: ["equipment-rental-invoice-template", "architect-invoice-template"],
+    related: ["bill-of-quantities-format", "equipment-rental-invoice-template", "architect-invoice-template"],
     faqs: [
       {
         q: "What is an AIA G702 pay application?",
@@ -1560,7 +1590,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-09-08",
     author: "Invoice Creator Editorial Team",
-    related: ["limited-company-invoice-requirements"],
+    related: ["sales-register-format", "limited-company-invoice-requirements"],
     faqs: [
       {
         q: "Can my first invoice number start somewhere other than 0001?",
@@ -1675,7 +1705,7 @@ jane@smithdesign.example</p>
     category: "invoicing-basics",
     date: "2026-09-01",
     author: "Invoice Creator Editorial Team",
-    related: ["gstr-1-vs-gstr-3b", "journal-entries"],
+    related: ["credit-memo-vs-credit-note", "gstr-1-vs-gstr-3b", "journal-entries"],
     faqs: [
       {
         q: "Can I issue a credit note after the client has already paid the invoice?",
@@ -1789,7 +1819,7 @@ jane@smithdesign.example</p>
     category: "comparisons",
     date: "2026-08-25",
     author: "Invoice Creator Editorial Team",
-    related: ["proforma-invoice-for-customs", "hs-code-on-commercial-invoice"],
+    related: ["proforma-invoice-vs-quotation", "proforma-invoice-for-customs", "hs-code-on-commercial-invoice"],
     faqs: [
       {
         q: "Is a proforma invoice legally binding?",
@@ -1895,7 +1925,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-08-18",
     author: "Invoice Creator Editorial Team",
-    related: ["monthly-recurring-revenue", "music-lesson-invoice-template"],
+    related: ["monthly-invoice-template", "monthly-recurring-revenue", "music-lesson-invoice-template"],
     faqs: [
       {
         q: "What is the difference between a recurring invoice and automatic payment?",
@@ -2003,7 +2033,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-08-11",
     author: "Invoice Creator Editorial Team",
-    related: ["final-notice-before-legal-action", "ai-payment-reminder-emails"],
+    related: ["quote-follow-up-email", "final-notice-before-legal-action", "ai-payment-reminder-emails"],
     faqs: [
       {
         q: "Is it rude to send a payment reminder before the invoice is due?",
@@ -2441,6 +2471,7 @@ jane@smithdesign.example</p>
     updated: "2026-09-25",
     author: "Invoice Creator Editorial Team",
     related: [
+      "sales-receipt-template",
       "paid-invoice-template",
       "donation-receipt-template",
       "ecommerce-invoice-shopify-woocommerce",
@@ -3705,6 +3736,7 @@ jane@smithdesign.example</p>
     updated: "2026-09-25",
     author: "Invoice Creator Editorial Team",
     related: [
+      "amc-invoice-format",
       "bill-of-supply-gst",
       "udyam-registration",
       "gst-registration-india",
@@ -3838,6 +3870,7 @@ jane@smithdesign.example</p>
     updated: "2026-09-25",
     author: "Invoice Creator Editorial Team",
     related: [
+      "invoice-rounding-rules",
       "cis-invoice-template",
       "vat-registration-threshold-uk",
       "south-africa-vat-invoice",
@@ -4449,6 +4482,36 @@ export const POST_DRAFTS: PostDraft[] = [
   ...START_BUSINESS_2026_L_POSTS,
   ...HR_POLICIES_2026_POSTS,
   ...HR_COMPLIANCE_2026_POSTS,
+  ...INVOICE_BASICS_2026_A_POSTS,
+  ...INVOICE_BASICS_2026_B_POSTS,
+  ...INVOICE_BASICS_2026_C_POSTS,
+  ...INVOICE_BASICS_2026_D_POSTS,
+  ...INVOICE_FORMATS_2026_A_POSTS,
+  ...INVOICE_FORMATS_2026_B_POSTS,
+  ...INVOICE_FORMATS_2026_C_POSTS,
+  ...RECEIPT_FORMATS_2026_A_POSTS,
+  ...RECEIPT_FORMATS_2026_B_POSTS,
+  ...RECEIPT_FORMATS_2026_C_POSTS,
+  ...SHOP_BILLS_2026_A_POSTS,
+  ...SHOP_BILLS_2026_B_POSTS,
+  ...SHOP_BILLS_2026_C_POSTS,
+  ...SHOP_BILLS_2026_D_POSTS,
+  ...INDUSTRY_INVOICES_2026_W_POSTS,
+  ...INDUSTRY_INVOICES_2026_X_POSTS,
+  ...QUOTATIONS_2026_A_POSTS,
+  ...QUOTATIONS_2026_B_POSTS,
+  ...QUOTATIONS_2026_C_POSTS,
+  ...QUOTATIONS_2026_D_POSTS,
+  ...QUOTATIONS_2026_E_POSTS,
+  ...QUOTATIONS_2026_F_POSTS,
+  ...ORDERS_RECORDS_2026_A_POSTS,
+  ...ORDERS_RECORDS_2026_B_POSTS,
+  ...INVOICE_EMAILS_2026_A_POSTS,
+  ...INVOICE_EMAILS_2026_B_POSTS,
+  ...PAYMENT_TERMS_2026_A_POSTS,
+  ...PAYMENT_TERMS_2026_B_POSTS,
+  ...INVOICE_TOOLS_2026_A_POSTS,
+  ...INVOICE_TOOLS_2026_B_POSTS,
 ];
 
 /** Reading time is derived from content length so it cannot drift from the article. */

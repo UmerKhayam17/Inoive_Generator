@@ -10,6 +10,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "booking-confirmation-template",
       "vacation-rental-invoice-template",
       "travel-agency-invoice-template",
       "restaurant-bill-format",
@@ -618,7 +619,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["tutoring-invoice-template", "daycare-invoice-template", "delivery-challan-format"],
+    related: ["tuition-fee-receipt", "tutoring-invoice-template", "daycare-invoice-template", "delivery-challan-format"],
     faqs: [
       {
         q: "What is a school fee voucher?",

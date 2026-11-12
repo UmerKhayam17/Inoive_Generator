@@ -10,6 +10,7 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "net-15-payment-terms",
       "end-of-month-payment-terms",
       "invoice-payment-terms",
       "net-60-net-90-payment-terms",
@@ -585,6 +586,7 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "work-completion-certificate",
       "asphalt-paving-invoice-template",
       "progress-billing",
       "construction-invoice-guide",

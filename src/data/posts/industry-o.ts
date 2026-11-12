@@ -340,6 +340,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "transport-invoice-template",
       "trucking-invoice-template",
       "irs-mileage-rate-2026",
       "reimbursable-expenses-invoice",

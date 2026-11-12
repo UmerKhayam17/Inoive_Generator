@@ -433,6 +433,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
     date: "2026-11-03",
     author: "Invoice Creator Editorial Team",
     related: [
+      "clothing-store-bill-format",
       "credit-note-guide",
       "how-to-handle-chargebacks",
       "invoice-terms-and-conditions",

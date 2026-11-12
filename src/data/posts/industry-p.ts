@@ -10,6 +10,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "doctor-consultation-receipt",
       "medical-invoice-template",
       "superbill-template",
       "payment-receipt-template",

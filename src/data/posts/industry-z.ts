@@ -10,6 +10,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "cctv-installation-quotation-format",
       "electrician-invoice-template",
       "it-managed-services-invoice-template",
       "computer-repair-invoice-template",
@@ -180,7 +181,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
-    related: ["auto-repair-invoice-template", "service-call-fee", "towing-invoice-template"],
+    related: ["tyre-shop-invoice-template", "auto-repair-invoice-template", "service-call-fee", "towing-invoice-template"],
     faqs: [
       {
         q: "Do mobile mechanics need to give written estimates?",
@@ -529,6 +530,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "electronics-shop-bill-format",
       "it-managed-services-invoice-template",
       "phone-repair-invoice-template",
       "how-to-invoice-for-hourly-work",

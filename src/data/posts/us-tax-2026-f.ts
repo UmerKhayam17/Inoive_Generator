@@ -342,7 +342,7 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "United States",
-    related: ["sales-tax-by-state", "how-to-calculate-sales-tax", "freight-invoice"],
+    related: ["shipping-and-handling-charges-invoice", "sales-tax-by-state", "how-to-calculate-sales-tax", "freight-invoice"],
     faqs: [
       {
         q: "Is handling taxable even if shipping is not?",

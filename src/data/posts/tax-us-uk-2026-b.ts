@@ -720,6 +720,7 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "invoice-not-vat-registered-uk",
       "vat-penalties-uk",
       "vat-flat-rate-scheme",
       "how-to-file-vat-return-uk",

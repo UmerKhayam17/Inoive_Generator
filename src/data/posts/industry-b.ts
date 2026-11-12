@@ -10,6 +10,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "rent-agreement-format",
       "vacation-rental-invoice-template",
       "property-management-invoice-template",
       "hotel-invoice-template",
@@ -166,6 +167,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "pharmacy-bill-format",
       "superbill-template",
       "home-health-care-invoice-template",
       "itemized-invoice",
@@ -466,6 +468,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "transport-quotation-format",
       "how-to-start-a-trucking-business",
       "towing-invoice-template",
       "invoice-factoring",
@@ -614,6 +617,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "auto-parts-invoice-template",
       "boat-repair-invoice-template",
       "towing-invoice-template",
       "car-rental-invoice-template",
@@ -917,6 +921,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "teacher-invoice-template",
       "music-lesson-invoice-template",
       "school-fee-voucher-format",
       "how-to-invoice-for-hourly-work",
@@ -1071,6 +1076,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "catering-quotation-format",
       "bartending-invoice-template",
       "how-to-start-an-event-planning-business",
       "bakery-invoice-template",
@@ -1228,6 +1234,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "service-report-template",
       "service-call-fee",
       "appliance-repair-invoice-template",
       "plumbing-invoice-template",

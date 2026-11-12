@@ -287,6 +287,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
     date: "2026-11-03",
     author: "Invoice Creator Editorial Team",
     related: [
+      "wholesale-invoice-template",
       "markup-vs-margin",
       "cost-plus-pricing",
       "how-to-price-a-product",

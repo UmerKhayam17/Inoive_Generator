@@ -10,6 +10,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "invoice-cover-letter",
       "what-to-put-on-a-business-card",
       "ai-logo-generator",
       "professional-invoice-design-tips",
@@ -179,6 +180,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "taxi-receipt-template",
       "accountable-plan",
       "canada-self-employed-tax",
       "allowable-expenses-self-employed-uk",
@@ -372,6 +374,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "fuel-bill-format",
       "how-to-start-a-lawn-care-business",
       "expense-report-template",
       "self-employed-tax-deductions",
@@ -541,7 +544,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
     category: "design-templates",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["journal-entries", "petty-cash-log", "withholding-tax-on-invoices"],
+    related: ["receipt-voucher-format", "journal-entries", "petty-cash-log", "withholding-tax-on-invoices"],
     faqs: [
       {
         q: "What is a payment voucher?",
@@ -725,7 +728,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
     category: "design-templates",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["bill-format", "invoice-vs-receipt", "tax-invoice-vs-retail-invoice"],
+    related: ["cash-sale-vs-credit-sale-invoice", "bill-format", "invoice-vs-receipt", "tax-invoice-vs-retail-invoice"],
     faqs: [
       {
         q: "What is a cash memo?",
@@ -1063,6 +1066,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "quotation-terms-and-conditions",
       "cancellation-fee-invoice",
       "invoice-payment-terms",
       "invoice-notes-examples",

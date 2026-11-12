@@ -10,6 +10,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
     related: [
+      "venue-hire-invoice-template",
       "equipment-rental-invoice-template",
       "event-planner-invoice-template",
       "deposit-invoice",

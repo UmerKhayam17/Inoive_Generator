@@ -10,6 +10,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "customs-invoice",
       "eori-number",
       "tax-invoice-vs-commercial-invoice",
       "tariff-surcharge-on-invoice",
@@ -160,6 +161,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "retail-invoice-format",
       "purchase-invoice-vs-sales-invoice",
       "bill-of-sale-template",
       "what-is-an-invoice",
@@ -321,7 +323,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     category: "comparisons",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: ["credit-note-guide", "how-to-correct-an-invoice", "invoice-dispute"],
+    related: ["goods-return-note-format", "credit-note-guide", "how-to-correct-an-invoice", "invoice-dispute"],
     faqs: [
       {
         q: "What is the main difference between a debit note and a credit note?",
@@ -608,6 +610,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "cash-in-advance-payment-terms",
       "artist-commission-invoice-template",
       "florist-invoice-template",
       "retainer-invoice",
@@ -775,6 +778,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "hospital-bill-format",
       "rush-fee",
       "superbill-template",
       "reimbursable-expenses-invoice",
@@ -932,6 +936,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "account-statement-email-template",
       "invoice-vs-statement",
       "vendor-statement-reconciliation",
       "consolidated-invoice",
@@ -1098,6 +1103,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "invoice-maker-vs-template",
       "how-to-fill-out-an-invoice",
       "invoice-pdf-print-checklist",
       "best-invoice-templates",
@@ -1259,6 +1265,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     related: [
+      "apology-email-wrong-invoice",
       "backdating-invoices",
       "credit-note-guide",
       "debit-note-vs-credit-note",

@@ -10,6 +10,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
     related: [
+      "roofing-estimate-template",
       "how-to-bill-insurance-companies-as-a-contractor",
       "gutter-cleaning-invoice-template",
       "construction-invoice-guide",
@@ -167,6 +168,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
     related: [
+      "painting-estimate-template",
       "drywall-invoice-template",
       "contractor-invoice-template",
       "itemized-invoice",
@@ -625,6 +627,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
     related: [
+      "salon-service-price-list",
       "how-to-start-a-barbershop",
       "alterations-tailoring-invoice-template",
       "massage-therapy-invoice-template",
@@ -776,6 +779,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
     date: "2026-10-23",
     author: "Invoice Creator Editorial Team",
     related: [
+      "event-venue-invoice-template",
       "wedding-planner-invoice-template",
       "how-to-start-an-event-planning-business",
       "florist-invoice-template",
@@ -925,6 +929,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
     author: "Invoice Creator Editorial Team",
     jurisdiction: "United States",
     related: [
+      "real-estate-agent-invoice-template",
       "sales-commission-invoice-template",
       "septic-pumping-invoice-template",
       "independent-contractor-invoice",
@@ -1235,6 +1240,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
     author: "Invoice Creator Editorial Team",
     jurisdiction: "United States",
     related: [
+      "admission-fee-receipt",
       "how-to-start-a-daycare",
       "nanny-invoice-template",
       "dog-walking-invoice-template",

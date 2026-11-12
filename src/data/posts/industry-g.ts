@@ -472,6 +472,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "security-services-quotation-format",
       "locksmith-invoice-template",
       "timesheet-template",
       "how-to-invoice-for-hourly-work",
@@ -617,7 +618,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
-    related: ["milestone-payments", "deposit-invoice", "electrician-invoice-template"],
+    related: ["solar-panel-quotation-format", "milestone-payments", "deposit-invoice", "electrician-invoice-template"],
     faqs: [
       {
         q: "What should a solar installation invoice include?",
@@ -759,6 +760,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "cosmetics-shop-bill-format",
       "makeup-artist-rates",
       "salon-invoice-template",
       "deposit-invoice",
@@ -901,6 +903,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
     date: "2026-10-27",
     author: "Invoice Creator Editorial Team",
     related: [
+      "tour-package-quotation-format",
       "hotel-invoice-template",
       "reimbursable-expenses-invoice",
       "foreign-currency-invoice",

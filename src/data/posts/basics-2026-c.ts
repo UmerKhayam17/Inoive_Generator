@@ -10,6 +10,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
     date: "2026-10-28",
     author: "Invoice Creator Editorial Team",
     related: [
+      "unit-of-measure-on-invoice",
       "batch-invoicing",
       "statement-of-account",
       "itemized-invoice",
@@ -175,6 +176,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
     date: "2026-10-28",
     author: "Invoice Creator Editorial Team",
     related: [
+      "zero-dollar-invoice",
       "service-invoice-template",
       "invoice-notes-examples",
       "how-to-invoice-for-hourly-work",

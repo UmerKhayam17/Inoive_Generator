@@ -548,7 +548,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-29",
     author: "Invoice Creator Editorial Team",
-    related: ["duplicate-invoice-payments", "credit-note-guide", "accounts-receivable-guide"],
+    related: ["refund-invoice", "duplicate-invoice-payments", "credit-note-guide", "accounts-receivable-guide"],
     faqs: [
       {
         q: "Do I have to refund a customer who overpaid?",
