@@ -8,7 +8,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
       "A service report template for field technicians: visit details, equipment, findings, work done, parts, time on site, sign-off and a filled HVAC sample report.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "job-sheet-template",
       "amc-invoice-format",
@@ -39,7 +39,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
     content: `
 <p>A service report template gives field technicians one consistent way to record each site visit: who went, when, what equipment they worked on, what they found and what they did. The customer signs it before the technician leaves, and the office uses it to raise the invoice. For maintenance contracts it is also the evidence that the visits you promised actually happened.</p>
 
-<p>This guide breaks down the fields a field service report needs, shows a filled-in sample for an HVAC maintenance visit, and explains how to turn the report into an accurate invoice.</p>
+<p>What follows breaks down the fields a field service report needs, shows a filled-in sample for an HVAC maintenance visit, and explains how to turn the report into an accurate invoice.</p>
 
 <h2>When to use a service report</h2>
 
@@ -228,7 +228,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
 
 <p>Give the customer a copy before leaving (or email the PDF the moment the report is signed), keep one with the job file, and send one to whoever prepares invoices. For maintenance contracts, many customers also want a monthly or quarterly summary of all reports for their own records or auditors. Producing it is easy if every report carries the contract number and asset tag, and it is a strong reminder of value when the contract comes up for renewal.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 
 <ul>
 <li>No serial number or asset tag, so the visit cannot be matched to the contract.</li>
@@ -248,7 +248,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
       "Work completion certificate format with sample wording: required details, final and stage completion versions, request letter and how it supports your invoice.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "service-report-template",
       "retainage-invoice",
@@ -403,7 +403,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
 <li><strong>Record outstanding items honestly</strong> rather than refusing to hand over until perfect.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 
 <ul>
 <li>Missing contract or work order number, so the certificate cannot be matched to the job.</li>
@@ -423,7 +423,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
       "How to make a sample charges invoice for product samples: when to charge, sample fee credits on bulk orders, shipping, VAT and customs, plus a worked example.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "no-commercial-value-invoice",
@@ -455,7 +455,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
     content: `
 <p>A buyer asks for three samples of your custom printed tote bags before placing an order for 2,000. Do you send them free, charge for them, or charge and refund later? A sample charges invoice is the document you use when you decide to bill for samples: it lists the sample items, any sample or setup fee, shipping, tax, and the terms under which the fee will be credited against a future order.</p>
 
-<p>This guide covers when charging for samples makes sense, what the invoice should contain, a worked example with the credit applied later, and the tax and customs points that trip up exporters.</p>
+<p>This article covers when charging for samples makes sense, what the invoice should contain, a worked example with the credit applied later, and the tax and customs points that trip up exporters.</p>
 
 <h2>Free samples vs paid samples</h2>
 
@@ -601,7 +601,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
       "A freight quote template for LTL, FTL, air and ocean shipments: required fields, chargeable weight math, accessorials, validity terms and a filled sample quote.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "transport-quotation-format",
       "freight-invoice",
@@ -636,7 +636,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
     content: `
 <p>A freight quote template is a standard layout for pricing a shipment before it moves. It captures the lane, the freight details, the base rate, fuel surcharge, accessorial charges, the total, and the terms the price depends on. For freight brokers, forwarders and carriers, a clear quote wins the load; a vague one leads to arguments when the final bill does not match.</p>
 
-<p>This guide lists the fields a freight quote needs, shows how chargeable weight and density work with real numbers, gives a filled-in LTL sample, and covers the terms that protect you when the freight turns out different from what the shipper described.</p>
+<p>This post lists the fields a freight quote needs, shows how chargeable weight and density work with real numbers, gives a filled-in LTL sample, and covers the terms that protect you when the freight turns out different from what the shipper described.</p>
 
 <h2>Freight quote template: required fields</h2>
 
@@ -814,7 +814,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
       "Quotation letter format with sample wording for goods and services: structure, pricing table, terms, validity, a full example letter and an email version.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "quotation-format",
       "how-to-send-quotation-by-email",
@@ -845,7 +845,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
     content: `
 <p>A quotation letter format is the layout of a formal business letter that offers prices for goods or services in reply to a customer's inquiry. It combines a short covering letter with a clear pricing table and the key terms: tax, delivery, payment, validity and how to accept. Done well, it fits on one page and gives the buyer everything they need to say yes.</p>
 
-<p>This guide walks through the structure, gives sample wording you can adapt for each section, shows a complete example letter, and includes a shorter email version.</p>
+<p>This page walks through the structure, gives sample wording you can adapt for each section, shows a complete example letter, and includes a shorter email version.</p>
 
 <h2>When to use a quotation letter</h2>
 
@@ -974,7 +974,7 @@ export const INDUSTRY_INVOICES_2026_X_POSTS: PostDraft[] = [
 <li><strong>Decide quote or estimate.</strong> If prices are fixed, call it a quotation; if they may change, read our comparison of <a href="/blog/quote-vs-estimate">quote vs estimate</a> first.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 
 <ul>
 <li>No validity date, so a customer accepts months later at old prices.</li>

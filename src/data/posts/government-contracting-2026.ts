@@ -8,7 +8,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
       "SAM.gov registration step by step: what you need, how to get a UEI and CAGE code, processing times, annual renewal, common rejection causes and how to avoid scam fees.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-invoice-the-federal-government",
@@ -44,7 +44,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
     content: `
 <p>SAM.gov registration is the free, mandatory first step for any business that wants to win federal contracts or receive most federal grants. You create a Login.gov account, get a Unique Entity ID, then complete an entity registration with your tax ID, banking details, business codes and certifications. Processing usually takes days, not months, if your details match IRS records, and the registration must be renewed every 365 days.</p>
 
-<p>This guide gives you a checklist of what to gather, a step-by-step walkthrough, realistic timelines, and the errors that cause most rejections. It reflects the System for Award Management as it works in late 2026; screens change, so confirm details on <a href="https://sam.gov/content/entity-registration" target="_blank" rel="noopener noreferrer">SAM.gov's entity registration page</a>.</p>
+<p>The article below gives you a checklist of what to gather, a step-by-step walkthrough, realistic timelines, and the errors that cause most rejections. It reflects the System for Award Management as it works in late 2026; screens change, so confirm details on <a href="https://sam.gov/content/entity-registration" target="_blank" rel="noopener noreferrer">SAM.gov's entity registration page</a>.</p>
 
 <h2>What is SAM.gov and who needs to register?</h2>
 <p>SAM.gov is the federal government's official system for entity registration, contract opportunities, exclusions and related data. You need an active registration if you want to:</p>
@@ -165,7 +165,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
       "How to get a GSA Schedule (MAS) contract: eligibility, Pathways to Success, Readiness Assessment, pricing, the 0.75% fee, timelines, costs and whether it's worth it.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-invoice-the-federal-government",
@@ -311,7 +311,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
 <li><strong>Certifications</strong> such as WOSB, HUBZone, SDVOSB or 8(a), which can open set-aside opportunities. See our guide to <a href="/blog/minority-business-certification">minority business certification</a>.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li>Applying before anyone in government is asking to buy from you.</li>
 <li>Offering GSA prices you cannot sustain after discounts and the fee.</li>
@@ -330,7 +330,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
       "How to get minority business certification (MBE) in 2026: NMSDC eligibility, documents, fees and timeline, state MBE programs, DBE and 8(a) rule changes, and how to use it.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-invoice-the-federal-government",
@@ -366,7 +366,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
     content: `
 <p>Minority business certification, usually called MBE certification, verifies that a company is at least 51% owned, operated and controlled by minority U.S. citizens. To get it, you apply to a certifying body such as a National Minority Supplier Development Council (NMSDC) regional council or a state or city MBE program, submit ownership, financial and operational documents, and complete an interview or site visit. Certification can get you into corporate and government supplier databases, but the rules around race-conscious programs changed sharply in 2025 and 2026, so it pays to understand which certification your buyers actually recognize.</p>
 
-<p>This guide explains the main types of certification, eligibility, the documents and steps involved, recent legal changes, and how to turn certification into paid work. It is general information, not legal advice.</p>
+<p>This article explains the main types of certification, eligibility, the documents and steps involved, recent legal changes, and how to turn certification into paid work. It is general information, not legal advice.</p>
 
 <h2>Types of minority business certification</h2>
 <table><thead><tr><th>Certification</th><th>Issued by</th><th>Main use</th><th>2025-2026 status</th></tr></thead><tbody>
@@ -469,7 +469,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
 <li><strong>Invoice professionally.</strong> Large buyers often require their PO number, your supplier number and sometimes your certification number on invoices. Our guide to <a href="/blog/how-to-invoice-the-federal-government">invoicing government agencies</a> and the <a href="/blog/three-way-match">three-way match</a> explainer show what AP teams check.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li>Applying with governing documents that give a non-minority partner veto power over ordinary decisions.</li>
 <li>Choosing a certification your target buyers do not recognize.</li>
@@ -488,7 +488,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
       "Small business grants for women for 2027: verified private grants, SBA and WOSB programs, state and local options, how to apply, avoid scams and handle grant taxes.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["small-business-grants", "sba-loans", "grant-writer-invoice-template"],
     faqs: [
@@ -634,7 +634,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
 <li>Never share bank logins, and never pay by gift card, crypto or wire to "unlock" funds.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li>Applying only to famous national grants with thousands of applicants.</li>
 <li>Vague use-of-funds sections.</li>
@@ -653,7 +653,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
       "The procurement process in 7 steps for small businesses: needs, requisitions, sourcing, purchase orders, receiving, three-way match and payment, plus government thresholds.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "quotation-comparison-format",
       "purchase-requisition-vs-purchase-order",
@@ -689,7 +689,7 @@ export const GOVERNMENT_CONTRACTING_2026_POSTS: PostDraft[] = [
     content: `
 <p>The procurement process is the sequence a business follows to buy goods and services: identify the need, approve a requisition, source suppliers, select a vendor, issue a purchase order, receive the goods, then match the invoice to the PO and receipt before paying. For a small business, a simple version of these seven steps prevents overpaying, duplicate payments and invoice fraud without adding bureaucracy.</p>
 
-<p>This guide walks through each step, shows how to scale the process to your size, includes a worked example, and covers the other side: how government and corporate procurement works when you are the seller.</p>
+<p>This page walks through each step, shows how to scale the process to your size, includes a worked example, and covers the other side: how government and corporate procurement works when you are the seller.</p>
 
 <h2>Procurement vs purchasing vs accounts payable</h2>
 <table><thead><tr><th>Function</th><th>Covers</th><th>Key document</th></tr></thead><tbody>

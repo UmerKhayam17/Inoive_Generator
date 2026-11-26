@@ -8,7 +8,7 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Build a Notion invoice template step by step: a client database, line items, formulas and auto-numbering, plus the PDF and layout limits you should know first.",
     category: "design-templates",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "google-sheets-invoice-template",
       "canva-invoice-template",
@@ -53,9 +53,9 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A Notion invoice template is a database page that holds your business details, client details, line items and formula-driven totals, which you export as a PDF to send. It works well if your clients and projects already live in Notion. The trade-offs are manual layout, basic PDF export and no built-in sending or payment tracking.</p>
+<p>A Notion invoice template is a database page that holds your business details, client details, line items and formula-driven totals, which you export as a PDF to send. It works well if your clients and projects already live in Notion. The trade-offs are manual layout, basic PDF export and no built-in sending or payment tracking.</p>
 
-<p>Notion is popular with freelancers because it can hold everything in one place: proposals, project notes, client contacts and task lists. It is natural to want invoices there too. This guide shows you how to build a practical Notion invoice template from scratch, explains how to make an invoice in Notion each month, and is honest about where Notion falls short so you can decide when a dedicated tool is the better choice.</p>
+<p>Notion is popular with freelancers because it can hold everything in one place: proposals, project notes, client contacts and task lists. It is natural to want invoices there too. The article below shows you how to build a practical Notion invoice template from scratch, explains how to make an invoice in Notion each month, and is honest about where Notion falls short so you can decide when a dedicated tool is the better choice.</p>
 
 <h2>What a Notion invoice template can and cannot do</h2>
 <p>Notion is a flexible workspace, not accounting software. A Notion invoice template is built from normal pages, tables and database properties. That gives you a lot of freedom and a few hard limits.</p>
@@ -191,7 +191,7 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "How to use or build an Apple Numbers invoice template on a Mac: built-in templates, the formulas for totals and tax, numbering, and exporting a clean PDF.",
     category: "design-templates",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-make-an-invoice-in-excel",
       "google-sheets-invoice-template",
@@ -236,9 +236,9 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An Apple Numbers invoice template is a Numbers spreadsheet set up with your business details, a line items table and formulas that calculate the subtotal, tax and total. Numbers is free on every Mac, includes ready-made invoice templates, and exports to PDF in a few clicks. It suits freelancers who want a calculating invoice without paying for software.</p>
+<p>An Apple Numbers invoice template is a Numbers spreadsheet set up with your business details, a line items table and formulas that calculate the subtotal, tax and total. Numbers is free on every Mac, includes ready-made invoice templates, and exports to PDF in a few clicks. It suits freelancers who want a calculating invoice without paying for software.</p>
 
-<p>If you work on a Mac, you already own a capable invoicing tool. Numbers comes free with macOS, iPadOS and iOS, and it handles the maths that a word processor cannot. This guide covers how to make an invoice on a Mac with Numbers: using the built-in template, building your own from scratch with the right formulas, numbering, exporting a PDF, and knowing when a different tool would save you time.</p>
+<p>If you work on a Mac, you already own a capable invoicing tool. Numbers comes free with macOS, iPadOS and iOS, and it handles the maths that a word processor cannot. The article below covers how to make an invoice on a Mac with Numbers: using the built-in template, building your own from scratch with the right formulas, numbering, exporting a PDF, and knowing when a different tool would save you time.</p>
 
 <h2>Why use an Apple Numbers invoice template?</h2>
 <p>Numbers sits between a design tool and a heavy spreadsheet. Unlike Excel, each sheet is a freeform canvas: tables, text boxes and images can sit anywhere, which makes an invoice layout easier to arrange. Unlike a Pages or Word document, the line items table calculates.</p>
@@ -356,7 +356,7 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Digital nomad tax explained: how tax residency works, what the 183-day rule really means, nomad visa taxes, and the 2026 FEIE amount for US citizens abroad.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "uae-freelance-permit",
       "invoice-international-clients",
@@ -402,9 +402,9 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Digital nomad tax depends on where you are tax resident, not where you happen to be working. Most countries tax residents on their worldwide income, often using a 183-day threshold plus tests based on your home and ties. US citizens are taxed wherever they live but can exclude up to $132,900 of foreign earned income in 2026.</p>
+<p>Digital nomad tax depends on where you are tax resident, not where you happen to be working. Most countries tax residents on their worldwide income, often using a 183-day threshold plus tests based on your home and ties. US citizens are taxed wherever they live but can exclude up to $132,900 of foreign earned income in 2026.</p>
 
-<p>Working from a laptop in a different country every few months is easier than ever. Tax rules have not kept up with that lifestyle, and the gap creates risk: freelancers who assume they owe nothing anywhere, or who end up taxed twice. This guide explains how digital nomad tax works in plain terms, covers digital nomad visa taxes, the 183-day rule, and the special position of US citizens abroad, with worked examples. Country rules vary widely and change often, so treat this as a map, not a final answer, and check with a qualified adviser before you make decisions.</p>
+<p>Working from a laptop in a different country every few months is easier than ever. Tax rules have not kept up with that lifestyle, and the gap creates risk: freelancers who assume they owe nothing anywhere, or who end up taxed twice. This post explains how digital nomad tax works in plain terms, covers digital nomad visa taxes, the 183-day rule, and the special position of US citizens abroad, with worked examples. Country rules vary widely and change often, so treat this as a map, not a final answer, and check with a qualified adviser before you make decisions.</p>
 
 <h2>The core idea: residency decides who taxes you</h2>
 <p>Most countries tax people based on residency. If you are tax resident in a country, it usually taxes your worldwide income. If you are not resident, it usually taxes only income that comes from sources in that country. For a remote freelancer whose clients are abroad, the key question becomes: where am I resident?</p>
@@ -510,7 +510,7 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Solo 401k vs SEP IRA for 2026: contribution limits, how much you can save at different incomes, deadlines, paperwork, and which plan suits self-employed people.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "401k-contribution-limits-2027",
@@ -558,9 +558,9 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the Solo 401k vs SEP IRA decision, the Solo 401k usually lets self-employed people save more at low and middle incomes, because you contribute as both employee ($24,500 in 2026) and employer. The SEP IRA is simpler, with no annual filing and a later setup deadline, but it only allows about 20% of net self-employment earnings.</p>
+<p>In the Solo 401k vs SEP IRA decision, the Solo 401k usually lets self-employed people save more at low and middle incomes, because you contribute as both employee ($24,500 in 2026) and employer. The SEP IRA is simpler, with no annual filing and a later setup deadline, but it only allows about 20% of net self-employment earnings.</p>
 
-<p>If you are self-employed in the US, you do not have an employer 401k, but you can set up your own retirement plan and deduct the contributions. The two most popular choices are the Solo 401k (also called an individual or one-participant 401k) and the SEP IRA. Both share the same $72,000 overall cap for 2026, but they reach it differently. This guide compares the 2026 contribution limits, works through examples at different incomes, and explains which self-employed retirement plan suits which situation. It is general information only; check your numbers with a qualified tax adviser or plan provider.</p>
+<p>If you are self-employed in the US, you do not have an employer 401k, but you can set up your own retirement plan and deduct the contributions. The two most popular choices are the Solo 401k (also called an individual or one-participant 401k) and the SEP IRA. Both share the same $72,000 overall cap for 2026, but they reach it differently. The article below compares the 2026 contribution limits, works through examples at different incomes, and explains which self-employed retirement plan suits which situation. It is general information only; check your numbers with a qualified tax adviser or plan provider.</p>
 
 <h2>2026 contribution limits at a glance</h2>
 <p>The IRS announced the 2026 retirement plan limits in Notice 2025-67. The figures most relevant to self-employed people are below. Confirm them on IRS.gov before you contribute, as you should with any tax figure.</p>
@@ -662,7 +662,7 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
 <li><strong>Record the deduction.</strong> Sole proprietors claim contributions for themselves on Form 1040 Schedule 1, not on Schedule C. Your tax software or preparer will ask for the amounts.</li>
 </ol>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Using gross revenue instead of net profit.</strong> The 20% calculation starts from profit after expenses, then subtracts half of self-employment tax. Using invoiced revenue overstates the limit.</li>
 <li><strong>Exceeding the deferral limit with a day job.</strong> The $24,500 is shared across every 401k you contribute to as an employee.</li>
@@ -687,7 +687,7 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Do you need a business bank account for freelancers? The rules in the US, UK and Pakistan, what a separate account fixes, what to compare, and how to set it up.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "what-is-a-dba",
       "bank-details-on-invoice",
@@ -729,9 +729,9 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A business bank account for freelancers is a separate account used only for your work income and expenses. Most sole proprietors and sole traders are not legally required to have one, but limited companies and LLCs effectively must. Even when optional, a separate account saves hours at tax time and makes your income easy to prove.</p>
+<p>A business bank account for freelancers is a separate account used only for your work income and expenses. Most sole proprietors and sole traders are not legally required to have one, but limited companies and LLCs effectively must. Even when optional, a separate account saves hours at tax time and makes your income easy to prove.</p>
 
-<p>When you start freelancing, client payments usually land in the same account as your salary, rent and groceries. That works for a few months. Then tax season arrives, and you are scrolling through hundreds of transactions trying to remember which were business costs. This guide answers the common question, do freelancers need a business bank account, looks at the rules in the US, UK and Pakistan, and shows what to compare when you choose one. It is general information, so check the rules for your situation with a qualified accountant.</p>
+<p>When you start freelancing, client payments usually land in the same account as your salary, rent and groceries. That works for a few months. Then tax season arrives, and you are scrolling through hundreds of transactions trying to remember which were business costs. The article below answers the common question, do freelancers need a business bank account, looks at the rules in the US, UK and Pakistan, and shows what to compare when you choose one. It is general information, so check the rules for your situation with a qualified accountant.</p>
 
 <h2>Do freelancers need a business bank account?</h2>
 <p>The legal answer depends on how your business is set up. The practical answer is almost always that a separate account helps.</p>
@@ -815,7 +815,7 @@ export const FREELANCE_TEMPLATES_2026_C_POSTS: PostDraft[] = [
 <li><strong>Reconcile monthly.</strong> Match deposits to invoices and record any unpaid balances.</li>
 </ol>
 
-<h2>Mistakes to avoid</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Paying personal bills from the business account.</strong> It undoes the point of separating money, and for an LLC or company it creates extra tax and legal questions.</li>
 <li><strong>Leaving old bank details on invoice templates.</strong> Clients will keep paying the old account.</li>

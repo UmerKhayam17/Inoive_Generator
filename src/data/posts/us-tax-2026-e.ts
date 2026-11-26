@@ -8,7 +8,7 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       "How to file taxes for an LLC in 2026: which forms single-member, multi-member and S corp LLCs use, 2027 deadlines, self-employment tax and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "llc-tax-rate",
@@ -57,9 +57,9 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How to file taxes for an LLC depends on how the IRS classifies it. A single-member LLC reports on Schedule C of the owner's Form 1040. A multi-member LLC files Form 1065 and issues K-1s. An LLC that elected S corporation status files Form 1120-S, and one taxed as a C corporation files Form 1120.</p>
+<p>How to file taxes for an LLC depends on how the IRS classifies it. A single-member LLC reports on Schedule C of the owner's Form 1040. A multi-member LLC files Form 1065 and issues K-1s. An LLC that elected S corporation status files Form 1120-S, and one taxed as a C corporation files Form 1120.</p>
 
-<p>An LLC is a state law entity, not a federal tax category. That is the single most important thing to understand before you file. The IRS taxes your LLC as a sole proprietorship, partnership or corporation, and the forms, deadlines and tax bill all follow from that choice. This guide walks through how to file taxes for an LLC of every type for the 2026 tax year (filed in 2027), with deadlines, a step-by-step checklist and a worked example. If you bill clients through your LLC, clean records start with consistent invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>An LLC is a state law entity, not a federal tax category. That is the single most important thing to understand before you file. The IRS taxes your LLC as a sole proprietorship, partnership or corporation, and the forms, deadlines and tax bill all follow from that choice. The article below walks through how to file taxes for an LLC of every type for the 2026 tax year (filed in 2027), with deadlines, a step-by-step checklist and a worked example. If you bill clients through your LLC, clean records start with consistent invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. State rules vary, and an LLC's best tax setup depends on your income, state and plans. Speak to a qualified tax professional about your situation.</p>
 
@@ -176,7 +176,7 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       "How to file 1099-NEC for 2026 payments: the new $2,000 threshold, the February 1, 2027 deadline, IRIS e-filing after FIRE retires, penalties and an example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "form-1096",
@@ -226,9 +226,9 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To file 1099-NEC for 2026 payments, collect a W-9 from each contractor, total what you paid them, and file a 1099-NEC for anyone paid $2,000 or more. Send copies to the IRS and the contractor by February 1, 2027. E-file through IRIS, because the old FIRE system is retired.</p>
+<p>To file 1099-NEC for 2026 payments, collect a W-9 from each contractor, total what you paid them, and file a 1099-NEC for anyone paid $2,000 or more. Send copies to the IRS and the contractor by February 1, 2027. E-file through IRIS, because the old FIRE system is retired.</p>
 
-<p>If you hire freelancers or independent contractors, learning how to file 1099-NEC correctly is one of the few compliance jobs that cannot slide. Filing season 2027 brings two big changes: the reporting threshold jumps from $600 to $2,000 under the One Big Beautiful Bill Act, and the IRS's IRIS portal becomes the only electronic channel after FIRE shuts down. This guide covers who you must report, the 1099 deadline 2027, IRIS e-file steps, penalties and a worked example. Contractors sending you bills can use our <a href="/invoice-generator">free invoice generator</a>, which makes year-end totals easy to verify.</p>
+<p>If you hire freelancers or independent contractors, learning how to file 1099-NEC correctly is one of the few compliance jobs that cannot slide. Filing season 2027 brings two big changes: the reporting threshold jumps from $600 to $2,000 under the One Big Beautiful Bill Act, and the IRS's IRIS portal becomes the only electronic channel after FIRE shuts down. This post covers who you must report, the 1099 deadline 2027, IRIS e-file steps, penalties and a worked example. Contractors sending you bills can use our <a href="/invoice-generator">free invoice generator</a>, which makes year-end totals easy to verify.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Rules for attorneys, foreign payees and backup withholding have extra detail, so check IRS instructions or a tax professional for your case.</p>
 
@@ -350,7 +350,7 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       "A complete list of business expense categories mapped to Schedule C lines, with examples, 2026 rules for meals, mileage and assets, and a worked example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-organize-receipts",
@@ -399,9 +399,9 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The best business expense categories for a US sole proprietor or single-member LLC are the Schedule C categories: advertising, car and truck, commissions, contract labor, depreciation, insurance, interest, legal and professional, office, rent, repairs, supplies, taxes and licenses, travel, meals, utilities, wages, other expenses and home office. Matching your books to them makes filing simple.</p>
+<p>The best business expense categories for a US sole proprietor or single-member LLC are the Schedule C categories: advertising, car and truck, commissions, contract labor, depreciation, insurance, interest, legal and professional, office, rent, repairs, supplies, taxes and licenses, travel, meals, utilities, wages, other expenses and home office. Matching your books to them makes filing simple.</p>
 
-<p>Every expense you record needs a home. Choose business expense categories well and your bookkeeping answers three questions at once: where your money goes, what you can deduct, and which line of your tax return each cost belongs on. Choose them badly and you will spend a weekend every April re-sorting transactions. This guide gives you the full Schedule C categories list, examples for each, the 2026 rules that trip people up and a worked example. If you bill clients for costs, our <a href="/invoice-generator">invoice generator</a> lets you itemize them clearly.</p>
+<p>Every expense you record needs a home. Choose business expense categories well and your bookkeeping answers three questions at once: where your money goes, what you can deduct, and which line of your tax return each cost belongs on. Choose them badly and you will spend a weekend every April re-sorting transactions. This post gives you the full Schedule C categories list, examples for each, the 2026 rules that trip people up and a worked example. If you bill clients for costs, our <a href="/invoice-generator">invoice generator</a> lets you itemize them clearly.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Deduction rules have limits and exceptions, so confirm specific items with a tax professional.</p>
 
@@ -547,7 +547,7 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       "How the Prompt Payment Act works in 2026: the 30-day rule, the 4.75% interest rate, proper invoice rules, a worked interest example and state prompt pay laws.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "gsa-schedule",
@@ -596,9 +596,9 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The Prompt Payment Act requires federal agencies to pay contractors within the contract terms, usually 30 days after receiving a proper invoice, and to pay interest automatically if they are late. For July to December 2026 the rate is 4.75% a year, compounded every 30 days for up to one year.</p>
+<p>The Prompt Payment Act requires federal agencies to pay contractors within the contract terms, usually 30 days after receiving a proper invoice, and to pay interest automatically if they are late. For July to December 2026 the rate is 4.75% a year, compounded every 30 days for up to one year.</p>
 
-<p>Selling to the government can be steady, well-paid work, but cash flow suffers if invoices sit in an agency's queue. The Prompt Payment Act is your protection. It sets due dates, defines a proper invoice and makes agencies pay government invoice interest without being asked. This guide explains how the Prompt Payment Act works, the current rate, what your invoice must include, how interest is calculated, and how state prompt pay laws compare. If you need a clean, complete invoice format, start with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Selling to the government can be steady, well-paid work, but cash flow suffers if invoices sit in an agency's queue. The Prompt Payment Act is your protection. It sets due dates, defines a proper invoice and makes agencies pay government invoice interest without being asked. This article explains how the Prompt Payment Act works, the current rate, what your invoice must include, how interest is calculated, and how state prompt pay laws compare. If you need a clean, complete invoice format, start with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not legal advice. Your contract terms and agency procedures control the details, so check them and speak to a government contracts adviser for disputes.</p>
 
@@ -730,7 +730,7 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       "Standard mileage vs actual expenses for 2026: the 72.5 and 76 cent rates, first-year rules, who cannot switch, and a worked example comparing both methods.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "instacart-shopper-taxes",
@@ -778,9 +778,9 @@ export const US_TAX_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the standard mileage vs actual expenses decision, the standard rate (72.5 cents a mile to June 30, 2026 and 76 cents from July 1) is simpler and often better for economical cars driven lots of business miles. Actual expenses suit costly vehicles with high depreciation or running costs. Choose carefully in year one, because switching is restricted.</p>
+<p>In the standard mileage vs actual expenses decision, the standard rate (72.5 cents a mile to June 30, 2026 and 76 cents from July 1) is simpler and often better for economical cars driven lots of business miles. Actual expenses suit costly vehicles with high depreciation or running costs. Choose carefully in year one, because switching is restricted.</p>
 
-<p>If you drive for your business, your car is probably one of your largest deductions. The IRS gives self-employed people two ways to claim it, and the choice between standard mileage vs actual expenses can be worth hundreds or thousands of dollars a year. It also has long-term consequences for the same vehicle. This guide compares both methods with the 2026 rates, explains the switching rules and works through real numbers. If you rebill mileage to clients, you can list it as a line item with our <a href="/invoice-generator">invoice generator</a>.</p>
+<p>If you drive for your business, your car is probably one of your largest deductions. The IRS gives self-employed people two ways to claim it, and the choice between standard mileage vs actual expenses can be worth hundreds or thousands of dollars a year. It also has long-term consequences for the same vehicle. This article compares both methods with the 2026 rates, explains the switching rules and works through real numbers. If you rebill mileage to clients, you can list it as a line item with our <a href="/invoice-generator">invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Depreciation limits and vehicle rules are complex, so confirm your situation with a tax professional.</p>
 

@@ -8,7 +8,7 @@ export const INVOICE_BASICS_2026_C_POSTS: PostDraft[] = [
       "How to calculate an invoice total step by step: line totals, subtotal, discounts, shipping, tax and balance due, with a worked example and Excel formulas.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-rounding-rules", "discount-on-invoice", "how-to-calculate-sales-tax"],
     faqs: [
       {
@@ -37,7 +37,7 @@ export const INVOICE_BASICS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>An invoice total is built in a fixed order: line totals, then the subtotal, then discounts, then extra charges such as shipping, then tax, and finally any deposit deducted to reach the balance due. If you follow that sequence, you can calculate invoice totals that your customer, their accounts payable team and your tax return will all agree with. This guide walks through each step with a fully worked example and the spreadsheet formulas behind it.</p>
+<p>An invoice total is built in a fixed order: line totals, then the subtotal, then discounts, then extra charges such as shipping, then tax, and finally any deposit deducted to reach the balance due. If you follow that sequence, you can calculate invoice totals that your customer, their accounts payable team and your tax return will all agree with. This page walks through each step with a fully worked example and the spreadsheet formulas behind it.</p>
 
 <h2>The invoice total formula at a glance</h2>
 <p>Every invoice, whether it bills one hour of consulting or 400 parts, uses the same arithmetic:</p>
@@ -177,7 +177,7 @@ export const INVOICE_BASICS_2026_C_POSTS: PostDraft[] = [
       "How to calculate GST: formulas to add GST to a price and remove it from an inclusive total, with worked examples for India, Australia, NZ, Canada and Singapore.",
     category: "tax-compliance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["how-to-calculate-invoice-total", "gst-invoice-guide", "how-to-calculate-vat"],
     faqs: [
@@ -354,7 +354,7 @@ export const INVOICE_BASICS_2026_C_POSTS: PostDraft[] = [
       "Use this invoice checklist of 15 things every invoice needs, from invoice number to payment details, plus country extras for UK VAT, India GST and Australia.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-line-item-descriptions", "common-invoice-mistakes", "how-to-write-an-invoice"],
     faqs: [
       {
@@ -515,7 +515,7 @@ export const INVOICE_BASICS_2026_C_POSTS: PostDraft[] = [
       "How long should a quotation be valid? Typical quotation validity periods by industry, how to word the validity clause, and what to do when a quote expires.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quotation-terms-and-conditions", "quotation-format", "quote-follow-up-email"],
     faqs: [
       {
@@ -541,7 +541,7 @@ export const INVOICE_BASICS_2026_C_POSTS: PostDraft[] = [
     ],
     content: `
 <p>Most businesses make a quote valid for 30 days. That is long enough for a customer to compare options and get approval, and short enough that your costs are unlikely to move much. The right quotation validity period depends on how fast your costs change and how long your customers take to decide, so a freight forwarder might quote for 7 days while a builder tendering for a school extension might hold prices for 90.</p>
-<p>This guide covers typical validity periods by industry, how to word the clause, what the expiry date means legally, and what to do when a customer comes back after the quote has lapsed.</p>
+<p>This article covers typical validity periods by industry, how to word the clause, what the expiry date means legally, and what to do when a customer comes back after the quote has lapsed.</p>
 
 <h2>What is a quotation validity period?</h2>
 <p>A quotation validity period is the length of time during which the customer can accept your quote at the prices and terms shown. After the expiry date, you are free to revise the price, decline the work or reissue the same quote. It is usually one line near the bottom of a quotation, alongside payment and delivery terms. If you are building a quote from scratch, our <a href="/blog/quotation-format">quotation format guide</a> shows where it fits.</p>
@@ -645,7 +645,7 @@ export const INVOICE_BASICS_2026_C_POSTS: PostDraft[] = [
       "Quotation terms and conditions examples to copy: validity, scope, payment, deposits, variations, cancellation and acceptance clauses, with industry versions.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quotation-validity-period", "invoice-terms-and-conditions", "quotation-format"],
     faqs: [
       {
@@ -791,7 +791,7 @@ export const INVOICE_BASICS_2026_C_POSTS: PostDraft[] = [
 <h2>Quotation terms vs invoice terms</h2>
 <p>Quotation terms set expectations before work starts; invoice terms remind the customer how to pay what they already agreed to. They should match: if the quote said "balance within 14 days of completion", the final invoice should say "Payment due within 14 days" and give the actual date. Our guide to <a href="/blog/invoice-terms-and-conditions">invoice terms and conditions</a> covers the invoice side. For bigger engagements, a full <a href="/blog/freelance-contract-template">freelance contract</a> can sit behind the quote.</p>
 
-<h2>Mistakes to avoid</h2>
+<h2>Errors to watch for</h2>
 <ul>
   <li><strong>Pasting 3 pages of generic legal text.</strong> Customers skim it, and terms that do not fit your business can be unenforceable or confusing.</li>
   <li><strong>Terms that appear only on the invoice.</strong> Customers must see them before accepting.</li>

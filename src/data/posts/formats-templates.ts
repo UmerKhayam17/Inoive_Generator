@@ -8,7 +8,7 @@ export const FORMAT_TEMPLATE_POSTS: PostDraft[] = [
       "A clear quotation format with every field explained, a worked quotation sample with VAT, and step-by-step setup for a quotation format in Word or Excel.",
     category: "invoicing-basics",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quotation-letter-format", "invoice-vs-quotation", "invoice-vs-estimate", "proforma-invoice-guide"],
     faqs: [
       {
@@ -53,9 +53,9 @@ export const FORMAT_TEMPLATE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A quotation format is a fixed layout for offering a price before work starts. It shows your business details, the title "Quotation", a quote number, the issue date and a valid-until date, the customer's details, an itemised table of quantities, rates and amounts, tax, the total, your terms (payment, delivery, exclusions) and how the customer accepts the quote.</p>
+<p>A quotation format is a fixed layout for offering a price before work starts. It shows your business details, the title "Quotation", a quote number, the issue date and a valid-until date, the customer's details, an itemised table of quantities, rates and amounts, tax, the total, your terms (payment, delivery, exclusions) and how the customer accepts the quote.</p>
 
-<p>Customers compare quotations side by side, so a clean, consistent quotation format makes yours easier to approve. This guide walks through each field, gives a full quotation sample with VAT, and shows how to build the same quotation format in Word or Excel. When the customer says yes, you can turn the agreed figures into a proper invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Customers compare quotations side by side, so a clean, consistent quotation format makes yours easier to approve. This page walks through each field, gives a full quotation sample with VAT, and shows how to build the same quotation format in Word or Excel. When the customer says yes, you can turn the agreed figures into a proper invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is a quotation and when do you send one?</h2>
 <p>A quotation (often shortened to "quote") is a written offer to supply goods or services at a stated price, for a stated period. It is common in trading, construction, fit-outs, IT hardware, printing, events and any B2B purchase where the buyer's finance team needs a figure before raising a purchase order.</p>
@@ -153,7 +153,7 @@ export const FORMAT_TEMPLATE_POSTS: PostDraft[] = [
       "A simple bill format you can copy, a shop bill format for retail counters, and a worked sample with discount, so every bill you hand over is clear and correct.",
     category: "invoicing-basics",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["grocery-bill-format", "invoice-vs-bill", "invoice-vs-receipt", "simple-invoice-template"],
     faqs: [
       {
@@ -198,7 +198,7 @@ export const FORMAT_TEMPLATE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A simple bill format has five parts: the seller's details at the top, a bill number and date, the customer's name, an item table (description, quantity, rate, amount), and a totals block showing subtotal, discount, tax and the amount payable. A shop bill format adds the payment method and a short return or exchange note at the bottom.</p>
+<p>A simple bill format has five parts: the seller's details at the top, a bill number and date, the customer's name, an item table (description, quantity, rate, amount), and a totals block showing subtotal, discount, tax and the amount payable. A shop bill format adds the payment method and a short return or exchange note at the bottom.</p>
 
 <p>Whether you run a hardware store, a tailoring shop or a small repair business, a clear bill format saves arguments at the counter and keeps your records tidy. Below you will find the fields to include, a simple bill format you can copy, a shop bill format for retail, and a worked sample that adds up. If you would rather not draw the layout yourself, our <a href="/invoice-generator">free invoice generator</a> calculates the totals for you and downloads a PDF.</p>
 
@@ -306,7 +306,7 @@ Goods once sold can be exchanged within 7 days with this bill.
       "Delivery challan format explained: when GST Rule 55 allows a challan instead of an invoice, the mandatory fields, a job work sample, and how delivery notes work.",
     category: "invoicing-basics",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "gate-pass-format",
@@ -358,9 +358,9 @@ Goods once sold can be exchanged within 7 days with this bill.
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A delivery challan format records goods being moved without a tax invoice. Under India's GST, Rule 55 of the CGST Rules requires a serially numbered challan (up to 16 characters) showing the date, consignor and consignee details with GSTINs, HSN code and description, quantity, taxable value, tax details where it is a supply, place of supply for inter-state moves, and a signature.</p>
+<p>A delivery challan format records goods being moved without a tax invoice. Under India's GST, Rule 55 of the CGST Rules requires a serially numbered challan (up to 16 characters) showing the date, consignor and consignee details with GSTINs, HSN code and description, quantity, taxable value, tax details where it is a supply, place of supply for inter-state moves, and a signature.</p>
 
-<p>Outside India, the same idea goes by the name delivery note: a list of goods that travels with the shipment and comes back signed. This guide covers both. We explain when a delivery challan is allowed, the mandatory fields, a filled-in job work sample, and how a delivery note fits alongside the invoice you create in our <a href="/invoice-generator">invoice generator</a>.</p>
+<p>Outside India, the same idea goes by the name delivery note: a list of goods that travels with the shipment and comes back signed. The article below covers both. We explain when a delivery challan is allowed, the mandatory fields, a filled-in job work sample, and how a delivery note fits alongside the invoice you create in our <a href="/invoice-generator">invoice generator</a>.</p>
 <p><em>This is general information, not tax or legal advice. GST rules and notifications change, so confirm the current position on the <a href="https://cbic-gst.gov.in/" target="_blank" rel="noopener noreferrer">CBIC GST portal</a> or with a qualified adviser before relying on it.</em></p>
 
 <h2>What is a delivery challan?</h2>
@@ -457,7 +457,7 @@ Vehicle: [vehicle number] · Transporter: Own vehicle</p>
       "An honest look at using a Canva invoice template: what it does well, why totals and numbering are manual, and when a free invoice generator is the better choice.",
     category: "design-templates",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "simple-invoice-template",
       "invoice-template-pdf",
@@ -506,9 +506,9 @@ Vehicle: [vehicle number] · Transporter: Own vehicle</p>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A Canva invoice template is a good choice if you want a highly designed invoice and only send a few a month. Canva gives you attractive layouts, brand fonts and colours, and PDF download. The trade-off is that the standard invoice designs do not calculate: line totals, tax, grand totals and invoice numbers are all typed by hand, which is where errors creep in.</p>
+<p>A Canva invoice template is a good choice if you want a highly designed invoice and only send a few a month. Canva gives you attractive layouts, brand fonts and colours, and PDF download. The trade-off is that the standard invoice designs do not calculate: line totals, tax, grand totals and invoice numbers are all typed by hand, which is where errors creep in.</p>
 
-<p>Plenty of freelancers and small studios start with a Canva invoice template because they already use Canva for social posts and brand assets. That is a perfectly reasonable choice. This guide sets out what Canva does well, where it falls short for billing, a worked example of the most common mistake, and when a calculating tool such as our <a href="/invoice-generator?template=elegant">free invoice generator</a> is the better fit.</p>
+<p>Plenty of freelancers and small studios start with a Canva invoice template because they already use Canva for social posts and brand assets. That is a perfectly reasonable choice. What follows sets out what Canva does well, where it falls short for billing, a worked example of the most common mistake, and when a calculating tool such as our <a href="/invoice-generator?template=elegant">free invoice generator</a> is the better fit.</p>
 
 <h2>What a Canva invoice template gives you</h2>
 <p>Canva's strength is design. For invoices that means:</p>
@@ -617,7 +617,7 @@ Vehicle: [vehicle number] · Transporter: Own vehicle</p>
       "Use a simple invoice template with only the fields clients need: what to keep, what to drop, a worked example, and how to make one free in a couple of minutes.",
     category: "design-templates",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["blank-invoice-template", "invoice-template-pdf", "service-invoice-template"],
     faqs: [
       {
@@ -662,9 +662,9 @@ Vehicle: [vehicle number] · Transporter: Own vehicle</p>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A simple invoice template keeps only what a client needs to pay you: your details, the client's details, an invoice number, the invoice and due dates, a short list of items with amounts, the total and your payment instructions. Leave out decoration and extra boxes. Add tax fields only if you are registered to charge tax.</p>
+<p>A simple invoice template keeps only what a client needs to pay you: your details, the client's details, an invoice number, the invoice and due dates, a short list of items with amounts, the total and your payment instructions. Leave out decoration and extra boxes. Add tax fields only if you are registered to charge tax.</p>
 
-<p>The best invoices are boring in a good way. A simple invoice template puts the total and due date where the client's eye lands first and leaves nothing to interpret. This guide lists the fields to keep, the ones you can safely drop, a worked example, and how to make a simple invoice for free with our <a href="/invoice-generator?template=minimal">invoice generator using the Minimal template</a>.</p>
+<p>The best invoices are boring in a good way. A simple invoice template puts the total and due date where the client's eye lands first and leaves nothing to interpret. This article lists the fields to keep, the ones you can safely drop, a worked example, and how to make a simple invoice for free with our <a href="/invoice-generator?template=minimal">invoice generator using the Minimal template</a>.</p>
 
 <h2>What makes an invoice template "simple"?</h2>
 <p>Simple does not mean incomplete. It means one clear layout, readable type, generous spacing and no field that you leave empty most of the time. A simple invoice template usually has:</p>
@@ -785,7 +785,7 @@ Bill to: Northpoint Marketing Ltd, Accounts Payable</p>
       "Invoice template PDF options compared: fillable PDF forms, printable blank invoices and generated PDFs, with tips for sending, printing and keeping PDF invoices.",
     category: "design-templates",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "convert-invoice-to-pdf",
       "invoice-paper-size",
@@ -836,9 +836,9 @@ Bill to: Northpoint Marketing Ltd, Accounts Payable</p>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice template PDF comes in three forms. A fillable PDF has form fields you type into. A printable PDF is a blank layout you fill by hand. A generated PDF is created from a template tool after you enter the details, so totals are already calculated. For most small businesses, the generated PDF is the quickest and least error-prone option.</p>
+<p>An invoice template PDF comes in three forms. A fillable PDF has form fields you type into. A printable PDF is a blank layout you fill by hand. A generated PDF is created from a template tool after you enter the details, so totals are already calculated. For most small businesses, the generated PDF is the quickest and least error-prone option.</p>
 
-<p>PDF is the default format for sending invoices because it looks the same on every screen and printer. The question is how you get to that PDF. This guide compares fillable, printable and generated invoice template PDF options, explains what our <a href="/invoice-generator?template=classic">free invoice generator</a> produces, and covers printing, file naming and storage.</p>
+<p>PDF is the default format for sending invoices because it looks the same on every screen and printer. The question is how you get to that PDF. This page compares fillable, printable and generated invoice template PDF options, explains what our <a href="/invoice-generator?template=classic">free invoice generator</a> produces, and covers printing, file naming and storage.</p>
 
 <h2>Three kinds of invoice template PDF</h2>
 <table><thead><tr><th>Type</th><th>How it works</th><th>Best for</th><th>Limitations</th></tr></thead><tbody>
@@ -935,7 +935,7 @@ Bill to: Northpoint Marketing Ltd, Accounts Payable</p>
       "A service invoice template for hourly, flat-fee and retainer work: the fields to include, how to describe services, and a worked example with a deposit applied.",
     category: "design-templates",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-line-item-descriptions",
       "home-inspection-invoice-template",
@@ -988,11 +988,11 @@ Bill to: Northpoint Marketing Ltd, Accounts Payable</p>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A service invoice template bills for work rather than products. Alongside the standard fields (your details, the client's, invoice number, dates, total and payment instructions), it should show what service was performed, when, and how it is priced: hours × rate, a fixed fee per job, or a retainer for a period. Show deposits and expenses on their own lines.</p>
+<p>A service invoice template bills for work rather than products. Alongside the standard fields (your details, the client's, invoice number, dates, total and payment instructions), it should show what service was performed, when, and how it is priced: hours × rate, a fixed fee per job, or a retainer for a period. Show deposits and expenses on their own lines.</p>
 
-<p>Services are harder to invoice than products because the client cannot count what they received. A good service invoice template makes the work visible: dates, hours, deliverables and references. This guide covers the three common pricing models, the fields to include, a worked example with a deposit, and how to build one in our <a href="/invoice-generator?template=modern">free invoice generator</a>.</p>
+<p>Services are harder to invoice than products because the client cannot count what they received. A good service invoice template makes the work visible: dates, hours, deliverables and references. This article covers the three common pricing models, the fields to include, a worked example with a deposit, and how to build one in our <a href="/invoice-generator?template=modern">free invoice generator</a>.</p>
 
-<h2>What should a service invoice include?</h2>
+<h2>What a service invoice should include</h2>
 <table><thead><tr><th>Field</th><th>Service-specific tip</th></tr></thead><tbody>
 <tr><td>Your business details</td><td>Name, address, email, phone, tax ID if registered</td></tr>
 <tr><td>Client details</td><td>Company name and the person or department who approves invoices</td></tr>
@@ -1093,7 +1093,7 @@ Bill to: Larkspur Dental Clinic · PO: LDC-4471 · Service dates: 19–21 Octobe
 </ul>
 <p>You rarely need to attach these, but if a client queries a line, being able to reply the same day with the timesheet or the email that approved the extra work usually settles it. Store them in the same folder as the invoice PDF, named with the invoice number.</p>
 
-<h2>Create your service invoice</h2>
+<h2>Build your service invoice in minutes</h2>
 <p>Open the generator with the Modern template, enter your details and the client's PO number, add each service line with its quantity and rate, record any deposit in "Amount already paid", and download the PDF. Save the draft in your browser and reuse it next month with new dates and hours.</p>
 `,
   },
@@ -1104,7 +1104,7 @@ Bill to: Larkspur Dental Clinic · PO: LDC-4471 · Service dates: 19–21 Octobe
       "A purchase order template and format with every field explained, a worked PO sample, how POs link to quotes and invoices, and how to set one up in Excel or Word.",
     category: "invoicing-basics",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "goods-received-note",
       "order-form-template",
@@ -1156,9 +1156,9 @@ Bill to: Larkspur Dental Clinic · PO: LDC-4471 · Service dates: 19–21 Octobe
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A purchase order template is the buyer's ordering document. A standard purchase order format includes a unique PO number, the date, buyer and supplier details, the delivery address, an item table with quantities and agreed unit prices, tax and total, the required delivery date, payment terms, a reference to the supplier's quote and an authorised signature.</p>
+<p>A purchase order template is the buyer's ordering document. A standard purchase order format includes a unique PO number, the date, buyer and supplier details, the delivery address, an item table with quantities and agreed unit prices, tax and total, the required delivery date, payment terms, a reference to the supplier's quote and an authorised signature.</p>
 
-<p>If you buy from suppliers regularly, a consistent purchase order template keeps spending under control and gives you something to check invoices against. If you are the supplier, understanding the PO helps you invoice in a way the buyer's accounts team will pay without queries. This guide covers both sides, with a filled-in sample and Excel setup.</p>
+<p>If you buy from suppliers regularly, a consistent purchase order template keeps spending under control and gives you something to check invoices against. If you are the supplier, understanding the PO helps you invoice in a way the buyer's accounts team will pay without queries. The article below covers both sides, with a filled-in sample and Excel setup.</p>
 <p>One thing to be clear about up front: our <a href="/invoice-generator?template=corporate">invoice generator</a> creates invoices, not purchase orders. The document heading is fixed as "Invoice" and cannot be renamed, so it is not a PO tool. What it does have is a dedicated PO number field, so suppliers can reference the buyer's PO on their invoice.</p>
 
 <h2>Where a purchase order fits</h2>
@@ -1273,7 +1273,7 @@ Quote ref: Q-88412 dated 20 October 2026 · Deliver by: 30 October 2026 · Terms
       "Build an invoice tracker spreadsheet in Excel or Google Sheets: columns and copy-paste formulas for status, days overdue and aging buckets, with an example.",
     category: "business-finance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "quickbooks-vs-excel",
       "accounts-receivable-aging-report",
@@ -1295,7 +1295,7 @@ Quote ref: Q-88412 dated 20 October 2026 · Deliver by: 30 October 2026 · Terms
       },
       {
         q: "Does the same formula work in Google Sheets?",
-        a: "Yes. The IF, AND, TODAY, SUMIFS and COUNTIF formulas in this guide work the same way in Excel and Google Sheets. The main differences are in menus, such as where conditional formatting and data validation live.",
+        a: "Yes. The IF, AND, TODAY, SUMIFS and COUNTIF formulas in this article work the same way in Excel and Google Sheets. The main differences are in menus, such as where conditional formatting and data validation live.",
       },
       {
         q: "When should I move from a spreadsheet to software?",
@@ -1323,7 +1323,7 @@ Quote ref: Q-88412 dated 20 October 2026 · Deliver by: 30 October 2026 · Terms
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice tracker spreadsheet has one row per invoice with columns for invoice number, client, issue date, due date, amount, amount paid, balance, status, date paid, days overdue and aging bucket. Formulas using IF, TODAY and SUMIFS work out status, days overdue and how much sits in each aging bucket, so the sheet updates itself every day.</p>
+<p>An invoice tracker spreadsheet has one row per invoice with columns for invoice number, client, issue date, due date, amount, amount paid, balance, status, date paid, days overdue and aging bucket. Formulas using IF, TODAY and SUMIFS work out status, days overdue and how much sits in each aging bucket, so the sheet updates itself every day.</p>
 
 <p>Creating invoices is only half the job; the other half is knowing which ones have been paid. If you make invoices in our <a href="/invoice-generator">free invoice generator</a>, it does not track payments for you, so a simple invoice tracker is the natural companion. Below are the columns, the formulas for Excel and Google Sheets, a worked example dated 23 October 2026, and a summary block that doubles as a mini aging report.</p>
 
@@ -1417,7 +1417,7 @@ Quote ref: Q-88412 dated 20 October 2026 · Deliver by: 30 October 2026 · Terms
 
 <h2>Excel vs Google Sheets for invoice tracking</h2>
 <table><thead><tr><th></th><th>Excel</th><th>Google Sheets</th></tr></thead><tbody>
-<tr><td>Formulas in this guide</td><td>Work as written</td><td>Work as written</td></tr>
+<tr><td>Formulas in this page</td><td>Work as written</td><td>Work as written</td></tr>
 <tr><td>Sharing with a bookkeeper</td><td>Via OneDrive/SharePoint or by sending the file</td><td>Built-in sharing and comments</td></tr>
 <tr><td>Offline use</td><td>Full</td><td>Possible with offline mode enabled</td></tr>
 <tr><td>Pivot tables</td><td>Yes</td><td>Yes</td></tr>
@@ -1449,7 +1449,7 @@ Quote ref: Q-88412 dated 20 October 2026 · Deliver by: 30 October 2026 · Terms
       "Packing slip vs invoice explained: what each document shows, who it is for, how a packing list differs for exports, and a worked order example for both.",
     category: "comparisons",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "shipping-invoice-template",
       "packing-list-template",
@@ -1502,9 +1502,9 @@ Quote ref: Q-88412 dated 20 October 2026 · Deliver by: 30 October 2026 · Terms
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A packing slip lists the items and quantities in a shipment so the receiver can check what arrived; it normally has no prices. An invoice asks for payment and shows prices, tax, the total and the due date. The packing slip travels in the box for the receiver, while the invoice goes to whoever pays. For exports, a more detailed packing list accompanies the commercial invoice.</p>
+<p>A packing slip lists the items and quantities in a shipment so the receiver can check what arrived; it normally has no prices. An invoice asks for payment and shows prices, tax, the total and the due date. The packing slip travels in the box for the receiver, while the invoice goes to whoever pays. For exports, a more detailed packing list accompanies the commercial invoice.</p>
 
-<p>If you ship physical products, you will usually produce both documents for the same order. Mixing them up leads to awkward moments (a gift recipient seeing the price) or real delays (a customer's accounts team holding payment because no invoice arrived). This guide compares packing slip vs invoice side by side, explains where a packing list fits, and walks through one order with both documents. Invoices themselves can be made in our <a href="/invoice-generator?template=blue">free invoice generator</a>.</p>
+<p>If you ship physical products, you will usually produce both documents for the same order. Mixing them up leads to awkward moments (a gift recipient seeing the price) or real delays (a customer's accounts team holding payment because no invoice arrived). This post compares packing slip vs invoice side by side, explains where a packing list fits, and walks through one order with both documents. Invoices themselves can be made in our <a href="/invoice-generator?template=blue">free invoice generator</a>.</p>
 
 <h2>Packing slip vs invoice at a glance</h2>
 <table><thead><tr><th></th><th>Packing slip</th><th>Invoice</th></tr></thead><tbody>

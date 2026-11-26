@@ -8,7 +8,7 @@ export const INVOICE_BASICS_2026_A_POSTS: PostDraft[] = [
       "Proforma invoice vs quotation: what each document commits you to, when buyers ask for one or the other, a side-by-side sample and mistakes that delay orders.",
     category: "comparisons",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "proforma-invoice-guide",
       "quotation-validity-period",
@@ -43,7 +43,7 @@ export const INVOICE_BASICS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A buyer emails: "Please send a proforma." Another writes: "Can you quote for 500 units?" They sound similar, but the difference between a proforma invoice vs quotation is about timing and commitment. A quotation is an offer made while the buyer is still deciding; a proforma invoice is a preview of the final invoice for a sale the buyer has already agreed to, usually sent so they can pay upfront or arrange import and approval paperwork.</p>
 
-<p>This guide compares the two side by side, shows a filled-in sample of each for the same order, and explains which one to send at each stage of a deal so you do not lock yourself into a price too early or slow down a buyer who is ready to pay.</p>
+<p>This page compares the two side by side, shows a filled-in sample of each for the same order, and explains which one to send at each stage of a deal so you do not lock yourself into a price too early or slow down a buyer who is ready to pay.</p>
 
 <h2>Proforma invoice vs quotation: the short comparison</h2>
 <table><thead><tr><th>Point</th><th>Quotation</th><th>Proforma invoice</th></tr></thead><tbody>
@@ -137,7 +137,7 @@ export const INVOICE_BASICS_2026_A_POSTS: PostDraft[] = [
 <p>Because the two documents share most fields, the cleanest workflow is to build the proforma from the accepted quotation rather than starting again. Copy the line items, then update only what changed during negotiation: quantities, agreed discounts, delivery addresses and the payment schedule. Change the title from "Quotation" to "Proforma Invoice," give it the next number in your PF series, and add a line such as "Ref: Quotation Q-2026-088 R1 accepted 9 March 2026." Add the buyer's PO number if one has been issued, your bank details, and the deposit or full amount you need before work starts. Finally, keep the validity date: a proforma that sits unpaid for three months should not oblige you to deliver at old prices.</p>
 <p>When the final invoice is raised, the chain is easy to follow: quotation, proforma, payment, final invoice, each quoting the one before it. That chain is exactly what an importer's bank or a buyer's auditor will ask to see.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Using the main invoice number on a proforma.</strong> This creates a gap or duplicate in your tax invoice series. Keep a separate PF series.</li>
 <li><strong>Booking the proforma as a sale.</strong> Revenue is recorded on the final invoice, not on the proforma.</li>
@@ -156,7 +156,7 @@ export const INVOICE_BASICS_2026_A_POSTS: PostDraft[] = [
       "How to invoice when not VAT registered in the UK: required details, what to leave off, wording for the footer, a sample invoice and the £90,000 threshold.",
     category: "tax-compliance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "sole-trader-invoice-uk",
@@ -188,7 +188,7 @@ export const INVOICE_BASICS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>If your business is not registered for VAT, your invoice must not charge VAT or show a VAT number, but it still needs all the standard details HMRC and your customer expect: a unique number, dates, both parties' names and addresses, a description of the work and the total due. To invoice when not VAT registered in the UK, you simply leave out every VAT element and, ideally, add a one-line note saying no VAT has been charged.</p>
 
-<p>Most sole traders and many small limited companies start below the £90,000 VAT threshold, so this is one of the most common invoices in the UK. This guide lists what to include, what to leave off, sample wording and a filled-in example, plus what changes once you cross the threshold. It is general information, not tax advice.</p>
+<p>Most sole traders and many small limited companies start below the £90,000 VAT threshold, so this is one of the most common invoices in the UK. This article lists what to include, what to leave off, sample wording and a filled-in example, plus what changes once you cross the threshold. It is general information, not tax advice.</p>
 
 <h2>What a non-VAT invoice must include</h2>
 <p>According to <a href="https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include" target="_blank" rel="noopener noreferrer">GOV.UK's guidance on what invoices must include</a>, every invoice needs:</p>
@@ -265,7 +265,7 @@ PO: HL-5521</p>
 
 <p>One more practical point: keep the same invoice layout after you register, just add the VAT fields. Customers recognise your invoices, and the change from "Not registered for VAT" to a VAT number and VAT line is easy for their accounts team to follow.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li>Showing "VAT 0%" when not registered.</li>
 <li>Calling the business "VAT exempt" when it is just under the threshold.</li>
@@ -284,7 +284,7 @@ PO: HL-5521</p>
       "Credit memo vs credit note: why they mean the same document, where each term is used, what to include, a worked sample and how a bank credit memo differs.",
     category: "comparisons",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "credit-note-guide",
       "refund-invoice",
@@ -315,7 +315,7 @@ PO: HL-5521</p>
     content: `
 <p>Yes, a credit memo and a credit note are the same thing. Both are documents a seller issues to reduce or cancel the amount a customer owes on an invoice, and the only real difference in the credit memo vs credit note question is regional vocabulary: Americans say credit memo, while the UK, Europe, India, Pakistan, the Gulf and Australia say credit note.</p>
 
-<p>The confusion comes from software and from banks. Accounting packages built for the US label the screen "Credit Memo," while VAT and GST rules call the same document a credit note, and banks use "credit memo" for something unrelated on your statement. This guide clears that up, lists what the document must include, works through a sample and shows how it is recorded.</p>
+<p>The confusion comes from software and from banks. Accounting packages built for the US label the screen "Credit Memo," while VAT and GST rules call the same document a credit note, and banks use "credit memo" for something unrelated on your statement. This post clears that up, lists what the document must include, works through a sample and shows how it is recorded.</p>
 
 <h2>Credit memo vs credit note: one document, two names</h2>
 <table><thead><tr><th>Term</th><th>Where it is used</th><th>Meaning</th></tr></thead><tbody>
@@ -392,7 +392,7 @@ PO: HL-5521</p>
 <p>Suppose your business bank statement shows "CREDIT MEMO - FEE REVERSAL 25.00" on 3 October. That line means the bank has added $25 back to your account, perhaps refunding a fee charged in error. It is not a document from a customer and does not relate to any invoice. In your books it is recorded against bank charges (reducing them), not against sales. If you use bank feeds in accounting software, these lines are easy to mis-match to customer credit memos, so check the description before you reconcile.</p>
 <p>Likewise, some suppliers send you a "credit memo" when they owe you money. That is a credit note received: record it against the supplier's account in accounts payable, reducing what you owe them, and match it to the supplier invoice it references.</p>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li>Editing or deleting the original invoice instead of issuing a credit note.</li>
 <li>Leaving out the original invoice number, so the customer cannot match it.</li>
@@ -411,7 +411,7 @@ PO: HL-5521</p>
       "Duplicate invoice copy explained: when to mark an invoice original, duplicate or copy, India GST triplicate rule, wording and how to avoid double payment.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "duplicate-invoice-payments",
       "paid-stamp-on-invoice",
@@ -442,7 +442,7 @@ PO: HL-5521</p>
     content: `
 <p>A duplicate invoice copy is an exact second copy of an invoice, with the same number, date and amounts, labelled so everyone knows it is not a new bill. You mark copies when your tax rules require several copies of every invoice (India's GST triplicate system is the best-known example) and when you reissue an invoice the customer has lost. The marking, "Original," "Duplicate," "Copy" or "Reprint," is what stops the customer paying twice.</p>
 
-<p>This guide explains when you need original and copy markings, the wording to use, how India's original, duplicate and triplicate rule works, a sample layout, and the mistakes that lead to double payments.</p>
+<p>The article below explains when you need original and copy markings, the wording to use, how India's original, duplicate and triplicate rule works, a sample layout, and the mistakes that lead to double payments.</p>
 
 <h2>Two kinds of duplicate invoice</h2>
 <table><thead><tr><th>Type</th><th>When it is made</th><th>Typical marking</th><th>Example</th></tr></thead><tbody>
@@ -506,7 +506,7 @@ PO: HL-5521</p>
 
 <p>Finally, keep your own copy of every invoice for as long as your tax rules require, which is several years in most countries. A reliable archive is what makes it possible to send an accurate duplicate quickly when a client asks, instead of recreating the invoice from memory and risking differences.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li>Giving a reprint a new invoice number or today's date.</li>
 <li>Sending an unmarked copy to a different email address at the same client.</li>
@@ -525,7 +525,7 @@ PO: HL-5521</p>
       "Paid stamp on invoice: when to mark an invoice paid, what to write beside the stamp, paid stamp vs receipt, a sample and mistakes that cause disputes later.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "paid-invoice-template",
       "duplicate-invoice-copy",
@@ -556,7 +556,7 @@ PO: HL-5521</p>
     content: `
 <p>Put a paid stamp on an invoice only after the full amount has cleared in your account. At that point the stamp, together with the payment date and method, turns the invoice into proof of payment for your customer. Used too early or on a part-paid invoice, a paid stamp on an invoice can cost you money, because it suggests the debt is settled when it is not.</p>
 
-<p>This guide covers when to mark an invoice paid, what to write next to the stamp, how it differs from a receipt, a filled-in example, and the situations where you should not use one.</p>
+<p>This article covers when to mark an invoice paid, what to write next to the stamp, how it differs from a receipt, a filled-in example, and the situations where you should not use one.</p>
 
 <h2>What a paid stamp does</h2>
 <p>An unpaid invoice is a request for payment. A paid invoice is a record that the request was met. Customers ask for paid invoices for several reasons:</p>
@@ -649,7 +649,7 @@ PO: HL-5521</p>
 </ul>
 <p>Whatever the country, the stamp never replaces your own record of the payment. Your bank statement and books are the proof; the stamped invoice is the customer's convenient copy of it.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li>Stamping paid before funds clear.</li>
 <li>Changing the invoice date to the payment date. The invoice date stays the same; the payment date is separate.</li>

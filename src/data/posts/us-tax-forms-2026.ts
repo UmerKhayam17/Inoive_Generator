@@ -8,7 +8,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       "Schedule K-1 form explained: what partnership and S corp K-1s report, key boxes, due dates, basis, self-employment tax and how to use a K-1 on your 1040.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "partnership-vs-llc",
@@ -42,7 +42,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A Schedule K-1 is the form a partnership, S corporation, trust or estate gives each owner or beneficiary to report their share of the entity's income, deductions and credits. The business itself generally pays no federal income tax; you report the numbers from your K-1 on your own Form 1040, whether or not you received any cash. This guide explains the K-1 form for partnerships and S corps, the boxes that matter most, deadlines, basis rules and a worked example.</p>
+<p>A Schedule K-1 is the form a partnership, S corporation, trust or estate gives each owner or beneficiary to report their share of the entity's income, deductions and credits. The business itself generally pays no federal income tax; you report the numbers from your K-1 on your own Form 1040, whether or not you received any cash. The article below explains the K-1 form for partnerships and S corps, the boxes that matter most, deadlines, basis rules and a worked example.</p>
 
 <p>This is general information, not tax advice; pass-through taxation has many special rules, so check your situation with a tax professional.</p>
 
@@ -150,7 +150,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       "Form 1120 vs 1120-S: which corporate tax return your business files, the 21% C corp tax vs pass-through, due dates, penalties and a worked tax comparison.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "s-corp-vs-c-corp",
@@ -184,7 +184,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Form 1120 is the income tax return for C corporations, which pay a flat 21% federal tax themselves; Form 1120-S is the return for S corporations, which generally pay no federal income tax and pass profit through to shareholders on Schedule K-1. Which one you file depends on whether your corporation or LLC has a valid S election, not on the company's size or name. This guide compares Form 1120 vs 1120-S on eligibility, tax, deadlines and penalties, with a worked example.</p>
+<p>Form 1120 is the income tax return for C corporations, which pay a flat 21% federal tax themselves; Form 1120-S is the return for S corporations, which generally pay no federal income tax and pass profit through to shareholders on Schedule K-1. Which one you file depends on whether your corporation or LLC has a valid S election, not on the company's size or name. The article below compares Form 1120 vs 1120-S on eligibility, tax, deadlines and penalties, with a worked example.</p>
 
 <p>This is general information, not tax advice. Entity choice has long-term consequences, so review yours with a CPA.</p>
 
@@ -270,7 +270,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
 <li><strong>Check eligibility each year.</strong> A new shareholder, trust or class of stock can end an S election without you noticing.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Assuming an LLC files Form 1120-S automatically.</strong> It needs an accepted Form 2553.</li>
 <li><strong>Skipping owner salary in an S corp.</strong> Taking only distributions invites IRS reclassification.</li>
@@ -289,7 +289,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       "Form 4868 explained: how to file a personal tax extension to October 15, 2027, estimate what you owe, avoid penalties, and what the extension does not cover.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "business-tax-extension",
@@ -323,7 +323,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Form 4868 gives individuals an automatic six-month extension to file their federal income tax return, moving the deadline for 2026 returns from April 15, 2027 to October 15, 2027. It does not extend the time to pay: you still need to estimate what you owe and pay it by April 15 to avoid penalties and interest. For freelancers, sole proprietors and partners waiting on K-1s, it is often the most sensible way to get an accurate return filed. This guide covers how to file Form 4868, how to estimate your balance and the penalties it does and does not prevent.</p>
+<p>Form 4868 gives individuals an automatic six-month extension to file their federal income tax return, moving the deadline for 2026 returns from April 15, 2027 to October 15, 2027. It does not extend the time to pay: you still need to estimate what you owe and pay it by April 15 to avoid penalties and interest. For freelancers, sole proprietors and partners waiting on K-1s, it is often the most sensible way to get an accurate return filed. This article covers how to file Form 4868, how to estimate your balance and the penalties it does and does not prevent.</p>
 
 <p>This is general information, not tax advice; check with a tax professional for your situation.</p>
 
@@ -443,7 +443,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       "Got an IRS CP2000 notice? Learn what it means, how to respond within 30 days, how to dispute 1099 mismatches with invoices, and how to avoid the next one.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "1099-nec-vs-1099-misc-vs-1099-k",
@@ -477,7 +477,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>An IRS CP2000 notice means the income or payments reported to the IRS by third parties, such as clients, employers, banks and payment apps, do not match what you reported on your return. It is a proposal, not a final bill: you have 30 days from the notice date to agree, partly agree or disagree with supporting documents. For freelancers, the most common causes are duplicate reporting on 1099-NEC and 1099-K forms and income that was simply missed. This guide explains how to respond to a CP2000, how to use your invoices as evidence and how to prevent the next one.</p>
+<p>An IRS CP2000 notice means the income or payments reported to the IRS by third parties, such as clients, employers, banks and payment apps, do not match what you reported on your return. It is a proposal, not a final bill: you have 30 days from the notice date to agree, partly agree or disagree with supporting documents. For freelancers, the most common causes are duplicate reporting on 1099-NEC and 1099-K forms and income that was simply missed. What follows explains how to respond to a CP2000, how to use your invoices as evidence and how to prevent the next one.</p>
 
 <p>This is general information, not tax or legal advice. For large amounts or complex issues, consider a CPA, enrolled agent or tax attorney.</p>
 
@@ -571,7 +571,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       "The IRS underpayment penalty explained: Form 2210 safe harbors, the $1,000 rule, how the penalty is calculated, the annualized method and how to reduce it.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "estimated-tax-penalty",
@@ -605,7 +605,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The IRS underpayment penalty applies when you did not pay enough tax during the year through withholding or quarterly estimated payments. You avoid it if you owe less than $1,000 at filing, or if your timely payments cover at least 90% of this year's tax or 100% of last year's (110% if last year's AGI was over $150,000). Form 2210 is the form used to calculate the penalty, claim a waiver or use the annualized method for uneven income. This guide explains each rule, shows a worked calculation and gives practical ways to reduce or avoid the penalty.</p>
+<p>The IRS underpayment penalty applies when you did not pay enough tax during the year through withholding or quarterly estimated payments. You avoid it if you owe less than $1,000 at filing, or if your timely payments cover at least 90% of this year's tax or 100% of last year's (110% if last year's AGI was over $150,000). Form 2210 is the form used to calculate the penalty, claim a waiver or use the annualized method for uneven income. The article below explains each rule, shows a worked calculation and gives practical ways to reduce or avoid the penalty.</p>
 
 <p>This is general information, not tax advice; check your own figures with a tax professional.</p>
 
@@ -687,7 +687,7 @@ export const US_TAX_FORMS_2026_POSTS: PostDraft[] = [
 <li><strong>Disaster postponements</strong> can move due dates automatically for affected areas.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Paying everything in January</strong> and assuming the safe harbor protects earlier quarters. It does not.</li>
 <li><strong>Using 100% instead of 110%</strong> when prior-year AGI exceeded $150,000.</li>

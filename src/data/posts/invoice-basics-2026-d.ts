@@ -8,7 +8,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
       "Choose a quotation number format that stays tidy: prefix, year and sequence patterns, revision suffixes, linking quotes to invoices, and Excel formulas.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quotation-validity-period", "invoice-numbering-system", "quotation-format"],
     faqs: [
       {
@@ -33,7 +33,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>QT-2026-0001. That is the quotation number format most small businesses settle on after trying a few alternatives: a short prefix, the year, and a four-digit sequence. It tells the customer the document is a quote, keeps numbers unique across years, and sorts correctly in any folder or spreadsheet. This guide covers the common patterns, how to handle revisions, how to link a quote number to the invoice that follows, and how to generate numbers automatically.</p>
+<p>QT-2026-0001. That is the quotation number format most small businesses settle on after trying a few alternatives: a short prefix, the year, and a four-digit sequence. It tells the customer the document is a quote, keeps numbers unique across years, and sorts correctly in any folder or spreadsheet. The article below covers the common patterns, how to handle revisions, how to link a quote number to the invoice that follows, and how to generate numbers automatically.</p>
 
 <h2>Why quotation numbers matter</h2>
 <p>A quote number is the reference the customer will quote back to you when they accept, ask a question or raise a purchase order. Without one, "the quote from last Tuesday" can mean three different documents. A consistent format also lets you:</p>
@@ -138,7 +138,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
   <li><strong>Exporter:</strong> QT-EX-2026-0056, keeping export quotes separate for currency and Incoterms tracking.</li>
 </ul>
 
-<h2>Mistakes to avoid</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
   <li><strong>Same prefix for quotes and invoices</strong>, so accounts teams pay a quote by mistake.</li>
   <li><strong>New numbers for every revision</strong>, leaving the customer with three "final" quotes.</li>
@@ -156,7 +156,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
       "Invoice rounding rules explained: line vs total tax rounding, UK VAT, Australian GST, Indian GST round-off, cash rounding and currency decimals, with examples.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["how-to-calculate-invoice-total", "vat-invoice-guide", "how-to-calculate-gst"],
     faqs: [
@@ -183,7 +183,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
     ],
     content: `
 <p>Rounding sounds trivial until a customer's accounts team rejects an invoice because your tax figure is one cent higher than theirs. Invoice rounding rules decide three things: whether you round tax on each line or once on the total, which direction a half cent goes, and how many decimal places the currency uses. Get those right and be consistent, and your invoices will match your customer's records and your tax return.</p>
-<p>This guide explains the main methods with worked numbers, then summarises the rules used in the UK, Australia, India and for cash payments. It is general information; check your tax authority's guidance or your accountant for your own situation.</p>
+<p>This article explains the main methods with worked numbers, then summarises the rules used in the UK, Australia, India and for cash payments. It is general information; check your tax authority's guidance or your accountant for your own situation.</p>
 
 <h2>Line-level vs total-level rounding</h2>
 <p>There are two basic ways to calculate tax on a multi-line invoice:</p>
@@ -291,7 +291,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
       "How to show unit of measure on an invoice: common units and abbreviations, UN/ECE codes, decimal quantities, pack pricing and worked unit price examples.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-line-item-descriptions", "itemized-invoice", "invoice-rounding-rules"],
     faqs: [
       {
@@ -316,7 +316,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A line that reads "Qty 3 &ndash; Cable &ndash; $45.00" leaves the customer guessing: three metres, three reels or three boxes? The unit of measure on an invoice answers that question. It sits between the quantity and the unit price and tells the reader what "one" means, so that quantity &times; unit price = line total is obvious. This guide covers common units and abbreviations, the standard codes used in e-invoicing, decimal quantities, pack pricing and the mistakes that trigger disputes.</p>
+<p>A line that reads "Qty 3 &ndash; Cable &ndash; $45.00" leaves the customer guessing: three metres, three reels or three boxes? The unit of measure on an invoice answers that question. It sits between the quantity and the unit price and tells the reader what "one" means, so that quantity &times; unit price = line total is obvious. What follows covers common units and abbreviations, the standard codes used in e-invoicing, decimal quantities, pack pricing and the mistakes that trigger disputes.</p>
 
 <h2>Quantity, unit and unit price: how they fit together</h2>
 <p>Every invoice line rests on one equation:</p>
@@ -450,7 +450,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
       "40 invoice line item description examples for services, trades, creative work and wholesale, plus a simple formula for writing descriptions clients approve.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["unit-of-measure-on-invoice", "itemized-invoice", "invoice-checklist"],
     faqs: [
       {
@@ -633,7 +633,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
       "How to show shipping and handling charges on an invoice: separate lines, flat vs weight-based pricing, tax on delivery in the US, UK and India, with an example.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["shipping-invoice-template", "sales-tax-on-shipping", "how-to-calculate-invoice-total"],
     faqs: [
@@ -660,7 +660,7 @@ export const INVOICE_BASICS_2026_D_POSTS: PostDraft[] = [
     ],
     content: `
 <p>You can show shipping and handling charges on an invoice as one combined line or as two separate lines, but either way they should sit apart from the products, with a clear label and amount. That keeps the price of the goods transparent, lets the customer check delivery costs against what you quoted, and, most importantly, lets you apply the right tax treatment, which differs between the US, the UK, India and elsewhere.</p>
-<p>This guide explains how to word and price shipping and handling lines, how they affect tax, and how to handle international orders, with a worked invoice example. It is general information; tax treatment of delivery varies, so check local guidance for your situation.</p>
+<p>This article explains how to word and price shipping and handling lines, how they affect tax, and how to handle international orders, with a worked invoice example. It is general information; tax treatment of delivery varies, so check local guidance for your situation.</p>
 
 <h2>Shipping vs handling: what each covers</h2>
 <ul>

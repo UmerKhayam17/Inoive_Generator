@@ -8,7 +8,7 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       "How to become a freelancer in 2026: pick a skill, set a rate that covers tax, build a portfolio, land your first clients and send your first invoice.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "passive-income-ideas-freelancers",
       "how-to-set-freelance-rates",
@@ -51,9 +51,9 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a freelancer, choose one marketable skill and a clear type of client, set a rate that covers tax and unbillable time, build a small portfolio of samples, then pitch directly and through freelance platforms. Use a simple contract, take a deposit on larger jobs, and send professional invoices so you get paid on time.</p>
+<p>To become a freelancer, choose one marketable skill and a clear type of client, set a rate that covers tax and unbillable time, build a small portfolio of samples, then pitch directly and through freelance platforms. Use a simple contract, take a deposit on larger jobs, and send professional invoices so you get paid on time.</p>
 
-<p>Learning how to become a freelancer is less about a big leap and more about a series of small, practical setup steps. This guide walks through each one in order, from picking a niche to pricing, finding clients, handling tax and sending your first invoice with the free <a href="/invoice-generator">invoice generator</a>. If you already know your skill and want to jump straight to money, our guide to <a href="/blog/how-to-set-freelance-rates">setting freelance rates</a> goes deeper on pricing.</p>
+<p>Learning how to become a freelancer is less about a big leap and more about a series of small, practical setup steps. The article below walks through each one in order, from picking a niche to pricing, finding clients, handling tax and sending your first invoice with the free <a href="/invoice-generator">invoice generator</a>. If you already know your skill and want to jump straight to money, our guide to <a href="/blog/how-to-set-freelance-rates">setting freelance rates</a> goes deeper on pricing.</p>
 
 <p>The advice here is written for freelancing for beginners in any country, with notes for the US and UK where tax rules differ. It is general information, not tax or legal advice.</p>
 
@@ -240,7 +240,7 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       "How to become a virtual assistant with no experience: skills, services to offer, what to charge, where to find clients and how to bill a retainer.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "virtual-assistant-invoice-template",
       "how-to-get-clients-as-a-freelancer",
@@ -282,9 +282,9 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a virtual assistant with no experience, list the admin skills you already have, choose two or three services and a niche, build sample work to show reliability, set a rate that covers tax and tools, then pitch busy business owners directly and on freelance platforms. Start hourly, then move steady clients onto monthly retainers.</p>
+<p>To become a virtual assistant with no experience, list the admin skills you already have, choose two or three services and a niche, build sample work to show reliability, set a rate that covers tax and tools, then pitch busy business owners directly and on freelance platforms. Start hourly, then move steady clients onto monthly retainers.</p>
 
-<p>Knowing how to become a virtual assistant is mostly about packaging skills you already use every day. Email, scheduling, spreadsheets and customer service are all paid VA work. This guide shows how to turn them into a service, price it, win your first clients and bill them with the free <a href="/invoice-generator">invoice generator</a>. If you are completely new to self-employment, our broader guide on <a href="/blog/how-to-become-a-freelancer">how to become a freelancer</a> covers the business basics.</p>
+<p>Knowing how to become a virtual assistant is mostly about packaging skills you already use every day. Email, scheduling, spreadsheets and customer service are all paid VA work. This article shows how to turn them into a service, price it, win your first clients and bill them with the free <a href="/invoice-generator">invoice generator</a>. If you are completely new to self-employment, our broader guide on <a href="/blog/how-to-become-a-freelancer">how to become a freelancer</a> covers the business basics.</p>
 
 <p>The steps below work in any country. Tax notes for the US and UK are general information, not tax advice.</p>
 
@@ -454,7 +454,7 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       "How to become a freelance writer in 2026: choose a niche, build writing samples, pitch clients, set per-word or project rates and invoice your first article.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freelance-writing-rates",
       "copywriter-invoice-template",
@@ -500,15 +500,15 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a freelance writer, pick a niche you understand, write three to five samples in the formats clients buy, publish them in a simple portfolio, then pitch businesses, agencies and editors directly. Set a per-word or per-project rate that covers tax and time, use a short contract with a kill fee, and invoice on delivery.</p>
+<p>To become a freelance writer, pick a niche you understand, write three to five samples in the formats clients buy, publish them in a simple portfolio, then pitch businesses, agencies and editors directly. Set a per-word or per-project rate that covers tax and time, use a short contract with a kill fee, and invoice on delivery.</p>
 
-<p>If you want to know how to become a freelance writer, the good news is that the entry costs are low: a laptop, a portfolio and the ability to write clearly to a brief. The hard part is getting the first few paying clients and pricing your work properly. This guide covers both, with a worked invoice example you can recreate in the free <a href="/invoice-generator">invoice generator</a>. For rate benchmarks by format, see our companion guide to <a href="/blog/freelance-writing-rates">freelance writing rates</a>.</p>
+<p>If you want to know how to become a freelance writer, the good news is that the entry costs are low: a laptop, a portfolio and the ability to write clearly to a brief. The hard part is getting the first few paying clients and pricing your work properly. The article below covers both, with a worked invoice example you can recreate in the free <a href="/invoice-generator">invoice generator</a>. For rate benchmarks by format, see our companion guide to <a href="/blog/freelance-writing-rates">freelance writing rates</a>.</p>
 
 <h2>Is Freelance Writing a Good Career in 2026?</h2>
 
 <p>Writing has always been a freelance-heavy field. The US Bureau of Labor Statistics reports that 65% of <a href="https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm" target="_blank" rel="noopener noreferrer">writers and authors</a> were self-employed, and their median annual wage was $76,910 in May 2025. The same source projects little or no change in employment from 2025 to 2035 and notes that growing use of AI for writing may reduce demand.</p>
 
-<p>In practice, that means generic, low-cost content is under pressure, while writers who bring subject expertise, original research, interviews or results-focused copy remain in demand. The path in this guide is built around that reality: niche down, show proof, and sell outcomes rather than word counts.</p>
+<p>In practice, that means generic, low-cost content is under pressure, while writers who bring subject expertise, original research, interviews or results-focused copy remain in demand. The path in this article is built around that reality: niche down, show proof, and sell outcomes rather than word counts.</p>
 
 <h2>How to Become a Freelance Writer in 9 Steps</h2>
 
@@ -673,7 +673,7 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       "How to become a UGC creator in 2026: what brands want, the kit you need, building a UGC portfolio, getting brand deals, pricing usage rights and invoicing.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "ugc-creator-invoice",
       "how-to-get-clients-as-a-freelancer",
@@ -715,9 +715,9 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a UGC creator, learn the short-video formats brands use in ads, film three to six sample videos with products you already own, put them in a simple UGC portfolio with your rates, and pitch brands directly or through creator platforms. Charge a base fee per video, price usage rights separately, use a contract and invoice every deal.</p>
+<p>To become a UGC creator, learn the short-video formats brands use in ads, film three to six sample videos with products you already own, put them in a simple UGC portfolio with your rates, and pitch brands directly or through creator platforms. Charge a base fee per video, price usage rights separately, use a contract and invoice every deal.</p>
 
-<p>Learning how to become a UGC creator is attractive because you do not need a large following. Brands pay for content that looks and feels like it came from a real customer, and for the right to use it. This guide covers what brands want, the kit you need, building a portfolio, getting brand deals and how to bill them using the free <a href="/invoice-generator">invoice generator</a>. If you already have clients and just need the paperwork, our <a href="/blog/ugc-creator-invoice">UGC invoice template guide</a> covers the line items.</p>
+<p>Learning how to become a UGC creator is attractive because you do not need a large following. Brands pay for content that looks and feels like it came from a real customer, and for the right to use it. This post covers what brands want, the kit you need, building a portfolio, getting brand deals and how to bill them using the free <a href="/invoice-generator">invoice generator</a>. If you already have clients and just need the paperwork, our <a href="/blog/ugc-creator-invoice">UGC invoice template guide</a> covers the line items.</p>
 
 <h2>What a UGC Creator Does</h2>
 
@@ -898,7 +898,7 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       "How to build a freelance portfolio that wins clients: what to include, best formats, a case study structure, examples by profession and NDA work.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "testimonial-request-email",
       "freelance-proposal-template",
@@ -941,9 +941,9 @@ export const FREELANCING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A freelance portfolio is a short, curated collection of your best work that proves you can solve a client's problem. Include three to eight relevant pieces, a mini case study for each (problem, process, result), client testimonials, a one-line positioning statement, your services and a clear call to action. Host it on your own site and tailor it to each niche.</p>
+<p>A freelance portfolio is a short, curated collection of your best work that proves you can solve a client's problem. Include three to eight relevant pieces, a mini case study for each (problem, process, result), client testimonials, a one-line positioning statement, your services and a clear call to action. Host it on your own site and tailor it to each niche.</p>
 
-<p>A good freelance portfolio does most of your selling before you speak to a client. It shows the type of work you do, the results you get and how you think. This guide covers what to include, the best formats, a case study structure, portfolio examples for different professions and how to measure whether it is working. Once a client says yes, you can bill them in minutes with the free <a href="/invoice-generator">invoice generator</a>. If you are starting from scratch, our guide on <a href="/blog/how-to-become-a-freelancer">how to become a freelancer</a> puts the portfolio in context.</p>
+<p>A good freelance portfolio does most of your selling before you speak to a client. It shows the type of work you do, the results you get and how you think. This page covers what to include, the best formats, a case study structure, portfolio examples for different professions and how to measure whether it is working. Once a client says yes, you can bill them in minutes with the free <a href="/invoice-generator">invoice generator</a>. If you are starting from scratch, our guide on <a href="/blog/how-to-become-a-freelancer">how to become a freelancer</a> puts the portfolio in context.</p>
 
 <h2>What a Freelance Portfolio Is For</h2>
 

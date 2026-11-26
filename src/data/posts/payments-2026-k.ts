@@ -8,7 +8,7 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       "How long does ACH take? Standard ACH usually settles in 1 to 2 business days and Same Day ACH within hours. See cutoffs, holds, holidays and a payment timeline.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "echeck",
       "how-to-accept-ach-payments",
@@ -50,9 +50,9 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A standard ACH transfer usually takes one to two business days to settle. Same Day ACH can settle within hours if it is submitted before a processing deadline on a banking day and is under $1 million. Weekends, federal holidays, late submission and bank holds can add a day or more.</p>
+<p>A standard ACH transfer usually takes one to two business days to settle. Same Day ACH can settle within hours if it is submitted before a processing deadline on a banking day and is under $1 million. Weekends, federal holidays, late submission and bank holds can add a day or more.</p>
 
-<p>If you invoice clients and ask them to pay by bank transfer, knowing how long ACH takes helps you set due dates, plan cash flow and answer the inevitable "I sent it, where is it?" email. This guide explains what ACH is, how standard and Same Day ACH differ, how cutoff times and holidays affect timing, and what to do when a payment is late. It also includes a worked timeline you can use with clients.</p>
+<p>If you invoice clients and ask them to pay by bank transfer, knowing how long ACH takes helps you set due dates, plan cash flow and answer the inevitable "I sent it, where is it?" email. This page explains what ACH is, how standard and Same Day ACH differ, how cutoff times and holidays affect timing, and what to do when a payment is late. It also includes a worked timeline you can use with clients.</p>
 
 <h2>What is ACH?</h2>
 <p>ACH (Automated Clearing House) is the US network that moves electronic payments between bank accounts in batches. It is governed by the Nacha Operating Rules and operated by two ACH operators: the Federal Reserve (FedACH) and The Clearing House (EPN). Direct deposit payroll, bill autopay, vendor payments and many "pay by bank" options run on ACH.</p>
@@ -179,7 +179,7 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       "How to fill out a money order from USPS, Western Union or MoneyGram, step by step, plus how businesses can accept, verify and deposit money orders safely.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["certified-check-vs-cashiers-check", "how-to-write-a-check", "invoice-scams"],
     faqs: [
       {
@@ -216,9 +216,9 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To fill out a money order, write the recipient's full name on the Pay To line, add your name and address in the purchaser or From section, put an account or invoice number in the memo, sign only if there is a purchaser signature line, and keep the receipt. Never leave the payee line blank.</p>
+<p>To fill out a money order, write the recipient's full name on the Pay To line, add your name and address in the purchaser or From section, put an account or invoice number in the memo, sign only if there is a purchaser signature line, and keep the receipt. Never leave the payee line blank.</p>
 
-<p>Money orders are still common for rent, deposits, government fees and paying small businesses when a customer prefers not to use a bank account or card. This guide shows exactly how to fill out a money order from USPS, Western Union or MoneyGram, with an example, and then covers the other side: how a business can accept, verify and deposit money orders without getting caught by a counterfeit.</p>
+<p>Money orders are still common for rent, deposits, government fees and paying small businesses when a customer prefers not to use a bank account or card. This article shows exactly how to fill out a money order from USPS, Western Union or MoneyGram, with an example, and then covers the other side: how a business can accept, verify and deposit money orders without getting caught by a counterfeit.</p>
 
 <h2>What is a money order?</h2>
 <p>A money order is a prepaid paper payment for a fixed amount. You pay the issuer upfront (in cash or with a debit card at most locations), plus a fee, and the issuer prints the amount on the money order. Because the money is paid in advance, a genuine money order cannot bounce the way a personal check can. Common issuers in the US are:</p>
@@ -333,7 +333,7 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       "Set up recurring payments for your small business: autopay by card or ACH, customer authorization rules, handling failed payments and a worked revenue example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "churn-rate",
       "customer-payment-portal",
@@ -376,9 +376,9 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Recurring payments let you charge a customer's card or bank account automatically on a set schedule, such as monthly, after they authorize it once. To set them up, choose a processor that supports subscriptions or autopay, get a clear written authorization, send a receipt or invoice for each charge, and plan how you will handle failed payments.</p>
+<p>Recurring payments let you charge a customer's card or bank account automatically on a set schedule, such as monthly, after they authorize it once. To set them up, choose a processor that supports subscriptions or autopay, get a clear written authorization, send a receipt or invoice for each charge, and plan how you will handle failed payments.</p>
 
-<p>For businesses with retainers, memberships, maintenance plans or subscriptions, recurring payments are one of the simplest ways to improve cash flow and cut down on chasing invoices. This guide explains how recurring payments work, compares card and ACH autopay, covers the authorization rules you need to follow, and shows how to handle failed payments, with a worked example of the cash flow impact.</p>
+<p>For businesses with retainers, memberships, maintenance plans or subscriptions, recurring payments are one of the simplest ways to improve cash flow and cut down on chasing invoices. This article explains how recurring payments work, compares card and ACH autopay, covers the authorization rules you need to follow, and shows how to handle failed payments, with a worked example of the cash flow impact.</p>
 
 <h2>What are recurring payments?</h2>
 <p>A recurring payment is a charge that repeats on a schedule using payment details the customer has authorized you, or your processor, to store. Common examples include:</p>
@@ -491,7 +491,7 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       "PCI compliance for small business explained: PCI DSS v4.0.1, merchant levels, which SAQ you need, non-compliance fees and a step-by-step checklist.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "credit-card-processing-fees",
       "merchant-account-vs-payment-processor",
@@ -532,9 +532,9 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> PCI compliance means following the Payment Card Industry Data Security Standard (PCI DSS), currently version 4.0.1, whenever you accept, process or store card payments. Most small businesses are Level 4 merchants and validate once a year with a Self-Assessment Questionnaire (SAQ). Using a hosted checkout or approved reader keeps the SAQ short.</p>
+<p>PCI compliance means following the Payment Card Industry Data Security Standard (PCI DSS), currently version 4.0.1, whenever you accept, process or store card payments. Most small businesses are Level 4 merchants and validate once a year with a Self-Assessment Questionnaire (SAQ). Using a hosted checkout or approved reader keeps the SAQ short.</p>
 
-<p>PCI compliance sounds like an enterprise IT project, but for most small businesses it comes down to choosing the right payment setup, keeping card numbers off your own systems, and filling out a questionnaire each year. This guide explains PCI DSS in plain terms, shows the merchant levels and SAQ types, walks through a worked example, and gives you a checklist for staying compliant without hiring a security consultant.</p>
+<p>PCI compliance sounds like an enterprise IT project, but for most small businesses it comes down to choosing the right payment setup, keeping card numbers off your own systems, and filling out a questionnaire each year. This post explains PCI DSS in plain terms, shows the merchant levels and SAQ types, walks through a worked example, and gives you a checklist for staying compliant without hiring a security consultant.</p>
 <p><em>This is general information, not legal or security advice. Your processor or acquiring bank decides your exact validation requirements.</em></p>
 
 <h2>What is PCI compliance?</h2>
@@ -658,7 +658,7 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       "How to pay contractors in 2026: collect a W-9, choose ACH, check or an app, handle the new $2,000 1099-NEC threshold and pay international contractors.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "w9-and-1099-for-contractors",
       "1099-nec-threshold-2026",
@@ -699,9 +699,9 @@ export const PAYMENTS_2026_K_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To pay contractors, sign a contract, collect a Form W-9 (or W-8BEN for foreign contractors), receive an invoice, and pay by ACH, check, wire or a payment platform without withholding payroll taxes. Track totals so you can file Form 1099-NEC by January 31 for US contractors paid $2,000 or more in 2026.</p>
+<p>To pay contractors, sign a contract, collect a Form W-9 (or W-8BEN for foreign contractors), receive an invoice, and pay by ACH, check, wire or a payment platform without withholding payroll taxes. Track totals so you can file Form 1099-NEC by January 31 for US contractors paid $2,000 or more in 2026.</p>
 
-<p>Paying independent contractors looks simple: they send an invoice, you send money. But the method you choose affects your costs and your tax reporting, and the paperwork you collect upfront decides whether year-end 1099 filing takes ten minutes or ten hours. This guide explains how to pay contractors step by step, compares payment methods, covers the W-9 and the 2026 1099-NEC changes, and explains how to pay international contractors.</p>
+<p>Paying independent contractors looks simple: they send an invoice, you send money. But the method you choose affects your costs and your tax reporting, and the paperwork you collect upfront decides whether year-end 1099 filing takes ten minutes or ten hours. The article below explains how to pay contractors step by step, compares payment methods, covers the W-9 and the 2026 1099-NEC changes, and explains how to pay international contractors.</p>
 <p><em>This is general information, not tax or legal advice. Confirm your obligations with a tax professional or the IRS.</em></p>
 
 <h2>What is an independent contractor?</h2>

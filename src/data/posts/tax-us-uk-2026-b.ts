@@ -9,7 +9,7 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United States",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sam-gov-registration",
       "ein-vs-ssn",
@@ -58,11 +58,11 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To get an EIN, apply free on irs.gov using the online EIN application during its operating hours. You need a US principal place of business and the responsible party's SSN or ITIN. Answer the questions in one session, and the IRS issues the number immediately. Fax, mail and an international phone line are the alternatives.</p>
+<p>To get an EIN, apply free on irs.gov using the online EIN application during its operating hours. You need a US principal place of business and the responsible party's SSN or ITIN. Answer the questions in one session, and the IRS issues the number immediately. Fax, mail and an international phone line are the alternatives.</p>
 
 <p>An employer identification number (EIN) is the nine-digit federal tax ID the IRS gives businesses, written like 12-3456789. If you have just started freelancing, formed an LLC or plan to hire someone, knowing how to get an EIN is one of the first admin jobs on the list, and it is far simpler than many people expect. The IRS application is free, there is no waiting period for most US applicants, and the whole thing usually takes 15 to 20 minutes if you have your details ready.</p>
 
-<p>This guide explains who needs an EIN, what to prepare, how to complete the online application step by step, what to do if you cannot apply online, and how to use the number once you have it, including on W-9 forms and invoices. It is general information, not tax or legal advice. The IRS updates its procedures, hours and forms, so confirm the details on the official <a href="https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number" target="_blank" rel="noopener noreferrer">IRS Get an EIN page</a> before you apply.</p>
+<p>The article below explains who needs an EIN, what to prepare, how to complete the online application step by step, what to do if you cannot apply online, and how to use the number once you have it, including on W-9 forms and invoices. It is general information, not tax or legal advice. The IRS updates its procedures, hours and forms, so confirm the details on the official <a href="https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number" target="_blank" rel="noopener noreferrer">IRS Get an EIN page</a> before you apply.</p>
 
 <h2>What is an EIN and who needs one?</h2>
 <p>An EIN identifies a business entity for federal tax purposes, much as a Social Security number identifies an individual. Banks, payroll providers, clients and state agencies use it to match your business to its tax filings. Despite the word employer in its name, you do not need employees to get one.</p>
@@ -193,7 +193,7 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United States",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "twitch-streamer-taxes",
       "self-employed-health-insurance-deduction",
@@ -241,11 +241,11 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Schedule C (Form 1040) is where freelancers and sole proprietors report business income and expenses. You list gross receipts in Part I, deductible expenses in Part II, and subtract to get net profit on line 31. That profit is taxed as income and also feeds Schedule SE for self-employment tax.</p>
+<p>Schedule C (Form 1040) is where freelancers and sole proprietors report business income and expenses. You list gross receipts in Part I, deductible expenses in Part II, and subtract to get net profit on line 31. That profit is taxed as income and also feeds Schedule SE for self-employment tax.</p>
 
 <p>If you invoice clients as an individual, without a corporation or partnership, the IRS treats you as a sole proprietor, and Schedule C is the form that turns a year of invoices and receipts into a single profit figure. Getting it right matters twice: the profit drives your income tax and your self-employment tax, so an overlooked expense costs you on both, and missing income is the most common reason for IRS letters.</p>
 
-<p>This guide walks through Schedule C for freelancers part by part, shows a worked example with the arithmetic, and lists the mistakes that trip people up. It is general information, not tax advice. We based it on the 2025 form instructions, the latest version available when we wrote this in October 2026; the IRS usually publishes the 2026 form late in the year, so check the <a href="https://www.irs.gov/forms-pubs/about-schedule-c-form-1040" target="_blank" rel="noopener noreferrer">IRS Schedule C page</a> for the current version before you file.</p>
+<p>The article below walks through Schedule C for freelancers part by part, shows a worked example with the arithmetic, and lists the mistakes that trip people up. It is general information, not tax advice. We based it on the 2025 form instructions, the latest version available when we wrote this in October 2026; the IRS usually publishes the 2026 form late in the year, so check the <a href="https://www.irs.gov/forms-pubs/about-schedule-c-form-1040" target="_blank" rel="noopener noreferrer">IRS Schedule C page</a> for the current version before you file.</p>
 
 <h2>Who needs to file Schedule C?</h2>
 <p>You file Schedule C if you operate a business or practice a profession as a sole proprietor, and your main purpose is income or profit, with regular and continuous involvement. That covers most freelancers, independent contractors, gig workers and single-member LLC owners who have not elected corporate tax treatment.</p>
@@ -369,7 +369,7 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United States",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "employer-payroll-taxes",
       "how-to-pay-yourself-as-a-business-owner",
@@ -418,11 +418,11 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Self-employment tax is 15.3% (12.4% Social Security plus 2.9% Medicare) on 92.35% of your net self-employment profit. For 2026, the Social Security part applies only up to a $184,500 wage base; Medicare has no cap. You owe it once net earnings reach $400, and you can deduct half when figuring adjusted gross income.</p>
+<p>Self-employment tax is 15.3% (12.4% Social Security plus 2.9% Medicare) on 92.35% of your net self-employment profit. For 2026, the Social Security part applies only up to a $184,500 wage base; Medicare has no cap. You owe it once net earnings reach $400, and you can deduct half when figuring adjusted gross income.</p>
 
 <p>When you work for an employer, Social Security and Medicare taxes are split: you pay half through payroll and the employer pays the other half. When you work for yourself, you pay both halves. That combined charge is self-employment tax, and for many freelancers it is a bigger bill than federal income tax in their first years, because it starts on almost the first dollar of profit with no standard deduction to soften it.</p>
 
-<p>This guide explains how the tax is calculated in 2026, with three worked examples, the half deduction, how it interacts with a W-2 job, and how to pay it on time. It is general information, not tax advice. Figures come from <a href="https://www.irs.gov/taxtopics/tc554" target="_blank" rel="noopener noreferrer">IRS Topic 554 on self-employment tax</a> and the <a href="https://www.ssa.gov/news/en/cola/factsheets/2026.html" target="_blank" rel="noopener noreferrer">Social Security Administration's 2026 fact sheet</a>; check both for any updates before you file.</p>
+<p>This article explains how the tax is calculated in 2026, with three worked examples, the half deduction, how it interacts with a W-2 job, and how to pay it on time. It is general information, not tax advice. Figures come from <a href="https://www.irs.gov/taxtopics/tc554" target="_blank" rel="noopener noreferrer">IRS Topic 554 on self-employment tax</a> and the <a href="https://www.ssa.gov/news/en/cola/factsheets/2026.html" target="_blank" rel="noopener noreferrer">Social Security Administration's 2026 fact sheet</a>; check both for any updates before you file.</p>
 
 <h2>What is self-employment tax?</h2>
 <p>Self-employment tax (often shortened to SE tax) is the Social Security and Medicare tax paid by people who work for themselves. It funds the same programs as the FICA tax on employees' paychecks, and paying it earns you Social Security credits toward retirement and disability benefits.</p>
@@ -544,7 +544,7 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United Kingdom",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "self-assessment-deadlines",
       "how-to-get-utr-number",
@@ -592,11 +592,11 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A Self Assessment tax return reports income HMRC has not already taxed, such as sole trader profits. Register by 5 October after your first tax year, file online by 31 January (paper by 31 October), and pay by 31 January. Payments on account may also be due on 31 January and 31 July.</p>
+<p>A Self Assessment tax return reports income HMRC has not already taxed, such as sole trader profits. Register by 5 October after your first tax year, file online by 31 January (paper by 31 October), and pay by 31 January. Payments on account may also be due on 31 January and 31 July.</p>
 
 <p>If you have started working for yourself in the UK, the Self Assessment tax return is the yearly form that turns your invoices and expenses into an Income Tax and National Insurance bill. The process is manageable once you know the dates, but the timing catches people out: you pay for the year after it ends, often alongside an advance payment for the next year, so a first bill can be much larger than expected.</p>
 
-<p>This guide covers who needs to file, the key deadlines for the 2025 to 2026 return, the steps from registration to payment, payments on account with a worked example, penalties, and how Making Tax Digital changes things. It is general information, not tax advice. Dates and penalties are taken from <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" target="_blank" rel="noopener noreferrer">GOV.UK's Self Assessment deadlines page</a> and related guidance; check GOV.UK before you act.</p>
+<p>What follows covers who needs to file, the key deadlines for the 2025 to 2026 return, the steps from registration to payment, payments on account with a worked example, penalties, and how Making Tax Digital changes things. It is general information, not tax advice. Dates and penalties are taken from <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines" target="_blank" rel="noopener noreferrer">GOV.UK's Self Assessment deadlines page</a> and related guidance; check GOV.UK before you act.</p>
 
 <h2>Who needs to file a Self Assessment tax return?</h2>
 <p>You normally need to file if, in the last tax year (6 April to 5 April), any of these applied:</p>
@@ -718,7 +718,7 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United Kingdom",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-not-vat-registered-uk",
       "vat-penalties-uk",
@@ -767,11 +767,11 @@ export const TAX_US_UK_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The UK VAT registration threshold is £90,000 of taxable turnover. You must register if your turnover over the last 12 months (a rolling period, not the tax year) goes over £90,000, or if you expect to exceed £90,000 in the next 30 days alone. Below the threshold, registration is voluntary.</p>
+<p>The UK VAT registration threshold is £90,000 of taxable turnover. You must register if your turnover over the last 12 months (a rolling period, not the tax year) goes over £90,000, or if you expect to exceed £90,000 in the next 30 days alone. Below the threshold, registration is voluntary.</p>
 
 <p>For a growing sole trader or small company, the VAT registration threshold is one of the most important numbers to watch. Cross it without noticing, and you can end up paying VAT out of your own margin on sales you made months earlier. Register too early without thinking it through, and you may add 20% to prices for customers who cannot reclaim it.</p>
 
-<p>This guide explains how the UK VAT registration threshold works in 2026, the two tests that trigger registration, what counts as taxable turnover, the deadlines, and what changes on your invoices once you are registered. It is general information, not tax advice. The rules below come from <a href="https://www.gov.uk/vat-registration/when-to-register" target="_blank" rel="noopener noreferrer">GOV.UK's guidance on when to register for VAT</a> and its <a href="https://www.gov.uk/how-vat-works/vat-thresholds" target="_blank" rel="noopener noreferrer">VAT thresholds page</a>; check both, because the threshold can change at a Budget.</p>
+<p>This article explains how the UK VAT registration threshold works in 2026, the two tests that trigger registration, what counts as taxable turnover, the deadlines, and what changes on your invoices once you are registered. It is general information, not tax advice. The rules below come from <a href="https://www.gov.uk/vat-registration/when-to-register" target="_blank" rel="noopener noreferrer">GOV.UK's guidance on when to register for VAT</a> and its <a href="https://www.gov.uk/how-vat-works/vat-thresholds" target="_blank" rel="noopener noreferrer">VAT thresholds page</a>; check both, because the threshold can change at a Budget.</p>
 
 <h2>What is the UK VAT registration threshold in 2026?</h2>
 <table>

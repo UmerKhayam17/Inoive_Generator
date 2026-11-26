@@ -9,7 +9,7 @@ export const TAX_POSTS: PostDraft[] = [
       "How sales tax on invoices works in the US: when to charge it, how to calculate and display it, exemption certificates and a worked example with correct maths.",
     category: "tax-compliance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "etsy-invoice",
@@ -63,9 +63,9 @@ export const TAX_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Sales tax on invoices in the US is charged by the seller at the combined state and local rate that applies to the sale, but only in states where you have nexus and only on items or services that state taxes. Show the taxable subtotal, the tax rate and the sales tax amount as separate lines, then add them to reach the total due. There is no federal sales tax, so the rules depend on each state you sell into.</p>
+<p>Sales tax on invoices in the US is charged by the seller at the combined state and local rate that applies to the sale, but only in states where you have nexus and only on items or services that state taxes. Show the taxable subtotal, the tax rate and the sales tax amount as separate lines, then add them to reach the total due. There is no federal sales tax, so the rules depend on each state you sell into.</p>
 
-<p>This guide explains when you need to charge sales tax, how to calculate it line by line, how to handle exempt customers, and what a clean sales tax section looks like on a US invoice. You can apply everything here in our <a href="/invoice-generator">free invoice generator</a>, which lets you set a tax rate and shows the tax as its own line.</p>
+<p>This article explains when you need to charge sales tax, how to calculate it line by line, how to handle exempt customers, and what a clean sales tax section looks like on a US invoice. You can apply everything here in our <a href="/invoice-generator">free invoice generator</a>, which lets you set a tax rate and shows the tax as its own line.</p>
 
 <p><strong>Important:</strong> This article is general information, not tax advice. Sales tax rates, thresholds and taxability rules are set by each state and many local jurisdictions, and they change regularly. Confirm your obligations with your state department of revenue or a qualified tax professional before relying on any format or rate.</p>
 
@@ -164,7 +164,7 @@ export const TAX_POSTS: PostDraft[] = [
       "W-9 vs 1099 explained: who fills out each form, when a 1099-NEC is required, the 2026 threshold change and how to keep invoices and tax forms in sync.",
     category: "tax-compliance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-pay-contractors",
@@ -219,9 +219,9 @@ export const TAX_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the W-9 vs 1099 question, the W-9 comes first: a contractor completes Form W-9 to give a client their legal name, tax classification and taxpayer identification number. The client then uses that information to file Form 1099-NEC with the IRS and send a copy to the contractor if total payments for the year reach the reporting threshold. The W-9 is collected and kept; the 1099 is filed.</p>
+<p>In the W-9 vs 1099 question, the W-9 comes first: a contractor completes Form W-9 to give a client their legal name, tax classification and taxpayer identification number. The client then uses that information to file Form 1099-NEC with the IRS and send a copy to the contractor if total payments for the year reach the reporting threshold. The W-9 is collected and kept; the 1099 is filed.</p>
 
-<p>This guide covers what each form does, who is responsible for it, when a 1099-NEC is required, how the 2026 threshold change affects reporting, and how to keep your invoices consistent with your tax forms. If you are billing as a contractor, you can create matching invoices in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The article below covers what each form does, who is responsible for it, when a 1099-NEC is required, how the 2026 threshold change affects reporting, and how to keep your invoices consistent with your tax forms. If you are billing as a contractor, you can create matching invoices in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. IRS thresholds, forms and deadlines change, and worker classification depends on your specific facts. Check current IRS instructions or speak with a qualified tax professional before acting.</p>
 
@@ -316,7 +316,7 @@ export const TAX_POSTS: PostDraft[] = [
       "How to issue a reverse charge VAT invoice in the UK and EU: when it applies, required wording, VAT numbers and worked examples for services and construction.",
     category: "tax-compliance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom & EU",
     related: [
       "vies-vat-number-check",
@@ -368,9 +368,9 @@ export const TAX_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A reverse charge VAT invoice is an invoice on which the supplier does not charge VAT because the customer must account for it on their own VAT return. It shows a net total with no VAT added, includes both parties' VAT numbers where required, and carries clear wording such as "Reverse charge". It is used mainly for cross-border business-to-business services and for specific domestic sectors such as UK construction.</p>
+<p>A reverse charge VAT invoice is an invoice on which the supplier does not charge VAT because the customer must account for it on their own VAT return. It shows a net total with no VAT added, includes both parties' VAT numbers where required, and carries clear wording such as "Reverse charge". It is used mainly for cross-border business-to-business services and for specific domestic sectors such as UK construction.</p>
 
-<p>This guide explains when the reverse charge applies in the UK and EU, what a reverse charge invoice must show, the wording to use, and two worked examples. For the general rules of a full VAT invoice, start with our <a href="/blog/vat-invoice-guide">VAT invoice guide</a>; this article goes deeper on reverse charge only. You can add the wording and VAT numbers in the notes and tax fields of our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This page explains when the reverse charge applies in the UK and EU, what a reverse charge invoice must show, the wording to use, and two worked examples. For the general rules of a full VAT invoice, start with our <a href="/blog/vat-invoice-guide">VAT invoice guide</a>; this article goes deeper on reverse charge only. You can add the wording and VAT numbers in the notes and tax fields of our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This article is general information, not tax advice. VAT rules, wording requirements and reporting obligations differ between the UK and each EU member state and change over time. Confirm your treatment with HMRC, your national tax authority or a qualified VAT adviser before relying on it.</p>
 
@@ -463,7 +463,7 @@ export const TAX_POSTS: PostDraft[] = [
       "Zero-rated vs exempt VAT explained for the UK and EU: how each affects registration and input VAT recovery, with examples, invoice wording and a worked invoice.",
     category: "tax-compliance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom & EU",
     related: [
       "how-to-calculate-vat",
@@ -515,9 +515,9 @@ export const TAX_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The difference between zero-rated and exempt VAT is that a zero-rated supply is taxable at a 0% rate, while an exempt supply is not taxable at all. Both show no VAT on the invoice, but zero-rated sales count towards VAT registration and let you reclaim VAT on related costs, whereas exempt sales do not count towards registration and generally block that recovery. That difference can cost or save a business real money.</p>
+<p>The difference between zero-rated and exempt VAT is that a zero-rated supply is taxable at a 0% rate, while an exempt supply is not taxable at all. Both show no VAT on the invoice, but zero-rated sales count towards VAT registration and let you reclaim VAT on related costs, whereas exempt sales do not count towards registration and generally block that recovery. That difference can cost or save a business real money.</p>
 
-<p>This guide explains how zero rating and exemption work in the UK and EU, gives common examples, shows how to word each on an invoice, and walks through a mixed-rate invoice. For full VAT invoice fields, see our <a href="/blog/vat-invoice-guide">VAT invoice guide</a>. You can set different rates per line in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article explains how zero rating and exemption work in the UK and EU, gives common examples, shows how to word each on an invoice, and walks through a mixed-rate invoice. For full VAT invoice fields, see our <a href="/blog/vat-invoice-guide">VAT invoice guide</a>. You can set different rates per line in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Which goods and services are zero-rated or exempt is defined in detail by legislation and official guidance, varies between the UK and each EU member state, and changes over time. Check HMRC, your national tax authority or a qualified VAT adviser for your specific supplies.</p>
 
@@ -606,7 +606,7 @@ export const TAX_POSTS: PostDraft[] = [
 </ol>
 <p>If the guidance is unclear, ask your adviser or the tax authority before you invoice. Correcting a classification across many past invoices is far more expensive than checking once.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Treating "exempt" and "zero-rated" as synonyms</strong> on invoices and in accounting software.</li>
 <li><strong>Leaving the rate blank</strong> instead of stating 0% or "Exempt".</li>
@@ -629,7 +629,7 @@ export const TAX_POSTS: PostDraft[] = [
       "E-invoicing explained: what counts as an electronic invoice, Peppol and EN 16931 formats, clearance models and a 2026 overview of mandates around the world.",
     category: "tax-compliance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "israel-invoice-allocation-number",
@@ -680,7 +680,7 @@ export const TAX_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> E-invoicing is the exchange of invoices as structured, machine-readable data, such as UBL or CII XML files, rather than as PDFs or paper. A growing number of countries now require it for business-to-business or business-to-government sales, often through a government platform or a network such as Peppol. A PDF emailed to a client is an electronic document, but under most mandates it is not an "e-invoice".</p>
+<p>E-invoicing is the exchange of invoices as structured, machine-readable data, such as UBL or CII XML files, rather than as PDFs or paper. A growing number of countries now require it for business-to-business or business-to-government sales, often through a government platform or a network such as Peppol. A PDF emailed to a client is an electronic document, but under most mandates it is not an "e-invoice".</p>
 
 <p>This e-invoicing guide explains what counts as an e-invoice, the main formats and networks, the different mandate models, and where major mandates stood as of October 2026. Where no mandate applies, a clear PDF from our <a href="/invoice-generator">free invoice generator</a> remains a perfectly good invoice; where one does, you will need compliant software.</p>
 
@@ -774,7 +774,7 @@ export const TAX_POSTS: PostDraft[] = [
       "How long to keep invoices in the US, UK, EU, Canada, Australia, UAE and more, plus how to store digital copies safely and when to keep records for longer.",
     category: "tax-compliance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "lost-receipt",
@@ -827,9 +827,9 @@ export const TAX_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How long to keep invoices depends on where you are taxed, but most countries require five to ten years. The US IRS generally asks for three to seven years depending on the situation, the UK generally six years for companies and VAT records, Canada six years, Australia five years, and Germany eight years for invoices. Keep both the invoices you issue and the invoices you receive.</p>
+<p>How long to keep invoices depends on where you are taxed, but most countries require five to ten years. The US IRS generally asks for three to seven years depending on the situation, the UK generally six years for companies and VAT records, Canada six years, Australia five years, and Germany eight years for invoices. Keep both the invoices you issue and the invoices you receive.</p>
 
-<p>This guide summarises common retention periods by country, explains when the clock starts, covers digital storage, and gives you a simple retention policy you can adopt. If you create invoices with our <a href="/invoice-generator">free invoice generator</a>, download and file each PDF as you send it, because your browser draft is not a long-term archive.</p>
+<p>This page summarises common retention periods by country, explains when the clock starts, covers digital storage, and gives you a simple retention policy you can adopt. If you create invoices with our <a href="/invoice-generator">free invoice generator</a>, download and file each PDF as you send it, because your browser draft is not a long-term archive.</p>
 
 <p><strong>Important:</strong> This is general information, not legal or tax advice. Retention periods depend on the type of record, your business structure, your industry and local law, and they can change. The figures below are common minimums; check your tax authority's guidance or ask an accountant for your situation.</p>
 
@@ -917,7 +917,7 @@ export const TAX_POSTS: PostDraft[] = [
       "Which tax ID belongs on your invoice: EIN, VAT number, TRN, NTN and more. Learn when each is required, where to place it and how to format it correctly.",
     category: "tax-compliance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "invoice-header-and-footer",
@@ -970,9 +970,9 @@ export const TAX_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The tax ID on an invoice is the registration number that identifies your business to the tax authority: for example an EIN in the US, a VAT number in the UK and EU, a TRN in the UAE, or an NTN and STRN in Pakistan. If you are registered for VAT, GST or sales tax, showing your number is usually mandatory on tax invoices; for business customers, many regimes also require theirs. Place it in your business details block, labelled clearly.</p>
+<p>The tax ID on an invoice is the registration number that identifies your business to the tax authority: for example an EIN in the US, a VAT number in the UK and EU, a TRN in the UAE, or an NTN and STRN in Pakistan. If you are registered for VAT, GST or sales tax, showing your number is usually mandatory on tax invoices; for business customers, many regimes also require theirs. Place it in your business details block, labelled clearly.</p>
 
-<p>This guide explains the main tax identifiers by country, when each must appear on an invoice, how to format them, and the mistakes that get invoices rejected. Our <a href="/invoice-generator">free invoice generator</a> has a tax ID field for both you and your client, so you can follow along as you read.</p>
+<p>The article below explains the main tax identifiers by country, when each must appear on an invoice, how to format them, and the mistakes that get invoices rejected. Our <a href="/invoice-generator">free invoice generator</a> has a tax ID field for both you and your client, so you can follow along as you read.</p>
 
 <p><strong>Important:</strong> This article is general information, not tax advice. Invoice requirements and identifier formats are set by each country and can change. Confirm what you must show with your tax authority or a qualified adviser, particularly before your first invoice in a new country.</p>
 
@@ -1054,7 +1054,7 @@ export const TAX_POSTS: PostDraft[] = [
       "The self-employed tax deductions US freelancers most often claim, from home office and mileage to health insurance and retirement, with a worked example.",
     category: "tax-compliance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "amended-tax-return-1040-x",
@@ -1111,9 +1111,9 @@ export const TAX_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Self-employed tax deductions are the ordinary and necessary business expenses US freelancers and sole proprietors subtract from their income, mostly on Schedule C. Common ones include a qualifying home office, business mileage, software and equipment, phone and internet (business share), professional fees, advertising, and payment processing fees, plus adjustments for half of self-employment tax, self-employed health insurance and retirement contributions. Every deduction needs records that prove it.</p>
+<p>Self-employed tax deductions are the ordinary and necessary business expenses US freelancers and sole proprietors subtract from their income, mostly on Schedule C. Common ones include a qualifying home office, business mileage, software and equipment, phone and internet (business share), professional fees, advertising, and payment processing fees, plus adjustments for half of self-employment tax, self-employed health insurance and retirement contributions. Every deduction needs records that prove it.</p>
 
-<p>This guide lists the deductions freelancers most often use, the rules that trip people up, and a worked example showing how deductions reduce both income tax and self-employment tax. Good deductions start with good records, and that starts with sending clean, numbered invoices from our <a href="/invoice-generator">free invoice generator</a> so your income side is complete.</p>
+<p>This article lists the deductions freelancers most often use, the rules that trip people up, and a worked example showing how deductions reduce both income tax and self-employment tax. Good deductions start with good records, and that starts with sending clean, numbered invoices from our <a href="/invoice-generator">free invoice generator</a> so your income side is complete.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Deduction rules, limits and rates are set by the IRS and Congress and change often, including through 2025 legislation. Check current IRS publications and instructions, or work with a CPA or enrolled agent, before claiming any deduction.</p>
 

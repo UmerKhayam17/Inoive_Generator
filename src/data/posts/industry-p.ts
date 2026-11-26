@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       "Use this dental invoice template to bill patients clearly, list CDT codes, show insurance payments and issue a dental receipt for insurance or HSA claims.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "doctor-consultation-receipt",
       "medical-invoice-template",
@@ -51,13 +51,13 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A dental invoice template lists the practice and patient details, a unique invoice number, the date of service, each procedure with its CDT code, tooth number and fee, any insurance payment or adjustment, and the patient balance with a due date. Add the amount the patient paid so the same document can serve as a dental receipt for insurance or HSA claims.</p>
+<p>A dental invoice template lists the practice and patient details, a unique invoice number, the date of service, each procedure with its CDT code, tooth number and fee, any insurance payment or adjustment, and the patient balance with a due date. Add the amount the patient paid so the same document can serve as a dental receipt for insurance or HSA claims.</p>
 
 <p>Dental billing is more complicated than most service work because two parties usually pay: the patient and a dental plan. A good dental invoice template keeps both clear. It shows the full fee for every procedure, what insurance covered, what was written off and what the patient still owes. You can build one in a few minutes with our <a href="/invoice-generator">free invoice generator</a>, then download a PDF to email or hand over at the front desk.</p>
 
-<p>This guide covers the fields a dental invoice needs, how CDT codes work, how to show insurance payments and estimates, how to write a receipt patients can submit for reimbursement, a worked example with real arithmetic, and the mistakes that cause disputes. It is written for small and independent practices, mobile hygienists and specialists who bill some patients directly.</p>
+<p>This article covers the fields a dental invoice needs, how CDT codes work, how to show insurance payments and estimates, how to write a receipt patients can submit for reimbursement, a worked example with real arithmetic, and the mistakes that cause disputes. It is written for small and independent practices, mobile hygienists and specialists who bill some patients directly.</p>
 
-<h2>What a dental invoice template should include</h2>
+<h2>What belongs on a dental invoice</h2>
 <p>A dental invoice should let a patient understand the bill without calling the office, and let an insurer or plan administrator match it to a claim. Include:</p>
 <ul>
 <li><strong>Practice details:</strong> practice name, address, phone, email, logo and the treating dentist's name. Add your NPI or tax ID where your patients' plans expect it.</li>
@@ -114,7 +114,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 </tbody></table>
 <p>The check: $65 + $75 + $110 + $240 = $490. Ten percent of $490 is $49, so the total is $441. After the $200 card payment, $241 remains. No tax applies because the visit is dental treatment. In the generator, enter the four lines, apply a 10% discount, leave tax at zero and type 200 in the amount paid field. The PDF shows the balance due automatically. Once the patient pays the rest, issue a final copy marked paid as their dental receipt for insurance.</p>
 
-<h2>How to create a dental invoice step by step</h2>
+<h2>Step by step: writing a dental invoice</h2>
 <ol>
 <li>Open the <a href="/invoice-generator">invoice generator</a> or the <a href="/invoice-generator/usa">US invoice generator</a> and add your practice name, address, logo and the treating dentist.</li>
 <li>Enter the patient name, account number and the responsible party if someone else pays.</li>
@@ -173,7 +173,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       "Use this chiropractic invoice template to bill adjustments and care plans, list CPT codes, handle Medicare rules and give patients a chiropractic superbill.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "superbill-template",
@@ -216,11 +216,11 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A chiropractic invoice lists the clinic and patient details, a unique invoice number, each date of service, every procedure with its CPT code and units (such as 98941 for a three to four region adjustment), the fee, any discount, payments received and the balance due. For cash-pay patients, add ICD-10 diagnosis codes, NPI and tax ID so the same document works as a chiropractic superbill.</p>
+<p>A chiropractic invoice lists the clinic and patient details, a unique invoice number, each date of service, every procedure with its CPT code and units (such as 98941 for a three to four region adjustment), the fee, any discount, payments received and the balance due. For cash-pay patients, add ICD-10 diagnosis codes, NPI and tax ID so the same document works as a chiropractic superbill.</p>
 
 <p>Chiropractic clinics bill in more ways than most healthcare practices: single cash visits, care plan packages, in-network insurance, Medicare with its own strict rules, and personal injury cases. A consistent chiropractic invoice template keeps all of them clear. You can create one with our <a href="/invoice-generator/usa">US invoice generator</a> and download a PDF for the patient in a few minutes.</p>
 
-<p>This guide covers the fields a chiropractic invoice needs, the CPT codes you will use most, how Medicare treats chiropractic care in 2026, how to set and present cash pay rates and care plans, a worked example, and how a chiropractic superbill fits in. It is written for US practices; if you also run physical therapy services, see our sibling <a href="/blog/physical-therapy-invoice-template">physical therapy invoice guide</a>.</p>
+<p>What follows covers the fields a chiropractic invoice needs, the CPT codes you will use most, how Medicare treats chiropractic care in 2026, how to set and present cash pay rates and care plans, a worked example, and how a chiropractic superbill fits in. It is written for US practices; if you also run physical therapy services, see our sibling <a href="/blog/physical-therapy-invoice-template">physical therapy invoice guide</a>.</p>
 
 <h2>What a chiropractic invoice should include</h2>
 <p>Every chiropractic invoice should be readable by the patient and usable by an insurer. Include:</p>
@@ -289,7 +289,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 </tbody></table>
 <p>The check: $260 + $80 + $70 = $410. Ten percent of $410 is $41, so the total is $369. After the $150 already paid, $219 remains. Healthcare services are generally not subject to sales tax, so tax stays at zero. In our generator you would enter the three lines, apply a 10% discount and type 150 in the amount paid field; the balance due calculates itself. Once paid, issue a superbill with diagnosis codes for the patient to submit.</p>
 
-<h2>How to create a chiropractic invoice step by step</h2>
+<h2>Filling in a chiropractic invoice, step by step</h2>
 <ol>
 <li>Open the <a href="/invoice-generator">free invoice generator</a> and add your clinic name, logo, address, NPI and tax ID.</li>
 <li>Enter the patient's name and account number, and the payer if it is a personal injury or third-party case.</li>
@@ -315,7 +315,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 <h3>HSA, FSA and payment terms</h3>
 <p><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener noreferrer">IRS Publication 502</a> lists fees paid to a chiropractor for medical care as medical expenses, so chiropractic visits are often reimbursable from an HSA or FSA. Patients need an itemized, paid receipt with the provider, date, service and amount. Put supplements, pillows or other retail items on separate lines, since they may not qualify.</p>
 <p>Most clinics collect payment at the time of service, which keeps balances small and avoids chasing patients between visits. Card on file, with written consent, works well for care plans paid in instalments: charge on the agreed date and send the invoice as the record. For balances, net 15 or net 30 terms are common, and many keep a card on file for care plans. Our guide to <a href="/blog/invoice-payment-terms">invoice payment terms</a> covers the wording, and the <a href="/blog/medical-invoice-template">medical invoice template</a> covers wider private practice billing. Dental colleagues can use our <a href="/blog/dental-invoice-template">dental invoice template</a>.</p>
-<h2>Common chiropractic invoice mistakes</h2>
+<h2>Where chiropractic invoices go wrong</h2>
 <ul>
 <li><strong>Lumping a month into one line:</strong> insurers and HSA administrators need each date of service and code.</li>
 <li><strong>Billing 98943 to Medicare:</strong> extraspinal manipulation is not covered, so bill the patient directly with a signed notice where required.</li>
@@ -337,7 +337,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       "Build a physical therapy invoice that lists CPT codes and units correctly, applies the 8-minute rule, tracks 2026 Medicare limits and works as a PT superbill.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "superbill-template",
       "medical-invoice-template",
@@ -379,11 +379,11 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A physical therapy invoice lists the clinic and patient details, a unique invoice number, each date of service, every CPT code with its units and treatment minutes, the fee, any discount, payments received and the balance due. Count timed codes with the 8-minute rule (8 to 22 minutes is one unit), and add ICD-10 codes, NPI and tax ID so the invoice works as a PT superbill.</p>
+<p>A physical therapy invoice lists the clinic and patient details, a unique invoice number, each date of service, every CPT code with its units and treatment minutes, the fee, any discount, payments received and the balance due. Count timed codes with the 8-minute rule (8 to 22 minutes is one unit), and add ICD-10 codes, NPI and tax ID so the invoice works as a PT superbill.</p>
 
 <p>Physical therapy billing turns minutes into money. The difference between a two-unit and three-unit visit is a few minutes on the clock, and payers check that your units match your notes. A clear physical therapy invoice template shows the codes, units and minutes so patients, insurers and auditors can follow it. You can build one with our <a href="/invoice-generator">free invoice generator</a> and download a PDF in minutes.</p>
 
-<p>This guide covers what a PT invoice must include, the common CPT codes, how the 8-minute rule works with a worked calculation, the 2026 Medicare thresholds, how to give cash-pay patients a PT superbill, and a sample invoice with real arithmetic. It applies to outpatient clinics, mobile and home-visit therapists, and cash-based practices.</p>
+<p>The article below covers what a PT invoice must include, the common CPT codes, how the 8-minute rule works with a worked calculation, the 2026 Medicare thresholds, how to give cash-pay patients a PT superbill, and a sample invoice with real arithmetic. It applies to outpatient clinics, mobile and home-visit therapists, and cash-based practices.</p>
 
 <h2>What a physical therapy invoice should include</h2>
 <ul>
@@ -465,7 +465,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 </tbody></table>
 <p>The check: 5 x $120 = $600, plus $160 is $760. Less the $40 fixed discount, the total is $720. After $480 already paid, $240 is due. Treatment is not taxed, so tax stays at zero. In the generator, enter the two lines, choose a fixed $40 discount and type 480 in the amount paid field. For the superbill version, break each follow-up into its CPT codes and units using the 8-minute rule, and add diagnosis codes.</p>
 
-<h2>How to create a physical therapy invoice step by step</h2>
+<h2>Step by step: writing a physical therapy invoice</h2>
 <ol>
 <li>Open the <a href="/invoice-generator">invoice generator</a> (or the <a href="/invoice-generator/uk">UK version</a> for physiotherapy practices billing in pounds) and add your practice details, NPI and tax ID.</li>
 <li>Add the patient's name, account number and responsible party.</li>
@@ -486,7 +486,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 <h3>Home visits, mobile PT and contracts with facilities</h3>
 <p>Mobile and home-visit therapists often charge a higher session rate or a separate travel fee to cover driving time. On the invoice, list the travel fee as its own line or in the extra field, so it is clear it is not a medical service; insurers and HSA administrators may treat it differently from treatment. If you contract with a skilled nursing facility, school, sports team or employer, the organisation is your client: invoice it for sessions or hours as your contract specifies, quote its purchase order or contract reference, and leave patient details off unless the agreement asks for them. Our <a href="/blog/how-to-invoice-for-hourly-work">guide to invoicing hourly work</a> covers time-based contracts.</p>
 
-<h2>Common PT invoice mistakes</h2>
+<h2>PT invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Units that do not match minutes:</strong> billing 3 units for 35 minutes of timed care fails a basic check.</li>
 <li><strong>Counting evaluation time as timed minutes:</strong> evaluations are untimed and stay out of the total.</li>
@@ -498,7 +498,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 <p>Related practices face similar issues: see our <a href="/blog/chiropractic-invoice-template">chiropractic invoice template</a>, <a href="/blog/massage-therapy-invoice-template">massage therapy invoice template</a> and <a href="/blog/home-health-care-invoice-template">home health care invoice template</a>.</p>
 <p>This article is general information, not legal, tax or billing compliance advice. Confirm codes, thresholds and payer rules with CMS and your payer contracts.</p>
 
-<h2>Create your physical therapy invoice</h2>
+<h2>Build your physical therapy invoice in minutes</h2>
 <p>A reliable physical therapy invoice shows codes, units and minutes that agree with your notes, keeps Medicare thresholds in view and gives cash-pay patients a PT superbill they can file. Build your next one in the free <a href="/invoice-generator">online invoice generator</a>, download the PDF and keep a copy with the patient's billing record.</p>
 `,
   },
@@ -509,7 +509,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       "Create a yoga instructor invoice for private clients, studios and corporate classes, with pricing models, package examples, contractor tips and a sample.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "personal-trainer-invoice-template",
       "independent-contractor-invoice",
@@ -551,11 +551,11 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A yoga instructor invoice lists your business details, the client or studio, a unique invoice number, the service period, each class or private session with date, length and rate, any package discount or travel fee, tax only where it applies, payments received and the balance due with payment terms. Studios usually get one invoice per month; private clients pay per session or per package.</p>
+<p>A yoga instructor invoice lists your business details, the client or studio, a unique invoice number, the service period, each class or private session with date, length and rate, any package discount or travel fee, tax only where it applies, payments received and the balance due with payment terms. Studios usually get one invoice per month; private clients pay per session or per package.</p>
 
 <p>Most yoga teachers earn from several sources at once: classes at two or three studios, a few private clients, a corporate lunchtime class, maybe a retreat or online course. Each pays in a different way, and without a consistent yoga instructor invoice it is easy to miss a class or forget who still owes for a package. You can make a clean invoice for each in a few minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide covers what to put on a yoga invoice, the pricing models used for private yoga and studio contractor billing, contractor status and tax basics, a worked example with real numbers, and the mistakes that cost teachers money.</p>
+<p>What follows covers what to put on a yoga invoice, the pricing models used for private yoga and studio contractor billing, contractor status and tax basics, a worked example with real numbers, and the mistakes that cost teachers money.</p>
 
 <h2>What a yoga instructor invoice should include</h2>
 <ul>
@@ -612,7 +612,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 </tbody></table>
 <p>The check: $720 less 10% ($72) is $648, plus $40 travel is $688. Half is $344 paid, so $344 is due. In our generator, enter the sessions line, apply a 10% discount, put $40 in the shipping or extra field, leave tax at zero and enter 344 as the amount paid.</p>
 
-<h2>How to create a yoga instructor invoice step by step</h2>
+<h2>Step by step: writing a yoga instructor invoice</h2>
 <ol>
 <li>Open the <a href="/invoice-generator">invoice generator</a>, choose your currency and add your name, logo and contact details.</li>
 <li>Enter the studio's business name and address, or the private client's name.</li>
@@ -643,7 +643,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 <h2>Wellness, therapy and HSA questions</h2>
 <p>Clients sometimes ask whether they can claim yoga from an HSA or FSA. IRS rules generally exclude expenses that only improve general health, such as gym or health club dues, so ordinary yoga classes usually do not qualify. Do not describe classes as therapy on an invoice unless that is genuinely what you provide and are qualified to provide. If you work alongside clinicians, our <a href="/blog/physical-therapy-invoice-template">physical therapy invoice guide</a> shows how clinical billing differs.</p>
 
-<h2>Common yoga invoice mistakes</h2>
+<h2>Yoga billing errors that delay payment</h2>
 <p>Most billing problems for yoga teachers come from informal arrangements that were never written down. A quick message confirming the rate, the pay model and when you will invoice prevents most of them. The mistakes below are the ones that cost teachers the most money over a year.</p>
 <ul>
 <li><strong>Bundling a month into one vague line:</strong> list dates or class counts so the studio can match its schedule.</li>
@@ -654,7 +654,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 </ul>
 <p>Teachers who also train clients one-on-one can compare our <a href="/blog/personal-trainer-invoice-template">personal trainer invoice template</a> and the <a href="/blog/personal-trainer-rates">personal trainer rates guide</a> for package pricing ideas, and new teachers can read <a href="/blog/how-to-become-a-freelancer">how to become a freelancer</a>.</p>
 
-<h2>Create your yoga instructor invoice</h2>
+<h2>Build your yoga instructor invoice in minutes</h2>
 <p>A clear yoga instructor invoice lists every class or session, shows how your pay was calculated, applies packages and deposits correctly and states your terms. That makes it easy for studios to pay on time and for private clients to trust your billing. Build your next one in the free <a href="/invoice-generator">online invoice generator</a> and download a polished PDF in minutes.</p>
 `,
   },
@@ -662,10 +662,10 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
     slug: "musician-invoice-template",
     title: "Musician Invoice Template: Gig, Band and Wedding Deposits",
     description:
-      "Use this musician invoice template to bill gigs, weddings and session work, take a band deposit, split pay between members and get paid on time after shows.",
+      "With this musician invoice template you can bill gigs, weddings and session work, take a band deposit, split pay between members and get paid on time after shows.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "voice-over-invoice-template",
       "dj-invoice-template",
@@ -708,13 +708,13 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A musician invoice template lists your name or band name, the client, a unique invoice number, the event date, venue and set times, the performance fee and extras such as PA hire, overtime or travel, any deposit already paid and the balance due with a clear due date. For weddings and private events, take a deposit when you book and collect the balance before or on the day.</p>
+<p>A musician invoice template lists your name or band name, the client, a unique invoice number, the event date, venue and set times, the performance fee and extras such as PA hire, overtime or travel, any deposit already paid and the balance due with a clear due date. For weddings and private events, take a deposit when you book and collect the balance before or on the day.</p>
 
 <p>Musicians get paid in more ways than most freelancers: a wedding band with a deposit and balance, a venue that pays a guarantee or door split, a corporate party on net 30, a session fee, a church service, a residency. A clear musician invoice or band invoice makes each of these straightforward, and stops you chasing money after the music stops. Build one in our <a href="/invoice-generator">free invoice generator</a> and send the PDF from your phone.</p>
 
-<p>This guide covers what to include on a gig invoice, how musicians price their work, how to handle the wedding band deposit, splitting pay between band members, tax basics, a worked example, and the mistakes that leave performers unpaid.</p>
+<p>The article below covers what to include on a gig invoice, how musicians price their work, how to handle the wedding band deposit, splitting pay between band members, tax basics, a worked example, and the mistakes that leave performers unpaid.</p>
 
-<h2>What a musician invoice template should include</h2>
+<h2>Fields every musician invoice needs</h2>
 <ul>
 <li><strong>Your details:</strong> name or band name, contact details, website and logo. If the band has a business entity, use its name.</li>
 <li><strong>Client details:</strong> the person or company paying, with billing address. For weddings, this is usually the couple or a parent, not the venue.</li>
@@ -797,7 +797,7 @@ export const INDUSTRY_POSTS_P: PostDraft[] = [
 <p>For ticketed shows, the deal is often a guarantee against a share of the door. Suppose the deal is $300 guaranteed or 70% of ticket sales, whichever is higher. If 120 tickets sell at $10, gross sales are $1,200 and 70% is $840, so the band is owed $840. If only 30 tickets sell, 70% of $300 is $210, so the $300 guarantee applies. Agree the deal in writing, get a settlement sheet from the venue on the night and send an invoice that matches it, listing the ticket count, the percentage and the amount due.</p>
 <p>Corporate events usually work differently: the company will want a quote, may issue a purchase order, and often pays 30 days after the invoice. Put the PO number on your invoice, invoice promptly after the event and diary the due date so a late payment is spotted quickly.</p>
 
-<h2>Common musician invoice mistakes</h2>
+<h2>Musician billing errors that delay payment</h2>
 <ul>
 <li><strong>No deposit:</strong> without one, a cancelled wedding leaves you with an empty date and nothing to show for it.</li>
 <li><strong>Billing the venue instead of the client:</strong> invoice whoever signed your contract.</li>

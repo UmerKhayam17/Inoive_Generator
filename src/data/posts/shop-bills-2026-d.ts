@@ -8,7 +8,7 @@ export const SHOP_BILLS_2026_D_POSTS: PostDraft[] = [
       "Cosmetics shop bill format with a GST sample: shade, batch and expiry details, free gift lines, hygiene return rules, and 5% and 18% rates on beauty products.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "retail-invoice-format",
       "pharmacy-bill-format",
@@ -39,7 +39,7 @@ export const SHOP_BILLS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>A cosmetics bill looks simple until a customer comes back with a rash, a recalled foundation or a lipstick in the wrong shade. That is when you need the bill to show exactly which product, which shade and which batch left your counter. A good <strong>cosmetics shop bill format</strong> records those details without slowing down billing, and it handles the free gifts, combos and loyalty discounts that beauty retail relies on.</p>
 
-<p>This guide covers the fields, a filled-in GST sample with two tax rates, how to show free items and offers, return wording for opened products, and common mistakes. It works for beauty stores, makeup counters, perfume shops and salons that sell retail products alongside services.</p>
+<p>This page covers the fields, a filled-in GST sample with two tax rates, how to show free items and offers, return wording for opened products, and common mistakes. It works for beauty stores, makeup counters, perfume shops and salons that sell retail products alongside services.</p>
 
 <h2>What a cosmetics bill needs that other shop bills do not</h2>
 
@@ -180,7 +180,7 @@ Footer: "Opened or used products cannot be returned for hygiene reasons unless f
       "Optical shop bill format for spectacles: prescription fields, frame and lens lines, advance and delivery date, UK VAT split for dispensing, and India's 5% GST.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "advance-payment-receipt",
       "doctor-consultation-receipt",
@@ -347,7 +347,7 @@ Patient: Mr. D. Hughes</p>
       "Auto parts invoice template with a filled sample: part numbers, vehicle fitment, core charges and credits, trade discounts, returns and GST on parts in India.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "goods-return-note-format",
       "auto-repair-invoice-template",
@@ -378,7 +378,7 @@ Patient: Mr. D. Hughes</p>
     content: `
 <p>A wrong alternator costs a parts shop twice: once in the time spent swapping it, and again when the customer argues about the core charge. A clear <strong>auto parts invoice template</strong> prevents most of that. It records the exact part number, the vehicle it was looked up for, any core deposit and the return rules, so the counter, the customer and the accounts team all see the same facts.</p>
 
-<p>This guide covers the fields for retail and trade parts invoices, a filled-in sample with a core charge and trade discount, how to credit cores and returns, and tax notes for the US and India.</p>
+<p>This page covers the fields for retail and trade parts invoices, a filled-in sample with a core charge and trade discount, how to credit cores and returns, and tax notes for the US and India.</p>
 
 <h2>Who this template is for</h2>
 
@@ -511,7 +511,7 @@ Vehicle: 2017 Honda Civic 1.8, VIN on file</p>
 <h3>Used and salvage parts</h3>
 <p>Breakers and salvage yards should describe used parts honestly: the donor vehicle, mileage if known, condition, whether it was tested and the warranty period. "Used gearbox from 2016 Corolla, 92,000 km, tested, 30-day fitment warranty" tells the buyer far more than "gearbox". Many yards also record the donor VIN, which helps with any later questions about the part's origin.</p>
 
-<h2>Common mistakes on auto parts invoices</h2>
+<h2>Where auto parts invoices go wrong</h2>
 
 <ul>
 <li><strong>No vehicle recorded.</strong> Fitment disputes become impossible to settle.</li>
@@ -533,7 +533,7 @@ Vehicle: 2017 Honda Civic 1.8, VIN on file</p>
       "Tyre shop invoice template with a filled sample: tyre size, load and speed ratings, DOT date, fitting, balancing, disposal and state fees like California's.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "auto-parts-invoice-template",
       "job-sheet-template",
@@ -564,7 +564,7 @@ Vehicle: 2017 Honda Civic 1.8, VIN on file</p>
     content: `
 <p>"205/55R16 91V" means a lot to a fitter and very little to a customer, but both need it on the bill. A <strong>tyre shop invoice template</strong> has to record the exact tyre fitted, the services around it (fitting, balancing, valves, alignment, disposal) and any government tyre fees, in a way the customer can understand and the shop can rely on for warranty claims.</p>
 
-<p>This guide lists the fields, shows a filled-in invoice for a set of four tyres with alignment, explains how to show state tyre fees and road hazard cover, and covers the mistakes that cause comebacks.</p>
+<p>This article lists the fields, shows a filled-in invoice for a set of four tyres with alignment, explains how to show state tyre fees and road hazard cover, and covers the mistakes that cause comebacks.</p>
 
 <h2>Tyre shop invoice: fields to include</h2>
 
@@ -679,7 +679,7 @@ Customer: J. Ramirez | 2019 Toyota Corolla, plate on file, odometer 48,215 mi</p
 
 <p>In colder regions, customers switch between summer and winter tyres twice a year, and many shops store the off-season set. Bill the changeover as a service (remove, fit, balance) and storage as a separate line for the season, such as "Tyre storage, 4 tyres on rims, November to April". Record the tyre size, brand and tread depth on the storage tag and the invoice, so the customer gets back the same set in the same condition and both sides can see how much tread remains.</p>
 
-<h2>Common mistakes on tyre invoices</h2>
+<h2>Common tyre invoice mistakes</h2>
 
 <ul>
 <li><strong>Size but no load or speed rating.</strong> The wrong rating can be a safety and insurance issue.</li>
@@ -701,7 +701,7 @@ Customer: J. Ramirez | 2019 Toyota Corolla, plate on file, odometer 48,215 mi</p
       "Car sale invoice template for private sellers and dealers: VIN, odometer, as-is wording, deposit and balance, trade-in math, and UK margin scheme rules.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sales-receipt-template",
       "bill-of-sale-template",
@@ -736,7 +736,7 @@ Customer: J. Ramirez | 2019 Toyota Corolla, plate on file, odometer 48,215 mi</p
     content: `
 <p>Whether you are selling your own car to a neighbour or running a used-car lot, the paperwork has the same job: prove exactly which vehicle changed hands, for how much, and on what terms. A <strong>car sale invoice template</strong> does that by recording the VIN, mileage, price, deposits, trade-ins and payment, and it gives both sides something solid to point to if anything goes wrong after the keys change hands.</p>
 
-<p>This guide shows two filled-in examples, one for a private sale and one for a dealer sale with a trade-in, plus what dealers in the US and UK need to watch for and the mistakes that cause problems later.</p>
+<p>The article below shows two filled-in examples, one for a private sale and one for a dealer sale with a trade-in, plus what dealers in the US and UK need to watch for and the mistakes that cause problems later.</p>
 
 <h2>Car sale invoice vs bill of sale</h2>
 
@@ -847,7 +847,7 @@ Buyer: Maria Lopez, Columbus, Ohio</p>
 
 <p>Keep these for at least as long as your tax records. Private sellers should also notify the registration authority of the sale where that is required, so that fines and charges after the handover go to the new owner.</p>
 
-<h2>Common mistakes on car sale invoices</h2>
+<h2>Where car sale invoices go wrong</h2>
 
 <ul>
 <li><strong>VIN typed from memory.</strong> One wrong character and the document describes a different car.</li>

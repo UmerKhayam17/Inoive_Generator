@@ -8,7 +8,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
       "A pay stub template that covers every required field: earnings, hours, taxes, deductions, YTD totals and employer details, with a worked example and state rules.",
     category: "design-templates",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["employer-payroll-taxes", "form-w-2", "timesheet-template"],
     faqs: [
       {
@@ -39,7 +39,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>A good pay stub template shows the employer and employee details, the pay period and pay date, hours and rates, gross pay, every tax and deduction withheld, net pay and year-to-date totals. Federal law does not require you to hand out pay stubs, but most states do, and a clear stub prevents payroll questions, supports loan and rental applications, and protects you in a wage dispute. Below is a field-by-field layout, a worked example and the rules to check before you use it.</p>
 
-<p>Whether you run payroll yourself or use software, understanding the anatomy of a pay stub helps you catch mistakes before employees do. This guide is written for US employers; the structure works in other countries, but the tax lines will differ.</p>
+<p>Whether you run payroll yourself or use software, understanding the anatomy of a pay stub helps you catch mistakes before employees do. This page is written for US employers; the structure works in other countries, but the tax lines will differ.</p>
 
 <h2>Is a pay stub required? Federal and state rules</h2>
 <p>The US Department of Labor's <a href="https://webapps.dol.gov/elaws/faq/esa/flsa/018.htm" target="_blank" rel="noopener noreferrer">FLSA pay stub FAQ</a> is clear: the Fair Labor Standards Act requires employers to keep accurate records of hours worked and wages paid, but it does not require employers to provide pay stubs. State law is where the obligation usually comes from.</p>
@@ -147,7 +147,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
       "How to make pay stubs for employees step by step: calculate gross pay, pre-tax deductions, FICA and income tax withholding, net pay and YTD totals, with an example.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["how-to-do-payroll-yourself", "hiring-your-first-employee", "w2-vs-1099"],
     faqs: [
@@ -179,7 +179,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>To make a pay stub for an employee, calculate gross pay for the period, subtract pre-tax deductions, withhold federal income tax, Social Security, Medicare and any state or local taxes, subtract post-tax deductions, and record the resulting net pay along with year-to-date totals. Then deliver the stub on payday on paper or through a secure portal. The math is not hard once you know the order of operations, which is where most mistakes happen.</p>
 
-<p>This guide walks through the process for a US employer step by step, with a fully worked salaried example, the current tax rates and wage limits, and the common errors to avoid. For the layout itself, see our <a href="/blog/pay-stub-template">pay stub template</a>.</p>
+<p>This article walks through the process for a US employer step by step, with a fully worked salaried example, the current tax rates and wage limits, and the common errors to avoid. For the layout itself, see our <a href="/blog/pay-stub-template">pay stub template</a>.</p>
 
 <h2>Before you make pay stubs: set up payroll properly</h2>
 <p>Pay stubs come at the end of a payroll process, not the start. Before the first payday you need:</p>
@@ -295,7 +295,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
       "A free offer letter template for small businesses: what to include, at-will wording, pay and benefits, contingencies, pay transparency rules and a worked example.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["hiring-your-first-employee", "w2-vs-1099", "employer-payroll-taxes"],
     faqs: [
       {
@@ -326,7 +326,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>An offer letter template for a small business should confirm the job title, start date, pay rate and schedule, exempt or non-exempt status, benefits, at-will employment, any contingencies such as background checks, and a deadline to accept. It is a short, plain-language document, not a full employment contract, and its main job is to put the agreed terms in writing so there are no surprises on day one.</p>
 
-<p>For a small team, the offer letter is often the only written record of what you promised a new hire. A vague letter leads to disputes about pay, bonuses and start dates; an overpromising one can create obligations you did not intend. This guide gives you a template, explains each section, shows the true cost of an offer with real numbers, and flags the legal points to check.</p>
+<p>For a small team, the offer letter is often the only written record of what you promised a new hire. A vague letter leads to disputes about pay, bonuses and start dates; an overpromising one can create obligations you did not intend. This post gives you a template, explains each section, shows the true cost of an offer with real numbers, and flags the legal points to check.</p>
 
 <h2>What to include in an offer letter</h2>
 <table><thead><tr><th>Section</th><th>What to write</th><th>Why it matters</th></tr></thead><tbody>
@@ -426,7 +426,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
       "Employee handbook template for small businesses: the sections to include, policies required by law, at-will and acknowledgment wording, examples and mistakes to avoid.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["hiring-your-first-employee", "expense-report-template", "timesheet-template"],
     faqs: [
       {
@@ -457,7 +457,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>An employee handbook template should cover your welcome and at-will statement, equal employment and anti-harassment policies, pay and timekeeping rules, work hours and attendance, paid time off and leave, benefits, workplace conduct, technology and confidentiality, safety, discipline and complaints, and a signed acknowledgment. No federal law requires a handbook, but many required policies have to be in writing somewhere, and a handbook is the cleanest place to keep them.</p>
 
-<p>For a small business, the handbook does two jobs. It tells employees how things work so you do not have to answer the same questions repeatedly, and it documents that you communicated your rules consistently, which matters if a dispute ever reaches a lawyer or agency. This guide lists every section, explains which policies the law requires, shows an example, and points out the wording that gets employers into trouble.</p>
+<p>For a small business, the handbook does two jobs. It tells employees how things work so you do not have to answer the same questions repeatedly, and it documents that you communicated your rules consistently, which matters if a dispute ever reaches a lawyer or agency. The article below lists every section, explains which policies the law requires, shows an example, and points out the wording that gets employers into trouble.</p>
 
 <h2>Employee handbook sections: what to include</h2>
 <table><thead><tr><th>Section</th><th>Typical contents</th><th>Priority</th></tr></thead><tbody>
@@ -562,7 +562,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
       "Are non-compete agreements enforceable in 2026? The FTC rule's end, state bans and salary thresholds, new 2026 laws, and alternatives for small businesses.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["freelance-contract-template", "service-agreement-template", "hiring-your-first-employee"],
     faqs: [
@@ -594,7 +594,7 @@ export const HR_DOCUMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Non-compete agreements are still enforceable in most US states in 2026, but only if they are reasonable and comply with a fast-growing set of state rules. The FTC's nationwide ban never took effect and was formally abandoned in 2025, so state law now decides the question. A handful of states ban non-competes outright, many void them for workers below a salary threshold, and several passed new restrictions in 2026, so the answer depends on where the worker lives and works and how much they earn.</p>
 
-<p>For a small business owner, the practical question is whether a non-compete is worth the legal risk, or whether confidentiality and non-solicitation agreements protect you better. This guide explains the current federal position, summarizes key state rules with 2026 thresholds, works through real-world scenarios and covers the alternatives.</p>
+<p>For a small business owner, the practical question is whether a non-compete is worth the legal risk, or whether confidentiality and non-solicitation agreements protect you better. The article below explains the current federal position, summarizes key state rules with 2026 thresholds, works through real-world scenarios and covers the alternatives.</p>
 
 <h2>What happened to the FTC non-compete ban?</h2>
 <p>In April 2024 the Federal Trade Commission adopted a rule that would have banned most non-compete agreements nationwide. In August 2024 a federal district court in Texas set the rule aside, so it never took effect. In September 2025 the FTC voted to dismiss its appeals and accept that decision. The agency has said it will instead pursue specific non-competes it considers anticompetitive on a case-by-case basis, so unusually broad agreements, especially for lower-wage workers, can still draw federal attention.</p>

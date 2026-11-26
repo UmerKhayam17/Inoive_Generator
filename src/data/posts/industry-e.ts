@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       "Use this translation invoice template guide to bill per-word, per-page or hourly work, with minimum fees, rush surcharges, CAT match discounts and a sample.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-a-freelance-translator",
       "editing-proofreading-invoice-template",
@@ -55,11 +55,11 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A translation invoice template should show the language pair, the document, the word or page count and whether it is source or target, and the rate for each line. Add separate lines for minimum fees, CAT tool match discounts, rush surcharges and certification, then tax, any deposit paid and the balance due.</p>
+<p>A translation invoice template should show the language pair, the document, the word or page count and whether it is source or target, and the rate for each line. Add separate lines for minimum fees, CAT tool match discounts, rush surcharges and certification, then tax, any deposit paid and the balance due.</p>
 
 <p>Translators sell a product that is easy to measure but hard to price. Two documents with the same word count can take very different amounts of time, and a client who sees "1,200 words" on an invoice may not understand why the total is higher than they expected. A good translation invoice template solves that by making every pricing decision visible: the unit, the count, the rate and every adjustment.</p>
 
-<p>This guide covers the pricing models translators commonly use, how to show each one on an invoice, how to handle CAT tool discounts, certification and rush work, and what a complete invoice looks like with the arithmetic laid out. It applies to freelance translators billing agencies or direct clients, and to small agencies billing their own customers.</p>
+<p>The article below covers the pricing models translators commonly use, how to show each one on an invoice, how to handle CAT tool discounts, certification and rush work, and what a complete invoice looks like with the arithmetic laid out. It applies to freelance translators billing agencies or direct clients, and to small agencies billing their own customers.</p>
 
 <h2>Why translation invoices need extra detail</h2>
 <p>Most service invoices list hours or deliverables. Translation invoices have additional variables that the client may not know about:</p>
@@ -156,7 +156,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
 <h3>Deposits for direct clients</h3>
 <p>Agencies usually pay on 30-day or longer terms after delivery. Direct clients, particularly individuals ordering a single certified translation, are a different risk. Asking for part of the fee upfront is common for large or unusual jobs. Issue a <a href="/blog/deposit-invoice">deposit invoice</a> before you start, then subtract the deposit on the final invoice so the balance due is unambiguous.</p>
 
-<h2>Common mistakes on translation invoices</h2>
+<h2>Translation invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Not stating source or target.</strong> A count without a basis invites a recount and a dispute. Always name the basis and the tool.</li>
 <li><strong>Blending CAT bands into one line.</strong> The agency cannot match a single blended line to its purchase order, so the invoice gets queried or delayed.</li>
@@ -180,7 +180,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       "Use this interior design invoice template guide to bill flat, hourly or cost-based fees, FF&E purchases, procurement markup and deposits, with a worked sample.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["interior-design-fees", "markup-vs-margin", "deposit-invoice", "retainer-invoice"],
     faqs: [
       {
@@ -221,11 +221,11 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An interior design invoice template should separate design fees from purchased goods. Show the fee basis (flat, hourly or percentage of cost), list each FF&amp;E item with vendor, quantity, net cost and markup, add freight and installation, apply sales tax to taxable goods, then subtract deposits or retainers to reach the balance due.</p>
+<p>An interior design invoice template should separate design fees from purchased goods. Show the fee basis (flat, hourly or percentage of cost), list each FF&amp;E item with vendor, quantity, net cost and markup, add freight and installation, apply sales tax to taxable goods, then subtract deposits or retainers to reach the balance due.</p>
 
 <p>Interior designers often run two businesses at once: a professional service that sells ideas, drawings and project management, and a purchasing operation that buys furniture, lighting and finishes on the client's behalf. The two have different economics, different tax treatment and different cash flow risk. A clear interior design invoice template keeps them apart so the client understands what they are paying for and you can recover every cost you carry.</p>
 
-<p>This guide explains the main fee structures, how to invoice procurement and FF&amp;E with or without markup, how deposits and retainers flow through the billing cycle, and what a complete invoice looks like with the arithmetic shown.</p>
+<p>This article explains the main fee structures, how to invoice procurement and FF&amp;E with or without markup, how deposits and retainers flow through the billing cycle, and what a complete invoice looks like with the arithmetic shown.</p>
 
 <h2>How interior designers charge</h2>
 <p>Interior design fees are usually set in the design agreement and fall into a few broad models. Many studios combine two, such as a flat design fee plus a markup on purchases. The amounts below are left out on purpose; rates depend heavily on market, experience and project type.</p>
@@ -311,7 +311,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
 <h3>Sales tax on design projects</h3>
 <p>US sales tax rules for interior designers vary from state to state. In many states the resale of furniture and accessories is taxable, while some states also tax certain design services, and some treat items incorporated into real property, such as built-in cabinetry, differently from movable furniture. If you resell goods you may need a sales tax permit and can often buy for resale without paying tax upfront. Our overview of <a href="/blog/sales-tax-on-invoices-us">sales tax on US invoices</a> explains the basics, but confirm the rules for your state with a tax professional. Professional bodies such as the <a href="https://www.asid.org/" target="_blank" rel="noopener noreferrer">American Society of Interior Designers</a> also publish business resources for members.</p>
 
-<h2>Common mistakes on interior design invoices</h2>
+<h2>Interior design billing errors that delay payment</h2>
 <ul>
 <li><strong>Mixing fees and goods on one line.</strong> "Living room, $14,000" makes tax calculation and client review impossible. Separate services from products.</li>
 <li><strong>Undisclosed markup.</strong> If the contract does not mention markup and the client later sees a trade price, trust suffers. Disclose your approach in writing.</li>
@@ -335,7 +335,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       "Use this architect invoice template guide to bill by design phase, percentage of construction cost or hourly, with reimbursables and a worked progress invoice.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "engineering-invoice-template",
       "construction-invoice-guide",
@@ -381,11 +381,11 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An architect invoice template should bill the basic fee by phase: schematic design, design development, construction documents, procurement and construction administration. For each phase, show the phase fee, percent complete, fee earned to date, previously billed and amount due, then add additional services, reimbursable expenses and any retainer credit.</p>
+<p>An architect invoice template should bill the basic fee by phase: schematic design, design development, construction documents, procurement and construction administration. For each phase, show the phase fee, percent complete, fee earned to date, previously billed and amount due, then add additional services, reimbursable expenses and any retainer credit.</p>
 
 <p>Architectural projects run for months or years, and clients pay as the work progresses. That makes the architect's invoice less a one-time bill and more a running statement of how much of the fee has been earned. An invoice that only says "Professional services, March: $24,000" forces the client to trust your number. A good architect invoice template shows how you got there, phase by phase.</p>
 
-<p>This guide explains the common fee structures, the standard design phases referenced in AIA agreements, how to calculate percent-complete billing, how to handle reimbursables and additional services, and what a complete progress invoice looks like with the math laid out.</p>
+<p>This article explains the common fee structures, the standard design phases referenced in AIA agreements, how to calculate percent-complete billing, how to handle reimbursables and additional services, and what a complete progress invoice looks like with the math laid out.</p>
 
 <h2>Architect fee structures</h2>
 <p>The owner-architect agreement sets the fee basis. Most firms use one of the models below or a combination, for example a fixed fee for basic services plus hourly for additional services. Figures are left out because fees vary by project type, size, complexity and region.</p>
@@ -474,7 +474,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
 <h3>Hourly contracts with a cap</h3>
 <p>Smaller projects, feasibility studies and residential additions are often billed hourly with a not-to-exceed amount. The invoice then needs two things the client will look for first: the hours and rates for the period, and the running total against the cap. A simple summary line in the notes, such as "Billed to date $18,450 of $25,000 not-to-exceed; remaining $6,550", answers the question before it is asked. Group hours by phase even on hourly contracts, because it shows whether the design is tracking to plan and gives you early warning when a phase is consuming more of the cap than expected. If the cap is likely to be reached before the work is complete, raise it with the client in writing before you exceed it, not on the invoice that does.</p>
 
-<h2>Common mistakes on architect invoices</h2>
+<h2>Where architect invoices go wrong</h2>
 <ul>
 <li><strong>Lump-sum monthly bills.</strong> A single "services for March" line gives the client no way to judge progress. Show the phase schedule.</li>
 <li><strong>Billing a phase beyond 100%.</strong> If a phase overruns, the extra time is either absorbed or billed as an additional service with authorization, not added to the phase.</li>
@@ -497,7 +497,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       "Use this pest control invoice template guide to bill one-off treatments and recurring service plans, materials, warranties and sales tax, with a worked sample.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "home-inspection-invoice-template",
       "recurring-invoices-guide",
@@ -539,11 +539,11 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A pest control invoice template should show the service address, visit date, target pest, areas treated and products applied, then price the one-off treatment or service plan visit, materials like bait stations, any warranty callbacks at zero cost, and sales tax where your state taxes pest control. Finish with payments received and balance due.</p>
+<p>A pest control invoice template should show the service address, visit date, target pest, areas treated and products applied, then price the one-off treatment or service plan visit, materials like bait stations, any warranty callbacks at zero cost, and sales tax where your state taxes pest control. Finish with payments received and balance due.</p>
 
 <p>Pest control businesses bill in two very different rhythms. One-off treatments for a wasp nest or a bed bug infestation are priced and paid like any trade job. Recurring service plans, monthly, bimonthly or quarterly, turn each customer into a long-term account with predictable visits and occasional free callbacks. A good pest control invoice template handles both, and it doubles as a service record that shows the customer exactly what was done on their property.</p>
 
-<p>This guide covers the common pricing models, how to invoice recurring plans and warranties, how to list materials and chemicals, how sales tax applies in different states, and what a complete invoice looks like with the arithmetic shown.</p>
+<p>This article covers the common pricing models, how to invoice recurring plans and warranties, how to list materials and chemicals, how sales tax applies in different states, and what a complete invoice looks like with the arithmetic shown.</p>
 
 <h2>Pest control pricing models</h2>
 <p>Most companies combine several of the models below. Prices are not included because they depend on region, property size, pest pressure, travel time and competition.</p>
@@ -624,7 +624,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
 <li>Payment methods, terms and the next scheduled visit.</li>
 </ul>
 
-<h2>Common mistakes on pest control invoices</h2>
+<h2>Pest control billing errors that delay payment</h2>
 <ul>
 <li><strong>Vague descriptions.</strong> "Pest service, $95" tells the customer nothing. Name the pest, areas and visit date.</li>
 <li><strong>Not recording warranty callbacks.</strong> Unrecorded free visits make the plan look less valuable and hide which accounts cost you most.</li>
@@ -648,7 +648,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       "Use this IT invoice template guide for MSPs to bill per-user or per-device plans, block hours, projects, hardware resale and mid-month proration clearly.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "av-installation-invoice-template",
       "cybersecurity-consultant-invoice-template",
@@ -695,11 +695,11 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A managed services invoice should show the plan, the user or device count and rate, and the service period, followed by prorated adds or removals, resold licenses, block hours or overage time, project work and hardware on separate lines. Apply sales tax only to taxable items, then subtract credits and payments to reach the balance due.</p>
+<p>A managed services invoice should show the plan, the user or device count and rate, and the service period, followed by prorated adds or removals, resold licenses, block hours or overage time, project work and hardware on separate lines. Apply sales tax only to taxable items, then subtract credits and payments to reach the balance due.</p>
 
 <p>Managed service providers (MSPs) sell something that is hard to see: ongoing support, monitoring, security and maintenance that keeps a client's technology running. The invoice is often the only monthly reminder of what the client is paying for. A clear IT invoice template turns a long list of seats, licenses and tickets into something the client's finance team can check in a few minutes.</p>
 
-<p>This guide covers MSP pricing models, how to show a managed services invoice line by line, how to handle mid-month proration, block hours, project work and hardware resale, and what a complete invoice looks like with the arithmetic shown. It is written for small MSPs and independent IT consultants who support businesses on a recurring basis.</p>
+<p>This page covers MSP pricing models, how to show a managed services invoice line by line, how to handle mid-month proration, block hours, project work and hardware resale, and what a complete invoice looks like with the arithmetic shown. It is written for small MSPs and independent IT consultants who support businesses on a recurring basis.</p>
 
 <h2>MSP pricing models</h2>
 <p>Most providers use one or more of the models below. Prices are not shown because they vary by region, service scope, security stack and client size.</p>
@@ -792,7 +792,7 @@ export const INDUSTRY_POSTS_E: PostDraft[] = [
 <li>Credits, payments received and balance due; payment methods and terms.</li>
 </ul>
 
-<h2>Common mistakes on MSP invoices</h2>
+<h2>MSP invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Stale user counts.</strong> Billing last quarter's headcount loses revenue or overcharges. Reconcile counts against your records before each cycle.</li>
 <li><strong>No service periods.</strong> Mixing advance and arrears lines without dates looks like double billing.</li>

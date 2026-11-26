@@ -8,7 +8,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
       "Solar panel quotation format with a filled 3.3 kWp sample: module and inverter specs, GST lines, subsidy notes, payment stages and key terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "solar-installation-invoice-template",
@@ -42,7 +42,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A solar panel quotation is the document an installer sends before any work starts, setting out the proposed system, every component, the installation work, taxes and the final price. Customers usually collect two or three of them, so a clear solar panel quotation format that lets them compare like with like often decides who gets the job. This guide shows the fields to include, a filled-in sample for a 3.3 kWp rooftop system, and the mistakes that cause disputes later.</p>
+<p>A solar panel quotation is the document an installer sends before any work starts, setting out the proposed system, every component, the installation work, taxes and the final price. Customers usually collect two or three of them, so a clear solar panel quotation format that lets them compare like with like often decides who gets the job. This article shows the fields to include, a filled-in sample for a 3.3 kWp rooftop system, and the mistakes that cause disputes later.</p>
 
 <p>The general rules for quotes apply here too (if you want the basics, see our <a href="/blog/quotation-format">general quotation format guide</a>), but solar adds technical detail that buyers now expect to see in writing: panel wattage, inverter capacity, structure height and who handles the grid connection.</p>
 
@@ -176,7 +176,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
       "CCTV installation quotation format with a filled 8-camera sample: cameras, NVR, storage days, cabling, labor, tax, warranty and dispute-proof terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "av-installation-invoice-template",
       "electrical-estimate-template",
@@ -308,7 +308,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
 <h3>Maintenance contracts</h3>
 <p>Offer an optional annual maintenance line (for example two visits a year to clean lenses, check recording and update firmware) priced separately so the customer can accept or decline it without changing the main total.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
   <li><strong>"8 cameras, complete, $2,500"</strong> with no specifications. The customer cannot compare it, and you have no protection if they expected 4K.</li>
   <li><strong>No retention estimate.</strong> The first complaint after a theft is usually "it only kept a week".</li>
@@ -329,7 +329,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
       "Event management quotation format with a 150-guest sample: decor, AV, staffing, management fee, deposit schedule and cancellation terms that hold up.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "event-planner-invoice-template",
       "catering-quotation-format",
@@ -358,7 +358,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Picture a client who has asked three event companies to price a 150-guest product launch. Two send a single page that says "Event package: $14,000". The third sends a quotation that breaks the event into venue setup, decor, sound and light, staffing and the planner's fee, with a payment schedule and clear cancellation terms. The third usually wins, even at a higher price. This guide gives you an event management quotation format built that way, with a worked sample and the terms that protect you when plans change.</p>
+<p>Picture a client who has asked three event companies to price a 150-guest product launch. Two send a single page that says "Event package: $14,000". The third sends a quotation that breaks the event into venue setup, decor, sound and light, staffing and the planner's fee, with a payment schedule and clear cancellation terms. The third usually wins, even at a higher price. The article below gives you an event management quotation format built that way, with a worked sample and the terms that protect you when plans change.</p>
 
 <h2>What an event management quotation should contain</h2>
 
@@ -485,7 +485,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
       "Transport quotation format with a filled truck freight sample: route, vehicle, rate per trip or km, loading, tolls, detention, tax and validity terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "freight-quote-template",
@@ -646,7 +646,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
       "Software development quotation template with a filled sample: scope, milestones, hours by role, fixed price vs time and materials, IP and payment terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "software-development-invoice-template",
       "web-design-quotation-template",
@@ -675,7 +675,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Most software projects that go wrong do so on paper first: a quote that said "Mobile app - $20,000" without saying which features, which platforms or what happens when the client asks for one more screen. A good software development quotation template turns the conversation into a scope, a price, a timeline and a change process that both sides sign. This guide covers what to include, a filled sample for a small web application, and how to choose between fixed price and time and materials.</p>
+<p>Most software projects that go wrong do so on paper first: a quote that said "Mobile app - $20,000" without saying which features, which platforms or what happens when the client asks for one more screen. A good software development quotation template turns the conversation into a scope, a price, a timeline and a change process that both sides sign. This page covers what to include, a filled sample for a small web application, and how to choose between fixed price and time and materials.</p>
 
 <h2>What goes in a software development quotation</h2>
 
@@ -800,7 +800,7 @@ export const QUOTATIONS_2026_E_POSTS: PostDraft[] = [
 <h2>Tax on software quotes</h2>
 <p>Show prices excluding tax and add tax according to where the client is. In the UK, VAT-registered developers add the standard 20% rate listed on the <a href="https://www.gov.uk/vat-rates" target="_blank" rel="noopener noreferrer">GOV.UK VAT rates page</a> for UK business clients; services to overseas business clients are often outside the scope of UK VAT under the place of supply rules. In the US, custom software development services are not taxed in most states, but some states tax certain software and digital products, so check your clients' states. This is general information, not tax advice.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
   <li><strong>No out-of-scope list.</strong> Anything not excluded tends to be assumed included.</li>
   <li><strong>Milestones without acceptance criteria.</strong> "Phase 2 complete" can be argued for weeks.</li>

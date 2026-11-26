@@ -8,7 +8,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
       "Value-based pricing explained for freelancers and consultants: how to measure client value, set a fee, compare hourly vs project pricing, with a worked example.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-price-your-services",
       "value-proposition-examples",
@@ -58,7 +58,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
     ],
     content: `<p><strong>Value-based pricing</strong> means charging a fee based on the financial value your work creates for the client, rather than the hours it takes you. You estimate the gain, savings or reduced risk the project delivers, charge a fair share of it, and make sure that share is never below your own cost floor.</p>
 
-<p>For freelancers and consultants, this is the main way to break the link between income and hours. This guide covers how value pricing for freelancers works, when it fits and when it does not, how to compare hourly vs project vs value fees, and a full worked example you can adapt. If you have not yet worked out your baseline numbers, read <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a> first, because your hourly floor still matters.</p>
+<p>For freelancers and consultants, this is the main way to break the link between income and hours. This article covers how value pricing for freelancers works, when it fits and when it does not, how to compare hourly vs project vs value fees, and a full worked example you can adapt. If you have not yet worked out your baseline numbers, read <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a> first, because your hourly floor still matters.</p>
 
 <h2>What Value-Based Pricing Actually Means</h2>
 
@@ -231,7 +231,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
       "A simple client onboarding checklist for freelancers and agencies: contract, deposit, questionnaire, welcome packet and kickoff call, with a copyable list.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "net-promoter-score",
       "freelance-contract-template",
@@ -472,7 +472,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
       "Side hustle taxes explained for 2026: the US $400 self-employment tax rule, 1099-K, the UK £1,000 trading allowance and when to register, with worked examples.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["amazon-kdp-royalties", "self-employment-tax", "self-assessment-tax-return-uk", "1099-k-threshold"],
     faqs: [
       {
@@ -518,7 +518,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
     ],
     content: `<p><strong>Side hustle taxes</strong> work much like any self-employed income. In the US, you generally owe income tax on all side profit and self-employment tax once net earnings reach $400. In the UK, the first £1,000 of gross trading income is usually covered by the trading allowance; above that, you register for Self Assessment and pay tax on profit.</p>
 
-<p>This guide answers the question most people actually ask, "do I need to pay tax on side income?", for both countries, with clearly labelled US and UK sections, worked examples and a checklist. Figures were checked against IRS and GOV.UK guidance at the time of writing. This is general information, not tax advice; check with a qualified adviser about your own situation.</p>
+<p>This article answers the question most people actually ask, "do I need to pay tax on side income?", for both countries, with clearly labelled US and UK sections, worked examples and a checklist. Figures were checked against IRS and GOV.UK guidance at the time of writing. This is general information, not tax advice; check with a qualified adviser about your own situation.</p>
 
 <h2>Side Hustle Taxes: The Short Version</h2>
 
@@ -679,7 +679,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
       "How to fire a client professionally: warning signs, what your contract says, email templates for ending a client relationship, handover and the final invoice.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["client-not-paying-invoice", "kill-fee", "freelance-contract-template"],
     faqs: [
       {
@@ -721,7 +721,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
     ],
     content: `<p>To <strong>fire a client</strong> professionally, check your contract's termination clause, choose a clean stopping point, send a short written notice with an end date, hand over files and access, and issue a final invoice that settles every outstanding amount. Stay polite and factual; you are closing an account, not winning an argument.</p>
 
-<p>Ending a client relationship is uncomfortable, especially when that client pays a meaningful share of your income. But the wrong client can cost far more than they pay through late payments, unpaid scope creep, stress and lost time you could spend on better work. This guide covers how to fire a client step by step, with ending-a-client-relationship email templates you can adapt and a clear approach to the final invoice.</p>
+<p>Ending a client relationship is uncomfortable, especially when that client pays a meaningful share of your income. But the wrong client can cost far more than they pay through late payments, unpaid scope creep, stress and lost time you could spend on better work. This article covers how to fire a client step by step, with ending-a-client-relationship email templates you can adapt and a clear approach to the final invoice.</p>
 
 <h2>Signs It Is Time to Fire a Client</h2>
 
@@ -906,7 +906,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
       "Learn how to negotiate freelance rates with confidence: set a walk-away number, anchor high, trade scope instead of price, and use proven counteroffer scripts.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freelance-writing-rates",
       "how-to-set-freelance-rates",
@@ -953,7 +953,7 @@ export const FREELANCING_2026_D_POSTS: PostDraft[] = [
     ],
     content: `<p>To <strong>negotiate freelance rates</strong> well, set three numbers before you talk (target, opening and walk-away), ask about the client's goals and budget first, present your price with the value it delivers, and when clients push back, trade scope, timeline or payment terms rather than simply cutting the fee. Confirm everything in writing.</p>
 
-<p>Most freelancers do not lose money because their rate is wrong. They lose it in the conversation, by discounting too quickly, naming a vague range or giving something for nothing. This guide shows how to negotiate pay as a freelancer step by step, with scripts and a counteroffer script you can adapt, plus a worked example. If you still need to work out your baseline, start with <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a>.</p>
+<p>Most freelancers do not lose money because their rate is wrong. They lose it in the conversation, by discounting too quickly, naming a vague range or giving something for nothing. The article below shows how to negotiate pay as a freelancer step by step, with scripts and a counteroffer script you can adapt, plus a worked example. If you still need to work out your baseline, start with <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a>.</p>
 
 <h2>Before You Negotiate Freelance Rates: Know Your Three Numbers</h2>
 

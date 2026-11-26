@@ -8,7 +8,7 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       "Making Tax Digital for VAT explained: who must comply, digital records and links, bridging software, how to file, exemptions and the penalty points system.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: ["how-to-file-vat-return-uk", "vat-penalties-uk", "making-tax-digital-income-tax"],
     faqs: [
@@ -46,9 +46,9 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Making Tax Digital for VAT is HMRC's rule that every VAT-registered business must keep its VAT records digitally and file VAT returns through MTD-compatible software, with digital links between any programs used. It has applied to all VAT-registered businesses, whatever their turnover, since April 2022.</p>
+<p>Making Tax Digital for VAT is HMRC's rule that every VAT-registered business must keep its VAT records digitally and file VAT returns through MTD-compatible software, with digital links between any programs used. It has applied to all VAT-registered businesses, whatever their turnover, since April 2022.</p>
 
-<p>For most UK businesses, Making Tax Digital (MTD) for VAT is now simply how VAT returns work. The old HMRC online return form has gone, and returns arrive through software. Yet many small businesses still run their VAT from spreadsheets, copy figures by hand or are unsure what HMRC counts as compliant. This guide covers who must comply, what records you need, how bridging software works, the filing steps, exemptions and the penalty points regime. It is general information, not tax advice; HMRC's own guidance is on GOV.UK under <a href="https://www.gov.uk/guidance/making-tax-digital-for-vat">Making Tax Digital for VAT</a>.</p>
+<p>For most UK businesses, Making Tax Digital (MTD) for VAT is now simply how VAT returns work. The old HMRC online return form has gone, and returns arrive through software. Yet many small businesses still run their VAT from spreadsheets, copy figures by hand or are unsure what HMRC counts as compliant. This article covers who must comply, what records you need, how bridging software works, the filing steps, exemptions and the penalty points regime. It is general information, not tax advice; HMRC's own guidance is on GOV.UK under <a href="https://www.gov.uk/guidance/making-tax-digital-for-vat">Making Tax Digital for VAT</a>.</p>
 
 <h2>What is Making Tax Digital for VAT?</h2>
 <p>Making Tax Digital is HMRC's programme to move tax administration from paper and manual entry to software. VAT was the first tax to move:</p>
@@ -174,7 +174,7 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       "Self Assessment deadlines for 2025-26 and 2026-27: registration, paper and online returns, payments on account, MTD quarterly updates and late filing penalties.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "self-assessment-tax-return-uk",
@@ -216,9 +216,9 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The main Self Assessment deadlines are 5 October (register), 31 October (paper return), 31 January (online return, balancing payment and first payment on account) and 31 July (second payment on account). For the 2025-26 tax year, the online return and payment are due on 31 January 2027.</p>
+<p>The main Self Assessment deadlines are 5 October (register), 31 October (paper return), 31 January (online return, balancing payment and first payment on account) and 31 July (second payment on account). For the 2025-26 tax year, the online return and payment are due on 31 January 2027.</p>
 
-<p>Self Assessment is the system HMRC uses to collect Income Tax and National Insurance from the self-employed, partners, landlords and anyone with untaxed income. The dates repeat every year, but they apply to different tax years at the same time, which causes confusion. On top of that, Making Tax Digital for Income Tax added quarterly deadlines for some sole traders and landlords from April 2026. This guide lays out every key date for the 2025-26 and 2026-27 tax years, explains payments on account, and shows what happens if you miss a deadline. It is general information, not tax advice. HMRC's official list is on GOV.UK at <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines">Self Assessment tax returns: deadlines</a>.</p>
+<p>Self Assessment is the system HMRC uses to collect Income Tax and National Insurance from the self-employed, partners, landlords and anyone with untaxed income. The dates repeat every year, but they apply to different tax years at the same time, which causes confusion. On top of that, Making Tax Digital for Income Tax added quarterly deadlines for some sole traders and landlords from April 2026. This page lays out every key date for the 2025-26 and 2026-27 tax years, explains payments on account, and shows what happens if you miss a deadline. It is general information, not tax advice. HMRC's official list is on GOV.UK at <a href="https://www.gov.uk/self-assessment-tax-returns/deadlines">Self Assessment tax returns: deadlines</a>.</p>
 
 <h2>What are the Self Assessment deadlines for 2025-26?</h2>
 <p>The 2025-26 tax year ran from 6 April 2025 to 5 April 2026. Its return is the one most people are filing this winter.</p>
@@ -340,7 +340,7 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       "EU VAT rates 2026: standard VAT rates for all 27 member states in one table, recent rate changes, reduced rate rules and which rate to put on your invoices.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "European Union",
     related: ["eu-vat-one-stop-shop", "reverse-charge-invoice", "how-to-calculate-vat"],
     faqs: [
@@ -378,9 +378,9 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> EU VAT rates in 2026 range from a 17% standard rate in Luxembourg to 27% in Hungary. Most member states charge between 20% and 25%. Each country also has one or more reduced rates for items such as food, books and hospitality. Rates for all 27 countries are in the table below.</p>
+<p>EU VAT rates in 2026 range from a 17% standard rate in Luxembourg to 27% in Hungary. Most member states charge between 20% and 25%. Each country also has one or more reduced rates for items such as food, books and hospitality. Rates for all 27 countries are in the table below.</p>
 
-<p>If you sell to customers in Europe, you need the right VAT rate for each invoice. The European Union sets common rules through the VAT Directive, but each member state chooses its own rates, and several have changed them recently. This guide lists the standard EU VAT rates for 2026, flags recent changes, explains how reduced rates work and shows which country's rate goes on your invoice. It is general information, not tax advice; always confirm rates with the national tax authority or the European Commission's <a href="https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-rates_en">VAT rates page</a>.</p>
+<p>If you sell to customers in Europe, you need the right VAT rate for each invoice. The European Union sets common rules through the VAT Directive, but each member state chooses its own rates, and several have changed them recently. This page lists the standard EU VAT rates for 2026, flags recent changes, explains how reduced rates work and shows which country's rate goes on your invoice. It is general information, not tax advice; always confirm rates with the national tax authority or the European Commission's <a href="https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-rates_en">VAT rates page</a>.</p>
 
 <h2>What are the EU VAT rates for 2026?</h2>
 <p>The standard rates below were checked against public sources in October 2026. Rates can change with little notice, especially around 1 January and in mid-year budgets.</p>
@@ -513,7 +513,7 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       "VIES VAT number check: how to validate an EU VAT number, read the result, keep proof, fix invalid numbers and what it means for reverse charge invoices.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "European Union",
     related: ["reverse-charge-invoice", "eu-vat-rates-2026", "tax-id-on-invoice"],
     faqs: [
@@ -551,9 +551,9 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A VIES VAT number check confirms whether an EU business's VAT number is valid for cross-border trade. Use the European Commission's free VIES website: select the country, enter the number, and include your own VAT number to get a consultation number as proof. A valid number is required before you apply the reverse charge.</p>
+<p>A VIES VAT number check confirms whether an EU business's VAT number is valid for cross-border trade. Use the European Commission's free VIES website: select the country, enter the number, and include your own VAT number to get a consultation number as proof. A valid number is required before you apply the reverse charge.</p>
 
-<p>When you sell to a business in another EU country, the VAT treatment usually depends on one thing: whether the customer has a valid VAT number. If they do, you can generally invoice without VAT under the reverse charge or as an exempt intra-Community supply. If they do not, you may owe VAT yourself. This guide explains what VIES is, how to run a check step by step, how to read the results and keep proof, what to do with invalid numbers and what the check means for your invoices. It is general information, not tax advice.</p>
+<p>When you sell to a business in another EU country, the VAT treatment usually depends on one thing: whether the customer has a valid VAT number. If they do, you can generally invoice without VAT under the reverse charge or as an exempt intra-Community supply. If they do not, you may owe VAT yourself. What follows explains what VIES is, how to run a check step by step, how to read the results and keep proof, what to do with invalid numbers and what the check means for your invoices. It is general information, not tax advice.</p>
 
 <h2>What is VIES?</h2>
 <p>VIES, the VAT Information Exchange System, is an electronic system run by the European Commission that connects the national VAT registration databases of all EU member states and Northern Ireland (for goods). The public <a href="https://ec.europa.eu/taxation_customs/vies/">VIES VAT number validation</a> service lets anyone check whether a VAT number is registered for intra-EU transactions.</p>
@@ -671,7 +671,7 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       "Kleinunternehmerregelung in Germany: the €25,000 and €100,000 limits, § 19 UStG invoice wording, pros and cons, e-invoicing rules and a sample invoice.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Germany",
     related: ["german-invoice-requirements", "germany-e-invoicing-2027", "eu-vat-rates-2026"],
     faqs: [
@@ -709,9 +709,9 @@ export const UK_EU_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The Kleinunternehmerregelung (small business rule) under § 19 UStG lets businesses in Germany sell without charging VAT if their net turnover was no more than €25,000 last year and stays under €100,000 this year. Invoices must state that no VAT is charged under § 19 UStG, and input VAT cannot be reclaimed.</p>
+<p>The Kleinunternehmerregelung (small business rule) under § 19 UStG lets businesses in Germany sell without charging VAT if their net turnover was no more than €25,000 last year and stays under €100,000 this year. Invoices must state that no VAT is charged under § 19 UStG, and input VAT cannot be reclaimed.</p>
 
-<p>For freelancers, side businesses and small traders in Germany, the Kleinunternehmerregelung is often the first tax decision. It saves VAT returns and can make prices more attractive to private customers. It also comes with trade-offs, and the rules changed significantly in 2025, so older articles quoting €22,000 and €50,000 are out of date. This guide explains the current thresholds, how to word invoices, the pros and cons, e-invoicing rules, cross-border sales and the mistakes to avoid. It is general information, not tax advice; consult a Steuerberater or your Finanzamt for your situation.</p>
+<p>For freelancers, side businesses and small traders in Germany, the Kleinunternehmerregelung is often the first tax decision. It saves VAT returns and can make prices more attractive to private customers. It also comes with trade-offs, and the rules changed significantly in 2025, so older articles quoting €22,000 and €50,000 are out of date. The article below explains the current thresholds, how to word invoices, the pros and cons, e-invoicing rules, cross-border sales and the mistakes to avoid. It is general information, not tax advice; consult a Steuerberater or your Finanzamt for your situation.</p>
 
 <h2>What is the Kleinunternehmerregelung?</h2>
 <p>The Kleinunternehmerregelung is a simplified VAT scheme for small businesses set out in <a href="https://www.gesetze-im-internet.de/ustg_1980/__19.html">§ 19 of the German VAT Act (Umsatzsteuergesetz, UStG)</a>. Since the reform that took effect on 1 January 2025, eligible small businesses make VAT-exempt supplies. In practice that means:</p>

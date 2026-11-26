@@ -8,7 +8,7 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       "Business line of credit explained: how draws, interest and repayment work, typical requirements, costs, a worked example and how it compares to a term loan.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-credit-card",
       "invoice-financing-vs-line-of-credit",
@@ -50,9 +50,9 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A business line of credit is a revolving credit facility that lets a business borrow up to a set limit, repay, and borrow again. You pay interest only on the amount drawn, not the full limit. It suits short-term needs such as payroll gaps, inventory and waiting on unpaid invoices, rather than long-term purchases.</p>
+<p>A business line of credit is a revolving credit facility that lets a business borrow up to a set limit, repay, and borrow again. You pay interest only on the amount drawn, not the full limit. It suits short-term needs such as payroll gaps, inventory and waiting on unpaid invoices, rather than long-term purchases.</p>
 
-<p>Most small businesses do not run out of money because they are unprofitable. They run out because cash comes in later than it goes out. A business line of credit is one of the main tools for bridging that gap. This guide explains how a line of credit works, what lenders look for, how much it really costs, and how it compares to term loans, SBA loans and invoice financing, with a worked example.</p>
+<p>Most small businesses do not run out of money because they are unprofitable. They run out because cash comes in later than it goes out. A business line of credit is one of the main tools for bridging that gap. This article explains how a line of credit works, what lenders look for, how much it really costs, and how it compares to term loans, SBA loans and invoice financing, with a worked example.</p>
 
 <h2>What is a business line of credit?</h2>
 <p>A business line of credit (LOC) is an agreement in which a lender approves a maximum amount, the credit limit, that the business can draw on as needed. When you draw funds, your available credit goes down. When you repay, it goes back up. Interest accrues only on the outstanding balance. In that sense it works more like a credit card than a loan, but it is usually accessed by transferring cash to your business bank account.</p>
@@ -191,7 +191,7 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       "Merchant cash advance explained: how factor rates and holdbacks work, a worked example converting the cost to an APR, the main risks and cheaper alternatives.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["business-line-of-credit", "revenue-based-financing", "invoice-factoring"],
     faqs: [
       {
@@ -228,9 +228,9 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A merchant cash advance (MCA) gives a business a lump sum in exchange for a larger amount of its future sales. The cost is set by a factor rate, such as 1.35, and repayment is taken daily or weekly as a percentage of sales or a fixed debit. MCAs are fast and easy to qualify for, but their effective annual cost is often far above that of loans.</p>
+<p>A merchant cash advance (MCA) gives a business a lump sum in exchange for a larger amount of its future sales. The cost is set by a factor rate, such as 1.35, and repayment is taken daily or weekly as a percentage of sales or a fixed debit. MCAs are fast and easy to qualify for, but their effective annual cost is often far above that of loans.</p>
 
-<p>When a business needs cash quickly and the bank has said no, a merchant cash advance can look like a lifeline. Approval can take a day or two, credit requirements are loose, and there are no monthly loan payments in the usual sense. The catch is the price, which is easy to underestimate because it is quoted as a factor rate, not an interest rate. This guide explains how an MCA works, how to calculate its true cost, the risks in the contract, and the alternatives worth checking first.</p>
+<p>When a business needs cash quickly and the bank has said no, a merchant cash advance can look like a lifeline. Approval can take a day or two, credit requirements are loose, and there are no monthly loan payments in the usual sense. The catch is the price, which is easy to underestimate because it is quoted as a factor rate, not an interest rate. This article explains how an MCA works, how to calculate its true cost, the risks in the contract, and the alternatives worth checking first.</p>
 
 <h2>What is a merchant cash advance?</h2>
 <p>A merchant cash advance is a type of business financing in which a provider buys a portion of your future receivables at a discount. You receive the purchase price (the advance) up front. In return, the provider collects the purchased amount (the payback or purchased receivables) from your future sales until it is paid in full. MCAs were originally tied to credit card sales and collected through the card processor. Today most are collected by automatic debits (ACH) from your business bank account.</p>
@@ -364,7 +364,7 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       "Equipment financing explained: how equipment loans and leases work, rates and terms, a worked example, and how the 2026 Section 179 limit affects your tax bill.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-screen-printing-business",
       "how-to-calculate-depreciation",
@@ -406,9 +406,9 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Equipment financing is a loan or lease used to buy or use business equipment, where the equipment itself usually serves as collateral. With a loan you own the asset and may deduct its cost under Section 179 (up to $2,560,000 for 2026). With a lease you pay to use it, often with an option to buy at the end.</p>
+<p>Equipment financing is a loan or lease used to buy or use business equipment, where the equipment itself usually serves as collateral. With a loan you own the asset and may deduct its cost under Section 179 (up to $2,560,000 for 2026). With a lease you pay to use it, often with an option to buy at the end.</p>
 
-<p>Machines, vehicles, ovens, computers and medical devices are expensive, and paying for them in cash can leave a small business short of working capital. Equipment financing spreads the cost over the years the equipment earns money. This guide explains how equipment loans and leases work, what lenders look for, how to compare offers, and how US tax rules such as Section 179 and bonus depreciation can change the real cost, with a worked example.</p>
+<p>Machines, vehicles, ovens, computers and medical devices are expensive, and paying for them in cash can leave a small business short of working capital. Equipment financing spreads the cost over the years the equipment earns money. This article explains how equipment loans and leases work, what lenders look for, how to compare offers, and how US tax rules such as Section 179 and bonus depreciation can change the real cost, with a worked example.</p>
 
 <p><em>The tax sections are general information for US businesses, not tax advice. Confirm your situation with a CPA or enrolled agent.</em></p>
 
@@ -549,7 +549,7 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       "How to do payroll yourself in the US: registrations, W-4s, calculating withholding and FICA, deposit schedules, Forms 941, 940 and W-2, plus a worked paycheck.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bonus-tax-rate",
       "gusto-vs-adp",
@@ -592,9 +592,9 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To do payroll yourself in the US, get an EIN and state tax accounts, collect Form W-4 and Form I-9 from each employee, calculate gross pay, withhold federal and state income tax plus 7.65% FICA, pay the employer's share, deposit taxes through EFTPS on schedule, and file Forms 941, 940, W-2 and W-3 on time.</p>
+<p>To do payroll yourself in the US, get an EIN and state tax accounts, collect Form W-4 and Form I-9 from each employee, calculate gross pay, withhold federal and state income tax plus 7.65% FICA, pay the employer's share, deposit taxes through EFTPS on schedule, and file Forms 941, 940, W-2 and W-3 on time.</p>
 
-<p>Running payroll for a small team does not require a payroll company. It requires accurate setup, a calendar and careful arithmetic. This guide shows how to do payroll yourself step by step, with the forms you need, the federal deadlines, a worked paycheck example using 2026 figures, and the common mistakes that trigger IRS penalties.</p>
+<p>Running payroll for a small team does not require a payroll company. It requires accurate setup, a calendar and careful arithmetic. This page shows how to do payroll yourself step by step, with the forms you need, the federal deadlines, a worked paycheck example using 2026 figures, and the common mistakes that trigger IRS penalties.</p>
 
 <p><em>This is general information for US employers, not tax or legal advice. State and local rules vary; confirm requirements with your state agencies, the IRS or a payroll professional.</em></p>
 
@@ -758,7 +758,7 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       "Hiring your first employee in the US: a step-by-step checklist, required forms and registrations, the true cost beyond salary and a worked example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "minimum-wage-by-state-2027",
       "workers-compensation-insurance",
@@ -801,9 +801,9 @@ export const BUSINESS_FINANCE_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Hiring your first employee in the US means getting an EIN, registering for state withholding and unemployment tax, buying workers' compensation insurance, completing Form I-9 and Form W-4, reporting the new hire to your state, setting up payroll and posting required notices. Budget for roughly 10% to 30% or more on top of wages for taxes, insurance and benefits.</p>
+<p>Hiring your first employee in the US means getting an EIN, registering for state withholding and unemployment tax, buying workers' compensation insurance, completing Form I-9 and Form W-4, reporting the new hire to your state, setting up payroll and posting required notices. Budget for roughly 10% to 30% or more on top of wages for taxes, insurance and benefits.</p>
 
-<p>Hiring your first employee is a turning point: you buy back time, but you take on legal duties, payroll deadlines and a fixed cost that does not shrink in a slow month. This guide gives you a step-by-step checklist, the registrations and forms involved, a worked example of the true annual cost, and the mistakes first-time employers most often make.</p>
+<p>Hiring your first employee is a turning point: you buy back time, but you take on legal duties, payroll deadlines and a fixed cost that does not shrink in a slow month. This article gives you a step-by-step checklist, the registrations and forms involved, a worked example of the true annual cost, and the mistakes first-time employers most often make.</p>
 
 <p><em>This is general information for US businesses, not legal or tax advice. Employment laws vary by state and city; check with your state agencies or an employment lawyer.</em></p>
 

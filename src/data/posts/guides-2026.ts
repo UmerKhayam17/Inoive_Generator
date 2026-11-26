@@ -8,7 +8,7 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       "Make a ChatGPT invoice the safe way: copy-ready prompts, a worked example, the maths and tax checks to run, and when a free invoice generator is faster.",
     category: "guides",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "chatgpt-for-small-business",
       "how-to-write-an-invoice",
@@ -58,9 +58,9 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To make a ChatGPT invoice, give the chatbot your business and client details, a unique invoice number, dates, each line item with quantity and rate, the exact tax rate and your payment terms, and ask for a formatted table or file. Then check every calculation, the tax rate and the required fields yourself before you export a PDF and send it.</p>
+<p>To make a ChatGPT invoice, give the chatbot your business and client details, a unique invoice number, dates, each line item with quantity and rate, the exact tax rate and your payment terms, and ask for a formatted table or file. Then check every calculation, the tax rate and the required fields yourself before you export a PDF and send it.</p>
 
-<p>ChatGPT is good at structure and wording. It is not an accounting system: it does not remember your invoice numbers, it can get arithmetic wrong, and it may state tax rules with more confidence than accuracy. This guide gives you prompts that work, a worked example with the numbers checked, and a checklist to run before anything reaches a client. If you just want the finished PDF, our <a href="/invoice-generator">free invoice generator</a> calculates totals for you and runs in your browser without an account.</p>
+<p>ChatGPT is good at structure and wording. It is not an accounting system: it does not remember your invoice numbers, it can get arithmetic wrong, and it may state tax rules with more confidence than accuracy. What follows gives you prompts that work, a worked example with the numbers checked, and a checklist to run before anything reaches a client. If you just want the finished PDF, our <a href="/invoice-generator">free invoice generator</a> calculates totals for you and runs in your browser without an account.</p>
 
 <h2>Can ChatGPT make an invoice?</h2>
 <p>Yes. ChatGPT can draft an invoice layout, write line-item descriptions, turn rough notes or a timesheet into a clean table, suggest payment terms wording and, depending on your plan and features, generate a downloadable file. What it cannot do is guarantee the result is correct or compliant. Think of it as an AI invoice generator for the first draft, with you as the reviewer.</p>
@@ -167,7 +167,7 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       "QR code on invoice explained: ZATCA TLV fields, FBR and India e-invoice QR, UPI and EPC (SEPA) payment QR codes, what each contains and when it is required.",
     category: "guides",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "egypt-e-invoicing",
@@ -218,9 +218,9 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A QR code on an invoice does one of two jobs. A tax QR code (ZATCA in Saudi Arabia, FBR in Pakistan, IRP-signed codes in India) lets anyone verify the invoice and is mandatory under those regimes. A payment QR code (EPC/SEPA in Europe, UPI in India) pre-fills a bank transfer and is optional. Each follows its own data format.</p>
+<p>A QR code on an invoice does one of two jobs. A tax QR code (ZATCA in Saudi Arabia, FBR in Pakistan, IRP-signed codes in India) lets anyone verify the invoice and is mandatory under those regimes. A payment QR code (EPC/SEPA in Europe, UPI in India) pre-fills a bank transfer and is optional. Each follows its own data format.</p>
 
-<p>That distinction matters, because a QR made with a generic invoice QR code generator is fine for payments but usually useless for tax compliance. This guide explains what each major QR format contains, who has to use it, and how to add one correctly. Our <a href="/invoice-generator">free invoice generator</a> creates clean PDF invoices but does not add QR codes at the time of writing, so we are clear below about which codes you can create yourself and which must come from a certified system.</p>
+<p>That distinction matters, because a QR made with a generic invoice QR code generator is fine for payments but usually useless for tax compliance. This article explains what each major QR format contains, who has to use it, and how to add one correctly. Our <a href="/invoice-generator">free invoice generator</a> creates clean PDF invoices but does not add QR codes at the time of writing, so we are clear below about which codes you can create yourself and which must come from a certified system.</p>
 
 <h2>Why put a QR code on an invoice?</h2>
 <ul>
@@ -336,7 +336,7 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       "How to send a Peppol invoice step by step: pick an access point, get a Peppol ID, find your customer's ID, meet BIS Billing 3.0 rules and confirm delivery.",
     category: "guides",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["what-is-peppol", "e-invoice-vs-pdf-invoice", "belgium-poland-e-invoicing-mandates"],
     faqs: [
@@ -382,9 +382,9 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To send a Peppol invoice, sign up with a certified Peppol access point (often built into your accounting software), register your Peppol ID, look up your customer's Peppol ID in the Peppol Directory, create the invoice in Peppol BIS Billing 3.0 format with all required fields, then send it through the access point and confirm it was delivered.</p>
+<p>To send a Peppol invoice, sign up with a certified Peppol access point (often built into your accounting software), register your Peppol ID, look up your customer's Peppol ID in the Peppol Directory, create the invoice in Peppol BIS Billing 3.0 format with all required fields, then send it through the access point and confirm it was delivered.</p>
 
-<p>Peppol is a delivery network, not a piece of software. You never connect to it directly: every Peppol invoice travels from your access point to your customer's access point. This guide walks through the practical steps for a small business. For the background on the four-corner model and identifiers, start with our explainer on <a href="/blog/what-is-peppol">what Peppol is</a>.</p>
+<p>Peppol is a delivery network, not a piece of software. You never connect to it directly: every Peppol invoice travels from your access point to your customer's access point. This article walks through the practical steps for a small business. For the background on the four-corner model and identifiers, start with our explainer on <a href="/blog/what-is-peppol">what Peppol is</a>.</p>
 
 <p>One honest note before you start: our <a href="/invoice-generator">free invoice generator</a> creates PDF invoices. It does not create Peppol XML or connect to an access point. Where a Peppol invoice is required, you need a Peppol-enabled service; a PDF is still useful for clients outside any mandate.</p>
 
@@ -498,7 +498,7 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       "Arabic invoice rules for Saudi Arabia and UAE: when a bilingual Arabic-English tax invoice is required, the labels to use, a sample layout and common errors.",
     category: "guides",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Arab Emirates and Saudi Arabia",
     related: [
       "saudi-freelance-license",
@@ -549,9 +549,9 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In Saudi Arabia, a VAT tax invoice must be in Arabic, and you may add English or another language alongside it, so a bilingual Arabic invoice is the practical standard. In the UAE, English tax invoices are generally accepted, but the FTA can ask for Arabic translations, so many businesses issue bilingual Arabic-English invoices anyway.</p>
+<p>In Saudi Arabia, a VAT tax invoice must be in Arabic, and you may add English or another language alongside it, so a bilingual Arabic invoice is the practical standard. In the UAE, English tax invoices are generally accepted, but the FTA can ask for Arabic translations, so many businesses issue bilingual Arabic-English invoices anyway.</p>
 
-<p>This guide explains what "Arabic invoice" means in each country, which labels to use for a bilingual tax invoice (فاتورة ضريبية), a worked example with VAT in local currency, and the mistakes that cause invoices to be rejected. For the full list of UAE invoice fields, see our guide to <a href="/blog/uae-vat-invoice-requirements">UAE VAT invoice requirements</a>; for Saudi e-invoicing, see our <a href="/blog/zatca-e-invoicing-guide">ZATCA e-invoicing guide</a>.</p>
+<p>The article below explains what "Arabic invoice" means in each country, which labels to use for a bilingual tax invoice (فاتورة ضريبية), a worked example with VAT in local currency, and the mistakes that cause invoices to be rejected. For the full list of UAE invoice fields, see our guide to <a href="/blog/uae-vat-invoice-requirements">UAE VAT invoice requirements</a>; for Saudi e-invoicing, see our <a href="/blog/zatca-e-invoicing-guide">ZATCA e-invoicing guide</a>.</p>
 
 <h2>What is a bilingual Arabic-English invoice?</h2>
 <p>A bilingual invoice shows every label, and usually every description, in both Arabic and English. The data is entered once: the invoice number, dates, VAT number and amounts are the same for both languages. Arabic text reads right to left, so a typical layout places Arabic labels on the right and English labels on the left of each field, or stacks the Arabic beneath the English.</p>
@@ -682,7 +682,7 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       "25 invoice email subject line examples for new invoices, reminders, overdue and final notices, plus the formula, a sample invoice email and mistakes to avoid.",
     category: "guides",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-send-quotation-by-email", "holiday-card-messages-for-clients", "how-to-send-an-invoice", "payment-reminder-emails", "invoice-notes-examples"],
     faqs: [
       {
@@ -703,7 +703,7 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       },
       {
         q: "Can I automate invoice emails and reminders?",
-        a: "Yes, with accounting or invoicing software that sends invoices and scheduled reminders. Our free generator creates the PDF but does not send emails or reminders, so you would send the invoice from your own email account using the subject lines in this guide and set calendar reminders for follow-ups.",
+        a: "Yes, with accounting or invoicing software that sends invoices and scheduled reminders. Our free generator creates the PDF but does not send emails or reminders, so you would send the invoice from your own email account using the subject lines in this article and set calendar reminders for follow-ups.",
       },
       {
         q: "Who should I send the invoice email to?",
@@ -727,7 +727,7 @@ export const GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A good invoice email subject line names the document, the invoice number, your business, and ideally the amount and due date, for example "Invoice INV-2026-0042 from Brightline Studio: $2,400 due 23 Nov". Clear, specific subject lines are easy to find, forward to accounts payable and match to payment.</p>
+<p>A good invoice email subject line names the document, the invoice number, your business, and ideally the amount and due date, for example "Invoice INV-2026-0042 from Brightline Studio: $2,400 due 23 Nov". Clear, specific subject lines are easy to find, forward to accounts payable and match to payment.</p>
 
 <p>Your subject line is the first thing a client sees, and often the only thing their finance team searches for later. Below are 25 invoice email subject line examples for every stage, from the first invoice to a final notice, plus the formula behind them and a short invoice email template. Create the invoice itself in our <a href="/invoice-generator">free invoice generator</a>, download the PDF, then send it with one of these lines. For the full sending process, see our guide on <a href="/blog/how-to-send-an-invoice">how to send an invoice</a>.</p>
 

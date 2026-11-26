@@ -8,7 +8,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
       "Form 941-X guide: how to correct a filed Form 941, adjustment vs claim, deadlines, interest-free adjustments, certifications, and a worked payroll example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["form-941", "employer-payroll-taxes", "how-to-do-payroll-yourself"],
     faqs: [
@@ -40,7 +40,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>Form 941-X is the form employers use to correct a quarterly payroll tax return (Form 941) that has already been filed. You file one Form 941-X per quarter, show the amount originally reported, the corrected amount and the difference, explain what went wrong, and either pay the shortfall or claim a credit or refund. If you catch an underpayment and file by the right deadline with payment, the correction is generally interest-free.</p>
 
-<p>Payroll errors are common in small businesses that run payroll themselves: a missed bonus, a fringe benefit never added to wages, a misclassified worker, or a typo. This guide explains when to use Form 941-X, the adjustment and claim processes, deadlines, the certifications that trip people up, and a full worked example. It is general information, not tax advice; check your case with a payroll professional or tax adviser.</p>
+<p>Payroll errors are common in small businesses that run payroll themselves: a missed bonus, a fringe benefit never added to wages, a misclassified worker, or a typo. This article explains when to use Form 941-X, the adjustment and claim processes, deadlines, the certifications that trip people up, and a full worked example. It is general information, not tax advice; check your case with a payroll professional or tax adviser.</p>
 
 <h2>When to use Form 941-X</h2>
 <p>Use Form 941-X when the Form 941 you filed was wrong. The <a href="https://www.irs.gov/instructions/i941x" target="_blank" rel="noopener noreferrer">IRS Form 941-X instructions</a> (revised April 2026) cover corrections to:</p>
@@ -160,7 +160,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
       "Form W-3 explained: what the W-2 transmittal is, the February 1, 2027 deadline, e-filing rules, each box, penalties and Form 941 reconciliation.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["form-w-2", "form-941", "how-to-do-payroll-yourself"],
     faqs: [
@@ -192,7 +192,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>Form W-3 is the transmittal form that summarizes all of your Forms W-2 for the year and goes with Copy A to the Social Security Administration. It totals wages, tips, Social Security and Medicare wages and federal income tax withheld across every employee, and the SSA uses it to check that your W-2s add up. For wages paid in 2026, Form W-3 and the W-2s are due by February 1, 2027.</p>
 
-<p>For most employers the W-3 is almost automatic: payroll software or SSA's online filing tool builds it from your W-2 data. It still matters, because its totals should match the four Forms 941 you filed during the year, and mismatches trigger letters from the IRS and SSA. This guide covers the deadline, e-filing rules, every box, the new 2026 items and how to fix errors. It is general information, not tax advice.</p>
+<p>For most employers the W-3 is almost automatic: payroll software or SSA's online filing tool builds it from your W-2 data. It still matters, because its totals should match the four Forms 941 you filed during the year, and mismatches trigger letters from the IRS and SSA. This article covers the deadline, e-filing rules, every box, the new 2026 items and how to fix errors. It is general information, not tax advice.</p>
 
 <h2>What Form W-3 does</h2>
 <p>Form W-3, Transmittal of Wage and Tax Statements, is a cover summary. The <a href="https://www.irs.gov/instructions/iw2w3" target="_blank" rel="noopener noreferrer">IRS General Instructions for Forms W-2 and W-3</a> state that anyone required to file Form W-2 must also file Form W-3. The SSA processes the W-2 wage data to credit employees' earnings records and shares it with the IRS, which compares it with your quarterly Form 941 filings and with employees' income tax returns.</p>
@@ -304,7 +304,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
       "Marketplace facilitator laws explained: when Amazon, Etsy or eBay collect sales tax for you, what you still owe on direct sales, nexus rules and invoice tips.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["sales-tax-nexus", "sales-tax-by-state", "etsy-invoice"],
     faqs: [
@@ -336,7 +336,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>Marketplace facilitator laws make online platforms such as Amazon, Etsy, eBay and Walmart Marketplace responsible for collecting and remitting sales tax on the sales they process for third-party sellers. Every state with a statewide sales tax, plus Washington, D.C., now has one. If you sell only through a qualifying marketplace, the platform handles tax at checkout; if you also sell directly, through your own website, social media or by invoice, the tax on those sales is still your job.</p>
 
-<p>That split is where small sellers get caught. This guide explains how marketplace facilitator rules work, what they cover and what they do not, how they interact with economic nexus, and how to invoice cleanly when you sell both on and off platform. It is general information, not tax advice, and state rules change often, so confirm with each state's revenue department or a sales tax professional.</p>
+<p>That split is where small sellers get caught. This article explains how marketplace facilitator rules work, what they cover and what they do not, how they interact with economic nexus, and how to invoice cleanly when you sell both on and off platform. It is general information, not tax advice, and state rules change often, so confirm with each state's revenue department or a sales tax professional.</p>
 
 <h2>Why marketplace facilitator laws exist</h2>
 <p>Before 2018, states could generally only require sellers with a physical presence to collect sales tax. The Supreme Court's 2018 decision in <em>South Dakota v. Wayfair</em> allowed states to impose economic nexus on remote sellers based on sales volume. Rather than chase millions of small sellers, states passed laws making marketplaces collect on behalf of everyone who sells through them. Our explainer on <a href="/blog/sales-tax-nexus">sales tax nexus</a> covers the Wayfair background in depth.</p>
@@ -435,7 +435,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
       "Sales tax on digital products by state for 2026: which states tax ebooks, downloads, software and SaaS, California and Colorado 2027 changes, and invoicing.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "sales-tax-on-services-by-state",
@@ -471,7 +471,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>Sales tax on digital products depends entirely on the state: some tax nearly every ebook, download, stream and software subscription, some tax only software, and a handful tax none of them. The list is also moving quickly. Louisiana broadened its digital tax base in 2025, Utah expanded in July 2026, and California and Colorado have changes taking effect on January 1, 2027. If you sell templates, ebooks, courses, apps or SaaS to US customers, you need to know where you have nexus and how each of those states classifies your product.</p>
 
-<p>This guide groups the states, explains the 2026 and 2027 changes, walks through a worked example for a digital creator, and shows how to put sales tax on a digital product invoice correctly. It is general information, not tax advice, and taxability depends on facts; check the state revenue department or a sales tax adviser before relying on it.</p>
+<p>The article below groups the states, explains the 2026 and 2027 changes, walks through a worked example for a digital creator, and shows how to put sales tax on a digital product invoice correctly. It is general information, not tax advice, and taxability depends on facts; check the state revenue department or a sales tax adviser before relying on it.</p>
 
 <h2>What counts as a digital product for sales tax?</h2>
 <p>States use different labels, but they usually sort digital sales into a few buckets:</p>
@@ -567,7 +567,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
       "Use tax explained for small businesses: when you owe it on untaxed purchases, how to calculate and report it, common audit triggers and a worked example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["sales-tax-exemption-certificate", "resale-certificate", "sales-tax-nexus"],
     faqs: [
@@ -599,7 +599,7 @@ export const US_TAX_FORMS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>Use tax is a tax you owe as the buyer when you purchase taxable goods or services for use in your state and the seller did not collect your state's sales tax. It is charged at the same rate as sales tax, reported on your own return, and designed so that buying out of state or buying tax-free and then using the item yourself does not avoid tax. For small businesses, it most often comes up with online equipment purchases, supplies bought with a resale certificate, and inventory taken for internal use.</p>
 
-<p>Most owners never think about use tax until an auditor does. This guide explains when you owe it, how to calculate it, where to report it, a worked example with real-looking numbers, and the mistakes that cause audit assessments. It is general information, not tax advice; state rules differ, so confirm with your state revenue department or a sales tax professional.</p>
+<p>Most owners never think about use tax until an auditor does. This article explains when you owe it, how to calculate it, where to report it, a worked example with real-looking numbers, and the mistakes that cause audit assessments. It is general information, not tax advice; state rules differ, so confirm with your state revenue department or a sales tax professional.</p>
 
 <h2>Sales tax vs use tax</h2>
 <table><thead><tr><th></th><th>Sales tax</th><th>Use tax</th></tr></thead><tbody>

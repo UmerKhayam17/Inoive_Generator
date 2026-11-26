@@ -8,7 +8,7 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
       "Waybill vs bill of lading explained: negotiable vs non-negotiable, sea and air waybills, when banks demand an original B/L, and how each links to your invoice.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bill-of-lading-vs-commercial-invoice",
       "commercial-invoice-template",
@@ -48,9 +48,9 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
         a: "Most US truck freight moves on a straight (non-negotiable) bill of lading that the carrier or shipper prepares, often on the standard VICS format used by retailers and LTL carriers. It records the shipper, consignee, freight class, piece count and weight, and the driver signs it at pickup. Keep the signed copy, because it is your proof of what was handed over if a freight claim arises.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> A bill of lading is a carrier's receipt for goods, evidence of the contract of carriage and, when issued in negotiable form, a document of title that can be endorsed and sold. A waybill (sea waybill or air waybill) does the first two jobs but is never a title document, so the carrier simply releases the cargo to the named consignee.</p>
+    content: `<p>A bill of lading is a carrier's receipt for goods, evidence of the contract of carriage and, when issued in negotiable form, a document of title that can be endorsed and sold. A waybill (sea waybill or air waybill) does the first two jobs but is never a title document, so the carrier simply releases the cargo to the named consignee.</p>
 
-<p>The difference sounds technical, but it decides who controls your goods while they are in transit, whether you can get paid under a letter of credit, and how quickly your buyer can collect the shipment. This guide compares waybill vs bill of lading side by side, explains the air waybill and sea waybill, and shows how each document connects to your <a href="/blog/commercial-invoice-template">commercial invoice</a> and packing list.</p>
+<p>The difference sounds technical, but it decides who controls your goods while they are in transit, whether you can get paid under a letter of credit, and how quickly your buyer can collect the shipment. The article below compares waybill vs bill of lading side by side, explains the air waybill and sea waybill, and shows how each document connects to your <a href="/blog/commercial-invoice-template">commercial invoice</a> and packing list.</p>
 
 <h2>What is a bill of lading?</h2>
 
@@ -206,7 +206,7 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
       "Partnership vs LLC compared: personal liability, Form 1065 taxes, self-employment tax, formation costs and paperwork, with a worked example and checklist.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["schedule-k-1", "llc-vs-sole-proprietorship", "form-1065", "how-to-start-an-llc"],
     faqs: [
@@ -243,9 +243,9 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
         a: "Yes. A multi-member LLC can file Form 2553 to be taxed as an S corporation if it meets the eligibility rules, such as having no more than 100 shareholders, only eligible owners (generally US individuals, certain trusts and estates) and one class of stock. That means profits must be split in proportion to ownership, which removes the flexible special allocations a partnership allows.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> A general partnership and an LLC can be taxed the same way (both file Form 1065 and give owners a Schedule K-1), but only the LLC shields owners from business debts and lawsuits. A partnership costs less to form and needs no state filing; an LLC requires articles of organization, fees and annual reports in exchange for limited liability.</p>
+    content: `<p>A general partnership and an LLC can be taxed the same way (both file Form 1065 and give owners a Schedule K-1), but only the LLC shields owners from business debts and lawsuits. A partnership costs less to form and needs no state filing; an LLC requires articles of organization, fees and annual reports in exchange for limited liability.</p>
 
-<p>If two or more of you are going into business together, the partnership vs LLC question is usually the first legal decision you make. This guide compares the two on liability, taxes, paperwork and cost, works through a numbers example and gives a checklist for choosing. It is general information for US businesses, not legal or tax advice for your situation.</p>
+<p>If two or more of you are going into business together, the partnership vs LLC question is usually the first legal decision you make. The article below compares the two on liability, taxes, paperwork and cost, works through a numbers example and gives a checklist for choosing. It is general information for US businesses, not legal or tax advice for your situation.</p>
 
 <h2>What is a partnership?</h2>
 
@@ -418,7 +418,7 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
       "S corp vs C corp: compare the 21% corporate rate and double taxation with pass-through S corp rules, eligibility limits and a worked tax example for owners.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["form-1120-vs-1120-s", "s-corp-vs-llc", "s-corp-election-form-2553", "llc-vs-corporation"],
     faqs: [
@@ -455,9 +455,9 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
         a: "For most owner-operated small businesses that distribute most of their profit, an S corp tends to produce a lower combined tax bill because profit is taxed once and the owner can split pay between salary and distributions. A C corp can make sense when the company will reinvest most earnings, raise outside capital, or qualify for the Section 1202 exclusion on a future sale.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> A C corp pays a flat 21% federal corporate income tax, and shareholders pay tax again on dividends, so profits can be taxed twice. An S corp is a pass-through: profits flow to owners' personal returns and are taxed once. S corps face strict eligibility limits, including 100 shareholders, one class of stock and US owners only.</p>
+    content: `<p>A C corp pays a flat 21% federal corporate income tax, and shareholders pay tax again on dividends, so profits can be taxed twice. An S corp is a pass-through: profits flow to owners' personal returns and are taxed once. S corps face strict eligibility limits, including 100 shareholders, one class of stock and US owners only.</p>
 
-<p>Choosing between an S corp vs C corp is one of the biggest tax decisions a growing business makes. Both are corporations under state law, with the same liability protection, boards and shares. The difference lies in how the IRS taxes them, who can own them and how easily they can raise money. This guide covers taxation, eligibility, a double tax worked example and the situations where each one wins. It is general information, not tax advice.</p>
+<p>Choosing between an S corp vs C corp is one of the biggest tax decisions a growing business makes. Both are corporations under state law, with the same liability protection, boards and shares. The difference lies in how the IRS taxes them, who can own them and how easily they can raise money. What follows covers taxation, eligibility, a double tax worked example and the situations where each one wins. It is general information, not tax advice.</p>
 
 <h2>What is the difference between an S corp and a C corp?</h2>
 
@@ -640,7 +640,7 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
       "Gusto vs ADP for small business payroll: plan prices as of October 2026, features, tax filing, HR tools and support compared, plus which fits your team.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["how-to-do-payroll-yourself", "employer-payroll-taxes", "hiring-your-first-employee"],
     faqs: [
@@ -677,7 +677,7 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
         a: "A PEO, such as ADP TotalSource or Gusto's partner options, becomes the co-employer of your staff and takes on payroll, benefits administration and some compliance work, often giving access to large-group health plans. It costs more than payroll software and involves a co-employment agreement. Small teams that mainly need accurate pay and tax filings usually start with payroll software.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> Gusto is generally the simpler, more transparent choice for small teams: as of October 2026 it lists plans from $49 a month plus $6 per person, with automatic tax filing on every plan. ADP RUN is quote-based and suits businesses that want a long-established provider, dedicated service teams and a path to larger HR and PEO options as they grow.</p>
+    content: `<p>Gusto is generally the simpler, more transparent choice for small teams: as of October 2026 it lists plans from $49 a month plus $6 per person, with automatic tax filing on every plan. ADP RUN is quote-based and suits businesses that want a long-established provider, dedicated service teams and a path to larger HR and PEO options as they grow.</p>
 
 <p>Choosing between Gusto vs ADP usually comes down to price transparency, how much HR you need and how big you expect to get. Both run full-service payroll: they calculate wages and withholding, pay employees by direct deposit, file payroll tax returns and produce W-2s and 1099s. This comparison covers pricing as of October 2026, features, a cost example and the mistakes to avoid when switching.</p>
 
@@ -867,7 +867,7 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
       "FOB shipping point vs destination explained: when title and risk transfer, who pays freight, how each affects invoicing and revenue timing, with examples.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["incoterms-on-invoice", "revenue-recognition-asc-606", "freight-invoice"],
     faqs: [
       {
@@ -903,9 +903,9 @@ export const COMPARISONS_2026_I_POSTS: PostDraft[] = [
         a: "FOB shipping point is usually better for the seller: revenue is recognized earlier, risk of loss shifts sooner and the buyer handles freight. FOB destination is a selling point for buyers who want delivered pricing and no transit risk, so sellers often accept it for large customers and build the freight and insurance cost into the price.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> Under FOB shipping point, ownership (title) and risk of loss pass to the buyer when the goods leave the seller, so the buyer usually pays freight and owns goods in transit. Under FOB destination, title and risk stay with the seller until the goods arrive at the buyer, so the seller usually pays freight and recognizes revenue on delivery.</p>
+    content: `<p>Under FOB shipping point, ownership (title) and risk of loss pass to the buyer when the goods leave the seller, so the buyer usually pays freight and owns goods in transit. Under FOB destination, title and risk stay with the seller until the goods arrive at the buyer, so the seller usually pays freight and recognizes revenue on delivery.</p>
 
-<p>FOB stands for "free on board". On a purchase order or invoice, the FOB term tells everyone three things: when the buyer becomes the owner, who bears the loss if the shipment is damaged, and (often) who pays the freight. It also affects when the seller can record revenue and which company counts the goods in inventory at year end. This guide compares FOB shipping point vs destination with examples, invoice wording and common mistakes.</p>
+<p>FOB stands for "free on board". On a purchase order or invoice, the FOB term tells everyone three things: when the buyer becomes the owner, who bears the loss if the shipment is damaged, and (often) who pays the freight. It also affects when the seller can record revenue and which company counts the goods in inventory at year end. This article compares FOB shipping point vs destination with examples, invoice wording and common mistakes.</p>
 
 <h2>What does FOB shipping point mean?</h2>
 

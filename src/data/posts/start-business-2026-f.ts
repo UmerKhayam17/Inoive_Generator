@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       "How to start a candle business in 2026: startup costs, label rules, a cost-per-candle pricing formula, where to sell and how to invoice wholesale orders.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-start-an-online-store", "how-to-price-a-product", "etsy-invoice"],
     faqs: [
       {
@@ -45,8 +45,8 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a candle business, pick a niche, register the business and get any local and sales tax permits, burn test every wax, wick and fragrance combination, label each candle with the required identity, net weight and maker details plus fire safety warnings, price from full cost per unit, then sell through markets, your own site or wholesale with clear invoices.</p>
-<p>Candles are one of the most popular home businesses because the equipment is cheap and the product is easy to understand. That also means the market is crowded. This guide on how to start a candle business focuses on the parts that decide whether you make money: what it really costs, what the label must say, how to price, and how to bill retail and wholesale customers.</p>
+<p>To start a candle business, pick a niche, register the business and get any local and sales tax permits, burn test every wax, wick and fragrance combination, label each candle with the required identity, net weight and maker details plus fire safety warnings, price from full cost per unit, then sell through markets, your own site or wholesale with clear invoices.</p>
+<p>Candles are one of the most popular home businesses because the equipment is cheap and the product is easy to understand. That also means the market is crowded. This article on how to start a candle business focuses on the parts that decide whether you make money: what it really costs, what the label must say, how to price, and how to bill retail and wholesale customers.</p>
 
 <h2>What Is a Candle Business?</h2>
 <p>A candle business makes and sells candles, wax melts or related home fragrance products. Most start as a sole proprietorship run from a kitchen or spare room, selling at craft fairs, online marketplaces and local shops. Some grow into small production studios that sell wholesale to boutiques, gift shops and hotels, or make private label candles for other brands.</p>
@@ -188,7 +188,7 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       "How to start a social media marketing agency: pick a niche, price retainers, write contracts, land first clients and invoice monthly without chasing payments.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "social-media-management-pricing",
       "retainer-invoice",
@@ -229,8 +229,8 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a social media marketing agency (SMMA), choose a niche, package one or two clear services, set monthly retainer prices, register the business, use a written service agreement, land first clients through targeted outreach and referrals, and bill retainers in advance each month with a numbered invoice so cash flow stays predictable.</p>
-<p>An SMMA has almost no startup costs, which is why so many people try it. Most fail on the business side: vague packages, underpricing, no contract and slow payments. This guide on how to start a social media marketing agency covers the business setup, pricing, contracts and retainer billing that keep an agency profitable.</p>
+<p>To start a social media marketing agency (SMMA), choose a niche, package one or two clear services, set monthly retainer prices, register the business, use a written service agreement, land first clients through targeted outreach and referrals, and bill retainers in advance each month with a numbered invoice so cash flow stays predictable.</p>
+<p>An SMMA has almost no startup costs, which is why so many people try it. Most fail on the business side: vague packages, underpricing, no contract and slow payments. The article below on how to start a social media marketing agency covers the business setup, pricing, contracts and retainer billing that keep an agency profitable.</p>
 
 <h2>What Is a Social Media Marketing Agency?</h2>
 <p>A social media marketing agency manages social channels for businesses for a recurring fee. Typical services include strategy, content calendars, graphic and video content, captions, scheduling, community management (replying to comments and messages), paid ads on platforms such as Meta, TikTok and LinkedIn, influencer coordination and monthly reporting.</p>
@@ -355,7 +355,7 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       "How to start a catering business in 2026: licenses, commercial kitchen options, startup costs, per-person pricing, and deposits that protect your cash flow.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "catering-invoice-template",
       "deposit-invoice",
@@ -396,8 +396,8 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a catering business, pick a niche and service style, secure a licensed commercial kitchen, get a business license, health department caterer permit, food safety certification and insurance, price menus per person from food cost, labor and rentals, and require a deposit with a written contract and a clear invoice for every event.</p>
-<p>Catering can be more profitable than a restaurant because you cook to a confirmed guest count and get paid before the event. It also has strict food safety rules and heavy weekend labor. This guide on how to start a catering business covers licenses, kitchen options, costs, pricing, deposits and invoicing.</p>
+<p>To start a catering business, pick a niche and service style, secure a licensed commercial kitchen, get a business license, health department caterer permit, food safety certification and insurance, price menus per person from food cost, labor and rentals, and require a deposit with a written contract and a clear invoice for every event.</p>
+<p>Catering can be more profitable than a restaurant because you cook to a confirmed guest count and get paid before the event. It also has strict food safety rules and heavy weekend labor. This article on how to start a catering business covers licenses, kitchen options, costs, pricing, deposits and invoicing.</p>
 
 <h2>What Is a Catering Business?</h2>
 <p>A catering business prepares food for events and delivers it, sets it up or serves it on site. Common types:</p>
@@ -542,7 +542,7 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       "How to start a daycare in 2026: home vs center licensing by state, startup costs, setting tuition, parent contracts and how to invoice families each week.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["daycare-invoice-template", "business-plan-template", "hiring-your-first-employee"],
     faqs: [
       {
@@ -579,8 +579,8 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a daycare, choose between a family child care home and a center, contact your state licensing agency, complete background checks, training and inspections, set up a safe space and insurance, set tuition from local rates and your costs, write a parent contract, and invoice families in advance weekly or monthly.</p>
-<p>Child care is in steady demand in most areas, and a home daycare can be started with modest capital. It is also one of the most regulated small businesses you can run. This guide on how to start a daycare covers licensing, costs, tuition, policies and billing, with links to the official sources you need to check for your state.</p>
+<p>To start a daycare, choose between a family child care home and a center, contact your state licensing agency, complete background checks, training and inspections, set up a safe space and insurance, set tuition from local rates and your costs, write a parent contract, and invoice families in advance weekly or monthly.</p>
+<p>Child care is in steady demand in most areas, and a home daycare can be started with modest capital. It is also one of the most regulated small businesses you can run. This article on how to start a daycare covers licensing, costs, tuition, policies and billing, with links to the official sources you need to check for your state.</p>
 
 <h2>What Is a Daycare Business?</h2>
 <p>A daycare provides supervised care for children, usually infants through school age, while parents work. The main types are:</p>
@@ -718,7 +718,7 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       "How to start a food truck business in 2026: permits, commissary rules, realistic startup costs, menu pricing and invoicing private event bookings.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-start-a-catering-business", "startup-costs", "equipment-financing"],
     faqs: [
       {
@@ -755,8 +755,8 @@ export const START_BUSINESS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a food truck business, research your city's mobile vending rules, write a short menu and business plan, buy or build a code-compliant truck, sign a commissary agreement, get your business license, health and fire permits, insurance and sales tax permit, then book high-traffic locations and private events, invoicing deposits for catering gigs.</p>
-<p>Food trucks cost far less than a restaurant, but they are not cheap, and the permit process is the part that surprises most owners. This guide on how to start a food truck business covers permits, commissary rules, startup costs, pricing and how to make money from private events, where invoicing matters most.</p>
+<p>To start a food truck business, research your city's mobile vending rules, write a short menu and business plan, buy or build a code-compliant truck, sign a commissary agreement, get your business license, health and fire permits, insurance and sales tax permit, then book high-traffic locations and private events, invoicing deposits for catering gigs.</p>
+<p>Food trucks cost far less than a restaurant, but they are not cheap, and the permit process is the part that surprises most owners. The article below on how to start a food truck business covers permits, commissary rules, startup costs, pricing and how to make money from private events, where invoicing matters most.</p>
 
 <h2>What Is a Food Truck Business?</h2>
 <p>A food truck business sells prepared food from a licensed mobile kitchen: a truck, step van or trailer fitted with cooking equipment, refrigeration, water tanks and a fire suppression system. Revenue usually comes from three places:</p>

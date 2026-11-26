@@ -5,10 +5,10 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
     slug: "drywall-invoice-template",
     title: "Drywall Invoice Template: Hang, Tape, Finish and Materials",
     description:
-      "Use this drywall invoice template to bill hanging, taping and finishing by the square foot, plus board, mud and haul-away, with 2026 rates and a worked example.",
+      "With this drywall invoice template you can bill hanging, taping and finishing by the square foot, plus board, mud and haul-away, with 2026 rates and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "insulation-invoice-template",
       "construction-invoice-guide",
@@ -51,11 +51,11 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A drywall invoice lists your business details, the client and job address, a unique invoice number, the square footage of board hung, the finish level for taping and mudding, materials such as board, joint compound, tape and corner bead, any texture, repairs or haul-away, deposits received, tax where it applies and the balance due with clear payment terms.</p>
+<p>A drywall invoice lists your business details, the client and job address, a unique invoice number, the square footage of board hung, the finish level for taping and mudding, materials such as board, joint compound, tape and corner bead, any texture, repairs or haul-away, deposits received, tax where it applies and the balance due with clear payment terms.</p>
 
 <p>Drywall work looks simple from the outside: walls go up, seams disappear, the painter arrives. But behind every finished room is a stack of numbers the client never sees: square footage, sheet counts, coats of mud, sanding time, waste and a dumpster. A clear drywall invoice turns those numbers into something the homeowner or general contractor can check in a minute, which is the fastest way to get paid. You can build one in our <a href="/invoice-generator">free invoice generator</a> in a few minutes.</p>
 
-<p>This guide covers what to include, how drywall contractors price hang, tape and finish work, 2026 drywall cost per square foot ranges, finish levels, a worked example with real totals, deposits, tax and the mistakes that slow down payment.</p>
+<p>This article covers what to include, how drywall contractors price hang, tape and finish work, 2026 drywall cost per square foot ranges, finish levels, a worked example with real totals, deposits, tax and the mistakes that slow down payment.</p>
 
 <h2>What a drywall invoice should include</h2>
 <p>Your drywall invoice should mirror the estimate the client signed, so they can compare the two line by line. Include:</p>
@@ -177,10 +177,10 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
     slug: "carpentry-invoice-template",
     title: "Carpentry Invoice Template: Rates, Labor and Materials Billing",
     description:
-      "Use this carpentry invoice template to bill hourly or fixed-price jobs, lumber and trim, with 2026 carpenter rates, finish carpentry tips and a worked example.",
+      "This carpentry invoice template helps you bill hourly or fixed-price jobs, lumber and trim, with 2026 carpenter rates, finish carpentry tips and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "deck-building-invoice-template",
       "welding-invoice-template",
@@ -224,13 +224,13 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A carpentry invoice template lists your business details, the client and job address, a unique invoice number, each task performed, labor hours and rate or a fixed job price, lumber, trim, doors and hardware with quantities, any pickup, equipment or disposal charges, deposits received, tax where it applies and the balance due with payment terms.</p>
+<p>A carpentry invoice template lists your business details, the client and job address, a unique invoice number, each task performed, labor hours and rate or a fixed job price, lumber, trim, doors and hardware with quantities, any pickup, equipment or disposal charges, deposits received, tax where it applies and the balance due with payment terms.</p>
 
 <p>Carpentry jobs range from a two-hour door adjustment to a month of custom built-ins. The billing has to flex with them. A homeowner wants to understand why trim for one room cost what it did, and a general contractor wants an invoice that matches the subcontract. A clear carpentry invoice template does both. You can fill one in our <a href="/invoice-generator">free invoice generator</a> and download the PDF straight away.</p>
 
-<p>This guide covers what goes on a carpentry invoice, 2026 carpenter rates, how to bill finish carpentry, hourly versus fixed pricing, materials and markup, a worked example with real totals, and the mistakes that delay payment.</p>
+<p>This post covers what goes on a carpentry invoice, 2026 carpenter rates, how to bill finish carpentry, hourly versus fixed pricing, materials and markup, a worked example with real totals, and the mistakes that delay payment.</p>
 
-<h2>What a carpentry invoice template should include</h2>
+<h2>What belongs on a carpentry invoice</h2>
 <p>Every carpentry invoice template should answer three questions at a glance: what did you build or fix, how was it priced, and what is still owed. Include:</p>
 <ul>
 <li><strong>Your business details:</strong> name, address, phone, email and logo, plus a contractor licence number if your state requires one for the type of work.</li>
@@ -347,7 +347,7 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
 <li><strong>Late invoicing.</strong> Send the invoice the day you finish, while the client is still admiring the work.</li>
 </ul>
 
-<h2>Create your carpentry invoice</h2>
+<h2>Start your carpentry invoice</h2>
 <p>A strong carpentry invoice template shows exactly what you built, how it was priced, what materials went in and what is left to pay. Pick hourly or fixed pricing per job, itemize trim by the foot and doors by the unit, and apply deposits carefully. Create your next carpentry invoice in the <a href="/invoice-generator">free invoice generator</a> and send the PDF before you pack up the saw.</p>
 `,
   },
@@ -358,7 +358,7 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
       "Use this welding invoice template to bill shop or mobile welding labor, trip charges, steel, rods, wire and shielding gas, with 2026 rates and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-invoice-for-hourly-work",
       "reimbursable-expenses-invoice",
@@ -400,11 +400,11 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A welding invoice lists your business details, the client and job location, a unique invoice number, a description of each weld repair or fabricated item, labor hours and rate, any mobile trip or call-out charge, metal stock with sizes and quantities, consumables and shielding gas, deposits received, tax where it applies and the balance due with payment terms.</p>
+<p>A welding invoice lists your business details, the client and job location, a unique invoice number, a description of each weld repair or fabricated item, labor hours and rate, any mobile trip or call-out charge, metal stock with sizes and quantities, consumables and shielding gas, deposits received, tax where it applies and the balance due with payment terms.</p>
 
 <p>Welding jobs come in two very different shapes. Some are quick mobile repairs: a cracked trailer hitch, a broken gate, a split loader bucket on a farm. Others are fabrication jobs that take days in the shop. Both need a welding invoice that shows what you did, what you supplied and how you priced it, because clients rarely see the gas, wire and grinding discs that went into a clean bead. You can build one in our <a href="/invoice-generator">free invoice generator</a> in a few minutes.</p>
 
-<p>This guide covers what to include, 2026 mobile welding rates, how to bill materials and gas, trip charges and minimums, fabrication jobs, a worked example with real totals, tax, and common mistakes.</p>
+<p>The article below covers what to include, 2026 mobile welding rates, how to bill materials and gas, trip charges and minimums, fabrication jobs, a worked example with real totals, tax, and common mistakes.</p>
 
 <h2>What a welding invoice should include</h2>
 <p>A welding invoice should be specific enough that someone who was not on site can see what was repaired or built. Include:</p>
@@ -524,10 +524,10 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
     slug: "septic-pumping-invoice-template",
     title: "Septic Pumping Invoice Template: Gallons, Disposal and Fees",
     description:
-      "Use this septic pumping invoice template to bill pump-outs by tank size or gallon, dig fees, disposal charges and repairs, with 2026 costs and a sample.",
+      "With this septic pumping invoice template you can bill pump-outs by tank size or gallon, dig fees, disposal charges and repairs, with 2026 costs and a sample.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "plumbing-invoice-template",
@@ -570,11 +570,11 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A septic pumping invoice lists your company details and hauler permit number, the client and property address, a unique invoice number and service date, the tank size and gallons pumped, locate and dig fees, the disposal fee, extras such as filter cleaning or riser installation, tank condition notes, tax where it applies and the total due with payment terms.</p>
+<p>A septic pumping invoice lists your company details and hauler permit number, the client and property address, a unique invoice number and service date, the tank size and gallons pumped, locate and dig fees, the disposal fee, extras such as filter cleaning or riser installation, tank condition notes, tax where it applies and the total due with payment terms.</p>
 
 <p>Septic service is one of the few trades where the client never wants to see the work and still wants proof it was done. Homeowners need a record for their own maintenance, buyers and lenders want one before a sale closes, and commercial clients need it for their files. A clear septic pumping invoice gives them that proof and explains what drives the cost: tank size, gallons, digging and disposal. You can build one in our <a href="/invoice-generator">free invoice generator</a> or the <a href="/invoice-generator/usa">US invoice generator</a> preset.</p>
 
-<p>This guide covers what to include, how septic companies price pump-outs, 2026 septic service cost ranges, how to bill disposal fees, a worked example, real estate and commercial billing, tax and common mistakes.</p>
+<p>What follows covers what to include, how septic companies price pump-outs, 2026 septic service cost ranges, how to bill disposal fees, a worked example, real estate and commercial billing, tax and common mistakes.</p>
 
 <h2>What a septic pumping invoice should include</h2>
 <p>A septic pumping invoice doubles as a service record, so it needs more detail than a typical bill. Include:</p>
@@ -675,7 +675,7 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
 <h2>Tax on septic services</h2>
 <p>Sales tax on septic pumping varies by state. Some states tax certain sewer, septic or waste removal services, while many do not, and parts you sell, such as risers, lids or effluent filters, may be taxable as goods. Read our overview of <a href="/blog/sales-tax-on-invoices-us">sales tax on US invoices</a>, check your state revenue department guidance, and use the <a href="/tools/sales-tax-calculator">sales tax calculator</a> where tax applies. This is general information, not tax or legal advice; confirm with a qualified adviser.</p>
 
-<h2>Common septic invoice mistakes</h2>
+<h2>Where septic invoices go wrong</h2>
 <ul>
 <li><strong>No tank size or gallons.</strong> The client cannot check the price, and the next service company has no record.</li>
 <li><strong>Surprise dig fees.</strong> Mention locate and dig charges when booking, especially if the client does not know where the lid is.</li>
@@ -685,7 +685,7 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
 <li><strong>No next-service reminder.</strong> It is the easiest repeat booking you will ever get.</li>
 </ul>
 
-<h2>Create your septic pumping invoice</h2>
+<h2>Build your septic pumping invoice in minutes</h2>
 <p>A septic pumping invoice should record what was pumped, how much, what digging and disposal cost, and what condition the tank was in, then make paying simple. Keep the same pricing units on your quotes and invoices, show disposal clearly, and use the notes to book the next visit. Create your next septic service invoice in the <a href="/invoice-generator">free invoice generator</a> and download the PDF before you leave the property. For related trades, see our <a href="/blog/plumbing-invoice-template">plumbing invoice template</a> guide.</p>
 `,
   },
@@ -693,10 +693,10 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
     slug: "gutter-cleaning-invoice-template",
     title: "Gutter Cleaning Invoice Template: Per-Foot Prices and Sample",
     description:
-      "Use this gutter cleaning invoice template to bill by the linear foot or story, downspouts, haul-away and repairs, with 2026 gutter cleaning prices and a sample.",
+      "This gutter cleaning invoice template helps you bill by the linear foot or story, downspouts, haul-away and repairs, with 2026 gutter cleaning prices and a sample.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "window-cleaning-invoice-template",
       "pressure-washing-invoice-template",
@@ -738,11 +738,11 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A gutter cleaning invoice lists your business details, the client and property address, a unique invoice number and service date, the linear feet of gutter cleaned and the number of stories, downspouts flushed, debris haul-away, any approved repairs or gutter guard work, discounts, tax where it applies and the total due with payment terms.</p>
+<p>A gutter cleaning invoice lists your business details, the client and property address, a unique invoice number and service date, the linear feet of gutter cleaned and the number of stories, downspouts flushed, debris haul-away, any approved repairs or gutter guard work, discounts, tax where it applies and the total due with payment terms.</p>
 
 <p>Gutter cleaning is quick, seasonal and often paid on the day, so it is tempting to skip proper paperwork. But clients want to know what they paid for, landlords and HOAs need records, and a clean invoice with a next-visit note is the easiest way to win the spring and fall booking every year. You can build a gutter cleaning invoice in our <a href="/invoice-generator">free invoice generator</a> in about two minutes.</p>
 
-<p>This guide covers what to include, gutter cleaning prices per foot in 2026, pricing by story, downspouts and add-ons, a worked example with a plan discount, seasonal billing, safety and liability notes, tax and common mistakes.</p>
+<p>The article below covers what to include, gutter cleaning prices per foot in 2026, pricing by story, downspouts and add-ons, a worked example with a plan discount, seasonal billing, safety and liability notes, tax and common mistakes.</p>
 
 <h2>What a gutter cleaning invoice should include</h2>
 <p>Clients rarely climb up to check your work, so the invoice has to show it. Include:</p>
@@ -856,7 +856,7 @@ export const INDUSTRY_POSTS_N: PostDraft[] = [
 <li><strong>Forgetting the next booking.</strong> A one-line reminder in the notes is free marketing.</li>
 </ul>
 
-<h2>Create your gutter cleaning invoice</h2>
+<h2>Build your gutter cleaning invoice in minutes</h2>
 <p>A gutter cleaning invoice should show how many feet you cleaned, at what height, what extras were done and what the client paid. Price per foot or per home, show downspouts and haul-away separately, apply plan discounts clearly and add the next visit date. Create your next gutter cleaning invoice in the <a href="/invoice-generator">free invoice generator</a>, download the PDF and send it before you load the ladder back on the truck.</p>
 `,
   },

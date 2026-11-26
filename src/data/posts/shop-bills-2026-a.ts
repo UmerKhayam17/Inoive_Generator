@@ -8,7 +8,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
       "A grocery bill format that works at the counter: required fields, a filled kirana store sample, loose-item weights, GST and VAT rules, and mistakes to avoid.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["retail-invoice-format", "bill-format", "gst-composition-scheme"],
     faqs: [
@@ -36,7 +36,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A grocery store bill format is the layout a supermarket or kirana shop uses to list what a customer bought, how much of each item, the rate, and the total paid. A good grocery bill fits on one page or a thermal roll, shows weights for loose items, handles discounts and tax correctly, and gives the customer enough detail to check the maths before they leave the counter.</p>
 
-<p>This guide covers the fields every grocery bill needs, a filled-in sample for a small store, how tax changes the format in India, the UK, Pakistan and the US, and the common errors that cause disputes at the counter. If you sell mainly to walk-in customers, the same ideas apply to most <a href="/blog/retail-invoice-format">retail invoice formats</a>; groceries just add more weighed items and more mixed tax rates.</p>
+<p>This article covers the fields every grocery bill needs, a filled-in sample for a small store, how tax changes the format in India, the UK, Pakistan and the US, and the common errors that cause disputes at the counter. If you sell mainly to walk-in customers, the same ideas apply to most <a href="/blog/retail-invoice-format">retail invoice formats</a>; groceries just add more weighed items and more mixed tax rates.</p>
 
 <h2>What is a grocery bill?</h2>
 <p>A grocery bill is a sales document issued at the point of sale for food and household goods. Depending on the shop and the country it may be called a cash memo, a receipt, a retail invoice or a tax invoice. The name matters less than the content: it records a completed sale, usually paid immediately in cash, card or a mobile wallet.</p>
@@ -145,7 +145,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
       "Pharmacy bill format for medical stores: batch, expiry, prescriber and MRP fields, a filled chemist bill sample with GST maths, and mistakes inspectors notice.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: ["hospital-bill-format", "doctor-consultation-receipt", "gst-invoice-guide"],
     faqs: [
@@ -177,7 +177,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>Picture a customer returning to your counter two weeks later: their insurer wants proof of the antibiotics they bought, and the manufacturer has just recalled one batch of that brand. A proper pharmacy bill format answers both problems in seconds, because it records the medicine, batch number, expiry date, prescribing doctor and price for every line.</p>
 
-<p>This guide explains what a medical store bill must contain, shows a filled chemist bill with the GST worked out from MRP, and lists the format mistakes that cause trouble with customers, insurers and inspectors. It focuses on India, where most "medical store bill format" searches come from, with notes for other countries at the end.</p>
+<p>This post explains what a medical store bill must contain, shows a filled chemist bill with the GST worked out from MRP, and lists the format mistakes that cause trouble with customers, insurers and inspectors. It focuses on India, where most "medical store bill format" searches come from, with notes for other countries at the end.</p>
 
 <h2>What is a pharmacy bill?</h2>
 <p>A pharmacy bill (also called a chemist bill, medical store bill or cash memo) is the sales document a retail pharmacy issues when it dispenses medicines and health products. It does two jobs at once: it is a tax document for GST, and it is a dispensing record that ties each pack to a manufacturing batch. That second job is why a medical bill has more columns than an ordinary <a href="/blog/gst-invoice-guide">GST invoice</a>.</p>
@@ -300,7 +300,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
       "Mobile shop bill format with IMEI, warranty and accessory lines, a filled sample with GST maths, Pakistan PTA notes, used-phone bills and common mistakes.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["electronics-shop-bill-format", "tax-invoice-vs-retail-invoice", "return-policy-template"],
     faqs: [
@@ -328,7 +328,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A mobile shop bill format needs one thing a normal shop bill does not: the handset's IMEI number. Add the IMEI (both, for dual-SIM phones), the model and storage variant, the warranty period and the accessories sold, and the bill becomes proof of purchase for warranty claims, theft reports and resale. Leave them out and it is just a slip with a price on it.</p>
 
-<p>This guide walks through every field a mobile phone shop bill should carry, a filled-in sample with the GST worked out, separate formats for repairs and used phones, and country notes for India and Pakistan.</p>
+<p>This article walks through every field a mobile phone shop bill should carry, a filled-in sample with the GST worked out, separate formats for repairs and used phones, and country notes for India and Pakistan.</p>
 
 <h2>What a mobile shop bill is used for</h2>
 <p>A mobile shop bill is the sales receipt or tax invoice issued when a shop sells a handset, accessories or a repair service. Customers use it far more often than other shop bills:</p>
@@ -454,7 +454,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
       "Hardware store invoice template for counter and trade sales: SKU and unit fields, contractor discounts, delivery, sales tax and a filled sample with the math.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["building-materials-invoice-template", "labor-and-materials-invoice", "customer-ledger-format"],
     faqs: [
       {
@@ -564,7 +564,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
 <h2>Returns and credits</h2>
 <p>Hardware has a high return rate because contractors over-order to avoid delays. Record returns on a <a href="/blog/goods-return-note-format">goods return note</a> that references the original invoice, then issue a credit memo or refund. State on the invoice which items cannot be returned (cut-to-length chain, rope, pipe and wire; mixed paint; special orders) and any restocking fee, so there is no argument later.</p>
 
-<h2>Common mistakes on hardware invoices</h2>
+<h2>Hardware billing errors that delay payment</h2>
 <ul>
 <li><strong>Vague descriptions</strong> like "screws" or "pipe" that make returns and reorders impossible to match.</li>
 <li><strong>Missing unit of measure</strong>, so "6 pipe" could be 6 feet or 6 ten-foot lengths.</li>
@@ -602,7 +602,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
       "Clothing store bill format with size, colour and SKU fields, a filled garment shop sample using India's Rs 2,500 GST slab, discounts, exchanges and UK VAT.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["boutique-invoice-template", "retail-invoice-format", "return-policy-template"],
     faqs: [
@@ -630,7 +630,7 @@ export const SHOP_BILLS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>Most clothing store bills fail at the exchange counter. The customer comes back with a shirt that does not fit, and the bill says "Shirt 1 x 1,499" with no size, colour or article code. A good clothing store bill format fixes that by recording SKU, size and colour on every line, alongside the price, discount and tax, so exchanges, returns and stock updates take seconds.</p>
 
-<p>This guide covers the fields a garment shop bill should carry, a sample bill that applies India's per-piece GST slabs, how discounts change tax, variations for the UK and Pakistan, and the mistakes that cause the most counter arguments.</p>
+<p>The article below covers the fields a garment shop bill should carry, a sample bill that applies India's per-piece GST slabs, how discounts change tax, variations for the UK and Pakistan, and the mistakes that cause the most counter arguments.</p>
 
 <h2>Clothing store bill format: the fields</h2>
 <h3>Shop and bill details</h3>

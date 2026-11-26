@@ -8,7 +8,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
       "Minimum wage by state for 2027: new January 1 rates, July and September changes, states at $7.25, local rates and what small employers must update.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "hiring-your-first-employee",
@@ -44,7 +44,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
     content: `
 <p>The federal minimum wage stays at $7.25 an hour in 2027, but most states set a higher rate, and more than a dozen raise it on January 1, 2027. Washington leads the states at $17.73, Michigan jumps to $15.00, and California reaches $17.40. If you have even one employee, check the minimum wage by state table below and update payroll before your first pay run of the year.</p>
 
-<p>Rates in this guide reflect announcements available as of early November 2026. A few states publish their inflation adjustment late in the year, so confirm with the state labor department before you set pay. This is general information, not legal advice.</p>
+<p>Rates in this page reflect announcements available as of early November 2026. A few states publish their inflation adjustment late in the year, so confirm with the state labor department before you set pay. This is general information, not legal advice.</p>
 
 <h2>Minimum wage by state 2027: January 1 increases</h2>
 <p>These states have confirmed or scheduled increases on January 1, 2027.</p>
@@ -172,7 +172,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
       "Per diem rates for FY2027: GSA standard $113 lodging and $68 M&IE, IRS high-low rates, first and last day rules, self-employed use and how to bill clients.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "reimbursable-expenses-invoice",
@@ -346,7 +346,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
       "Bonus tax rate explained: the 22% federal supplemental rate, 37% over $1 million, FICA, gift cards, grossing up a holiday bonus and year-end timing tips.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "employer-payroll-taxes",
@@ -382,7 +382,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
     content: `
 <p>The federal bonus tax rate is a flat 22% for withholding on most bonuses, rising to 37% on supplemental pay above $1 million in a year. On top of that, bonuses carry 7.65% Social Security and Medicare tax and any state income tax, which is why a $1,000 holiday bonus often lands in an employee's account as $650 to $700. The final tax is the same as on any wage; the 22% is only how it is withheld.</p>
 
-<p>This guide explains the two withholding methods, gift cards, grossing up, timing your year-end bonus, and what to tell employees. It is general information, not tax advice.</p>
+<p>This article explains the two withholding methods, gift cards, grossing up, timing your year-end bonus, and what to tell employees. It is general information, not tax advice.</p>
 
 <h2>Bonus tax rate: how bonuses are withheld</h2>
 <p>The IRS calls bonuses, commissions, back pay and similar payments supplemental wages. <a href="https://www.irs.gov/publications/p15" target="_blank" rel="noopener noreferrer">IRS Publication 15</a> gives employers two methods for federal income tax withholding.</p>
@@ -504,7 +504,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
       "Biweekly vs semimonthly payroll compared: pay periods, overtime math, costs, state pay frequency rules, the 27-paycheck year in 2027 and how to switch.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-do-payroll-yourself",
       "employer-payroll-taxes",
@@ -539,7 +539,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
     content: `
 <p>Biweekly payroll pays every other week, 26 times in most years, while semimonthly payroll pays on two fixed dates each month, 24 times a year. Biweekly suits hourly teams because each period holds exactly two workweeks; semimonthly suits salaried teams and monthly accounting. The right choice depends on your workforce, your state's pay frequency law and how your cash comes in.</p>
 
-<p>This guide compares biweekly vs semimonthly payroll on cost, overtime, budgeting and compliance, includes worked numbers and covers the 27-paycheck year many employers face in 2027.</p>
+<p>This article compares biweekly vs semimonthly payroll on cost, overtime, budgeting and compliance, includes worked numbers and covers the 27-paycheck year many employers face in 2027.</p>
 
 <h2>Biweekly vs semimonthly at a glance</h2>
 <table><thead><tr><th>Factor</th><th>Biweekly</th><th>Semimonthly</th></tr></thead><tbody>
@@ -630,7 +630,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
 </ol>
 <p>New to payroll? Our step-by-step guide on <a href="/blog/how-to-do-payroll-yourself">how to do payroll yourself</a> covers withholding, deposits and filings.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li>Calculating overtime by pay period instead of by workweek.</li>
 <li>Ignoring the 27th payday until December.</li>
@@ -650,7 +650,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
       "Accountable plan guide: the three IRS rules, 60 and 120 day deadlines, what to reimburse, S corp owner home office example and a simple policy template.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "reimbursable-expenses-invoice",
@@ -787,7 +787,7 @@ export const PAYROLL_HR_2026_POSTS: PostDraft[] = [
 <tr><td>Paperwork</td><td>Receipts and reports</td><td>Minimal</td></tr>
 </tbody></table>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Flat allowances with no accounting,</strong> such as a fixed phone stipend, which are taxable unless substantiated.</li>
 <li><strong>Reimbursing S corp owners without a plan,</strong> which can make payments look like disguised distributions or wages.</li>

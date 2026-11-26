@@ -8,7 +8,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       "Stablecoin payments explained for small businesses: how to invoice in USDC, what to put on the invoice, fees, the GENIUS Act and how stablecoin income is taxed.",
     category: "payments",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-accept-crypto-payments",
       "digital-euro-business",
@@ -59,9 +59,9 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Stablecoin payments let a client settle your invoice in a dollar-pegged token such as USDC instead of a card or bank transfer. You invoice in your normal currency, state the token, the blockchain network and your wallet address, and the client sends the exact amount. Funds usually arrive in minutes, at any hour, but transfers cannot be reversed.</p>
+<p>Stablecoin payments let a client settle your invoice in a dollar-pegged token such as USDC instead of a card or bank transfer. You invoice in your normal currency, state the token, the blockchain network and your wallet address, and the client sends the exact amount. Funds usually arrive in minutes, at any hour, but transfers cannot be reversed.</p>
 
-<p>This guide explains how stablecoin payments work for a small business or freelancer, what to write on a crypto invoice, what the fees look like, how the US GENIUS Act changes the picture, and how payments received in stablecoins are taxed. You can prepare the invoice itself in our <a href="/invoice-generator">free invoice generator</a> and add your wallet details in the payment notes. The generator creates the PDF only; it does not process crypto or any other payment.</p>
+<p>This post explains how stablecoin payments work for a small business or freelancer, what to write on a crypto invoice, what the fees look like, how the US GENIUS Act changes the picture, and how payments received in stablecoins are taxed. You can prepare the invoice itself in our <a href="/invoice-generator">free invoice generator</a> and add your wallet details in the payment notes. The generator creates the PDF only; it does not process crypto or any other payment.</p>
 
 <p><strong>Important:</strong> This is general information, not tax, legal or investment advice. Crypto rules change quickly and differ by country. Check the <a href="https://www.irs.gov/businesses/small-businesses-self-employed/digital-assets" target="_blank" rel="noopener noreferrer">IRS digital assets guidance</a> or your own tax authority, and speak to a qualified adviser before you accept digital assets.</p>
 
@@ -186,7 +186,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       "FedNow vs RTP compared: who runs each instant payment network, limits, request for payment, fees and how small businesses can get invoices paid in seconds.",
     category: "payments",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "nacha-2026-rules",
       "ach-vs-wire-transfer",
@@ -236,9 +236,9 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> FedNow vs RTP comes down to who runs the network. RTP is operated by The Clearing House (live since 2017) and FedNow by the Federal Reserve (live since July 2023). Both move money between US bank accounts in seconds, 24/7, with final settlement, a $10 million network limit and request for payment. Your bank chooses which one it joins.</p>
+<p>FedNow vs RTP comes down to who runs the network. RTP is operated by The Clearing House (live since 2017) and FedNow by the Federal Reserve (live since July 2023). Both move money between US bank accounts in seconds, 24/7, with final settlement, a $10 million network limit and request for payment. Your bank chooses which one it joins.</p>
 
-<p>For invoicing, the real question is whether your client's bank and your bank share a network. This guide explains how the two instant payments systems work, how they compare with ACH and wires, how request for payment can replace chasing, and what to put on your invoice. When you are ready, add the payment instructions to an invoice in our <a href="/invoice-generator/usa">US invoice generator</a>.</p>
+<p>For invoicing, the real question is whether your client's bank and your bank share a network. The article below explains how the two instant payments systems work, how they compare with ACH and wires, how request for payment can replace chasing, and what to put on your invoice. When you are ready, add the payment instructions to an invoice in our <a href="/invoice-generator/usa">US invoice generator</a>.</p>
 
 <h2>What are instant payments?</h2>
 <p>Instant payments (also called real-time payments) are account-to-account transfers that clear and settle in seconds, at any hour, and cannot be reversed by the network once sent. The receiver gets usable funds immediately, and the sender gets confirmation that the payment went through. In the United States there are two interbank instant payment networks: the RTP network and the FedNow Service.</p>
@@ -365,7 +365,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       "Late payment legislation UK guide for 2026: what the Small Business Protections Bill proposes, the 60-day cap, mandatory 8% interest and what applies today.",
     category: "payments",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: ["14-days-payment-terms", "statutory-late-payment-interest", "late-payment-statistics", "overdue-invoice"],
     faqs: [
@@ -411,9 +411,9 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> New late payment legislation in the UK is on its way but not yet law. The Small Business Protections Bill, introduced in May 2026, would cap payment terms at 60 days when large firms pay smaller suppliers, make statutory interest of 8% over Bank of England base rate mandatory, ban cash retentions in construction and let the Small Business Commissioner fine late payers.</p>
+<p>New late payment legislation in the UK is on its way but not yet law. The Small Business Protections Bill, introduced in May 2026, would cap payment terms at 60 days when large firms pay smaller suppliers, make statutory interest of 8% over Bank of England base rate mandatory, ban cash retentions in construction and let the Small Business Commissioner fine late payers.</p>
 
-<p>Until the Bill is passed and its provisions are switched on, the Late Payment of Commercial Debts (Interest) Act 1998 still governs late business payments. This guide separates what applies today from what is proposed, shows the numbers on a worked example, and explains how to word your invoices now. You can add late payment terms to any invoice in our <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
+<p>Until the Bill is passed and its provisions are switched on, the Late Payment of Commercial Debts (Interest) Act 1998 still governs late business payments. This article separates what applies today from what is proposed, shows the numbers on a worked example, and explains how to word your invoices now. You can add late payment terms to any invoice in our <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not legal advice. The Bill may be amended before it becomes law and commencement dates had not been set at the time of writing. Check the latest stage on <a href="https://bills.parliament.uk/" target="_blank" rel="noopener noreferrer">UK Parliament Bills</a> and guidance on <a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery" target="_blank" rel="noopener noreferrer">GOV.UK</a>, or speak to a solicitor.</p>
 
@@ -515,7 +515,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       "Late payment statistics for 2026 from QuickBooks, the UK government, Atradius and the European Commission: overdue invoices, amounts owed and closures, sourced.",
     category: "payments",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["overdue-invoice", "uk-late-payment-law-2026", "days-sales-outstanding"],
     faqs: [
       {
@@ -560,7 +560,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The latest late payment statistics show the problem is growing. QuickBooks' 2026 report found 59% of US small businesses had invoices overdue by 30+ days, up from 47%, with $17.7K owed on average. UK government research estimates late payments cost the economy almost £11 billion a year and close around 14,000 businesses annually.</p>
+<p>The latest late payment statistics show the problem is growing. QuickBooks' 2026 report found 59% of US small businesses had invoices overdue by 30+ days, up from 47%, with $17.7K owed on average. UK government research estimates late payments cost the economy almost £11 billion a year and close around 14,000 businesses annually.</p>
 
 <p>Below is a sourced roundup of unpaid invoices statistics and overdue invoices data from named publishers, with what each figure actually measures. We have only included numbers we could trace to the original report, and we link those reports so you can check the method. If you want to stop being one of these statistics, start by sending clear, correct invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
 
@@ -681,7 +681,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       "Credit card surcharge rules for 2026: US state laws and Visa/Mastercard caps, UK and EU consumer bans, Australia's new ban, and surcharge vs convenience fee.",
     category: "payments",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "convenience-fee",
@@ -732,9 +732,9 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A credit card surcharge is an extra fee for paying by credit card. In the US it is allowed in most states, capped by Visa at 3% and Mastercard at 4% (or your cost if lower), never on debit cards, and banned in a few states. The UK and EU ban surcharges on consumer cards, and Australia banned most card surcharges from 1 October 2026.</p>
+<p>A credit card surcharge is an extra fee for paying by credit card. In the US it is allowed in most states, capped by Visa at 3% and Mastercard at 4% (or your cost if lower), never on debit cards, and banned in a few states. The UK and EU ban surcharges on consumer cards, and Australia banned most card surcharges from 1 October 2026.</p>
 
-<p>Card fees add up, so passing them on is tempting. This guide explains surcharge laws by state and country, the card network caps, how a convenience fee differs from a surcharge, and a worked example of the maximum you could charge. It also shows how to disclose a surcharge on invoices you create with our <a href="/invoice-generator">free invoice generator</a>. For the basics of taking cards in the first place, see <a href="/blog/how-to-accept-credit-card-payments">how to accept credit card payments</a>.</p>
+<p>Card fees add up, so passing them on is tempting. This page explains surcharge laws by state and country, the card network caps, how a convenience fee differs from a surcharge, and a worked example of the maximum you could charge. It also shows how to disclose a surcharge on invoices you create with our <a href="/invoice-generator">free invoice generator</a>. For the basics of taking cards in the first place, see <a href="/blog/how-to-accept-credit-card-payments">how to accept credit card payments</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not legal advice. Surcharge rules change often and differ by state, country, card type and customer type. Check with your payment processor, your local regulator or a lawyer before adding any card fee.</p>
 
@@ -868,7 +868,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       "Raast for business explained: how Raast ID, Raast P2M and QR payments work in Pakistan, limits and fees to check, and how to put Raast details on your invoices.",
     category: "payments",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "jazzcash-easypaisa-business-account",
       "payment-gateway-pakistan",
@@ -919,9 +919,9 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Raast is the State Bank of Pakistan's instant payment system. It moves rupees between bank and wallet accounts in seconds, 24/7, using an IBAN, a Raast ID (your mobile number) or a merchant QR code. For business, Raast P2M lets customers pay you by scanning a QR or approving a request to pay, and money lands immediately.</p>
+<p>Raast is the State Bank of Pakistan's instant payment system. It moves rupees between bank and wallet accounts in seconds, 24/7, using an IBAN, a Raast ID (your mobile number) or a merchant QR code. For business, Raast P2M lets customers pay you by scanning a QR or approving a request to pay, and money lands immediately.</p>
 
-<p>This guide explains how a Raast payment works for a business, the difference between Raast P2P and Raast P2M, what to check about limits and fees, and how to show your Raast details on a sales invoice. You can add them to any invoice in our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>. The generator creates invoice PDFs only; payment always happens through your bank or wallet.</p>
+<p>This article explains how a Raast payment works for a business, the difference between Raast P2P and Raast P2M, what to check about limits and fees, and how to show your Raast details on a sales invoice. You can add them to any invoice in our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>. The generator creates invoice PDFs only; payment always happens through your bank or wallet.</p>
 
 <h2>What is Raast?</h2>
 <p>Raast (which means "direct" in Urdu) is Pakistan's national instant payment system, built and operated by the <a href="https://www.sbp.org.pk/" target="_blank" rel="noopener noreferrer">State Bank of Pakistan</a>. It connects banks, microfinance banks and electronic money institutions so that a transfer from one to another settles in real time, at any hour, including weekends and holidays. It was rolled out in phases:</p>
@@ -1054,7 +1054,7 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       "Late payment interest explained: calculate statutory interest under the UK 1998 Act and EU Directive, with formulas, worked examples and £40-£100 compensation.",
     category: "payments",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "demand-letter-for-payment",
@@ -1105,9 +1105,9 @@ export const PAYMENTS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Statutory late payment interest in the UK is 8% above the Bank of England reference rate, charged as simple interest from the day after the due date. Multiply the debt by the annual rate, divide by 365 and multiply by days late. You can also claim fixed compensation of £40, £70 or £100 per invoice, depending on its size.</p>
+<p>Statutory late payment interest in the UK is 8% above the Bank of England reference rate, charged as simple interest from the day after the due date. Multiply the debt by the annual rate, divide by 365 and multiply by days late. You can also claim fixed compensation of £40, £70 or £100 per invoice, depending on its size.</p>
 
-<p>This guide works through the calculation step by step, explains which base rate to use, covers the EU Late Payment Directive and other countries, and shows how to claim. If you only need the broad picture on charging fees, read our guide to <a href="/blog/late-payment-fees">late payment fees</a>. To reissue an invoice or a demand with interest added, use our <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
+<p>This article works through the calculation step by step, explains which base rate to use, covers the EU Late Payment Directive and other countries, and shows how to claim. If you only need the broad picture on charging fees, read our guide to <a href="/blog/late-payment-fees">late payment fees</a>. To reissue an invoice or a demand with interest added, use our <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not legal advice. Check the current rules and reference rates on <a href="https://www.gov.uk/late-commercial-payments-interest-debt-recovery" target="_blank" rel="noopener noreferrer">GOV.UK</a> and the <a href="https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate" target="_blank" rel="noopener noreferrer">Bank of England</a>, and take advice for larger or disputed debts.</p>
 

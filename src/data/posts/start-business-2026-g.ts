@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
       "How to start a laundromat in 2026: startup costs, washers and dryers, lease terms, utilities, pricing, wash-and-fold add-ons and a profit example in 10 steps.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "laundry-service-invoice-template",
       "startup-costs",
@@ -48,9 +48,9 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
         a: "Typical coverage includes general liability for customer slips and falls, commercial property for equipment and build-out, business interruption, equipment breakdown, and workers' compensation once you have employees. If you offer wash-and-fold or pickup and delivery, ask about bailee coverage for customers' clothes in your care and commercial auto for delivery vehicles.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> To start a laundromat, research demand in dense rental neighborhoods, decide whether to buy an existing store or build new, negotiate a long lease, finance commercial washers and dryers, get permits and utilities sized for heavy water and gas use, then add services such as wash-and-fold to raise revenue per square foot.</p>
+    content: `<p>To start a laundromat, research demand in dense rental neighborhoods, decide whether to buy an existing store or build new, negotiate a long lease, finance commercial washers and dryers, get permits and utilities sized for heavy water and gas use, then add services such as wash-and-fold to raise revenue per square foot.</p>
 
-<p>A laundromat is a cash-flowing, equipment-heavy business. Customers come back weekly, there is little inventory, and modern payment systems make it possible to run with a small staff. But the upfront costs are high and the wrong lease or location can sink an otherwise good store. This guide walks through how to start a laundromat step by step, with cost categories, a lease checklist, a profit example and the add-on services that help stores grow.</p>
+<p>A laundromat is a cash-flowing, equipment-heavy business. Customers come back weekly, there is little inventory, and modern payment systems make it possible to run with a small staff. But the upfront costs are high and the wrong lease or location can sink an otherwise good store. This post walks through how to start a laundromat step by step, with cost categories, a lease checklist, a profit example and the add-on services that help stores grow.</p>
 
 <h2>What is a laundromat business?</h2>
 
@@ -243,7 +243,7 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
       "How to start a dropshipping business in 2026: pick a niche, vet suppliers, pick a platform, handle sales tax and price for real margins, with a profit example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-an-online-store",
       "sales-tax-nexus",
@@ -283,9 +283,9 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
         a: "Amazon allows dropshipping only under strict conditions: you must be the seller of record, identify yourself on packing slips and invoices, remove any third-party seller information before shipping, and handle returns. Buying from another online retailer and having them ship directly to your customer is prohibited. Read Amazon's current drop shipping policy in Seller Central before listing anything.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> To start a dropshipping business, choose a niche with healthy margins, vet reliable suppliers (ideally with domestic warehouses), build a store on a platform such as Shopify or WooCommerce, register your business and sales tax accounts, price products to cover ads, fees and refunds, then test products with small ad budgets.</p>
+    content: `<p>To start a dropshipping business, choose a niche with healthy margins, vet reliable suppliers (ideally with domestic warehouses), build a store on a platform such as Shopify or WooCommerce, register your business and sales tax accounts, price products to cover ads, fees and refunds, then test products with small ad budgets.</p>
 
-<p>Dropshipping lets you sell products without holding inventory: a customer orders from your store, you pass the order to a supplier, and the supplier ships directly to the customer. Startup costs are low, but competition is fierce and margins are thin, so success depends on product selection, supplier quality and disciplined numbers. This guide covers how to start a dropshipping business in 2026, including suppliers, platforms, sales tax, margins and a worked profit example.</p>
+<p>Dropshipping lets you sell products without holding inventory: a customer orders from your store, you pass the order to a supplier, and the supplier ships directly to the customer. Startup costs are low, but competition is fierce and margins are thin, so success depends on product selection, supplier quality and disciplined numbers. What follows covers how to start a dropshipping business in 2026, including suppliers, platforms, sales tax, margins and a worked profit example.</p>
 
 <h2>What is dropshipping?</h2>
 
@@ -482,7 +482,7 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
       "How to start an Amazon FBA business in 2026: seller plans, referral and fulfillment fees, sourcing, inventory planning and taxes, with a unit profit example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "amazon-business-invoice",
       "how-to-start-a-dropshipping-business",
@@ -522,9 +522,9 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
         a: "Yes, Amazon accepts sellers from many countries for its US store, subject to identity and tax verification. You will need a bank account that can receive payments (or a supported payment service), valid identity documents and tax information. Non-US sellers also need to handle import requirements, including an importer of record and customs duties when shipping inventory into the US.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> To start an Amazon FBA business, pick a sales model (private label, wholesale or arbitrage), open a Professional seller account ($39.99 a month as of October 2026), source a product with room for Amazon's referral and fulfillment fees, prepare and ship inventory to Amazon's warehouses, then drive sales with listings and ads.</p>
+    content: `<p>To start an Amazon FBA business, pick a sales model (private label, wholesale or arbitrage), open a Professional seller account ($39.99 a month as of October 2026), source a product with room for Amazon's referral and fulfillment fees, prepare and ship inventory to Amazon's warehouses, then drive sales with listings and ads.</p>
 
-<p>Fulfillment by Amazon (FBA) lets you store products in Amazon's fulfillment centers while Amazon picks, packs, ships and handles returns. Your products become Prime-eligible, which can lift sales, but every unit carries fees that can quietly erase your margin. This guide shows how to start an Amazon FBA business in 2026: the fee structure, sourcing options, inventory planning, taxes and a worked per-unit profit example.</p>
+<p>Fulfillment by Amazon (FBA) lets you store products in Amazon's fulfillment centers while Amazon picks, packs, ships and handles returns. Your products become Prime-eligible, which can lift sales, but every unit carries fees that can quietly erase your margin. What follows shows how to start an Amazon FBA business in 2026: the fee structure, sourcing options, inventory planning, taxes and a worked per-unit profit example.</p>
 
 <h2>What is Amazon FBA?</h2>
 
@@ -705,7 +705,7 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
       "How to start a nonprofit in 2026: incorporate, build a board, write bylaws, file Form 1023 or 1023-EZ, register with your state and stay compliant.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["nonprofit-invoice-template", "donation-receipt-template", "small-business-grants"],
     faqs: [
@@ -742,9 +742,9 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
         a: "The IRS automatically revokes the tax-exempt status of an organization that fails to file its required annual return or notice for three consecutive years. Revocation means donations are no longer deductible and the organization must reapply. Penalties can also apply for late full returns. Even very small organizations must file the Form 990-N e-Postcard every year.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> To start a nonprofit, define a charitable mission, incorporate as a nonprofit corporation in your state, appoint a board, adopt bylaws, get an EIN, then apply for federal tax exemption on Form 1023 ($600 user fee) or the streamlined Form 1023-EZ ($275) as of October 2026. Finish with state registrations and annual Form 990 filings.</p>
+    content: `<p>To start a nonprofit, define a charitable mission, incorporate as a nonprofit corporation in your state, appoint a board, adopt bylaws, get an EIN, then apply for federal tax exemption on Form 1023 ($600 user fee) or the streamlined Form 1023-EZ ($275) as of October 2026. Finish with state registrations and annual Form 990 filings.</p>
 
-<p>Starting a nonprofit means creating two things: a legal entity under state law and a tax-exempt status from the IRS. Many founders confuse the two, or skip the governance steps that keep an organization compliant for years. This guide explains how to start a nonprofit in the United States, focused on 501(c)(3) charities, with the forms, fees and a realistic first-year budget. It is general information, not legal or tax advice.</p>
+<p>Starting a nonprofit means creating two things: a legal entity under state law and a tax-exempt status from the IRS. Many founders confuse the two, or skip the governance steps that keep an organization compliant for years. This article explains how to start a nonprofit in the United States, focused on 501(c)(3) charities, with the forms, fees and a realistic first-year budget. It is general information, not legal or tax advice.</p>
 
 <h2>What is a nonprofit (and what is a 501(c)(3))?</h2>
 
@@ -946,7 +946,7 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
       "How to start a moving company in 2026: USDOT and MC authority for interstate moves, state licenses, insurance, trucks, crew, pricing and a sample invoice.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "moving-company-invoice-template",
@@ -987,9 +987,9 @@ export const START_BUSINESS_2026_G_POSTS: PostDraft[] = [
         a: "Federal rules require interstate household goods movers to give customers a written estimate, the 'Your Rights and Responsibilities When You Move' information (usually by website link), the 'Ready to Move' brochure, a description of the dispute settlement (arbitration) program and an order for service and bill of lading. FMCSA's Protect Your Move website lists the current requirements.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> To start a moving company, choose local or long-distance service, form an LLC, get a USDOT number and household goods operating authority (MC number) from FMCSA if you will move goods across state lines, add any state mover license, buy liability and cargo insurance, lease or buy trucks, hire a reliable crew and set clear hourly or weight-based pricing.</p>
+    content: `<p>To start a moving company, choose local or long-distance service, form an LLC, get a USDOT number and household goods operating authority (MC number) from FMCSA if you will move goods across state lines, add any state mover license, buy liability and cargo insurance, lease or buy trucks, hire a reliable crew and set clear hourly or weight-based pricing.</p>
 
-<p>Moving is a service business with steady demand: people relocate for jobs, family, school and housing changes year round, with peaks in summer and at month ends. It is also heavily regulated for interstate work and physically demanding, with real risk of injuries and damage claims. This guide covers how to start a moving company in 2026, including federal and state licensing, insurance, equipment, pricing and invoicing. It is general information, not legal advice.</p>
+<p>Moving is a service business with steady demand: people relocate for jobs, family, school and housing changes year round, with peaks in summer and at month ends. It is also heavily regulated for interstate work and physically demanding, with real risk of injuries and damage claims. The article below covers how to start a moving company in 2026, including federal and state licensing, insurance, equipment, pricing and invoicing. It is general information, not legal advice.</p>
 
 <h2>What does a moving company do?</h2>
 

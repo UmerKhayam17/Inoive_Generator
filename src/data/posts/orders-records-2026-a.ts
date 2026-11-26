@@ -8,7 +8,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
       "A goods received note (GRN) records what actually arrived against a purchase order. See the GRN format, required fields, a filled example and how to use it.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["stock-register-format", "three-way-match", "goods-return-note-format"],
     faqs: [
       {
@@ -39,7 +39,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A delivery van drops off 50 reams of paper, 8 toner cartridges and 40 box files. Your purchase order asked for 10 cartridges, and two reams are wet. The <strong>goods received note</strong> (GRN) is where you write that down: a short internal record of what arrived, what you accepted and what you rejected, signed by the person who checked it. It is the document that stops you paying for goods you never got.</p>
 
-<p>This guide explains the GRN format, which fields to include, how the GRN fits between the purchase order and the supplier invoice, and how to fill one in using a worked example with real numbers. It also covers the most common mistakes receiving teams make, and what to do when the delivery does not match the order.</p>
+<p>This post explains the GRN format, which fields to include, how the GRN fits between the purchase order and the supplier invoice, and how to fill one in using a worked example with real numbers. It also covers the most common mistakes receiving teams make, and what to do when the delivery does not match the order.</p>
 
 <h2>What is a goods received note?</h2>
 <p>A goods received note is a buyer-side document created when goods are delivered. It confirms three things: that a delivery happened on a given date, which items and quantities were physically received, and whether those items were accepted after inspection. In larger companies the GRN is generated in the purchasing or inventory system. In a small business it may be a paper form in a duplicate book or a simple spreadsheet row, and that is fine as long as it is consistent.</p>
@@ -144,7 +144,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
       "Gate pass format for returnable and non-returnable material: required fields, filled examples, how to track items sent out for repair, and common control gaps.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["delivery-order-format", "delivery-challan-format", "goods-received-note"],
     faqs: [
       {
@@ -171,7 +171,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A gate pass format is a one-page authorisation that security checks before any goods, tools or equipment leave your premises. The returnable version tracks items that must come back, like a motor sent for rewinding, while the non-returnable version covers items leaving for good, like sold stock or scrap. Both serve the same purpose: nothing walks out of the gate without a signed record of what it is, where it is going and who approved it.</p>
 
-<p>This guide gives you a complete gate pass format with every field explained, filled-in examples for both types, a simple register for tracking returnable items, and the control gaps that make gate passes fail in practice.</p>
+<p>This article gives you a complete gate pass format with every field explained, filled-in examples for both types, a simple register for tracking returnable items, and the control gaps that make gate passes fail in practice.</p>
 
 <h2>What a gate pass is for</h2>
 <p>Factories, warehouses, hospitals, schools and offices use gate passes because the gate is the last place a loss can be stopped. A gate pass does three jobs:</p>
@@ -311,7 +311,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
       "Sales register format with columns for invoices, tax, credit notes and payment status, plus a filled example, totals check, Excel tips and GST/VAT variations.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["customer-ledger-format", "purchase-register-format", "invoice-numbering-system"],
     faqs: [
@@ -337,7 +337,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A sales register is the running list of every invoice and credit note you issue, in date order, with the net amount, tax and total on each line. If your accountant asks "what were your sales in October?" or your tax return needs the output tax figure, the sales register answers it in one sum. This guide gives you a practical sales register format, a filled example with totals you can check, and the variations you need for VAT and GST.</p>
+<p>A sales register is the running list of every invoice and credit note you issue, in date order, with the net amount, tax and total on each line. If your accountant asks "what were your sales in October?" or your tax return needs the output tax figure, the sales register answers it in one sum. The article below gives you a practical sales register format, a filled example with totals you can check, and the variations you need for VAT and GST.</p>
 
 <p>It is written for small businesses that invoice from a template or a simple tool and want a record that holds up when the books are reviewed. Nothing here is tied to one accounting package; the same layout works on paper, in Excel or in Google Sheets.</p>
 
@@ -439,7 +439,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
 <h3>US sales tax</h3>
 <p>Add a column for the ship-to state and local jurisdiction, and separate taxable from exempt sales (with the exemption certificate reference). That is what you need when you file state returns.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Recording sales when paid instead of when invoiced</strong>, if you use accrual accounting. The register should follow the invoice date.</li>
 <li><strong>Netting credit notes against new invoices</strong> instead of recording them separately.</li>
@@ -457,7 +457,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
       "Customer ledger format with a worked example: columns, running balance, how invoices, payments and credit notes post, plus Excel tips and reconciliation steps.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["account-statement-email-template", "sales-register-format", "accounts-receivable-aging-report"],
     faqs: [
       {
@@ -482,7 +482,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A customer ledger is a running account for one customer. Every invoice you raise is a debit, every payment and credit note is a credit, and the last figure in the balance column tells you exactly what they owe today. If a client disputes an amount, the ledger is how you show where the number came from. This guide gives you a clear customer ledger format, a worked example you can check line by line, and the steps to keep it reconciled.</p>
+<p>A customer ledger is a running account for one customer. Every invoice you raise is a debit, every payment and credit note is a credit, and the last figure in the balance column tells you exactly what they owe today. If a client disputes an amount, the ledger is how you show where the number came from. The article below gives you a clear customer ledger format, a worked example you can check line by line, and the steps to keep it reconciled.</p>
 
 <h2>What a customer ledger contains</h2>
 <p>In bookkeeping terms, each customer ledger is a subsidiary account. The total of all customer ledgers forms the debtors or receivables ledger, and that total should equal the accounts receivable control account in the <a href="/blog/general-ledger">general ledger</a>. The customer ledger is where detail lives: which invoice, which payment, which credit note.</p>
@@ -570,7 +570,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
 <h3>Multi-currency customers</h3>
 <p>If you invoice a customer in USD but keep books in another currency, record both the foreign amount and the local amount at the exchange rate used. Differences when payment arrives are exchange gains or losses, not customer short payments.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Posting payments to the wrong customer</strong> with a similar name. Always use the account code.</li>
 <li><strong>Leaving unapplied credits</strong> that make one invoice look overdue while a credit sits unused.</li>
@@ -588,7 +588,7 @@ export const ORDERS_RECORDS_2026_A_POSTS: PostDraft[] = [
       "Customer account statement email templates for monthly statements, overdue balances, year-end balance confirmation and credit balances, with subject lines.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["customer-ledger-format", "statement-of-account", "friendly-payment-reminder"],
     faqs: [
       {

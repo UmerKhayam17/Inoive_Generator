@@ -8,7 +8,7 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       "Business tax deadlines 2027 in one calendar: W-2 and 1099 dates, March 15 and April 15 returns, quarterly estimates, Form 941 and weekend shifts.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "business-tax-extension",
@@ -44,7 +44,7 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       },
       {
         q: "Is IRS Publication 509 for 2027 out yet?",
-        a: "As of late October 2026 the IRS had published the 2026 edition of Publication 509, Tax Calendars, and the 2027 edition had not appeared. The IRS usually releases the next year's calendar near the end of the year. The 2027 dates in this guide are calculated from the published due-date rules and the 2027 holiday calendar, so check the new edition once it is posted.",
+        a: "As of late October 2026 the IRS had published the 2026 edition of Publication 509, Tax Calendars, and the 2027 edition had not appeared. The IRS usually releases the next year's calendar near the end of the year. The 2027 dates in this article are calculated from the published due-date rules and the 2027 holiday calendar, so check the new edition once it is posted.",
       },
       {
         q: "What happens if I miss a business tax deadline?",
@@ -56,9 +56,9 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The core business tax deadlines 2027 for calendar-year US businesses are February 1 (W-2s, 1099-NEC, Q4 Form 941 and Form 940), March 15 (Form 1065, Form 1120-S and S elections), April 15 (Form 1040, Form 1120 and first estimates), June 15, September 15, October 15 and January 18, 2028 for the last 2027 estimate.</p>
+<p>The core business tax deadlines 2027 for calendar-year US businesses are February 1 (W-2s, 1099-NEC, Q4 Form 941 and Form 940), March 15 (Form 1065, Form 1120-S and S elections), April 15 (Form 1040, Form 1120 and first estimates), June 15, September 15, October 15 and January 18, 2028 for the last 2027 estimate.</p>
 
-<p>Most tax trouble for small businesses does not come from complex rules. It comes from a date that slipped by. This guide lays out the business tax deadlines for 2027 as a single small business tax calendar: what is due, who it applies to and where the weekend and holiday shifts land. If you send invoices with our <a href="/invoice-generator">free invoice generator</a>, you can match these dates to your own billing cycle so the cash is there when the IRS wants it.</p>
+<p>Most tax trouble for small businesses does not come from complex rules. It comes from a date that slipped by. This article lays out the business tax deadlines for 2027 as a single small business tax calendar: what is due, who it applies to and where the weekend and holiday shifts land. If you send invoices with our <a href="/invoice-generator">free invoice generator</a>, you can match these dates to your own billing cycle so the cash is there when the IRS wants it.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. As of late October 2026 the IRS had published the 2026 edition of Publication 509 and not yet the 2027 edition, so the 2027 dates below are calculated from the IRS due-date rules and the 2027 federal holiday calendar. Check the new edition when it appears, and watch for disaster-area postponements that can move dates for affected taxpayers.</p>
 
@@ -201,7 +201,7 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       "How to pay IRS online in 2026: Direct Pay steps, Online Account, EFTPS vs Direct Pay for businesses, card fees and how to pay estimated taxes without mistakes.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "form-941",
@@ -245,9 +245,9 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To pay the IRS online, use IRS Direct Pay or your IRS Online Account to pay free from a bank account, EFTPS for business deposits and recurring payments, or a debit or credit card through an IRS-approved processor for a fee. Choose the correct tax type, form and tax year, then save the confirmation number.</p>
+<p>To pay the IRS online, use IRS Direct Pay or your IRS Online Account to pay free from a bank account, EFTPS for business deposits and recurring payments, or a debit or credit card through an IRS-approved processor for a fee. Choose the correct tax type, form and tax year, then save the confirmation number.</p>
 
-<p>Knowing how to pay the IRS online saves time, stamps and, more importantly, penalties. Electronic payments post faster, are harder to misapply and give you proof of payment within seconds. This guide compares every online option the IRS offers in 2026, explains IRS Direct Pay vs EFTPS for business owners and shows how to make estimated tax payments correctly. If you are a freelancer funding those payments from client work, keeping your billing tidy with our <a href="/invoice-generator">free invoice generator</a> makes it easier to know what you owe.</p>
+<p>Knowing how to pay the IRS online saves time, stamps and, more importantly, penalties. Electronic payments post faster, are harder to misapply and give you proof of payment within seconds. The article below compares every online option the IRS offers in 2026, explains IRS Direct Pay vs EFTPS for business owners and shows how to make estimated tax payments correctly. If you are a freelancer funding those payments from client work, keeping your billing tidy with our <a href="/invoice-generator">free invoice generator</a> makes it easier to know what you owe.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Fees, limits and features below are taken from IRS.gov payment pages as of October 2026 and can change.</p>
 
@@ -405,7 +405,7 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       "The debt to equity ratio explained: the formula, a worked small business example, what counts as a good ratio, how lenders read it and ways to improve yours.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "accounting-equation",
       "owners-equity",
@@ -447,9 +447,9 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The debt to equity ratio equals total liabilities divided by total owner's or shareholders' equity. It shows how much of the business is financed by creditors compared with owners. A ratio of 1.0 means equal amounts of debt and equity; higher numbers mean more leverage and more financial risk.</p>
+<p>The debt to equity ratio equals total liabilities divided by total owner's or shareholders' equity. It shows how much of the business is financed by creditors compared with owners. A ratio of 1.0 means equal amounts of debt and equity; higher numbers mean more leverage and more financial risk.</p>
 
-<p>The debt to equity ratio is one of the first numbers a lender, investor or buyer calculates when they look at your balance sheet. It answers a simple question: if the business hit a rough patch, how much of a cushion do the owners have before creditors are at risk? This guide covers the formula, a worked example with real numbers, what a good ratio looks like and how to improve yours. Because liabilities include unpaid supplier bills and equity grows with collected profit, the way you invoice and get paid with a tool like our <a href="/invoice-generator">free invoice generator</a> feeds directly into this ratio.</p>
+<p>The debt to equity ratio is one of the first numbers a lender, investor or buyer calculates when they look at your balance sheet. It answers a simple question: if the business hit a rough patch, how much of a cushion do the owners have before creditors are at risk? This article covers the formula, a worked example with real numbers, what a good ratio looks like and how to improve yours. Because liabilities include unpaid supplier bills and equity grows with collected profit, the way you invoice and get paid with a tool like our <a href="/invoice-generator">free invoice generator</a> feeds directly into this ratio.</p>
 
 <h2>Debt to equity ratio formula</h2>
 
@@ -626,7 +626,7 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       "Accounts payable turnover ratio explained: the formula with purchases or COGS, how to convert it to DPO, a worked example and what high or low results mean.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "accounts-payable-kpis",
       "accounts-receivable-turnover-ratio",
@@ -668,9 +668,9 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The accounts payable turnover ratio equals total supplier credit purchases divided by average accounts payable. It shows how many times a year you pay off your payables. Divide 365 by the ratio to get days payable outstanding (DPO), the average number of days you take to pay a supplier bill.</p>
+<p>The accounts payable turnover ratio equals total supplier credit purchases divided by average accounts payable. It shows how many times a year you pay off your payables. Divide 365 by the ratio to get days payable outstanding (DPO), the average number of days you take to pay a supplier bill.</p>
 
-<p>The accounts payable turnover ratio is the payables side of your cash story. Your customers decide how fast cash comes in; you decide how fast it goes out to suppliers. Measuring that speed tells you whether you are paying too slowly and straining supplier relationships, or too quickly and leaving cash on the table. This guide covers the formula, the DPO conversion, a fully worked example and what to do with the result. The mirror image, how fast your own customers pay the invoices you send from our <a href="/invoice-generator">free invoice generator</a>, is covered in our <a href="/blog/accounts-receivable-turnover-ratio">accounts receivable turnover ratio</a> guide.</p>
+<p>The accounts payable turnover ratio is the payables side of your cash story. Your customers decide how fast cash comes in; you decide how fast it goes out to suppliers. Measuring that speed tells you whether you are paying too slowly and straining supplier relationships, or too quickly and leaving cash on the table. The article below covers the formula, the DPO conversion, a fully worked example and what to do with the result. The mirror image, how fast your own customers pay the invoices you send from our <a href="/invoice-generator">free invoice generator</a>, is covered in our <a href="/blog/accounts-receivable-turnover-ratio">accounts receivable turnover ratio</a> guide.</p>
 
 <h2>Accounts payable turnover ratio formula</h2>
 
@@ -821,7 +821,7 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       "Financial ratios for small business: liquidity, leverage, profitability and efficiency formulas, one worked example from real accounts and which to track.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "swot-analysis-template",
       "current-ratio-vs-quick-ratio",
@@ -864,9 +864,9 @@ export const BUSINESS_FINANCE_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The key financial ratios for small business fall into four groups: liquidity (current and quick ratio), leverage (debt to equity, debt to assets, interest coverage), profitability (gross, operating and net margin, return on assets and equity) and efficiency (DSO, inventory, payables and asset turnover). Track five to seven of them monthly or quarterly.</p>
+<p>The key financial ratios for small business fall into four groups: liquidity (current and quick ratio), leverage (debt to equity, debt to assets, interest coverage), profitability (gross, operating and net margin, return on assets and equity) and efficiency (DSO, inventory, payables and asset turnover). Track five to seven of them monthly or quarterly.</p>
 
-<p>Financial ratios turn your accounts into a short dashboard. Instead of scanning pages of figures, you watch a handful of numbers that tell you whether you can pay the bills, whether you rely too much on debt, how much profit each sale leaves you and how fast cash moves. This guide explains the 14 key ratios for small business, works through every one using a single set of accounts and shows which to track. The figures start with clean records, including well-numbered invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Financial ratios turn your accounts into a short dashboard. Instead of scanning pages of figures, you watch a handful of numbers that tell you whether you can pay the bills, whether you rely too much on debt, how much profit each sale leaves you and how fast cash moves. The article below explains the 14 key ratios for small business, works through every one using a single set of accounts and shows which to track. The figures start with clean records, including well-numbered invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>The four types of financial ratios</h2>
 

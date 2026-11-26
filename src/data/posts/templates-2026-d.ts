@@ -8,7 +8,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       "Which invoice paper size should you use, A4 or US Letter? Exact dimensions, safe margins, PDF settings and how to print or email invoices across borders.",
     category: "design-templates",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-pdf-print-checklist", "invoice-template-pdf", "invoice-header-and-footer"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Use <strong>A4</strong> (210 x 297 mm) for invoices if you or your client are in Europe, the UK, Asia, Africa, Australia or most of the world, and <strong>US Letter</strong> (8.5 x 11 inches) if you are in the United States, Canada or Mexico. Keep margins of at least 12 to 20 mm (0.5 to 0.75 inch) so either size prints cleanly.</p>
+<p>Use <strong>A4</strong> (210 x 297 mm) for invoices if you or your client are in Europe, the UK, Asia, Africa, Australia or most of the world, and <strong>US Letter</strong> (8.5 x 11 inches) if you are in the United States, Canada or Mexico. Keep margins of at least 12 to 20 mm (0.5 to 0.75 inch) so either size prints cleanly.</p>
 
-<p>Invoice paper size sounds like a small detail until a client prints your PDF and the bank details at the bottom are cut off. This guide explains the standard invoice sizes, which one to pick for domestic and international clients, the margins and fonts that keep an invoice readable, and how PDF settings affect what your client sees on screen and on paper.</p>
+<p>Invoice paper size sounds like a small detail until a client prints your PDF and the bank details at the bottom are cut off. The article below explains the standard invoice sizes, which one to pick for domestic and international clients, the margins and fonts that keep an invoice readable, and how PDF settings affect what your client sees on screen and on paper.</p>
 
 <h2>What is the standard invoice paper size?</h2>
 <p>There is no single global invoice size. The standard is simply the normal office paper in your country. Most of the world uses the ISO 216 "A" series, defined by the <a href="https://www.iso.org/standard/36631.html" rel="noopener" target="_blank">International Organization for Standardization (ISO 216)</a>, where A4 is the everyday sheet. The United States and Canada use North American sizes, where US Letter is the everyday sheet.</p>
@@ -166,7 +166,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       "Free Spanish invoice template guide: bilingual English-Spanish factura fields, an example invoice, and key rules for Spain, Mexico and Latin America in 2026.",
     category: "design-templates",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "mexico-cfdi-invoice",
       "spain-e-invoicing-verifactu",
@@ -207,9 +207,9 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A Spanish invoice template (plantilla de factura) is an invoice laid out with Spanish labels such as <em>número de factura</em>, <em>fecha</em>, <em>base imponible</em>, <em>IVA</em> and <em>total</em>. For cross-border work, a bilingual English-Spanish factura is safest. Spain and most of Latin America add country-specific tax IDs and, increasingly, mandatory electronic invoice systems.</p>
+<p>A Spanish invoice template (plantilla de factura) is an invoice laid out with Spanish labels such as <em>número de factura</em>, <em>fecha</em>, <em>base imponible</em>, <em>IVA</em> and <em>total</em>. For cross-border work, a bilingual English-Spanish factura is safest. Spain and most of Latin America add country-specific tax IDs and, increasingly, mandatory electronic invoice systems.</p>
 
-<p>If you bill clients in Spain, Mexico, Colombia, Argentina or anywhere else in the Spanish-speaking world, an invoice your client's accounting team can read without translation gets processed faster. This guide gives you the full list of bilingual invoice fields, an example factura with real numbers, and the rules that change between Spain and Latin America, so you know when a simple template is enough and when the client needs a government-registered e-invoice instead.</p>
+<p>If you bill clients in Spain, Mexico, Colombia, Argentina or anywhere else in the Spanish-speaking world, an invoice your client's accounting team can read without translation gets processed faster. This page gives you the full list of bilingual invoice fields, an example factura with real numbers, and the rules that change between Spain and Latin America, so you know when a simple template is enough and when the client needs a government-registered e-invoice instead.</p>
 
 <h2>What is a factura?</h2>
 <p>A <strong>factura</strong> is the Spanish term for an invoice: a commercial and tax document that records a sale of goods or services, the parties, the amounts and the tax charged. In Spain, the content of a factura is set by the invoicing regulation, Real Decreto 1619/2012 (the <em>Reglamento de facturación</em>). In Latin America, each country's tax authority (SAT in Mexico, DIAN in Colombia, ARCA in Argentina, SII in Chile, SUNAT in Peru) defines its own rules, and most now require the official invoice to be electronic.</p>
@@ -308,7 +308,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
 </ul>
 <p>For a foreign freelancer, the practical answer is simple: a clean bilingual commercial invoice in the agreed currency, with the client's tax ID and a short tax note, is what most Spanish-speaking clients expect. If the client needs a local e-invoice for its own records, it will tell you, and that usually means you are dealing with a local entity rather than a cross-border supply.</p>
 
-<h2>How to create a Spanish invoice step by step</h2>
+<h2>Step by step: writing a Spanish invoice</h2>
 <ol>
 <li><strong>Confirm who you are invoicing.</strong> Get the client's legal name (razón social), address and tax ID (NIF, RFC, NIT, CUIT, RUT or RUC).</li>
 <li><strong>Agree the currency and language.</strong> Bilingual is safest for cross-border work.</li>
@@ -319,7 +319,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
 <li><strong>Download a PDF and keep a copy.</strong> The <a href="/invoice-generator">free invoice generator</a> lets you rename labels and download the result as a PDF.</li>
 </ol>
 
-<h2>Common mistakes on Spanish invoices</h2>
+<h2>Spanish invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Using the $ sign alone.</strong> It could mean USD, MXN, ARS, COP or CLP. Always add the ISO code.</li>
 <li><strong>Charging IVA on a reverse charge service.</strong> If the client is a VAT-registered EU business, you usually should not add Spanish IVA. Check the number in VIES with our guide to the <a href="/blog/vies-vat-number-check">VIES VAT number check</a>.</li>
@@ -350,7 +350,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       "French invoice requirements in 2026: every mandatory mention (mentions obligatoires), the new e-invoicing fields, late payment penalties, fines and a checklist.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "France",
     related: [
       "french-invoice-template",
@@ -393,9 +393,9 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A French invoice (facture) must include the <em>mentions obligatoires</em>: a unique sequential number, issue date, seller and buyer names and addresses, SIREN, VAT numbers, sale or service date, detailed line items, prices excluding tax, VAT rate and amount, total, due date, late payment penalty rate and the 40 euro recovery fee. Since September 2026, four new mentions apply too.</p>
+<p>A French invoice (facture) must include the <em>mentions obligatoires</em>: a unique sequential number, issue date, seller and buyer names and addresses, SIREN, VAT numbers, sale or service date, detailed line items, prices excluding tax, VAT rate and amount, total, due date, late payment penalty rate and the 40 euro recovery fee. Since September 2026, four new mentions apply too.</p>
 
-<p>France has some of the most detailed invoice rules in Europe, and it is in the middle of a nationwide switch to electronic invoicing. This guide lists every mandatory mention with its French term, explains the new 2026 fields, walks through an example invoice with real numbers, and covers penalties, payment terms and the most common errors. It is written for French businesses, micro-entrepreneurs and foreign suppliers billing French clients.</p>
+<p>France has some of the most detailed invoice rules in Europe, and it is in the middle of a nationwide switch to electronic invoicing. What follows lists every mandatory mention with its French term, explains the new 2026 fields, walks through an example invoice with real numbers, and covers penalties, payment terms and the most common errors. It is written for French businesses, micro-entrepreneurs and foreign suppliers billing French clients.</p>
 <p><em>This is general information, not tax or legal advice. Rules change, so confirm details with an expert-comptable or the official sources linked below.</em></p>
 
 <h2>What are the mandatory invoice mentions in France?</h2>
@@ -537,7 +537,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       "German invoice requirements under §14 UStG: every mandatory field (Pflichtangaben), invoices up to €250, Kleinunternehmer rules, e-invoicing and an example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Germany",
     related: [
       "german-invoice-template",
@@ -580,9 +580,9 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A German invoice (Rechnung) must meet §14(4) UStG: full name and address of supplier and customer, tax number or VAT ID, issue date, a unique sequential invoice number, quantity and type of goods or services, date of supply, net amount by tax rate, the VAT rate and amount (or an exemption note), and any agreed price reductions. Invoices up to 250 euros need less.</p>
+<p>A German invoice (Rechnung) must meet §14(4) UStG: full name and address of supplier and customer, tax number or VAT ID, issue date, a unique sequential invoice number, quantity and type of goods or services, date of supply, net amount by tax rate, the VAT rate and amount (or an exemption note), and any agreed price reductions. Invoices up to 250 euros need less.</p>
 
-<p>Germany is strict about invoice content because a correct invoice is the basis for the customer's input VAT deduction. A missing field can lead the tax office to refuse the client's deduction, and clients know it, so they reject incomplete invoices quickly. This guide explains every mandatory field (Pflichtangaben) with its German name, the special cases for small invoices, Kleinunternehmer and reverse charge, the e-invoicing obligation, and a worked example you can copy.</p>
+<p>Germany is strict about invoice content because a correct invoice is the basis for the customer's input VAT deduction. A missing field can lead the tax office to refuse the client's deduction, and clients know it, so they reject incomplete invoices quickly. This page explains every mandatory field (Pflichtangaben) with its German name, the special cases for small invoices, Kleinunternehmer and reverse charge, the e-invoicing obligation, and a worked example you can copy.</p>
 <p><em>This is general information, not tax advice. For your situation, check with a Steuerberater or the official sources linked below.</em></p>
 
 <h2>What is §14 UStG?</h2>
@@ -710,7 +710,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       "Free sales commission invoice template for agents and independent reps: what to include, how to calculate flat, tiered and split commissions, with examples.",
     category: "design-templates",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "real-estate-commission-invoice",
       "independent-contractor-invoice",
@@ -751,11 +751,11 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A sales commission invoice is a bill that an independent sales agent, broker or rep sends to the company they sell for (the principal) to request commission earned. It lists the sales period, each qualifying sale, the sale value, the commission rate and amount, any clawbacks or draws, the total due and payment terms.</p>
+<p>A sales commission invoice is a bill that an independent sales agent, broker or rep sends to the company they sell for (the principal) to request commission earned. It lists the sales period, each qualifying sale, the sale value, the commission rate and amount, any clawbacks or draws, the total due and payment terms.</p>
 
-<p>If you sell on behalf of other companies as a contractor, you are not on payroll, so nobody pays your commission until you ask for it in the right form. This guide gives you a sales commission invoice template layout, explains how to calculate flat, tiered and split commissions with worked numbers, and covers the common mistakes that delay commission payments.</p>
+<p>If you sell on behalf of other companies as a contractor, you are not on payroll, so nobody pays your commission until you ask for it in the right form. This article gives you a sales commission invoice template layout, explains how to calculate flat, tiered and split commissions with worked numbers, and covers the common mistakes that delay commission payments.</p>
 
-<h2>What is a sales commission invoice?</h2>
+<h2>What a sales commission invoice covers</h2>
 <p>A sales commission invoice is a request for payment of commission, a fee calculated as a percentage of sales (or a fixed amount per sale) under an agent or representation agreement. It is used by:</p>
 <ul>
 <li><strong>Independent sales reps and manufacturer's representatives</strong> who sell product lines for several brands.</li>
@@ -856,7 +856,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
 </ul>
 <p><em>This is general information, not tax advice.</em></p>
 
-<h2>Common mistakes on sales commission invoices</h2>
+<h2>Where sales commission invoices go wrong</h2>
 <ul>
 <li><strong>Calculating on gross instead of net sales</strong> when the agreement says net (after discounts, returns and freight).</li>
 <li><strong>Invoicing before the trigger</strong>, for example on order when commission is earned on customer payment.</li>
@@ -867,7 +867,7 @@ export const TEMPLATES_2026_D_POSTS: PostDraft[] = [
 <li><strong>Not following up.</strong> Commissions are easy for a principal to deprioritize; send a polite reminder the day after the due date.</li>
 </ul>
 
-<h2>Sales commission invoice checklist</h2>
+<h2>Before you send: sales commission invoice checks</h2>
 <ul>
 <li>Title "Commission Invoice", unique number, issue and due dates.</li>
 <li>Commission period and agreement reference.</li>

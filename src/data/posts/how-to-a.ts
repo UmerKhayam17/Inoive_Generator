@@ -8,7 +8,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "Learn how to make an invoice in Word from a template or a blank document: table layout, totals, numbering and PDF export, plus a faster free alternative.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "numbers-invoice-template",
       "how-to-make-an-invoice-in-excel",
@@ -58,9 +58,9 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To make an invoice in Word, open a new document, either pick an invoice template from Word's template gallery or insert a table for your line items, then add your business details, the client's billing details, a unique invoice number, the issue and due dates, each service with its quantity and rate, the total due and your payment instructions. Check every calculation by hand, then save the file as a PDF and email the PDF to your client.</p>
+<p>To make an invoice in Word, open a new document, either pick an invoice template from Word's template gallery or insert a table for your line items, then add your business details, the client's billing details, a unique invoice number, the issue and due dates, each service with its quantity and rate, the total due and your payment instructions. Check every calculation by hand, then save the file as a PDF and email the PDF to your client.</p>
 
-<p>This guide walks through both routes (starting from a Word invoice template and building one from a blank document) with a worked example, a field checklist and the mistakes that cause Word invoices to be rejected. If you would rather not format tables at all, our <a href="/invoice-generator">free invoice generator</a> does the layout and maths for you and exports a PDF in a few minutes.</p>
+<p>This article walks through both routes (starting from a Word invoice template and building one from a blank document) with a worked example, a field checklist and the mistakes that cause Word invoices to be rejected. If you would rather not format tables at all, our <a href="/invoice-generator">free invoice generator</a> does the layout and maths for you and exports a PDF in a few minutes.</p>
 
 <h2>Is Word a good tool for making an invoice?</h2>
 <p>Microsoft Word is fine for occasional, simple invoices: a single project fee, a couple of service lines, no complicated tax. It is familiar, it prints well and it lets you control fonts and spacing. The weakness is arithmetic. Word is a word processor, so line totals, subtotals and tax are typed by hand unless you set up table formula fields, and those fields do not update by themselves.</p>
@@ -159,7 +159,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "How to make an invoice in Excel step by step, with the exact formulas for line totals, subtotal, discount, tax, due date and balance due, plus PDF export tips.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "chatgpt-for-excel",
       "google-sheets-invoice-template",
@@ -189,7 +189,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
       {
         q: "Can I use Excel to make invoices for free?",
-        a: "Yes, through Excel for the web. At the time of writing, Microsoft offers a free browser version of Excel with a free Microsoft account, saving files to OneDrive. The formulas in this guide, such as SUM, ROUND and TEXT, work there too, although some advanced desktop features are missing. Check Microsoft's current pricing page for what the free version includes.",
+        a: "Yes, through Excel for the web. At the time of writing, Microsoft offers a free browser version of Excel with a free Microsoft account, saving files to OneDrive. The formulas in this article, such as SUM, ROUND and TEXT, work there too, although some advanced desktop features are missing. Check Microsoft's current pricing page for what the free version includes.",
       },
       {
         q: "Can Excel number my invoices automatically?",
@@ -209,9 +209,9 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To make an invoice in Excel, set up a header with your business and client details, an invoice number and dates, then build a line-item table with Description, Qty, Rate and Amount columns. Use <code>=B12*C12</code> for each line amount, <code>=SUM(D12:D21)</code> for the subtotal, and separate cells for discount, tax and the total due. Lock the formula cells, save a master copy, and export each finished invoice to PDF before sending.</p>
+<p>To make an invoice in Excel, set up a header with your business and client details, an invoice number and dates, then build a line-item table with Description, Qty, Rate and Amount columns. Use <code>=B12*C12</code> for each line amount, <code>=SUM(D12:D21)</code> for the subtotal, and separate cells for discount, tax and the total due. Lock the formula cells, save a master copy, and export each finished invoice to PDF before sending.</p>
 
-<p>This guide gives you a complete cell-by-cell layout, every formula you need (including tax, discount, due date and balance due), a worked example and tips for keeping a spreadsheet invoice error-free. If you would rather skip the setup, our <a href="/invoice-generator">free online invoice generator</a> already does these calculations and produces a polished PDF.</p>
+<p>This article gives you a complete cell-by-cell layout, every formula you need (including tax, discount, due date and balance due), a worked example and tips for keeping a spreadsheet invoice error-free. If you would rather skip the setup, our <a href="/invoice-generator">free online invoice generator</a> already does these calculations and produces a polished PDF.</p>
 
 <h2>Why make an invoice in Excel?</h2>
 <p>Excel's big advantage over a word processor is that it calculates. Change a quantity and the line total, subtotal, tax and amount due all update. That makes an Excel invoice template a good fit for people who bill several line items, apply tax, or like to keep their invoice history in one workbook. The trade-off is maintenance: a single broken formula or a row inserted outside the summed range can produce a wrong total that looks perfectly believable.</p>
@@ -246,7 +246,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
 <h2>How to make an invoice in Excel: step by step</h2>
 
 <h3>Step 1: Start a new workbook or template</h3>
-<p>Open Excel and either start a blank workbook or search the template gallery for "invoice". A gallery template saves time, but click into the total cells and read the formulas before trusting it. The rest of this guide assumes a blank sheet so you understand every cell.</p>
+<p>Open Excel and either start a blank workbook or search the template gallery for "invoice". A gallery template saves time, but click into the total cells and read the formulas before trusting it. The rest of this page assumes a blank sheet so you understand every cell.</p>
 
 <h3>Step 2: Build the header</h3>
 <p>Type <strong>INVOICE</strong> in A1 and make it large and bold. Add your business details in A2:A5. In the right-hand area, add labels for invoice number, issue date, terms and due date. Enter the client's legal name and billing address under a <strong>Bill to</strong> label.</p>
@@ -314,7 +314,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
 </ul>
 
 <h2>Excel vs Google Sheets for invoices</h2>
-<p>The formulas in this guide work almost identically in Google Sheets. Sheets adds cloud saving and easy sharing, plus <code>ARRAYFORMULA</code> for filling a whole column at once. Our <a href="/blog/google-sheets-invoice-template">Google Sheets invoice template guide</a> shows that version. If you are deciding between a spreadsheet and a document editor, see <a href="/blog/how-to-make-an-invoice-in-word">how to make an invoice in Word</a> for the trade-offs.</p>
+<p>The formulas in this article work almost identically in Google Sheets. Sheets adds cloud saving and easy sharing, plus <code>ARRAYFORMULA</code> for filling a whole column at once. Our <a href="/blog/google-sheets-invoice-template">Google Sheets invoice template guide</a> shows that version. If you are deciding between a spreadsheet and a document editor, see <a href="/blog/how-to-make-an-invoice-in-word">how to make an invoice in Word</a> for the trade-offs.</p>
 
 <h2>When to move beyond an Excel invoice</h2>
 <p>Excel works well until you're sending many invoices a month, chasing several late payments, or need branded layouts for different clients. At that point a dedicated tool saves time. An invoice generator gives you the same automatic subtotal, discount, tax and amount-paid fields without formulas to maintain. Need a field-by-field refresher on what every invoice must show? Read <a href="/blog/how-to-write-an-invoice">how to write an invoice</a>.</p>
@@ -330,7 +330,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "How to make an invoice in Google Docs from a template or blank doc: header, line-item table, totals, sharing and PDF download, with a worked example for 2026.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "google-sheets-invoice-template",
       "how-to-make-an-invoice-in-word",
@@ -379,7 +379,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To make an invoice in Google Docs, open a new document or an invoice template from the template gallery, add your business details and the client's billing details, insert a table for line items with Description, Qty, Rate and Amount columns, and type in the subtotal, any tax and the total due. Add your invoice number, issue date, due date and payment instructions, then download the document as a PDF and email the PDF to your client.</p>
+<p>To make an invoice in Google Docs, open a new document or an invoice template from the template gallery, add your business details and the client's billing details, insert a table for line items with Description, Qty, Rate and Amount columns, and type in the subtotal, any tax and the total due. Add your invoice number, issue date, due date and payment instructions, then download the document as a PDF and email the PDF to your client.</p>
 
 <p>Below you'll find step-by-step instructions for building a reusable Google Docs invoice template, a worked example with checked totals, and tips for sharing and storing invoices in Google Drive. If you want the totals calculated for you, our <a href="/invoice-generator">free invoice generator</a> runs in the same browser and exports a PDF in a few minutes.</p>
 
@@ -475,7 +475,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "Build a free Google Sheets invoice template with working formulas for line totals, tax, due dates and balance due, plus tips for reuse, logging and PDF export.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "notion-invoice-template",
       "how-to-make-an-invoice-in-excel",
@@ -525,9 +525,9 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A Google Sheets invoice template is a reusable spreadsheet with your business details, a line-item table and formulas that calculate each line, the subtotal, tax and total due. Build one with <code>=B12*C12</code> for line amounts, <code>=SUM(D12:D21)</code> for the subtotal and a rounded tax formula, then duplicate the tab for each new invoice and download it as a PDF to send.</p>
+<p>A Google Sheets invoice template is a reusable spreadsheet with your business details, a line-item table and formulas that calculate each line, the subtotal, tax and total due. Build one with <code>=B12*C12</code> for line amounts, <code>=SUM(D12:D21)</code> for the subtotal and a rounded tax formula, then duplicate the tab for each new invoice and download it as a PDF to send.</p>
 
-<p>This guide shows you how to build a Google Sheets invoice template from a blank sheet, gives every formula with cell references, adds an invoice log for tracking payments and finishes with a worked example. If you'd rather not maintain a spreadsheet, our <a href="/invoice-generator">free invoice generator</a> calculates the same totals and produces a designed PDF without any formulas.</p>
+<p>This article shows you how to build a Google Sheets invoice template from a blank sheet, gives every formula with cell references, adds an invoice log for tracking payments and finishes with a worked example. If you'd rather not maintain a spreadsheet, our <a href="/invoice-generator">free invoice generator</a> calculates the same totals and produces a designed PDF without any formulas.</p>
 
 <h2>Why use a Google Sheets invoice template?</h2>
 <p>Google Sheets combines the automatic maths of a spreadsheet with cloud saving and sharing. Your template is available on any device, your invoice history lives in one file, and you can add a tracking tab that shows who has paid. It's a good fit for freelancers and small businesses who are comfortable with formulas and want something free and flexible.</p>
@@ -623,7 +623,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
 </ul>
 <p>Add conditional formatting to the Status column (for example a red fill when it reads Overdue) and you have a quick visual of who to chase this week.</p>
 
-<h2>Common Google Sheets invoice mistakes</h2>
+<h2>Google Sheets invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Editing the template instead of a copy.</strong> You overwrite last month's figures and lose the record.</li>
 <li><strong>Typing into ARRAYFORMULA cells.</strong> One value in D13 breaks the whole column with an error.</li>
@@ -646,7 +646,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "How to write an invoice step by step: what to include, how to word line items, payment terms and notes, with a worked example and a free template for 2026.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-checklist", "how-to-create-an-invoice", "how-to-fill-out-an-invoice", "how-to-invoice-a-client"],
     faqs: [
       {
@@ -691,7 +691,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To write an invoice, start with the word Invoice and a unique invoice number, add the issue date and a specific due date, then list your business details and your client's billing details. Write one line for each product or service with a clear description, quantity, rate and amount, show the subtotal, any tax or discount and the total due, and finish with payment instructions and terms. Send the invoice as a PDF and keep a copy.</p>
+<p>To write an invoice, start with the word Invoice and a unique invoice number, add the issue date and a specific due date, then list your business details and your client's billing details. Write one line for each product or service with a clear description, quantity, rate and amount, show the subtotal, any tax or discount and the total due, and finish with payment instructions and terms. Send the invoice as a PDF and keep a copy.</p>
 
 <p>This article focuses on the writing itself (what to put in each section and how to word it so the invoice gets approved without questions) with a full worked example. You can follow along in our <a href="/invoice-generator">free invoice generator</a>, which lays out every field for you and calculates the totals.</p>
 
@@ -804,7 +804,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "How to fill out an invoice box by box: what goes in each field, what to leave blank, a completed example and a checklist to catch errors before sending.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "net-vs-gross-amount-on-invoice",
       "how-to-write-an-invoice",
@@ -854,7 +854,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To fill out an invoice, work through the template from top to bottom: enter your business details, the client's Bill to details, a unique invoice number, the issue date and due date, then one line per product or service with a description, quantity and rate. Add any discount, tax and shipping, confirm the total due, fill in payment instructions and notes, and save the completed invoice as a PDF.</p>
+<p>To fill out an invoice, work through the template from top to bottom: enter your business details, the client's Bill to details, a unique invoice number, the issue date and due date, then one line per product or service with a description, quantity and rate. Add any discount, tax and shipping, confirm the total due, fill in payment instructions and notes, and save the completed invoice as a PDF.</p>
 
 <p>This is a box-by-box guide for anyone holding a template (printed, spreadsheet or online) and wondering exactly what goes where. We cover every common field, what you can leave blank, a completed example and a final checklist. The quickest way to follow along is in our <a href="/invoice-generator">free invoice generator</a>, which has each of these boxes and calculates the totals as you type.</p>
 
@@ -969,7 +969,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "How to make an invoice on your phone, iPhone or Android: create, check and send a professional PDF invoice from your browser in minutes, with no app needed.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "best-invoice-apps",
       "how-to-send-an-invoice-by-text",
@@ -1020,9 +1020,9 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To make an invoice on your phone, open a free online invoice generator in your iPhone or Android browser, enter your business details and the client's details, add an invoice number, dates and line items, check the preview, then download the PDF and send it by email or your phone's share menu. It works on any modern phone, takes about five minutes and doesn't require installing an app.</p>
+<p>To make an invoice on your phone, open a free online invoice generator in your iPhone or Android browser, enter your business details and the client's details, add an invoice number, dates and line items, check the preview, then download the PDF and send it by email or your phone's share menu. It works on any modern phone, takes about five minutes and doesn't require installing an app.</p>
 
-<p>This guide covers the ways to invoice from a phone, a step-by-step walkthrough for iPhone and Android, a worked example for a job finished on site, and tips for making mobile invoicing faster. Everything below works with our <a href="/invoice-generator">free invoice generator</a>, which runs in your phone's browser with no sign-up.</p>
+<p>This article covers the ways to invoice from a phone, a step-by-step walkthrough for iPhone and Android, a worked example for a job finished on site, and tips for making mobile invoicing faster. Everything below works with our <a href="/invoice-generator">free invoice generator</a>, which runs in your phone's browser with no sign-up.</p>
 
 <h2>Why invoice from your phone?</h2>
 <p>The best moment to send an invoice is right after the job is done and the client is happy. If you're a tradesperson, cleaner, <a href="/blog/photography-invoice-template">photographer</a> or mobile service provider, that moment usually happens away from a desk. Invoicing from your phone means you don't wait until the evening (or the weekend) to bill, and every day saved at the start is a day closer to getting paid. Our guide on <a href="/blog/how-to-get-paid-faster">how to get paid faster</a> covers more ways to shorten the gap.</p>
@@ -1111,7 +1111,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "How to invoice a client for the first time: agree terms, collect billing details, create and send the invoice, follow up and record payment, with an example.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["please-find-attached-invoice", "how-to-write-an-invoice", "freelancer-invoice-guide", "how-to-send-an-invoice"],
     faqs: [
       {
@@ -1156,9 +1156,9 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To invoice a client for the first time, agree the price and payment terms in writing, collect the client's legal billing name, address and accounts payable email, then create an invoice with a unique number, issue and due dates, clear line items, the total due and payment instructions. Send it as a PDF with a short email, note the due date, and follow up politely if payment doesn't arrive on time.</p>
+<p>To invoice a client for the first time, agree the price and payment terms in writing, collect the client's legal billing name, address and accounts payable email, then create an invoice with a unique number, issue and due dates, clear line items, the total due and payment instructions. Send it as a PDF with a short email, note the due date, and follow up politely if payment doesn't arrive on time.</p>
 
-<p>This guide covers the full first-invoice process: what to settle before the work starts, what to ask the client, how to create and send the invoice, a sample email and a worked example with a deposit deducted. You can create the invoice itself in our <a href="/invoice-generator">free invoice generator</a>, no account needed.</p>
+<p>What follows covers the full first-invoice process: what to settle before the work starts, what to ask the client, how to create and send the invoice, a sample email and a worked example with a deposit deducted. You can create the invoice itself in our <a href="/invoice-generator">free invoice generator</a>, no account needed.</p>
 
 <h2>Before the work starts: agree the terms</h2>
 <p>Most first-invoice problems start before the invoice exists. Put these points in writing: a signed contract is best, an email the client replies "agreed" to is the minimum:</p>
@@ -1270,7 +1270,7 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       "How to void or cancel an invoice correctly: when to void, delete or issue a credit note, how to record it, notify the client and keep your numbering intact.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["negative-invoice", "credit-note-guide", "how-to-correct-an-invoice", "invoice-numbering-system"],
     faqs: [
       {
@@ -1315,9 +1315,9 @@ export const HOW_TO_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To void an invoice, mark it as cancelled while keeping it in your records: note "VOID", the date and the reason, keep its number in your sequence, remove its amount from the client's balance, and tell the client if they have already received it. Void only invoices that haven't been paid or reported for tax. If the invoice was paid, recorded by the client or included in a tax return, issue a credit note instead, then send a corrected invoice with a new number if needed.</p>
+<p>To void an invoice, mark it as cancelled while keeping it in your records: note "VOID", the date and the reason, keep its number in your sequence, remove its amount from the client's balance, and tell the client if they have already received it. Void only invoices that haven't been paid or reported for tax. If the invoice was paid, recorded by the client or included in a tax return, issue a credit note instead, then send a corrected invoice with a new number if needed.</p>
 
-<p>This guide explains the difference between voiding, deleting and crediting, a decision table for common situations, step-by-step instructions, a worked example and a client email. If you need to reissue a corrected bill afterwards, our <a href="/invoice-generator">free invoice generator</a> lets you create the replacement quickly and add a watermark to the cancelled copy.</p>
+<p>This article explains the difference between voiding, deleting and crediting, a decision table for common situations, step-by-step instructions, a worked example and a client email. If you need to reissue a corrected bill afterwards, our <a href="/invoice-generator">free invoice generator</a> lets you create the replacement quickly and add a watermark to the cancelled copy.</p>
 
 <h2>Void vs delete vs credit note</h2>
 <p>These three actions are often confused, but they leave very different audit trails.</p>

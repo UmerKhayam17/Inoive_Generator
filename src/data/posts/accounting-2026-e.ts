@@ -8,7 +8,7 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       "A fixed asset register template for small businesses: the fields to record, how to log depreciation and disposals, and a worked example that adds up.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-calculate-depreciation",
       "section-179-vs-bonus-depreciation",
@@ -50,9 +50,9 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A <strong>fixed asset register</strong> is a list of every long-term asset your business owns, with its ID, description, cost, purchase and in-service dates, location, depreciation method, useful life, accumulated depreciation and net book value. Update it when assets are bought, moved or sold, and reconcile its totals to your balance sheet at each close.</p>
+<p>A <strong>fixed asset register</strong> is a list of every long-term asset your business owns, with its ID, description, cost, purchase and in-service dates, location, depreciation method, useful life, accumulated depreciation and net book value. Update it when assets are bought, moved or sold, and reconcile its totals to your balance sheet at each close.</p>
 
-<p>If you have ever struggled to answer "what equipment do we actually own, and what is it worth?", a fixed asset register solves that problem. It is one of the simplest accounting records to set up and one of the most useful at tax time, during an insurance claim or when you sell the business. The supplier invoices you receive are the raw material for it, and the invoices you issue when you sell an asset close each entry out. If you invoice clients for your own work, our free <a href="/invoice-generator">invoice generator</a> handles that side; this guide covers the asset side.</p>
+<p>If you have ever struggled to answer "what equipment do we actually own, and what is it worth?", a fixed asset register solves that problem. It is one of the simplest accounting records to set up and one of the most useful at tax time, during an insurance claim or when you sell the business. The supplier invoices you receive are the raw material for it, and the invoices you issue when you sell an asset close each entry out. If you invoice clients for your own work, our free <a href="/invoice-generator">invoice generator</a> handles that side; this article covers the asset side.</p>
 
 <p>Below you will find what to record, a ready-to-copy fixed asset register template layout, a step-by-step setup process, a fully worked example with depreciation and a disposal, and the common mistakes that make registers drift away from the books.</p>
 
@@ -211,7 +211,7 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       "Budget vs actual explained: how to build a variance report, calculate dollar and percent variances, flag favorable vs unfavorable results and act on them.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "okr-examples",
       "sales-forecast",
@@ -255,11 +255,11 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A <strong>budget vs actual</strong> report puts each budgeted line beside the real result for the same period and shows the variance (actual minus budget) in dollars and percent. Label each variance favorable or unfavorable, investigate the ones above your threshold, and use the causes to adjust spending, pricing or next period's budget.</p>
+<p>A <strong>budget vs actual</strong> report puts each budgeted line beside the real result for the same period and shows the variance (actual minus budget) in dollars and percent. Label each variance favorable or unfavorable, investigate the ones above your threshold, and use the causes to adjust spending, pricing or next period's budget.</p>
 
 <p>A budget only helps if you check it. The budget vs actual comparison, often presented as a variance report, is how small business owners turn a plan into a monthly management tool. Much of the revenue side comes straight from the invoices you send, so consistent invoicing with a tool like our free <a href="/invoice-generator">invoice generator</a> makes the actual column far easier to trust.</p>
 
-<p>This guide explains the formulas, shows a complete variance report with numbers that reconcile, covers flexible budgets and volume vs rate analysis, and lists the actions that typically follow each type of variance.</p>
+<p>This article explains the formulas, shows a complete variance report with numbers that reconcile, covers flexible budgets and volume vs rate analysis, and lists the actions that typically follow each type of variance.</p>
 
 <h2>What is a budget vs actual report?</h2>
 
@@ -431,7 +431,7 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       "Vendor statement reconciliation step by step: match supplier statements to your payables ledger, explain each difference and agree the balance, with an example.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "request-missing-invoice-from-supplier",
       "statement-of-account",
@@ -474,7 +474,7 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> <strong>Vendor statement reconciliation</strong> means comparing a supplier's statement of account with your accounts payable ledger for that supplier, listing every difference (missing invoices, payments in transit, unapplied credits, duplicates, price disputes) and adjusting each side until both show the same balance. Do it monthly for key suppliers and always before paying a disputed balance.</p>
+<p><strong>Vendor statement reconciliation</strong> means comparing a supplier's statement of account with your accounts payable ledger for that supplier, listing every difference (missing invoices, payments in transit, unapplied credits, duplicates, price disputes) and adjusting each side until both show the same balance. Do it monthly for key suppliers and always before paying a disputed balance.</p>
 
 <p>Every supplier keeps its own record of what you owe. When that record and yours disagree, you either overpay, underpay or end up on credit hold. Supplier statement reconciliation is the routine check that keeps both sides aligned. If you are the one sending statements to your own customers, see our guide to the <a href="/blog/statement-of-account">statement of account</a>; this article covers the buyer's side. And when you need to invoice your own clients, our free <a href="/invoice-generator">invoice generator</a> does that part.</p>
 
@@ -638,7 +638,7 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       "Fixed price vs time and materials compared: risk, pricing, not-to-exceed caps and how to invoice each contract type, with a worked example for both.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "flat-fee-invoice",
       "time-and-materials-invoice",
@@ -686,9 +686,9 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In <strong>fixed price vs time and materials</strong>, a fixed price contract charges one agreed total for a defined scope, so the seller carries overrun risk. A time and materials (T&M) contract bills actual hours at set rates plus materials, so the buyer carries the risk, often limited by a not-to-exceed cap. Choose fixed price for clear scope, T&M for uncertain scope.</p>
+<p>In <strong>fixed price vs time and materials</strong>, a fixed price contract charges one agreed total for a defined scope, so the seller carries overrun risk. A time and materials (T&M) contract bills actual hours at set rates plus materials, so the buyer carries the risk, often limited by a not-to-exceed cap. Choose fixed price for clear scope, T&M for uncertain scope.</p>
 
-<p>The contract type you choose shapes how you quote, how you track work and how you invoice. Get it wrong and you either work for a fraction of your rate or lose the client over a surprise bill. This guide compares fixed price and time and materials contracts side by side, runs the same project through both models with real numbers, and shows how T&M contract invoicing and fixed fee invoicing look in practice. Either way, you can produce the invoices with our free <a href="/invoice-generator">invoice generator</a>.</p>
+<p>The contract type you choose shapes how you quote, how you track work and how you invoice. Get it wrong and you either work for a fraction of your rate or lose the client over a surprise bill. The article below compares fixed price and time and materials contracts side by side, runs the same project through both models with real numbers, and shows how T&M contract invoicing and fixed fee invoicing look in practice. Either way, you can produce the invoices with our free <a href="/invoice-generator">invoice generator</a>.</p>
 
 <h2>Fixed price vs time and materials at a glance</h2>
 
@@ -881,7 +881,7 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       "Net amount vs gross amount on an invoice explained: what net, gross, subtotal and total mean, how tax and discounts fit in, with a worked example that adds up.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-fill-out-an-invoice",
       "reverse-sales-tax-calculation",
@@ -927,9 +927,9 @@ export const ACCOUNTING_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> On an invoice, the <strong>net amount</strong> is the value of goods or services before tax, after discounts. The <strong>gross amount</strong> is the net amount plus sales tax or VAT. So net vs gross amount on an invoice comes down to tax: net excludes it, gross includes it. Shipping, deposits and withholding can then move the final balance due.</p>
+<p>On an invoice, the <strong>net amount</strong> is the value of goods or services before tax, after discounts. The <strong>gross amount</strong> is the net amount plus sales tax or VAT. So net vs gross amount on an invoice comes down to tax: net excludes it, gross includes it. Shipping, deposits and withholding can then move the final balance due.</p>
 
-<p>Invoices are full of totals: subtotal, net, tax, gross, total, amount paid, balance due. Mix them up and you charge the wrong tax, record the wrong revenue or argue with a client about what is owed. This guide explains each term, shows the order in which they are calculated, and works through a complete example using the same calculation our free <a href="/invoice-generator">invoice generator</a> performs.</p>
+<p>Invoices are full of totals: subtotal, net, tax, gross, total, amount paid, balance due. Mix them up and you charge the wrong tax, record the wrong revenue or argue with a client about what is owed. The article below explains each term, shows the order in which they are calculated, and works through a complete example using the same calculation our free <a href="/invoice-generator">invoice generator</a> performs.</p>
 
 <p>If you are new to invoice layout generally, our box-by-box guide on <a href="/blog/how-to-fill-out-an-invoice">how to fill out an invoice</a> is a good companion to this one.</p>
 

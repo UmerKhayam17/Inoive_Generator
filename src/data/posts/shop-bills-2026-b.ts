@@ -8,7 +8,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
       "Boutique invoice template for custom outfits and ready stock: measurements, fabric, advance and balance, trial dates and alterations, with a filled sample bill.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["clothing-store-bill-format", "alterations-tailoring-invoice-template", "deposit-invoice"],
     faqs: [
       {
@@ -35,7 +35,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>A bride books a lehenga in March for a December wedding, pays half up front, comes for two trials, changes the sleeve length, and collects the outfit a week before the event. A boutique invoice template has to capture all of that: the design, the measurements, the advance, the trial dates, any extra work and the balance at collection. A plain shop bill cannot.</p>
 
-<p>This guide shows what a boutique invoice should contain for both ready-to-wear and made-to-order sales, a filled example with an advance and balance, how to handle alterations and design changes, and what to watch for on tax.</p>
+<p>The article below shows what a boutique invoice should contain for both ready-to-wear and made-to-order sales, a filled example with an advance and balance, how to handle alterations and design changes, and what to watch for on tax.</p>
 
 <h2>Two kinds of boutique sale, two kinds of document</h2>
 <p><strong>Ready-to-wear sales</strong> work like any clothing shop: the customer picks a piece, pays and leaves. A standard bill with article code, size, colour and price is enough, and our <a href="/blog/clothing-store-bill-format">clothing store bill format</a> covers that layout.</p>
@@ -120,7 +120,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
 </ul>
 <p>This is general information, not tax advice. When in doubt, ask an accountant how your custom work should be described and taxed.</p>
 
-<h2>How to create a boutique invoice step by step</h2>
+<h2>Step by step: writing a boutique invoice</h2>
 <ol>
 <li><strong>At booking</strong>, fill in the order slip: design reference, fabric, measurements, price breakdown, trial and delivery dates, and the advance amount. Get the customer's signature or WhatsApp confirmation.</li>
 <li><strong>Issue a receipt</strong> for the advance with the order number on it.</li>
@@ -129,7 +129,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Send a PDF</strong> to the customer; our guide to <a href="/blog/how-to-send-invoice-on-whatsapp">sending an invoice on WhatsApp</a> covers the details.</li>
 </ol>
 
-<h2>Common mistakes on boutique invoices</h2>
+<h2>Where boutique invoices go wrong</h2>
 <ul>
 <li><strong>One line for everything</strong> ("Bridal dress 51,200"), which makes it impossible to discuss what a change will cost.</li>
 <li><strong>No record of the advance</strong> on the final invoice, leading to arguments about how much is left to pay.</li>
@@ -172,7 +172,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
       "Hospital bill format explained: the sections an itemized inpatient bill should have, a filled sample with advance and insurance, GST on room rent and US rules.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["pharmacy-bill-format", "medical-invoice-template", "superbill-template"],
     faqs: [
@@ -322,7 +322,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
       "Lab test bill format for pathology and diagnostic centres: patient, sample ID and test code fields, a filled sample with package discount, and tax notes.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["hospital-bill-format", "doctor-consultation-receipt", "medical-invoice-template"],
     faqs: [
@@ -478,7 +478,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
       "Cash sale vs credit sale invoice: how the format, payment terms, journal entries and tax timing differ, with worked examples and a side-by-side comparison.",
     category: "comparisons",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["customer-ledger-format", "cash-memo-format", "invoice-payment-terms"],
     faqs: [
@@ -601,7 +601,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Send statements monthly</strong> and stop credit if the balance passes the limit or goes overdue.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Marking a credit invoice "Paid"</strong> by reusing a cash template.</li>
 <li><strong>No due date</strong>, which turns "pay later" into "pay whenever".</li>
@@ -637,7 +637,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
       "Digital khata vs invoice app for shops: what each does, a side-by-side comparison, when a khata is enough, when you need proper invoices, and how to use both.",
     category: "comparisons",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["best-invoice-apps", "customer-ledger-format", "how-to-send-invoice-on-whatsapp"],
     faqs: [
@@ -745,7 +745,7 @@ export const SHOP_BILLS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Growing business with purchases, stock and staff:</strong> consider accounting software. Our comparison of an <a href="/blog/invoice-generator-vs-accounting-software">invoice generator vs accounting software</a> explains when to move up.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Using the khata as the only record</strong> for large B2B sales, then having no itemised proof in a dispute.</li>
 <li><strong>Entering khata amounts without references</strong>, so payments cannot be matched to bills.</li>

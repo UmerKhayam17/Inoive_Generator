@@ -8,7 +8,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
       "How the VAT Flat Rate Scheme works: who can join, flat rate VAT percentages by trade, the 16.5% limited cost trader test, invoicing rules and a worked example.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: ["vat-registration-threshold-uk", "how-to-file-vat-return-uk", "vat-invoice-guide"],
     faqs: [
@@ -52,7 +52,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>The <strong>VAT Flat Rate Scheme</strong> lets small UK VAT-registered businesses with VAT taxable turnover of £150,000 or less pay HMRC a fixed percentage of their VAT-inclusive turnover instead of working out output tax minus input tax. You still charge customers the normal VAT rate, usually 20%, but you keep the difference between what you charge and what you pay.</p>
 
-<p>The trade-off is that you generally cannot reclaim VAT on purchases. This guide explains who can join, the flat rate VAT percentages for common trades, the 16.5% limited cost trader rule, how to invoice correctly while on the scheme, and a worked example showing when it saves money and when it does not. Figures are taken from HMRC guidance at the time of writing (October 2026).</p>
+<p>The trade-off is that you generally cannot reclaim VAT on purchases. This article explains who can join, the flat rate VAT percentages for common trades, the 16.5% limited cost trader rule, how to invoice correctly while on the scheme, and a worked example showing when it saves money and when it does not. Figures are taken from HMRC guidance at the time of writing (October 2026).</p>
 
 <p><strong>Important:</strong> this is general information, not tax advice. Whether the scheme suits you depends on your costs and customers, so check with a qualified accountant or tax adviser before applying.</p>
 
@@ -220,7 +220,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
 
 <p>That last point matters for anyone with large zero-rated or exempt sales, such as exports. Those sales are still included in flat-rate turnover, so you pay a percentage on income that carries no VAT. In that situation the scheme can be costly.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Frequent errors and how to prevent them</h2>
 
 <ul>
 <li>Applying the flat rate to net sales instead of VAT-inclusive turnover.</li>
@@ -245,7 +245,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
       "The VAT cash accounting scheme explained: pay VAT only when customers pay you, the £1.35m entry and £1.6m exit thresholds, exclusions and a worked example.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: ["vat-flat-rate-scheme", "how-to-file-vat-return-uk", "cash-vs-accrual-accounting"],
     faqs: [
@@ -289,7 +289,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>The <strong>VAT cash accounting scheme</strong> lets UK businesses with VAT taxable turnover of £1.35 million or less pay VAT on sales when their customers actually pay, and reclaim VAT on purchases when they pay their suppliers. Under standard VAT accounting, VAT is due based on invoice dates, even if the invoice is still unpaid.</p>
 
-<p>For a small business waiting 60 or 90 days for payment, that difference can decide whether a VAT bill is paid from cash in the bank or from an overdraft. This guide explains how cash accounting compares with standard VAT accounting, the £1.35m and £1.6m thresholds, which transactions are excluded, how joining and leaving work, and a worked example with real numbers.</p>
+<p>For a small business waiting 60 or 90 days for payment, that difference can decide whether a VAT bill is paid from cash in the bank or from an overdraft. This page explains how cash accounting compares with standard VAT accounting, the £1.35m and £1.6m thresholds, which transactions are excluded, how joining and leaving work, and a worked example with real numbers.</p>
 
 <p><strong>Note:</strong> this is general guidance based on HMRC's GOV.UK pages at the time of writing (October 2026), not tax advice. Check the current rules and speak to a qualified accountant before changing how you account for VAT.</p>
 
@@ -461,7 +461,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
       "How the UK £1,000 trading allowance works for side income in 2026: when to tell HMRC, allowance vs expenses, platform reporting and the planned £3,000 limit.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "self-assessment-tax-return-uk",
@@ -509,7 +509,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>The UK <strong>trading allowance</strong> is a £1,000 tax-free exemption for individuals' gross trading income each tax year. If your side income from selling goods, freelancing or casual services is £1,000 or less before expenses, you normally pay no tax on it and do not need to tell HMRC. Above £1,000, you must register for Self Assessment, but you can still deduct the £1,000 instead of your actual expenses.</p>
 
-<p>This guide covers who can use it, how to choose between the allowance and real expenses, how HMRC reporting rules for digital platforms work, and what the announced £3,000 reporting threshold actually means. It reflects HMRC guidance at the time of writing (October 2026). It is general information, not tax advice; check your own position with HMRC or a qualified accountant.</p>
+<p>This article covers who can use it, how to choose between the allowance and real expenses, how HMRC reporting rules for digital platforms work, and what the announced £3,000 reporting threshold actually means. It reflects HMRC guidance at the time of writing (October 2026). It is general information, not tax advice; check your own position with HMRC or a qualified accountant.</p>
 
 <h2>How the trading allowance works</h2>
 
@@ -668,7 +668,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
       "UK corporation tax rates for 2026/27: the 19% small profits rate, 25% main rate, marginal relief with worked examples, deadlines and associated companies.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "how-to-set-up-a-limited-company",
@@ -717,7 +717,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>UK <strong>corporation tax rates</strong> for the financial year starting 1 April 2026 are 19% for companies with taxable profits of £50,000 or less and 25% for profits over £250,000. Companies in between pay the 25% main rate reduced by marginal relief, which gives an effective rate between 19% and 25% and a marginal rate of 26.5% on profits in that band.</p>
 
-<p>This guide explains how the small profits rate and marginal relief work, with worked examples, how associated companies and short accounting periods change the limits, and when you must pay and file. Figures come from GOV.UK and HMRC guidance at the time of writing (October 2026). This is general information, not tax advice, so check your own calculation with an accountant.</p>
+<p>This article explains how the small profits rate and marginal relief work, with worked examples, how associated companies and short accounting periods change the limits, and when you must pay and file. Figures come from GOV.UK and HMRC guidance at the time of writing (October 2026). This is general information, not tax advice, so check your own calculation with an accountant.</p>
 
 <h2>Corporation tax rates for 2026/27 at a glance</h2>
 
@@ -913,7 +913,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
       "How the EU VAT One Stop Shop works: Union, non-Union and IOSS schemes, the €10,000 distance selling threshold, filing deadlines, examples and ViDA changes.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "European Union",
     related: [
       "eu-vat-rates-2026",
@@ -962,7 +962,7 @@ export const UK_EU_TAX_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>The EU <strong>VAT One Stop Shop</strong> (OSS) lets businesses selling goods or services to consumers in other EU countries report and pay the VAT owed in each of those countries through one quarterly return filed in a single member state. Above the €10,000 EU distance selling threshold, you charge VAT at the customer's country rate, and OSS saves you from registering for VAT in every country you sell to.</p>
 
-<p>This guide explains the three OSS schemes, including the Import One Stop Shop (IOSS), how the €10,000 threshold works, deadlines, a worked example and what the EU's VAT in the Digital Age (ViDA) package changes from 2027 and 2028. It is based on European Commission guidance at the time of writing (October 2026). It is general information, not tax advice; check with a qualified VAT adviser before you register.</p>
+<p>This article explains the three OSS schemes, including the Import One Stop Shop (IOSS), how the €10,000 threshold works, deadlines, a worked example and what the EU's VAT in the Digital Age (ViDA) package changes from 2027 and 2028. It is based on European Commission guidance at the time of writing (October 2026). It is general information, not tax advice; check with a qualified VAT adviser before you register.</p>
 
 <h2>What the VAT One Stop Shop covers</h2>
 

@@ -9,7 +9,7 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "General",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "japan-qualified-invoice-system",
       "canada-gst-hst-invoice-requirements",
@@ -52,15 +52,15 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
       },
       {
         q: "How do I check whether my invoice meets local requirements?",
-        a: "Compare it against the tax authority's official guidance for that country, not a third-party summary, because rules and thresholds change. Use the checklist in this guide as a starting point, then confirm with HMRC, the IRS and your state, the EU member state's tax office, the FTA, ZATCA, FBR, CBIC, the ATO or the CRA. For high-value or regular cross-border work, a short review with a local accountant is worth the fee.",
+        a: "Compare it against the tax authority's official guidance for that country, not a third-party summary, because rules and thresholds change. Use the checklist in this article as a starting point, then confirm with HMRC, the IRS and your state, the EU member state's tax office, the FTA, ZATCA, FBR, CBIC, the ATO or the CRA. For high-value or regular cross-border work, a short review with a local accountant is worth the fee.",
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Invoice requirements by country share a common core: a unique invoice number, issue date, seller and buyer details, a description of the goods or services, quantities, prices and the total. VAT and GST countries add mandatory invoice fields such as tax registration numbers, the tax rate and tax amount per rate, and sometimes e-invoicing, QR codes or local-currency totals.</p>
+<p>Invoice requirements by country share a common core: a unique invoice number, issue date, seller and buyer details, a description of the goods or services, quantities, prices and the total. VAT and GST countries add mandatory invoice fields such as tax registration numbers, the tax rate and tax amount per rate, and sometimes e-invoicing, QR codes or local-currency totals.</p>
 
 <p>If you sell to clients in more than one country, you quickly discover that "a proper invoice" means slightly different things in London, Dubai, Riyadh, Karachi, Mumbai, Sydney and Toronto. This hub compares the invoice requirements by country for nine major jurisdictions in one table, explains the extra fields each one adds, and points you to our detailed country guides. When you are ready to build one, the <a href="/invoice-generator">free invoice generator</a> lets you add tax IDs, per-line tax and custom notes, then download a PDF created in your browser.</p>
 
-<p><strong>Important:</strong> This guide is general information, not tax or legal advice. Invoice rules, tax rates and e-invoicing deadlines change often. Always confirm the current rules with the relevant tax authority or a qualified adviser before relying on any format.</p>
+<p><strong>Important:</strong> This article is general information, not tax or legal advice. Invoice rules, tax rates and e-invoicing deadlines change often. Always confirm the current rules with the relevant tax authority or a qualified adviser before relying on any format.</p>
 
 <h2>The universal core: fields almost every invoice needs</h2>
 <p>Before looking at local differences, it helps to know what nearly every tax authority expects. If your invoice contains the fields below, you are most of the way to compliance anywhere:</p>
@@ -184,7 +184,7 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
     category: "comparisons",
     jurisdiction: "General",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-calculate-gst",
       "australia-gst-registration",
@@ -232,9 +232,9 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Sales tax vs VAT vs GST comes down to where the tax is collected. Sales tax is charged once, at the final sale to the consumer. VAT and GST are charged at every stage of the supply chain, with registered businesses reclaiming the tax they paid on purchases. GST is essentially VAT under another name. All three are paid by the end consumer.</p>
+<p>Sales tax vs VAT vs GST comes down to where the tax is collected. Sales tax is charged once, at the final sale to the consumer. VAT and GST are charged at every stage of the supply chain, with registered businesses reclaiming the tax they paid on purchases. GST is essentially VAT under another name. All three are paid by the end consumer.</p>
 
-<p>If you invoice clients in different countries, you will meet all three terms, sometimes on the same day. A US client expects state sales tax on a separate line, a UK client expects VAT with your VAT number, and an Australian or Indian client expects GST with an ABN or GSTIN. This guide explains sales tax vs VAT vs GST in plain language, shows how each one moves through a supply chain with real numbers, and covers what each tax means for the invoices you send. You can apply any rate in the <a href="/invoice-generator">free invoice generator</a>, which shows tax as its own line.</p>
+<p>If you invoice clients in different countries, you will meet all three terms, sometimes on the same day. A US client expects state sales tax on a separate line, a UK client expects VAT with your VAT number, and an Australian or Indian client expects GST with an ABN or GSTIN. This post explains sales tax vs VAT vs GST in plain language, shows how each one moves through a supply chain with real numbers, and covers what each tax means for the invoices you send. You can apply any rate in the <a href="/invoice-generator">free invoice generator</a>, which shows tax as its own line.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Rates, thresholds and rules for each tax change regularly and differ by country, state and province. Check the current rules with the relevant tax authority or a qualified adviser.</p>
 
@@ -324,7 +324,7 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
 <li>Check rates when they change, and keep invoices for the required period.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Treating VAT like sales tax.</strong> Businesses new to VAT sometimes forget to reclaim input tax, or charge VAT before registering.</li>
 <li><strong>Treating sales tax like VAT.</strong> US sellers sometimes expect to reclaim sales tax paid on business purchases; usually they cannot.</li>
@@ -347,7 +347,7 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "General",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "mexico-cfdi-invoice",
       "tds-on-professional-fees",
@@ -395,9 +395,9 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Withholding tax on an invoice is income tax that your client deducts from the payment and sends to the tax authority on your behalf. Your invoice normally still shows the full gross amount plus any VAT or GST; the client pays the total minus the withholding tax and gives you a certificate so you can claim it as a credit.</p>
+<p>Withholding tax on an invoice is income tax that your client deducts from the payment and sends to the tax authority on your behalf. Your invoice normally still shows the full gross amount plus any VAT or GST; the client pays the total minus the withholding tax and gives you a certificate so you can claim it as a credit.</p>
 
-<p>Withholding tax (WHT) confuses many freelancers and small businesses because the money that reaches the bank does not match the invoice. A Pakistani supplier sees income tax deducted by a corporate buyer, an Indian consultant sees TDS taken from professional fees, and a foreign contractor billing a Saudi company finds 5% missing. None of that is a payment error: it is withholding tax on the invoice, applied by the payer. This guide explains how WHT works, how to show it, how to reconcile the shortfall, and how to use tax treaties to reduce it. If you need the invoice itself, the <a href="/invoice-generator">free invoice generator</a> builds one in your browser with notes for withholding wording.</p>
+<p>Withholding tax (WHT) confuses many freelancers and small businesses because the money that reaches the bank does not match the invoice. A Pakistani supplier sees income tax deducted by a corporate buyer, an Indian consultant sees TDS taken from professional fees, and a foreign contractor billing a Saudi company finds 5% missing. None of that is a payment error: it is withholding tax on the invoice, applied by the payer. This article explains how WHT works, how to show it, how to reconcile the shortfall, and how to use tax treaties to reduce it. If you need the invoice itself, the <a href="/invoice-generator">free invoice generator</a> builds one in your browser with notes for withholding wording.</p>
 
 <p><strong>Important:</strong> This article is general information, not tax advice. Withholding rates, thresholds and certificate rules vary by country, payment type and the payee's status, and they change in annual budgets. Confirm the current rate with the tax authority or an adviser before relying on any figure here.</p>
 
@@ -503,7 +503,7 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "General",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-long-to-keep-invoices", "invoice-numbering-system", "bookkeeping-basics"],
     faqs: [
       {
@@ -544,9 +544,9 @@ export const TAX_COMPLIANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Tax audit preparation for invoices means making sure every sales and purchase invoice is complete, numbered without unexplained gaps, stored where you can find it, and reconciled to your tax returns and bank statements. If you can show that your invoices add up to what you reported, most invoice audit questions are quick to answer.</p>
+<p>Tax audit preparation for invoices means making sure every sales and purchase invoice is complete, numbered without unexplained gaps, stored where you can find it, and reconciled to your tax returns and bank statements. If you can show that your invoices add up to what you reported, most invoice audit questions are quick to answer.</p>
 
-<p>A letter from a tax authority is stressful, but the outcome of an invoice audit often depends less on the auditor than on the state of your records. Auditors look for consistency: invoices that match returns, numbering that accounts for every sale, tax charged at the right rate and expenses backed by valid supplier invoices. This guide explains what auditors typically check, how to run the reconciliations yourself, a worked example, and a checklist for tax audit preparation that works whether you have weeks of notice or a few days. If you are still creating invoices by hand, the <a href="/invoice-generator">free invoice generator</a> produces consistent, numbered PDFs in your browser.</p>
+<p>A letter from a tax authority is stressful, but the outcome of an invoice audit often depends less on the auditor than on the state of your records. Auditors look for consistency: invoices that match returns, numbering that accounts for every sale, tax charged at the right rate and expenses backed by valid supplier invoices. The article below explains what auditors typically check, how to run the reconciliations yourself, a worked example, and a checklist for tax audit preparation that works whether you have weeks of notice or a few days. If you are still creating invoices by hand, the <a href="/invoice-generator">free invoice generator</a> produces consistent, numbered PDFs in your browser.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Audit procedures, retention periods and penalty rules vary by country. If you receive an audit notice, read it carefully, note the deadlines and consider professional representation.</p>
 

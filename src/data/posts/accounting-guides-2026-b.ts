@@ -8,7 +8,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "Set up a chart of accounts for a small business: the five account types, a numbering system that scales, a sample chart you can copy and rules to keep it clean.",
     category: "guides",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-expense-categories",
       "general-ledger",
@@ -50,12 +50,12 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
       },
       {
         q: "Where do I get a chart of accounts template?",
-        a: "Most accounting software creates a default chart when you set up a company, often based on your industry. That default is a reasonable start, but review it: delete or deactivate accounts you will never use and add the ones your business needs. The sample chart in this guide is another starting point. Whichever template you use, check the expense categories against the lines on your tax return so year-end reporting is straightforward.",
+        a: "Most accounting software creates a default chart when you set up a company, often based on your industry. That default is a reasonable start, but review it: delete or deactivate accounts you will never use and add the ones your business needs. The sample chart in this page is another starting point. Whichever template you use, check the expense categories against the lines on your tax return so year-end reporting is straightforward.",
       },
     ],
     content: `
 <p>A <strong>chart of accounts</strong> is the numbered list of every account a business uses to record transactions, grouped into five types: assets, liabilities, equity, revenue and expenses. Each account gets a name and a code, such as 1200 Accounts Receivable. Your software posts every invoice, bill and payment to these accounts, and your financial statements are built from their balances.</p>
-<p>This guide shows you how to design one from scratch: which account types you need, how to number them so the list can grow, a full sample chart for a small service business, and how invoices flow into the accounts. If you are new to the underlying system, read our guide to <a href="/blog/double-entry-bookkeeping">double-entry bookkeeping</a> first, because every account in the chart works on debits and credits.</p>
+<p>This article shows you how to design one from scratch: which account types you need, how to number them so the list can grow, a full sample chart for a small service business, and how invoices flow into the accounts. If you are new to the underlying system, read our guide to <a href="/blog/double-entry-bookkeeping">double-entry bookkeeping</a> first, because every account in the chart works on debits and credits.</p>
 
 <h2>What a chart of accounts does</h2>
 <p>Every transaction has to land somewhere. When you send a client an invoice for $2,000, your books need to know that receivables went up and revenue went up. When you pay rent, cash goes down and rent expense goes up. The chart is the menu of places a transaction can land.</p>
@@ -221,7 +221,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
 <li><strong>Review yearly.</strong> Before closing the year, look for accounts with tiny balances, catch-all accounts that have grown too large, and anything named "Miscellaneous" holding more than a small share of expenses.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Recording sales tax as income.</strong> It belongs in a liability account until you pay it over.</li>
 <li><strong>Creating an account per customer or supplier.</strong> Use the receivables and payables sub-ledgers instead.</li>
@@ -241,7 +241,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "What accrued expenses are, how they differ from accounts payable, and how to record the accrued liabilities journal entry, with worked examples and reversals.",
     category: "guides",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "deferred-revenue-vs-accrued-revenue",
       "journal-entries",
@@ -287,7 +287,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
     ],
     content: `
 <p><strong>Accrued expenses</strong> are costs your business has incurred during a period but has not yet been invoiced for or paid by the period end. Typical examples are unpaid wages, loan interest and utilities used but not yet billed. You record them by debiting an expense account and crediting a liability called accrued expenses or accrued liabilities, then clear the liability when you pay.</p>
-<p>This guide explains when to accrue, how accruals differ from accounts payable, and how to post the accrued liabilities journal entry with three worked examples. It assumes you are comfortable with debits and credits; if not, start with our guide to <a href="/blog/double-entry-bookkeeping">double-entry bookkeeping</a>.</p>
+<p>This article explains when to accrue, how accruals differ from accounts payable, and how to post the accrued liabilities journal entry with three worked examples. It assumes you are comfortable with debits and credits; if not, start with our guide to <a href="/blog/double-entry-bookkeeping">double-entry bookkeeping</a>.</p>
 
 <h2>Why accrued expenses exist: the matching principle</h2>
 <p>Accrual accounting records income when it is earned and costs when they are incurred, regardless of when cash moves. The aim is to match each period's revenue with the costs of earning it. If your staff work the last week of December but are paid in January, that labor helped produce December's revenue, so the cost belongs in December.</p>
@@ -438,7 +438,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
 </ol>
 <p>These steps fit naturally into a wider <a href="/blog/month-end-close-checklist">month-end close checklist</a>. Accruals are one of the most common sources of difference at close, so it pays to make them routine.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Double counting.</strong> Accruing an expense and then recording the full invoice without reversing or clearing the accrual.</li>
 <li><strong>Stale accruals.</strong> Balances that sit for months because nobody cleared them when the bill arrived. Review the account every month.</li>
@@ -458,7 +458,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "How to record prepaid expenses, with the prepaid expense journal entry, a 12-month amortization schedule, partial-month examples and balance sheet treatment.",
     category: "guides",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["accrued-expenses", "journal-entries", "balance-sheet-small-business"],
     faqs: [
       {
@@ -500,7 +500,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
     ],
     content: `
 <p><strong>Prepaid expenses</strong> are payments you make in advance for goods or services that will benefit future periods, such as an annual insurance premium or a yearly software plan. You record the payment as an asset, then move a slice to expense each month as the benefit is used. The tool that keeps track of those slices is an amortization schedule.</p>
-<p>This guide covers the prepaid expense journal entry, a full 12-month amortization schedule, partial-month and multi-year examples, and how prepayments appear on the balance sheet. It builds on the basics in our <a href="/blog/journal-entries">journal entries guide</a>.</p>
+<p>The article below covers the prepaid expense journal entry, a full 12-month amortization schedule, partial-month and multi-year examples, and how prepayments appear on the balance sheet. It builds on the basics in our <a href="/blog/journal-entries">journal entries guide</a>.</p>
 
 <h2>Why prepaid expenses are not expensed immediately</h2>
 <p>Under accrual accounting, costs are recognized in the period they help produce revenue. If you pay $7,200 in January for a year of insurance, all 12 months benefit from that cover. Expensing the full $7,200 in January would make January look like a loss-making month and the next 11 months look unusually cheap.</p>
@@ -664,7 +664,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
 <h2>A note on tax treatment</h2>
 <p>Book treatment and tax treatment of prepaid expenses can differ. Some tax systems let you deduct short prepayments when paid; others require you to spread them over the period of benefit. In the United States, for instance, a 12-month rule can allow some prepayments to be deducted in the year paid if the benefit does not extend too far into the future, subject to conditions. Rules vary by country and by accounting method, so check with a qualified tax adviser before claiming a large prepayment in one year.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Expensing an annual payment in full</strong>, which distorts monthly profit and margins.</li>
 <li><strong>Forgetting to amortize</strong>, leaving an asset on the balance sheet long after the cover has expired.</li>
@@ -685,7 +685,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "Understand retained earnings: the formula, how to prepare a statement of retained earnings, closing entries, negative balances and worked examples with numbers.",
     category: "guides",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["409a-valuation", "owners-equity", "balance-sheet-small-business", "general-ledger", "trial-balance"],
     faqs: [
       {
@@ -727,7 +727,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
     ],
     content: `
 <p><strong>Retained earnings</strong> are the cumulative profits a company has kept since it began, after paying dividends to shareholders. The formula is simple: beginning balance plus net income minus dividends equals ending balance. The figure sits in the equity section of the balance sheet and links the income statement to the balance sheet each year.</p>
-<p>This guide shows the retained earnings formula with worked numbers, how to prepare a statement of retained earnings, the closing entries that move profit into equity, and how the picture differs for sole traders and partnerships. It complements our guides to the <a href="/blog/balance-sheet-small-business">small business balance sheet</a> and the <a href="/blog/general-ledger">general ledger</a>.</p>
+<p>This post shows the retained earnings formula with worked numbers, how to prepare a statement of retained earnings, the closing entries that move profit into equity, and how the picture differs for sole traders and partnerships. It complements our guides to the <a href="/blog/balance-sheet-small-business">small business balance sheet</a> and the <a href="/blog/general-ledger">general ledger</a>.</p>
 
 <h2>What the balance represents</h2>
 <p>Think of the equity section as the owners' claim on the business. It has two main sources:</p>
@@ -875,7 +875,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
 <p>For Brightline: ($36,500 - $12,000) / $36,500 = $24,500 / $36,500 = about 67.1%. The other 32.9% was paid out, which is the dividend payout ratio. A business planning to hire, buy equipment or build a cash buffer will usually keep a higher share. There is no universally correct level; it depends on your growth plans, debts and what owners need.</p>
 <p>A useful habit is to decide the dividend after looking at three numbers together: this year's profit, the cash the business needs over the next six to twelve months, and the accumulated profit available. A company can be profitable on paper and still short of cash if customers pay slowly, so a payout that looks affordable from the profit and loss may not be from the bank balance.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Treating the balance as available cash.</strong> Check the bank and the cash flow statement before planning a dividend.</li>
 <li><strong>Posting day-to-day transactions directly to equity.</strong> Only closing entries, dividends and genuine prior period corrections should touch the account.</li>
@@ -895,7 +895,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "The accounts payable process explained step by step, from supplier invoice to payment, with AP workflow controls, journal entries and early-payment discounts.",
     category: "guides",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-received-acknowledgement-email",
       "invoice-processing",
@@ -944,7 +944,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
     ],
     content: `
 <p>The <strong>accounts payable process</strong> is the sequence of steps a business follows to receive, check, approve, record and pay supplier invoices. A typical flow runs: set up the supplier, order, receive the goods, receive the invoice, match it, approve it, record it, then schedule and make payment. Done well, it ensures you pay only for what you ordered and received, on time, and once.</p>
-<p>This guide walks through each step, shows the journal entries with a worked example from invoice to payment, and explains the controls that stop errors and fraud. For the receivables side of the same transactions, see our guide to <a href="/blog/accounts-payable-vs-accounts-receivable">accounts payable vs accounts receivable</a>.</p>
+<p>The article below walks through each step, shows the journal entries with a worked example from invoice to payment, and explains the controls that stop errors and fraud. For the receivables side of the same transactions, see our guide to <a href="/blog/accounts-payable-vs-accounts-receivable">accounts payable vs accounts receivable</a>.</p>
 
 <h2>The AP workflow steps at a glance</h2>
 <table>
@@ -1081,7 +1081,7 @@ export const ACCOUNTING_GUIDES_2026_B_POSTS: PostDraft[] = [
 </table>
 <p>Whatever the size, the accounts payable process has the same purpose: pay the right amount, to the right supplier, at the right time. As volume grows, it is worth measuring how well it does that. Our <a href="/blog/accounts-payable-kpis">accounts payable KPIs</a> guide explains metrics such as cost per invoice, days payable outstanding and exception rate.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Invoices scattered across inboxes</strong>, so some are paid late and some are never recorded.</li>
 <li><strong>Paying on receipt</strong> instead of on the due date, which gives away free credit.</li>

@@ -8,7 +8,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
       "Form 5472 for foreign-owned single-member US LLCs: who files, the pro forma 1120, what counts as a reportable transaction, deadlines and the $25,000 penalty.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["how-to-file-taxes-as-an-llc", "how-to-get-an-ein", "wyoming-vs-delaware-llc"],
     faqs: [
@@ -40,7 +40,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Form 5472 is the information return a foreign-owned single-member US LLC must file every year to report money and other transactions between the LLC and its foreign owner or other related parties. Because the LLC is a disregarded entity, it attaches the 5472 to a mostly blank "pro forma" Form 1120 and faxes or mails the package to a special IRS unit. There is usually no tax due, but the penalty for missing it starts at $25,000, which makes it the most important deadline for non-resident LLC owners.</p>
 
-<p>This guide is for freelancers, agencies and online sellers outside the US who formed a Delaware, Wyoming or other state LLC to invoice US clients or use US payment platforms. It explains who files, what counts as a reportable transaction, how to fill in the form, a worked example with numbers, and the mistakes that cause penalty notices. It is general information, not tax or legal advice; a US tax professional who works with foreign owners can confirm how the rules apply to you.</p>
+<p>The article below is for freelancers, agencies and online sellers outside the US who formed a Delaware, Wyoming or other state LLC to invoice US clients or use US payment platforms. It explains who files, what counts as a reportable transaction, how to fill in the form, a worked example with numbers, and the mistakes that cause penalty notices. It is general information, not tax or legal advice; a US tax professional who works with foreign owners can confirm how the rules apply to you.</p>
 
 <h2>Who must file Form 5472?</h2>
 <p>Form 5472 has two groups of filers:</p>
@@ -124,7 +124,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
       "How non-residents form a US LLC from abroad in 2026: choosing a state, registered agent, EIN without an SSN, banking, taxes, Form 5472 and yearly costs.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["how-to-start-an-llc", "wyoming-vs-delaware-llc", "registered-agent"],
     faqs: [
@@ -156,7 +156,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
     content: `
 <p>A non-resident can form a US LLC entirely online, from anywhere, without visiting the US or holding a visa. You choose a state, hire a registered agent there, file the articles of organization, get an EIN from the IRS without an SSN, and then open banking and payment accounts. The harder part is what comes after: yearly state fees, the Form 5472 filing, and paying tax correctly at home.</p>
 
-<p>This guide walks through the full process for freelancers, agencies and online sellers based outside the US who want a US LLC for invoicing American clients or using US payment platforms. It covers the step-by-step setup, realistic yearly costs, how taxes work for a foreign-owned LLC, and the mistakes that cause trouble later. It is general information, not tax or legal advice, so check your specific case with a US tax adviser and an adviser in your country of residence.</p>
+<p>This article walks through the full process for freelancers, agencies and online sellers based outside the US who want a US LLC for invoicing American clients or using US payment platforms. It covers the step-by-step setup, realistic yearly costs, how taxes work for a foreign-owned LLC, and the mistakes that cause trouble later. It is general information, not tax or legal advice, so check your specific case with a US tax adviser and an adviser in your country of residence.</p>
 
 <h2>Why non-residents form a US LLC</h2>
 <ul>
@@ -263,7 +263,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
       "ITIN application guide for 2026: who needs one, how to fill out Form W-7, the passport rule, applying by mail, CAA or TAC, processing times and renewals.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["ein-vs-ssn", "w-8ben-form-freelancers", "how-to-get-an-ein"],
     faqs: [
@@ -295,7 +295,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
     content: `
 <p>An ITIN application is made on IRS Form W-7, normally attached to a US federal tax return, together with original or certified identity documents. You can mail the package to the IRS in Austin, Texas, or apply in person through a Certifying Acceptance Agent or an IRS Taxpayer Assistance Center so you do not have to post your passport. Expect about 7 weeks, or 9 to 11 weeks in tax season or from abroad.</p>
 
-<p>Freelancers and small business owners outside the US usually meet the ITIN when they own a US LLC, get paid by US platforms, file a US return or claim a tax treaty benefit. This guide explains who needs one, how to fill out Form W-7 line by line, the document rules that trip people up, and a worked example. It is general information, not tax advice; a US tax professional can check your situation.</p>
+<p>Freelancers and small business owners outside the US usually meet the ITIN when they own a US LLC, get paid by US platforms, file a US return or claim a tax treaty benefit. This article explains who needs one, how to fill out Form W-7 line by line, the document rules that trip people up, and a worked example. It is general information, not tax advice; a US tax professional can check your situation.</p>
 
 <h2>What is an ITIN and who needs one?</h2>
 <p>An Individual Taxpayer Identification Number is a nine-digit number starting with 9 that the IRS issues to individuals who must have a US taxpayer number but are not eligible for a Social Security number. It is for tax reporting only. It does not give work authorization, immigration status or eligibility for Social Security benefits.</p>
@@ -401,7 +401,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
       "W-8BEN-E guide for foreign companies billing US clients: who signs it, chapter 3 and 4 status, Active NFFE, treaty claims, validity and common mistakes.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["w-8ben-form-freelancers", "withholding-tax-on-invoices", "invoice-international-clients"],
     faqs: [
@@ -433,7 +433,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Form W-8BEN-E is the form a foreign company gives a US client or platform to certify that it is not a US person, state its tax classification and FATCA status, and claim any tax treaty benefits. For a typical overseas agency or software company billing US clients for work done abroad, filling it out means completing Part I, the one short part that matches your FATCA status (usually Active NFFE), and the certification. It goes to the payer, never to the IRS.</p>
 
-<p>US clients ask for it during vendor onboarding, often before they will pay your first invoice. This guide covers which form you need, the lines that matter for service businesses, a filled-out example, and the mistakes that cause accounts payable to reject the form. It is general information, not tax advice; check with a tax adviser for complex structures or royalty and investment income.</p>
+<p>US clients ask for it during vendor onboarding, often before they will pay your first invoice. This article covers which form you need, the lines that matter for service businesses, a filled-out example, and the mistakes that cause accounts payable to reject the form. It is general information, not tax advice; check with a tax adviser for complex structures or royalty and investment income.</p>
 
 <h2>W-8BEN-E vs W-8BEN vs W-9: which form?</h2>
 <table><thead><tr><th>You are</th><th>Form</th></tr></thead><tbody>
@@ -539,7 +539,7 @@ export const INTL_FREELANCERS_2026_POSTS: PostDraft[] = [
       "Stripe Atlas review for 2026: the $500 fee, what is included, the $100 yearly registered agent, LLC vs C corp, hidden ongoing costs and who should use it.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["delaware-franchise-tax", "how-to-start-an-llc", "stripe-fees"],
     faqs: [

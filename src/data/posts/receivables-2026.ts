@@ -8,7 +8,7 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       "Learn bank reconciliation step by step: match invoices and payments to your bank statement, fix timing differences and catch errors before month-end.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cash-application", "remittance-advice", "month-end-close-checklist"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Bank reconciliation means comparing your recorded cash balance with your bank statement for the same date and explaining every difference. You match each invoice payment and expense to a bank line, adjust your books for fees or missing entries, list timing items such as deposits in transit, and confirm both balances agree.</p>
+<p>Bank reconciliation means comparing your recorded cash balance with your bank statement for the same date and explaining every difference. You match each invoice payment and expense to a bank line, adjust your books for fees or missing entries, list timing items such as deposits in transit, and confirm both balances agree.</p>
 
-<p>Sending invoices is only half of getting paid. The other half is knowing, with certainty, which invoices have actually turned into cash in your bank account. Bank reconciliation is the monthly habit that gives you that certainty. It catches customer payments that went unnoticed, bank fees nobody recorded, duplicate supplier payments and the occasional fraudulent debit. This guide walks through the process step by step, shows a worked example with real arithmetic, and ends with a checklist you can reuse every month.</p>
+<p>Sending invoices is only half of getting paid. The other half is knowing, with certainty, which invoices have actually turned into cash in your bank account. Bank reconciliation is the monthly habit that gives you that certainty. It catches customer payments that went unnoticed, bank fees nobody recorded, duplicate supplier payments and the occasional fraudulent debit. This page walks through the process step by step, shows a worked example with real arithmetic, and ends with a checklist you can reuse every month.</p>
 
 <h2>What is bank reconciliation?</h2>
 <p>A bank reconciliation is a short report, usually one page, that starts with the closing balance on your bank statement, adjusts it for items the bank has not processed yet, and arrives at the same figure as the cash account in your books. If the two figures match after adjustments, the account is reconciled. If they do not, there is an error or an unrecorded transaction somewhere, and the reconciliation tells you roughly where to look.</p>
@@ -157,7 +157,7 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       "Cash application explained: how to match customer payments to invoices, handle unapplied cash and short pays, and speed up posting with better references.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "lockbox-services",
       "paid-invoice-template",
@@ -205,9 +205,9 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Cash application is the accounts receivable process of matching each customer payment to the specific invoices it pays and recording it in your ledger. Done well, it keeps customer balances accurate, flags short payments and deductions early, and stops you chasing customers who have already paid. Clear invoice references make it much faster.</p>
+<p>Cash application is the accounts receivable process of matching each customer payment to the specific invoices it pays and recording it in your ledger. Done well, it keeps customer balances accurate, flags short payments and deductions early, and stops you chasing customers who have already paid. Clear invoice references make it much faster.</p>
 
-<p>Every business that invoices customers does cash application, even if nobody calls it that. When a $4,800 transfer lands and you mark three invoices as paid, you have applied cash. The difficulty comes with volume and with messy payments: lump sums with no reference, amounts that do not match any invoice, deductions nobody explained. This guide covers the process step by step, the common matching scenarios, a worked example with the arithmetic shown, the mistakes that cause most problems and a checklist you can use from tomorrow.</p>
+<p>Every business that invoices customers does cash application, even if nobody calls it that. When a $4,800 transfer lands and you mark three invoices as paid, you have applied cash. The difficulty comes with volume and with messy payments: lump sums with no reference, amounts that do not match any invoice, deductions nobody explained. This article covers the process step by step, the common matching scenarios, a worked example with the arithmetic shown, the mistakes that cause most problems and a checklist you can use from tomorrow.</p>
 
 <h2>What is cash application?</h2>
 <p>Cash application sits between receiving money and reporting on it. The bank tells you that money arrived. Cash application tells your books what that money was for. Until a payment is applied, every invoice it covers still looks open, your <a href="/blog/days-sales-outstanding">days sales outstanding</a> looks worse than it is, and your collections effort is aimed at the wrong customers.</p>
@@ -325,7 +325,7 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       "Build a customer credit policy that protects cash flow: how to vet B2B customers, set credit limits and terms, monitor accounts and act when payments slip.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-payment-terms", "accounts-receivable-aging-report", "bad-debt-write-off"],
     faqs: [
       {
@@ -362,9 +362,9 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A customer credit policy sets the rules for selling on payment terms: who qualifies, how you check them, what credit limit each customer gets, which terms apply and what happens when payments slip. A good policy sizes each limit to expected purchases and to the loss you can absorb, and is reviewed regularly.</p>
+<p>A customer credit policy sets the rules for selling on payment terms: who qualifies, how you check them, what credit limit each customer gets, which terms apply and what happens when payments slip. A good policy sizes each limit to expected purchases and to the loss you can absorb, and is reviewed regularly.</p>
 
-<p>Every time you deliver work and send an invoice payable in 30 days, you are lending money to your customer, interest-free. For most B2B businesses that is unavoidable: buyers expect terms. The question is how much to lend, to whom, and for how long. Without a written customer credit policy, those decisions get made under sales pressure, one order at a time, and the result shows up months later as overdue invoices and write-offs. This guide explains what to put in a policy, how to calculate a credit limit with a worked example, and how to monitor accounts so problems surface early.</p>
+<p>Every time you deliver work and send an invoice payable in 30 days, you are lending money to your customer, interest-free. For most B2B businesses that is unavoidable: buyers expect terms. The question is how much to lend, to whom, and for how long. Without a written customer credit policy, those decisions get made under sales pressure, one order at a time, and the result shows up months later as overdue invoices and write-offs. The article below explains what to put in a policy, how to calculate a credit limit with a worked example, and how to monitor accounts so problems surface early.</p>
 
 <h2>What a customer credit policy covers</h2>
 <p>A credit policy does not need to be long. One or two pages is enough for most small businesses. It should answer these questions:</p>
@@ -485,7 +485,7 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       "Got a short payment on an invoice? Learn why customers underpay, how to sort valid from invalid deductions, what to say and how to record the balance.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["ach-return-codes", "cash-application", "invoice-dispute", "partial-payment-invoice"],
     faqs: [
       {
@@ -526,9 +526,9 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A short payment is when a customer pays less than the invoice total without an agreed installment plan. Handle it by applying what was received, recording the gap as an open item, finding the reason, then either accepting it with a credit note or disputing it with evidence. Log every short payment invoice and its cause to prevent repeats.</p>
+<p>A short payment is when a customer pays less than the invoice total without an agreed installment plan. Handle it by applying what was received, recording the gap as an open item, finding the reason, then either accepting it with a credit note or disputing it with evidence. Log every short payment invoice and its cause to prevent repeats.</p>
 
-<p>A payment arrives, you go to mark the invoice paid, and the numbers do not match. Maybe $25 is missing, maybe $1,800. It is tempting either to ignore a small gap or to fire off an angry email about a big one. Neither works well. Short payments and deductions are a normal part of B2B selling, and most have an ordinary explanation. What matters is having a consistent way to sort them, recover what you are owed and stop the same issue recurring. This guide covers the causes, a step-by-step process, a worked example, wording you can use and the mistakes to avoid.</p>
+<p>A payment arrives, you go to mark the invoice paid, and the numbers do not match. Maybe $25 is missing, maybe $1,800. It is tempting either to ignore a small gap or to fire off an angry email about a big one. Neither works well. Short payments and deductions are a normal part of B2B selling, and most have an ordinary explanation. What matters is having a consistent way to sort them, recover what you are owed and stop the same issue recurring. What follows covers the causes, a step-by-step process, a worked example, wording you can use and the mistakes to avoid.</p>
 
 <h2>Why customers underpay invoices</h2>
 <p>Most short payments fall into a handful of groups. Knowing the group tells you who should deal with it.</p>
@@ -642,7 +642,7 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       "SEPA Direct Debit explained for invoicing: Core vs B2B schemes, mandates, creditor IDs, pre-notification and refund rights, plus a setup checklist.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wero-payments-europe",
       "uk-direct-debit",
@@ -689,9 +689,9 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> SEPA direct debit lets a business collect euro invoice payments straight from a customer's bank account after the customer signs a mandate. You need a creditor identifier, must pre-notify the amount and date (14 days by default), and must choose the Core scheme, with strong refund rights, or the business-only B2B scheme.</p>
+<p>SEPA direct debit lets a business collect euro invoice payments straight from a customer's bank account after the customer signs a mandate. You need a creditor identifier, must pre-notify the amount and date (14 days by default), and must choose the Core scheme, with strong refund rights, or the business-only B2B scheme.</p>
 
-<p>If you invoice customers in the eurozone or elsewhere in Europe, chasing bank transfers each month is a slow way to get paid. SEPA Direct Debit flips the process: instead of waiting for the customer to send money, you collect it on the due date under an authorization they have already given. For subscriptions, retainers and regular supply contracts, that can make cash flow far more predictable. This guide explains how the schemes work, what you need to set them up, how invoices and pre-notifications fit together, and where businesses most often go wrong. It is general information; your bank's terms and the official rulebooks govern the details.</p>
+<p>If you invoice customers in the eurozone or elsewhere in Europe, chasing bank transfers each month is a slow way to get paid. SEPA Direct Debit flips the process: instead of waiting for the customer to send money, you collect it on the due date under an authorization they have already given. For subscriptions, retainers and regular supply contracts, that can make cash flow far more predictable. This article explains how the schemes work, what you need to set them up, how invoices and pre-notifications fit together, and where businesses most often go wrong. It is general information; your bank's terms and the official rulebooks govern the details.</p>
 
 <h2>What is SEPA Direct Debit?</h2>
 <p>SEPA stands for the Single Euro Payments Area: the EU and EEA countries plus several others, including Switzerland and the United Kingdom, where euro payments follow common rules. The <a href="https://www.europeanpaymentscouncil.eu/what-we-do/sepa-direct-debit" target="_blank" rel="noopener noreferrer">European Payments Council</a> maintains the SEPA Direct Debit rulebooks that banks follow.</p>
@@ -796,7 +796,7 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       "How to prepare a letter of credit invoice that banks accept: UCP 600 rules, matching the credit's wording, tolerances, deadlines and common discrepancies.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "commercial-invoice-template",
       "incoterms-on-invoice",
@@ -841,9 +841,9 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A letter of credit invoice is the commercial invoice you present to a bank to get paid under a documentary credit. Under UCP 600, it must be issued by the beneficiary, made out to the applicant, in the credit's currency, and describe the goods as the credit does. Any mismatch is a discrepancy that can delay or block payment.</p>
+<p>A letter of credit invoice is the commercial invoice you present to a bank to get paid under a documentary credit. Under UCP 600, it must be issued by the beneficiary, made out to the applicant, in the credit's currency, and describe the goods as the credit does. Any mismatch is a discrepancy that can delay or block payment.</p>
 
-<p>A letter of credit, also called a documentary credit, is one of the safest ways for an exporter to get paid by an overseas buyer, because a bank, not just the buyer, undertakes to pay. The catch is that the bank pays against documents, not goods. If the invoice, transport document or certificates do not comply with the credit, the bank can refuse to pay, and the exporter is suddenly back to relying on the buyer's goodwill. The commercial invoice is the document most often prepared in-house, which makes it the one you have most control over. This guide explains the rules, shows how to read a credit before invoicing, works through tolerances and deadlines with numbers, and lists the discrepancies that cause most rejections.</p>
+<p>A letter of credit, also called a documentary credit, is one of the safest ways for an exporter to get paid by an overseas buyer, because a bank, not just the buyer, undertakes to pay. The catch is that the bank pays against documents, not goods. If the invoice, transport document or certificates do not comply with the credit, the bank can refuse to pay, and the exporter is suddenly back to relying on the buyer's goodwill. The commercial invoice is the document most often prepared in-house, which makes it the one you have most control over. The article below explains the rules, shows how to read a credit before invoicing, works through tolerances and deadlines with numbers, and lists the discrepancies that cause most rejections.</p>
 
 <h2>How a letter of credit works</h2>
 <p>In a typical documentary credit transaction:</p>
@@ -950,7 +950,7 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       "How to bill reimbursable expenses on an invoice: travel, mileage and materials, at cost or with markup, with receipts, tax treatment and a worked example.",
     category: "invoicing-basics",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "parking-receipt-template",
       "per-diem-rates",
@@ -1000,9 +1000,9 @@ export const RECEIVABLES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A reimbursable expenses invoice lists the costs you paid on a client's behalf, such as travel, mileage and materials, separately from your fees. Show each expense as its own line with the date, description and amount, state whether it is billed at cost or with an agreed markup, apply the correct tax and attach receipts.</p>
+<p>A reimbursable expenses invoice lists the costs you paid on a client's behalf, such as travel, mileage and materials, separately from your fees. Show each expense as its own line with the date, description and amount, state whether it is billed at cost or with an agreed markup, apply the correct tax and attach receipts.</p>
 
-<p>Plenty of projects involve spending money before you get paid for it: a flight to a client workshop, materials for a renovation, courier fees for a contract. If your agreement says the client will cover those costs, you need to bill them in a way that is easy to check and approve. A vague "expenses: $1,240" line is a fast route to an accounts payable query and a delayed payment. This guide explains what counts as a reimbursable expense, how to agree terms upfront, how to lay out an invoice with a worked example, how tax usually applies and which mistakes to avoid.</p>
+<p>Plenty of projects involve spending money before you get paid for it: a flight to a client workshop, materials for a renovation, courier fees for a contract. If your agreement says the client will cover those costs, you need to bill them in a way that is easy to check and approve. A vague "expenses: $1,240" line is a fast route to an accounts payable query and a delayed payment. This article explains what counts as a reimbursable expense, how to agree terms upfront, how to lay out an invoice with a worked example, how tax usually applies and which mistakes to avoid.</p>
 
 <h2>What counts as a reimbursable expense?</h2>
 <p>A reimbursable expense is a cost you incur in delivering the work that the client has agreed to repay in addition to your fee. The key word is <em>agreed</em>. Unless your contract or statement of work says expenses are reimbursable, many clients will assume your fee covers them. Typical categories are:</p>

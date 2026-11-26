@@ -8,7 +8,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       "E-invoicing in Germany from 2027: who must issue e-invoices, how the €800,000 turnover test works, exemptions, the 2028 deadline and a readiness checklist.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Germany",
     related: [
       "german-invoice-requirements",
@@ -59,9 +59,9 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> For e-invoicing in Germany, the key date is 1 January 2027. From then, any business established in Germany whose total turnover in 2026 exceeded €800,000 must issue structured e-invoices (EN 16931 formats such as XRechnung or ZUGFeRD) for domestic B2B sales. Smaller businesses can keep using PDF or paper until 31 December 2027, and everyone must issue e-invoices from 1 January 2028.</p>
+<p>For e-invoicing in Germany, the key date is 1 January 2027. From then, any business established in Germany whose total turnover in 2026 exceeded €800,000 must issue structured e-invoices (EN 16931 formats such as XRechnung or ZUGFeRD) for domestic B2B sales. Smaller businesses can keep using PDF or paper until 31 December 2027, and everyone must issue e-invoices from 1 January 2028.</p>
 
-<p>Most German businesses already know the receiving rule from 2025. The question now is who has to <em>send</em> e-invoices from January, and whether you can still use a PDF from a tool like our <a href="/invoice-generator">free invoice generator</a>. This guide focuses on the 2027 issuing obligation: how the €800,000 test works, which sales are in or out, and what to do in the next few weeks. For the format details, see our separate guide to <a href="/blog/germany-e-invoicing-xrechnung-zugferd">XRechnung vs ZUGFeRD</a>.</p>
+<p>Most German businesses already know the receiving rule from 2025. The question now is who has to <em>send</em> e-invoices from January, and whether you can still use a PDF from a tool like our <a href="/invoice-generator">free invoice generator</a>. The article below focuses on the 2027 issuing obligation: how the €800,000 test works, which sales are in or out, and what to do in the next few weeks. For the format details, see our separate guide to <a href="/blog/germany-e-invoicing-xrechnung-zugferd">XRechnung vs ZUGFeRD</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. The rules come from the Growth Opportunities Act (Wachstumschancengesetz), section 14 of the German VAT Act (UStG) and guidance letters from the Federal Ministry of Finance (BMF). Check the official <a href="https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html" target="_blank" rel="noopener noreferrer">BMF e-invoice FAQ</a> or ask a Steuerberater before acting on any detail here.</p>
 
@@ -179,7 +179,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       "Verifactu and Spain e-invoicing explained: 2027 dates for companies and autónomos, software rules, the Crea y Crece B2B mandate and what your invoices need.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Spain",
     related: ["e-invoicing-mandates-2027", "qr-code-on-invoice", "e-invoice-vs-pdf-invoice"],
     faqs: [
@@ -225,9 +225,9 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Verifactu is Spain's set of rules for billing software: every invoice record must be hashed, chained and, in Verifactu mode, sent to the tax agency (AEAT). After a one-year delay it applies from 1 January 2027 for corporate taxpayers and 1 July 2027 for the self-employed. Separately, B2B e-invoicing under the Crea y Crece law is expected from October 2027 for companies above €8 million.</p>
+<p>Verifactu is Spain's set of rules for billing software: every invoice record must be hashed, chained and, in Verifactu mode, sent to the tax agency (AEAT). After a one-year delay it applies from 1 January 2027 for corporate taxpayers and 1 July 2027 for the self-employed. Separately, B2B e-invoicing under the Crea y Crece law is expected from October 2027 for companies above €8 million.</p>
 
-<p>Spain has two reforms running in parallel, and they are easy to confuse. Verifactu controls <em>how</em> your invoicing software records invoices. Spain e-invoicing (factura electrónica B2B) controls <em>what format</em> you exchange with business customers. This guide covers both, with the latest dates as we understand them on 24 October 2026, and explains where a PDF from our <a href="/invoice-generator">free invoice generator</a> stops being enough.</p>
+<p>Spain has two reforms running in parallel, and they are easy to confuse. Verifactu controls <em>how</em> your invoicing software records invoices. Spain e-invoicing (factura electrónica B2B) controls <em>what format</em> you exchange with business customers. The article below covers both, with the latest dates as we understand them on 24 October 2026, and explains where a PDF from our <a href="/invoice-generator">free invoice generator</a> stops being enough.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Several Spanish dates have moved in the last two years, and the latest ones come from recent publications in the BOE. Check the <a href="https://sede.agenciatributaria.gob.es/" target="_blank" rel="noopener noreferrer">Agencia Tributaria (AEAT) website</a> or ask a gestor or asesor fiscal before relying on any date here.</p>
 
@@ -338,7 +338,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       "Croatia e-invoicing under Fiscalization 2.0: who must issue eRačun since 2026, the 2027 extension, e-reporting by the 20th, intermediaries and a checklist.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Croatia",
     related: ["e-invoicing-mandates-2027", "peppol-vs-clearance-model", "what-is-peppol"],
     faqs: [
@@ -384,9 +384,9 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Croatia e-invoicing under Fiscalization 2.0 (Fiskalizacija 2.0) has applied since 1 January 2026. VAT-registered businesses established in Croatia must issue and receive structured e-invoices (eRačun) for domestic B2B and B2G sales, fiscalize them in real time and e-report payments and rejections by the 20th of the following month. From 1 January 2027, non-VAT-registered businesses must issue e-invoices too.</p>
+<p>Croatia e-invoicing under Fiscalization 2.0 (Fiskalizacija 2.0) has applied since 1 January 2026. VAT-registered businesses established in Croatia must issue and receive structured e-invoices (eRačun) for domestic B2B and B2G sales, fiscalize them in real time and e-report payments and rejections by the 20th of the following month. From 1 January 2027, non-VAT-registered businesses must issue e-invoices too.</p>
 
-<p>Croatia moved faster than most of the EU: it went from optional e-invoicing to a full B2B mandate with real-time reporting in one step. If you trade in Croatia, or bill Croatian clients from abroad, this guide explains who is covered, how the system works and what changes in January 2027. For a wider view of the region, see our <a href="/blog/e-invoicing-mandates-2027">e-invoicing mandates 2027 list</a>.</p>
+<p>Croatia moved faster than most of the EU: it went from optional e-invoicing to a full B2B mandate with real-time reporting in one step. If you trade in Croatia, or bill Croatian clients from abroad, this article explains who is covered, how the system works and what changes in January 2027. For a wider view of the region, see our <a href="/blog/e-invoicing-mandates-2027">e-invoicing mandates 2027 list</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Several technical details below come from specialist summaries of the new law rather than the official text. Check the <a href="https://www.porezna-uprava.hr/" target="_blank" rel="noopener noreferrer">Porezna uprava (Croatian Tax Administration)</a> Fiskalizacija 2.0 pages or ask a Croatian tax adviser before relying on them.</p>
 
@@ -503,7 +503,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       "E-invoicing mandates 2027 by country: Germany, France, Spain, Poland, Croatia, Slovakia, UAE and Saudi Arabia, with deadlines, thresholds and next steps.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "italy-sdi-e-invoicing",
@@ -556,7 +556,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> E-invoicing mandates in 2027 expand across Europe and the Gulf. Germany requires businesses over €800,000 to issue e-invoices from 1 January 2027; France extends issuing to SMEs from 1 September 2027; Spain's B2B mandate starts for companies above €8 million in October 2027 (reported); Poland adds micro-businesses; Croatia adds non-VAT businesses; Slovakia and the UAE go live; and Saudi Arabia's Wave 25 integrates by 1 February 2027.</p>
+<p>E-invoicing mandates in 2027 expand across Europe and the Gulf. Germany requires businesses over €800,000 to issue e-invoices from 1 January 2027; France extends issuing to SMEs from 1 September 2027; Spain's B2B mandate starts for companies above €8 million in October 2027 (reported); Poland adds micro-businesses; Croatia adds non-VAT businesses; Slovakia and the UAE go live; and Saudi Arabia's Wave 25 integrates by 1 February 2027.</p>
 
 <p>If you sell to businesses in more than one country, 2027 is the year e-invoicing stops being a large-company topic. This list summarises the main mandatory e-invoicing countries and deadlines as at 24 October 2026, links to our deeper country guides, and explains how to work out which deadlines touch your invoices. If you are new to the topic, start with our <a href="/blog/e-invoicing-guide">e-invoicing guide</a>.</p>
 
@@ -675,7 +675,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       "ViDA (VAT in the Digital Age) explained: intra-EU e-invoicing and digital reporting from 2030, the 10-day rule, platform and registration changes, key dates.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "European Union",
     related: [
       "italy-sdi-e-invoicing",
@@ -728,7 +728,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> ViDA (VAT in the Digital Age) is the EU's 2025 VAT reform package. Its biggest change: from 1 July 2030, invoices for intra-EU B2B transactions must be structured e-invoices based on EN 16931, issued within 10 days, with transaction data reported to tax authorities in near real time. ViDA also adds platform deemed-supplier rules and extends single VAT registration from 2027-2028.</p>
+<p>ViDA (VAT in the Digital Age) is the EU's 2025 VAT reform package. Its biggest change: from 1 July 2030, invoices for intra-EU B2B transactions must be structured e-invoices based on EN 16931, issued within 10 days, with transaction data reported to tax authorities in near real time. ViDA also adds platform deemed-supplier rules and extends single VAT registration from 2027-2028.</p>
 
 <p>Most of the e-invoicing rules hitting businesses in 2026 and 2027 are national. ViDA is the EU-wide layer on top. It sets a common model for cross-border invoices, lets member states mandate domestic e-invoicing more easily, and forces existing national systems to converge by 2035. This explainer focuses on what ViDA means for your invoices; for national deadlines see our <a href="/blog/e-invoicing-mandates-2027">e-invoicing mandates 2027 list</a>.</p>
 
@@ -843,7 +843,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       "E-invoice vs PDF explained: what makes a structured invoice, why a PDF usually isn't an e-invoice under mandates, EN 16931, hybrids and when a PDF is fine.",
     category: "comparisons",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "turkey-e-invoice",
@@ -894,7 +894,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> E-invoice vs PDF comes down to structure. An e-invoice is a structured data file, such as UBL or CII XML following EN 16931, that software can read and process automatically. A PDF is a picture of an invoice for people to read. Under e-invoicing mandates in Germany, France, Belgium, Poland and elsewhere, a PDF is not an e-invoice, even when emailed.</p>
+<p>E-invoice vs PDF comes down to structure. An e-invoice is a structured data file, such as UBL or CII XML following EN 16931, that software can read and process automatically. A PDF is a picture of an invoice for people to read. Under e-invoicing mandates in Germany, France, Belgium, Poland and elsewhere, a PDF is not an e-invoice, even when emailed.</p>
 
 <p>Lots of businesses describe their emailed PDF as an "electronic invoice", and in everyday language it is. The problem is that tax authorities now use the term in a narrower, technical sense. This article explains what an e-invoice is, where a PDF still counts, and how hybrid formats sit in between. If you still mostly send PDFs, our <a href="/invoice-generator">free invoice generator</a> creates them in your browser; just know where they stop being enough.</p>
 
@@ -1005,7 +1005,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       "Clearance model e-invoicing vs Peppol: CTC, post-audit, 4-corner and 5-corner models, real-time reporting, and which countries use each model.",
     category: "comparisons",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "israel-invoice-allocation-number",
@@ -1056,7 +1056,7 @@ export const EINVOICING_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In a clearance model of e-invoicing, the tax authority (or its platform) must validate each invoice before it is legally valid or delivered, as in Italy, Poland and Saudi Arabia. Peppol is an exchange network: invoices travel between businesses' access points (four corners), and the tax authority audits later or receives a copy as a fifth corner. Both can be mandatory; they control different things.</p>
+<p>In a clearance model of e-invoicing, the tax authority (or its platform) must validate each invoice before it is legally valid or delivered, as in Italy, Poland and Saudi Arabia. Peppol is an exchange network: invoices travel between businesses' access points (four corners), and the tax authority audits later or receives a copy as a fifth corner. Both can be mandatory; they control different things.</p>
 
 <p>When people compare e-invoicing countries, they often lump everything together. In practice there are a few distinct models, and the one your country uses decides what your software must do, how fast invoices move, and what happens when something goes wrong. This comparison explains each model in plain terms. For the Peppol network itself, see our explainer on <a href="/blog/what-is-peppol">what Peppol is</a>.</p>
 

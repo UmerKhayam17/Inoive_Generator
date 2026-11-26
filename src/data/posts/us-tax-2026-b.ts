@@ -8,7 +8,7 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       "One Big Beautiful Bill small business guide: what the OBBBA tax changes mean in 2026 for QBI, bonus depreciation, Section 179, 1099s, R&D, SALT and overtime.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "qbi-deduction-section-199a",
@@ -54,9 +54,9 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The One Big Beautiful Bill Act (OBBBA), signed July 4, 2025, made the 20% QBI deduction permanent, restored 100% bonus depreciation, doubled Section 179 to $2.5 million, let businesses deduct domestic R&D immediately, raised the 1099-NEC threshold to $2,000 from 2026 and added temporary deductions for tips and overtime.</p>
+<p>The One Big Beautiful Bill Act (OBBBA), signed July 4, 2025, made the 20% QBI deduction permanent, restored 100% bonus depreciation, doubled Section 179 to $2.5 million, let businesses deduct domestic R&D immediately, raised the 1099-NEC threshold to $2,000 from 2026 and added temporary deductions for tips and overtime.</p>
 
-<p>Most of the headlines about the law focused on individual tax cuts, but the One Big Beautiful Bill small business changes are where many owners and freelancers will feel the real difference in 2026. This guide walks through each change in plain English, shows who it helps, and links to our deeper guides on each topic. Where a figure is adjusted for inflation, we use the 2026 number published by the IRS.</p>
+<p>Most of the headlines about the law focused on individual tax cuts, but the One Big Beautiful Bill small business changes are where many owners and freelancers will feel the real difference in 2026. This article walks through each change in plain English, shows who it helps, and links to our deeper guides on each topic. Where a figure is adjusted for inflation, we use the 2026 number published by the IRS.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Several provisions are still receiving IRS guidance, and how they apply depends on your entity type, income and state. Check with a qualified tax adviser before you act on any of it.</p>
 
@@ -156,7 +156,7 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       "No tax on overtime explained: who qualifies, the $12,500 cap, income phase-outs, how qualified overtime is reported on Form W-2 and what it means for employers.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-invoice-for-overtime",
@@ -203,9 +203,9 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> No tax on overtime is a federal deduction for tax years 2025 to 2028 that lets employees deduct the premium part of FLSA-required overtime, such as the half in time-and-a-half. The cap is $12,500 a year ($25,000 joint), it phases out above $150,000 of income ($300,000 joint), and it does not cover independent contractors.</p>
+<p>No tax on overtime is a federal deduction for tax years 2025 to 2028 that lets employees deduct the premium part of FLSA-required overtime, such as the half in time-and-a-half. The cap is $12,500 a year ($25,000 joint), it phases out above $150,000 of income ($300,000 joint), and it does not cover independent contractors.</p>
 
-<p>The deduction came from the One Big Beautiful Bill Act, signed on July 4, 2025. It is popular with hourly workers, but it is narrower than the slogan suggests: not all overtime pay is deductible, not every worker qualifies, and the money is still subject to Social Security and Medicare. This guide explains how no tax on overtime works in 2026, with worked numbers, and what it means for small employers and freelancers.</p>
+<p>The deduction came from the One Big Beautiful Bill Act, signed on July 4, 2025. It is popular with hourly workers, but it is narrower than the slogan suggests: not all overtime pay is deductible, not every worker qualifies, and the money is still subject to Social Security and Medicare. This page explains how no tax on overtime works in 2026, with worked numbers, and what it means for small employers and freelancers.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. The IRS updated its overtime guidance several times in 2026, most recently in August. Check the latest IRS material and speak with a qualified tax professional about your situation.</p>
 
@@ -316,7 +316,7 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
 </table>
 <p>A worker can claim both if they qualify. A restaurant server who is a non-exempt employee, for example, might deduct qualified tips and the overtime premium for weeks over 40 hours, each within its own cap. The tips rules are the better fit for freelancers in personal service trades, while no tax on overtime is really a deduction for employees.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Deducting the whole overtime payment</strong> instead of the premium portion.</li>
 <li><strong>Counting state daily overtime</strong> that the FLSA did not require.</li>
@@ -345,7 +345,7 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       "Section 179 vs bonus depreciation for 2026: the $2.56M Section 179 limit, permanent 100% bonus depreciation, key differences and a worked example with numbers.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-start-a-photo-booth-business",
@@ -389,9 +389,9 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the Section 179 vs bonus depreciation choice for 2026, both let you deduct the full cost of equipment in the year you place it in service. Section 179 is elective, capped at $2,560,000 and limited to business income. Bonus depreciation is 100% for property acquired after January 19, 2025, has no dollar cap and can create a loss.</p>
+<p>In the Section 179 vs bonus depreciation choice for 2026, both let you deduct the full cost of equipment in the year you place it in service. Section 179 is elective, capped at $2,560,000 and limited to business income. Bonus depreciation is 100% for property acquired after January 19, 2025, has no dollar cap and can create a loss.</p>
 
-<p>The One Big Beautiful Bill Act made both tools more generous, so most small businesses can now write off a new laptop, van or machine in year one either way. The differences show up in years with low profit, large purchases or state tax bills. This guide compares the two, gives the 2026 limits and works through an example with real numbers.</p>
+<p>The One Big Beautiful Bill Act made both tools more generous, so most small businesses can now write off a new laptop, van or machine in year one either way. The differences show up in years with low profit, large purchases or state tax bills. What follows compares the two, gives the 2026 limits and works through an example with real numbers.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Depreciation rules have many exceptions, especially for vehicles, real property and state taxes. Check with a qualified tax adviser before choosing a method.</p>
 
@@ -500,7 +500,7 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       "QBI deduction guide for 2026: the permanent 20% Section 199A deduction, $201,750 and $403,500 thresholds, SSTB rules, the new $400 minimum and worked examples.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "pass-through-entity-tax",
@@ -548,9 +548,9 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The QBI deduction (Section 199A) lets owners of pass-through businesses deduct up to 20% of qualified business income. It is now permanent. For 2026, owners with taxable income under $201,750 (single) or $403,500 (joint) get the full deduction, even in service fields. Above those levels, wage limits and specified service rules phase in.</p>
+<p>The QBI deduction (Section 199A) lets owners of pass-through businesses deduct up to 20% of qualified business income. It is now permanent. For 2026, owners with taxable income under $201,750 (single) or $403,500 (joint) get the full deduction, even in service fields. Above those levels, wage limits and specified service rules phase in.</p>
 
-<p>For freelancers, sole proprietors, partners and S corporation owners, this deduction is one of the most valuable tax breaks available. It was due to end after 2025, but the One Big Beautiful Bill Act made it permanent and improved it for smaller businesses. This guide explains who qualifies, what counts as qualified business income, the 2026 thresholds, how specified service businesses are treated, and two worked examples.</p>
+<p>For freelancers, sole proprietors, partners and S corporation owners, this deduction is one of the most valuable tax breaks available. It was due to end after 2025, but the One Big Beautiful Bill Act made it permanent and improved it for smaller businesses. The article below explains who qualifies, what counts as qualified business income, the 2026 thresholds, how specified service businesses are treated, and two worked examples.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. The QBI rules have many technical details, including aggregation, rental real estate and losses carried from earlier years. Check with a qualified tax adviser before relying on these figures.</p>
 
@@ -687,7 +687,7 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       "Section 174 R&D expensing is back for domestic research. Learn how new Section 174A works, what happened to 2022-2024 costs and what it means for developers.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "one-big-beautiful-bill-small-business",
@@ -729,9 +729,9 @@ export const US_TAX_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Section 174 R&D expensing is back for domestic work. Under new Section 174A, US research and experimental costs, including software development, paid in tax years beginning after December 31, 2024 can be deducted immediately. Foreign research is still amortized over 15 years, and 2022 to 2024 costs had special catch-up options.</p>
+<p>Section 174 R&D expensing is back for domestic work. Under new Section 174A, US research and experimental costs, including software development, paid in tax years beginning after December 31, 2024 can be deducted immediately. Foreign research is still amortized over 15 years, and 2022 to 2024 costs had special catch-up options.</p>
 
-<p>From 2022 to 2024, businesses that developed software or products had to spread research costs over five years, even though they paid the salaries and contractors in cash right away. For small software companies and startups, that created taxable profits on paper and real tax bills. The One Big Beautiful Bill Act, signed on July 4, 2025, fixed this for domestic research. This guide explains how Section 174 R&D expensing works now, what happened to earlier years and what it means for developers and agencies.</p>
+<p>From 2022 to 2024, businesses that developed software or products had to spread research costs over five years, even though they paid the salaries and contractors in cash right away. For small software companies and startups, that created taxable profits on paper and real tax bills. The One Big Beautiful Bill Act, signed on July 4, 2025, fixed this for domestic research. What follows explains how Section 174 R&D expensing works now, what happened to earlier years and what it means for developers and agencies.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Research cost rules are technical, and the right elections depend on your filing history and state. Check with a qualified tax adviser before acting.</p>
 

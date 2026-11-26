@@ -8,7 +8,7 @@ export const FREELANCE_PRODUCTIVITY_2026_POSTS: PostDraft[] = [
       "A client intake form template for service businesses: the questions to ask, sections to include, billing details to collect, data privacy tips and how to use answers.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "client-onboarding-checklist",
       "freelance-proposal-template",
@@ -180,7 +180,7 @@ export const FREELANCE_PRODUCTIVITY_2026_POSTS: PostDraft[] = [
       "Toptal vs Upwork compared for freelancers: fees, screening, how pay works, typical rates, client quality and which platform pays more for your skills in 2026.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["upwork-fees", "upwork-vs-fiverr", "best-freelance-websites"],
     faqs: [
       {
@@ -313,7 +313,7 @@ export const FREELANCE_PRODUCTIVITY_2026_POSTS: PostDraft[] = [
       "OKR examples for small teams and small businesses: sales, marketing, finance, operations and freelance OKRs, how to write them, scoring and common mistakes.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["business-plan-template", "budget-vs-actual", "small-business-budget"],
     faqs: [
       {
@@ -344,7 +344,7 @@ export const FREELANCE_PRODUCTIVITY_2026_POSTS: PostDraft[] = [
     content: `
 <p>OKR examples are easiest to understand in pairs: an objective that says what you want, and two to four key results that prove you got there. "Get paid faster" is an objective; "cut average days to payment from 48 to 35" is a key result. For a small team, a handful of well-chosen OKRs each quarter does more than a long list of goals, because they force you to decide what matters most right now.</p>
 
-<p>This guide gives OKR examples for small teams across sales, marketing, finance, operations and customer service, plus freelancer OKRs, a simple template, scoring guidance and the mistakes that make OKRs fail in small businesses.</p>
+<p>This article gives OKR examples for small teams across sales, marketing, finance, operations and customer service, plus freelancer OKRs, a simple template, scoring guidance and the mistakes that make OKRs fail in small businesses.</p>
 
 <h2>What are OKRs?</h2>
 <p>OKRs, or objectives and key results, are a goal-setting framework developed by Andy Grove at Intel in the 1970s and brought to Google by investor John Doerr, who later wrote about it in <em>Measure What Matters</em>. Doerr's site tells <a href="https://www.whatmatters.com/stories/the-origin-story" target="_blank" rel="noopener noreferrer">the OKR origin story</a> in more detail.</p>
@@ -506,7 +506,7 @@ export const FREELANCE_PRODUCTIVITY_2026_POSTS: PostDraft[] = [
       "Time management for freelancers: plan billable and admin time, time blocking, the Pomodoro Technique, time tracking, protecting focus and billing accurately for hours.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["timesheet-template", "how-to-invoice-for-hourly-work", "batch-invoicing"],
     faqs: [
       {
@@ -533,7 +533,7 @@ export const FREELANCE_PRODUCTIVITY_2026_POSTS: PostDraft[] = [
     content: `
 <p>Time management for freelancers comes down to three things: deciding in advance how many hours go to billable work versus running the business, protecting the billable hours from interruptions, and tracking time so you can both invoice accurately and see where the week really went. Without a boss or fixed schedule, those structures have to come from you, and they directly decide how much you earn.</p>
 
-<p>This guide sets out a practical system: a weekly time budget, planning rituals, time blocking, the Pomodoro Technique, time tracking and billing, plus a worked example and what to do when the week falls apart.</p>
+<p>This page sets out a practical system: a weekly time budget, planning rituals, time blocking, the Pomodoro Technique, time tracking and billing, plus a worked example and what to do when the week falls apart.</p>
 
 <h2>Why time management is harder for freelancers</h2>
 <ul>
@@ -649,7 +649,7 @@ export const FREELANCE_PRODUCTIVITY_2026_POSTS: PostDraft[] = [
       "Freelancer burnout signs, causes and recovery: the WHO definition, early warning signs, the business fixes that prevent it, and a practical recovery plan.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-raise-prices", "how-to-set-freelance-rates", "scope-creep-change-order"],
     faqs: [
       {
@@ -676,7 +676,7 @@ export const FREELANCE_PRODUCTIVITY_2026_POSTS: PostDraft[] = [
     content: `
 <p>Freelancer burnout is the state of exhaustion, cynicism and declining performance that builds up when work stress goes on too long without enough recovery. For freelancers, it usually has business causes as much as personal ones: too many clients, rates too low to work fewer hours, no boundaries on scope or availability, and money worries that make it hard to say no. Recovery means rest, but lasting recovery means fixing those causes.</p>
 
-<p>This guide covers how burnout is defined, the warning signs to watch for, why freelancers are especially exposed, a practical recovery plan and the business changes that prevent it from coming back. It is general information, not medical advice; if you are struggling, talk to a doctor or mental health professional.</p>
+<p>This post covers how burnout is defined, the warning signs to watch for, why freelancers are especially exposed, a practical recovery plan and the business changes that prevent it from coming back. It is general information, not medical advice; if you are struggling, talk to a doctor or mental health professional.</p>
 
 <h2>What is burnout?</h2>
 <p>The World Health Organization includes burn-out in its International Classification of Diseases (ICD-11) as an occupational phenomenon, not a medical condition. The <a href="https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases" target="_blank" rel="noopener noreferrer">WHO describes it</a> as a syndrome resulting from chronic workplace stress that has not been successfully managed, with three dimensions:</p>

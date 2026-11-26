@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
       "Start a bounce house rental business in 2026: commercial inflatables, state inspections and ASTM F2374, insurance, startup costs, pricing, deposits and rental invoices.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "party-rental-invoice-template",
       "equipment-rental-invoice-template",
@@ -43,7 +43,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
     content: `
 <p>To start a bounce house rental business, buy commercial-grade inflatables, register and inspect them under your state's amusement ride rules, insure the business with liability coverage written for inflatables, and set up online booking with deposits and a signed rental agreement. Safe setup and anchoring are the core of the job, so training your crew matters as much as buying the right units.</p>
 
-<p>A bounce house rental business is a classic weekend business with strong seasonal demand from birthday parties, school carnivals, church events and corporate picnics. Margins can be good once units are paid off, but accidents involving inflatables make headlines, and states have tightened rules. This guide walks through the regulations, startup costs, pricing math and the paperwork that protects you.</p>
+<p>A bounce house rental business is a classic weekend business with strong seasonal demand from birthday parties, school carnivals, church events and corporate picnics. Margins can be good once units are paid off, but accidents involving inflatables make headlines, and states have tightened rules. The article below walks through the regulations, startup costs, pricing math and the paperwork that protects you.</p>
 
 <h2>Is a bounce house business a good idea?</h2>
 <p>The appeal is clear: a unit can rent dozens of times a season, and delivery and setup take a few hours. The trade-offs are physical work, weekend-heavy schedules, weather cancellations and liability. Owners who do best usually treat it as a full party rental company, adding tables, chairs, tents, concessions and games so one delivery earns more. If you already run event services, event planners, caterers and photo booth operators reach the same customers, and our guide to <a href="/blog/how-to-start-a-photo-booth-business">starting a photo booth business</a> shows how a second rental line can share your bookings, trailer and insurance.</p>
@@ -140,7 +140,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
       "How to start a Christmas light installation business: equipment, insurance, ladder safety, pricing per linear foot, lease vs purchase packages, deposits and invoicing.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-lawn-care-business",
       "deposit-invoice",
@@ -175,7 +175,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
     content: `
 <p>To start a Christmas light installation business, buy commercial-grade lights, clips and ladders, insure the business for roof work, learn safe installation and electrical load basics, and sell seasonal packages priced per linear foot that include installation, service calls, removal and storage. Most successful installers market from late summer, install in October and November, and lease the lights so the same inventory earns money for years.</p>
 
-<p>Holiday lighting is one of the best seasonal add-ons for lawn care, landscaping, gutter and window cleaning companies because it keeps trained crews working in the slowest months. Homeowners pay for convenience and safety, since many would rather not climb a ladder in the cold. This guide covers equipment, safety, pricing, contracts and the deposit and invoicing flow that makes a short season profitable.</p>
+<p>Holiday lighting is one of the best seasonal add-ons for lawn care, landscaping, gutter and window cleaning companies because it keeps trained crews working in the slowest months. Homeowners pay for convenience and safety, since many would rather not climb a ladder in the cold. The article below covers equipment, safety, pricing, contracts and the deposit and invoicing flow that makes a short season profitable.</p>
 
 <h2>Why start a Christmas light business?</h2>
 <ul>
@@ -252,7 +252,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
 <h2>What to do if lights fail or the weather turns</h2>
 <p>Service calls are part of the price. Respond quickly, replace failed bulbs or sections, and log each call so you can spot weak inventory. If an ice storm or snow delays installation or removal, your agreement should allow rescheduling without penalty and state that safety decides timing. For removal, give customers a January window and remind them a week ahead. Inspect and test every strand as it comes down, so damaged sections are replaced in the off-season instead of during next year's rush.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li>Using cheap retail light strings that fail mid-season and cost you service calls.</li>
 <li>Skipping deposits and buying inventory for customers who cancel.</li>
@@ -275,7 +275,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
       "Start a home food or tiffin business in Pakistan in 2026: food authority licensing, NTN and tax, kitchen setup, menu costing in rupees, delivery, payments and invoices.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "how-to-get-ntn-number-pakistan",
@@ -311,7 +311,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
     content: `
 <p>To start a home food or tiffin business in Pakistan, begin with a small menu you cook consistently well, set your prices from real ingredient costs, take orders in advance through WhatsApp, and register properly as you grow: a provincial food authority license, an NTN with FBR, and a business account for payments. Monthly tiffin plans for office workers, students and families are the most reliable way to build steady income from a home kitchen.</p>
 
-<p>Home food businesses have grown fast in Karachi, Lahore, Islamabad and other cities because many working people and students living away from home want ghar ka khana at a fair price. The startup cost is low, but success depends on hygiene, consistency, delivery timing and pricing that actually leaves a profit. This guide covers each step, with a costing example in rupees.</p>
+<p>Home food businesses have grown fast in Karachi, Lahore, Islamabad and other cities because many working people and students living away from home want ghar ka khana at a fair price. The startup cost is low, but success depends on hygiene, consistency, delivery timing and pricing that actually leaves a profit. The article below covers each step, with a costing example in rupees.</p>
 
 <h2>Choose your home food business model</h2>
 <table>
@@ -396,7 +396,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
 <li><strong>Move to a commercial kitchen</strong> when home space, neighbours or licensing limits your growth. Our guide on <a href="/blog/how-to-start-a-catering-business">starting a catering business</a> covers the next step.</li>
 </ul>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li>Pricing below cost to win customers, then being unable to raise prices.</li>
 <li>Changing taste and portion size from day to day.</li>
@@ -416,7 +416,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
       "Compare project management tools for small teams in 2026: Trello, Asana, ClickUp, monday.com, Notion and Basecamp pricing, free plan limits and which fits your team.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "best-free-invoicing-software",
       "timesheet-template",
@@ -556,7 +556,7 @@ export const START_BUSINESS_2026_L_POSTS: PostDraft[] = [
       "Free commission agreement template for sales reps: clauses for rates, when commission is earned, draws, chargebacks, termination, state law rules and 1099 vs W-2 reps.",
     category: "design-templates",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sales-commission-invoice-template",
       "service-agreement-template",

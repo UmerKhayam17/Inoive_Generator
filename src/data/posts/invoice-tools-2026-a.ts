@@ -8,7 +8,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
       "Online invoicing explained for small businesses: how a web invoice is created, sent and paid, what fields it needs, costs, record keeping and mistakes to avoid.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "best-invoice-apps",
       "invoice-generator-vs-accounting-software",
@@ -39,7 +39,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A client emails at 4 pm asking for your invoice so it can go into this week's payment run. With online invoicing, you open a browser, fill in the client and the work, let the tool do the maths, and send a clean PDF before 4:10. That is the whole idea: online invoicing replaces handwritten bills, copied Word files and manual totals with a web form that produces a consistent, correctly calculated invoice every time.</p>
 
-<p>This guide explains how online invoicing works from start to finish, what information an online invoice must contain, how it differs from formal e-invoicing, what it costs, and the mistakes that still slow payment down even when the paperwork is digital.</p>
+<p>The article below explains how online invoicing works from start to finish, what information an online invoice must contain, how it differs from formal e-invoicing, what it costs, and the mistakes that still slow payment down even when the paperwork is digital.</p>
 
 <h2>How online invoicing works, step by step</h2>
 <p>Whatever tool you use, the workflow has the same five stages.</p>
@@ -131,7 +131,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
       "Invoice maker vs template compared: time per invoice, error risk, formatting, cost and record keeping, with a timed example to help you pick the faster option.",
     category: "comparisons",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "online-invoicing",
       "how-to-make-an-invoice-in-excel",
@@ -268,7 +268,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
       "How to convert an invoice to PDF from Word, Excel, Google Docs, Sheets, a phone or a scan, plus page size, file naming, PDF/A archiving and mistakes to avoid.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-template-pdf",
       "invoice-maker-vs-template",
@@ -397,7 +397,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
       "How to price your services with a simple four-step method: cost floor, market check, value ceiling and package design, with worked numbers and pricing mistakes.",
     category: "freelancing",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freelance-hourly-rate-calculator",
       "how-to-set-freelance-rates",
@@ -428,7 +428,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>Most people price their services by copying a competitor or guessing a number that feels safe. A more reliable way is to find three numbers: a cost floor you must not go below, the market range clients expect, and the value ceiling of the result for the client. Your price belongs above the floor, inside or just above the market range, and comfortably below the value.</p>
 
-<p>This guide shows how to price your services with that simple method, using worked numbers for a freelance bookkeeper, then turns the result into hourly, project and package prices you can put on a quote or invoice.</p>
+<p>This page shows how to price your services with that simple method, using worked numbers for a freelance bookkeeper, then turns the result into hourly, project and package prices you can put on a quote or invoice.</p>
 
 <h2>The three numbers that set your price</h2>
 <table><thead><tr><th>Number</th><th>What it answers</th><th>Where it comes from</th></tr></thead><tbody>
@@ -534,7 +534,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
       "How a freelance hourly rate calculator works: the formula, every input explained, worked US and UK examples, billable hours, taxes and a spreadsheet version.",
     category: "freelancing",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-price-your-services",
       "how-to-set-freelance-rates",
@@ -565,7 +565,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A freelance hourly rate calculator does one sum: it adds up how much money you need in a year and divides it by how many hours you can actually bill. If you need $90,000 of revenue and can bill 1,100 hours, your minimum rate is about $82 an hour. Everything else in the calculator is about getting those two numbers right.</p>
 
-<p>This guide breaks down each input a freelance hourly rate calculator uses, shows the formula with worked examples for a US developer and a UK copywriter, and explains how to sanity-check the result against the market.</p>
+<p>This article breaks down each input a freelance hourly rate calculator uses, shows the formula with worked examples for a US developer and a UK copywriter, and explains how to sanity-check the result against the market.</p>
 
 <h2>The freelance hourly rate formula</h2>
 <p><strong>Minimum hourly rate = (target income + business expenses + taxes + profit buffer) / billable hours per year</strong></p>
@@ -651,7 +651,7 @@ export const INVOICE_TOOLS_2026_A_POSTS: PostDraft[] = [
 <li><strong>Project fee:</strong> estimated hours x rate x a contingency of 10% to 25%.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li>Using 2,080 hours (40 x 52) as billable time.</li>
 <li>Forgetting self-employment tax or National Insurance.</li>

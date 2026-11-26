@@ -8,7 +8,7 @@ export const MARKETING_TOOLS_2026_POSTS: PostDraft[] = [
       "Word of mouth marketing for small businesses: why referrals convert, how to engineer them, referral rewards that stay FTC-compliant, and how to track results.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-loyalty-program-ideas",
       "how-to-get-google-reviews",
@@ -43,7 +43,7 @@ export const MARKETING_TOOLS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Word of mouth marketing works because a recommendation from someone you know borrows their credibility. A new client who arrives through a friend usually needs less convincing, haggles less and often pays faster. The trick is that word of mouth rarely happens by accident at a useful volume. You have to give people a reason to talk, an easy way to introduce you and a thank-you that makes them want to do it again.</p>
 
-<p>This guide covers the practical side for small service businesses and shops: what drives recommendations, how to design a referral program, the legal lines around rewards and reviews, and how to measure whether any of it pays. It also shows how your invoices and receipts can quietly do some of the work.</p>
+<p>This article covers the practical side for small service businesses and shops: what drives recommendations, how to design a referral program, the legal lines around rewards and reviews, and how to measure whether any of it pays. It also shows how your invoices and receipts can quietly do some of the work.</p>
 
 <h2>Why word of mouth marketing still beats most paid channels</h2>
 <p>Trust is the reason. Nielsen's long-running trust-in-advertising research has consistently ranked recommendations from people consumers know as the most trusted source; its <a href="https://develop.nielsen.com/wp-content/uploads/sites/2/2022/02/2021-Nielsen-Trust-In-Advertising-U.S.-sell-sheet.pdf" target="_blank" rel="noopener noreferrer">2021 US trust in advertising summary</a> put it at 89%, ahead of every paid format. Reviews now act as a second layer of word of mouth: BrightLocal's 2026 Local Consumer Review Survey, as <a href="https://www.pinmeto.com/news/brightlocal-local-consumer-review-survey-2026/" target="_blank" rel="noopener noreferrer">summarized by PinMeTo</a>, found that 41% of consumers always read reviews for local businesses, up from 29% a year earlier.</p>
@@ -152,7 +152,7 @@ export const MARKETING_TOOLS_2026_POSTS: PostDraft[] = [
       "Social proof examples small businesses can copy: reviews, testimonials, case studies, client logos and numbers, plus where to place them and FTC rules to follow.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "testimonial-request-email",
       "how-to-get-google-reviews",
@@ -317,7 +317,7 @@ export const MARKETING_TOOLS_2026_POSTS: PostDraft[] = [
       "How to choose the best POS system for small business in 2026: Square, Clover, Toast, Shopify POS and Lightspeed compared on fees, hardware, contracts and fit.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "square-vs-clover",
       "credit-card-processing-fees",
@@ -479,7 +479,7 @@ export const MARKETING_TOOLS_2026_POSTS: PostDraft[] = [
       "Toast vs Square for restaurants in 2026: plan prices, processing rates, hardware, contracts and kitchen features compared, with a fee example at $40,000 a month.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "square-vs-clover",
       "restaurant-bill-format",
@@ -628,7 +628,7 @@ export const MARKETING_TOOLS_2026_POSTS: PostDraft[] = [
       "Best time tracking apps for freelancers in 2026: Toggl Track, Clockify and Harvest compared on price, free plans and billable rates, plus how to bill tracked hours.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-invoice-for-hourly-work",
       "timesheet-template",

@@ -8,7 +8,7 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       "Illustration pricing in 2026: per piece rates, usage and licensing fees, commission tiers, a worked quote and how illustrators invoice artwork and rights.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "illustrator-invoice-template",
       "artist-commission-invoice-template",
@@ -49,9 +49,9 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Illustration pricing usually has two parts: a creative fee for the time and skill to make the artwork, and a usage fee for how the client may reproduce it (media, territory, print run and duration). Simple spot illustrations may cost a few hundred dollars, while packaging, advertising or full rights buyouts cost much more. All ranges below are illustrative.</p>
+<p>Illustration pricing usually has two parts: a creative fee for the time and skill to make the artwork, and a usage fee for how the client may reproduce it (media, territory, print run and duration). Simple spot illustrations may cost a few hundred dollars, while packaging, advertising or full rights buyouts cost much more. All ranges below are illustrative.</p>
 
-<p>Illustrators are often asked "how much for a drawing?" with no context, and the honest answer is that it depends on use. A drawing for a blog post and the same drawing on a national product box are different jobs commercially, even if they take the same hours. This guide explains how illustration pricing works, the factors behind it, illustrative per piece ranges, a worked quote and how to invoice art and rights clearly.</p>
+<p>Illustrators are often asked "how much for a drawing?" with no context, and the honest answer is that it depends on use. A drawing for a blog post and the same drawing on a national product box are different jobs commercially, even if they take the same hours. This article explains how illustration pricing works, the factors behind it, illustrative per piece ranges, a worked quote and how to invoice art and rights clearly.</p>
 
 <h2>What is illustration pricing?</h2>
 
@@ -196,7 +196,7 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       "SEO pricing in 2026: monthly retainers, project fees and hourly rates, survey data, what each tier includes, a worked proposal and how to invoice SEO work.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "local-seo-checklist",
       "seo-services-invoice-template",
@@ -238,9 +238,9 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> SEO pricing usually takes three forms: monthly retainers, fixed project fees (such as audits or migrations) and hourly consulting. An Ahrefs survey of 439 SEO providers found $501 to $1,000 per month was the most common retainer band, with agencies reporting higher average retainers than freelancers. Costs scale with competition, site size and scope.</p>
+<p>SEO pricing usually takes three forms: monthly retainers, fixed project fees (such as audits or migrations) and hourly consulting. An Ahrefs survey of 439 SEO providers found $501 to $1,000 per month was the most common retainer band, with agencies reporting higher average retainers than freelancers. Costs scale with competition, site size and scope.</p>
 
-<p>SEO services cost is confusing because two providers can quote very different prices for what sounds like the same thing. The difference is usually in hours, expertise and deliverables. This guide explains how SEO is priced, the survey data available, what each budget level typically buys, a worked proposal with real numbers and how SEO freelancers and agencies should invoice.</p>
+<p>SEO services cost is confusing because two providers can quote very different prices for what sounds like the same thing. The difference is usually in hours, expertise and deliverables. The article below explains how SEO is priced, the survey data available, what each budget level typically buys, a worked proposal with real numbers and how SEO freelancers and agencies should invoice.</p>
 
 <h2>What is SEO pricing?</h2>
 
@@ -413,7 +413,7 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       "Makeup artist rates in 2026: bridal, event, editorial and film pricing, travel and early start fees, deposits, a worked bridal quote and how to invoice clients.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["makeup-artist-invoice-template", "salon-invoice-template", "deposit-invoice"],
     faqs: [
       {
@@ -450,9 +450,9 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Makeup artist rates depend on the type of booking: bridal (usually the highest, often with a trial and on-site travel), events and special occasions, editorial and commercial shoots (typically half-day or day rates) and film or TV. Extras such as lashes, airbrush, early starts and travel are billed separately. Ranges in this guide are illustrative unless sourced.</p>
+<p>Makeup artist rates depend on the type of booking: bridal (usually the highest, often with a trial and on-site travel), events and special occasions, editorial and commercial shoots (typically half-day or day rates) and film or TV. Extras such as lashes, airbrush, early starts and travel are billed separately. Ranges in this page are illustrative unless sourced.</p>
 
-<p>Pricing makeup work is tricky because clients see 45 minutes of application, while the artist sees the consultation, travel, set-up, kit costs, hygiene supplies and touch-ups. This guide explains the main makeup artist rates by category, sourced benchmarks, illustrative ranges, a worked bridal quote, common fees and how to invoice clearly so deposits and balances are never disputed.</p>
+<p>Pricing makeup work is tricky because clients see 45 minutes of application, while the artist sees the consultation, travel, set-up, kit costs, hygiene supplies and touch-ups. The article below explains the main makeup artist rates by category, sourced benchmarks, illustrative ranges, a worked bridal quote, common fees and how to invoice clearly so deposits and balances are never disputed.</p>
 
 <h2>What are makeup artist rates?</h2>
 
@@ -592,7 +592,7 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       "How much does a DJ cost in 2026? Wedding, party and corporate DJ rates, what packages include, overtime and travel fees, a worked quote and how DJs invoice.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["dj-invoice-template", "musician-invoice-template", "event-planner-invoice-template"],
     faqs: [
       {
@@ -629,9 +629,9 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How much a DJ costs depends on the event, hours, location and equipment. For weddings, The Knot's Real Weddings Study reported an average DJ cost of roughly $1,600 to $1,800 in recent editions. Private parties and corporate events are often priced per hour or as packages, with extra fees for ceremonies, lighting, overtime and travel.</p>
+<p>How much a DJ costs depends on the event, hours, location and equipment. For weddings, The Knot's Real Weddings Study reported an average DJ cost of roughly $1,600 to $1,800 in recent editions. Private parties and corporate events are often priced per hour or as packages, with extra fees for ceremonies, lighting, overtime and travel.</p>
 
-<p>DJ quotes vary so much because the price covers more than the hours behind the decks. It includes planning calls, music preparation, professional sound and lighting equipment, insurance, set-up and tear-down and, at weddings, running the timeline as MC. This guide breaks down DJ rates by event type, what affects price, a worked wedding quote and how DJs should invoice deposits and balances.</p>
+<p>DJ quotes vary so much because the price covers more than the hours behind the decks. It includes planning calls, music preparation, professional sound and lighting equipment, insurance, set-up and tear-down and, at weddings, running the timeline as MC. The article below breaks down DJ rates by event type, what affects price, a worked wedding quote and how DJs should invoice deposits and balances.</p>
 
 <h2>What does a DJ's rate include?</h2>
 
@@ -771,7 +771,7 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       "Interior designer fees in 2026: hourly, percentage of project cost, flat fee, cost-plus and per square foot pricing, with BLS data and a worked example.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "interior-design-quotation-format",
       "interior-design-invoice-template",
@@ -813,9 +813,9 @@ export const PRICING_GUIDES_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Interior designer fees are usually charged hourly, as a flat fee, as a percentage of project cost, as cost-plus (a markup on furnishings purchased) or per square foot. BLS data shows US interior designers earned a May 2024 median of $63,490 a year ($30.52 an hour) as employees; independent designers charge more to cover their business costs.</p>
+<p>Interior designer fees are usually charged hourly, as a flat fee, as a percentage of project cost, as cost-plus (a markup on furnishings purchased) or per square foot. BLS data shows US interior designers earned a May 2024 median of $63,490 a year ($30.52 an hour) as employees; independent designers charge more to cover their business costs.</p>
 
-<p>Interior design pricing confuses clients because designers often combine models, such as a design fee plus a markup on furniture. Designers, meanwhile, risk losing money on projects with endless revisions or purchasing headaches. This guide explains every common fee structure, benchmarks, illustrative ranges, a worked example with real numbers and how designers should invoice fees, purchases and reimbursables.</p>
+<p>Interior design pricing confuses clients because designers often combine models, such as a design fee plus a markup on furniture. Designers, meanwhile, risk losing money on projects with endless revisions or purchasing headaches. This article explains every common fee structure, benchmarks, illustrative ranges, a worked example with real numbers and how designers should invoice fees, purchases and reimbursables.</p>
 
 <h2>What are interior designer fees?</h2>
 

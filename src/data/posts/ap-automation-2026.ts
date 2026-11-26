@@ -8,7 +8,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       "Invoice OCR explained: how AI invoice data extraction reads supplier bills, how accurate it really is, what it costs per invoice and how to choose a tool.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "ai-data-privacy-financial-data",
       "ai-invoicing-automation",
@@ -54,9 +54,9 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Invoice OCR converts scanned or image-based invoices into text, and AI data extraction then identifies fields such as supplier, invoice number, dates, tax, total and line items for your accounting system. Accuracy is high on clean digital PDFs and lower on photos or unusual layouts. Costs range from cents per page to several dollars per invoice.</p>
+<p>Invoice OCR converts scanned or image-based invoices into text, and AI data extraction then identifies fields such as supplier, invoice number, dates, tax, total and line items for your accounting system. Accuracy is high on clean digital PDFs and lower on photos or unusual layouts. Costs range from cents per page to several dollars per invoice.</p>
 
-<p>Typing supplier invoices into accounting software is slow, dull and error-prone, which is why invoice OCR is usually the first piece of accounts payable (AP) automation a business buys. The marketing claims are bold, though: "99% accuracy", "zero data entry", "fully touchless". This guide explains what actually happens when software reads an invoice, where it goes wrong, how to measure accuracy on your own documents and how to work out the real cost per invoice. It also covers the other side: how to send invoices that your customers' systems read correctly the first time.</p>
+<p>Typing supplier invoices into accounting software is slow, dull and error-prone, which is why invoice OCR is usually the first piece of accounts payable (AP) automation a business buys. The marketing claims are bold, though: "99% accuracy", "zero data entry", "fully touchless". This post explains what actually happens when software reads an invoice, where it goes wrong, how to measure accuracy on your own documents and how to work out the real cost per invoice. It also covers the other side: how to send invoices that your customers' systems read correctly the first time.</p>
 
 <p>If you are here because you create invoices rather than receive them, the <a href="/invoice-generator">free invoice generator</a> produces clean, text-based PDFs that extraction tools handle well. It does not perform OCR itself.</p>
 
@@ -209,7 +209,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       "Duplicate invoice detection made practical: why double payments happen, the matching rules that catch them, prevention controls and how to recover money.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "duplicate-invoice-copy",
       "customer-overpayment",
@@ -257,9 +257,9 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Duplicate invoice detection compares every new bill with invoices already entered or paid, matching on supplier, invoice number, amount and date, including near matches like "INV-0123" vs "INV123". Prevent duplicate payments with one invoice intake channel, a clean vendor master, mandatory invoice numbers, PO matching and a duplicate check before every payment run.</p>
+<p>Duplicate invoice detection compares every new bill with invoices already entered or paid, matching on supplier, invoice number, amount and date, including near matches like "INV-0123" vs "INV123". Prevent duplicate payments with one invoice intake channel, a clean vendor master, mandatory invoice numbers, PO matching and a duplicate check before every payment run.</p>
 
-<p>Paying the same invoice twice is one of the most common and most avoidable losses in accounts payable. It rarely involves fraud. Usually a supplier resends an unpaid invoice as a reminder, the copy is keyed in as a new bill, and both get paid. The money is often recoverable, but only if someone notices, and the longer it goes unnoticed the harder it becomes to get back. This guide explains why duplicates slip through, the matching rules that catch them, the controls that prevent them and what to do when one gets paid anyway. It also covers the supplier side, because many duplicate payments start with a confusing resend.</p>
+<p>Paying the same invoice twice is one of the most common and most avoidable losses in accounts payable. It rarely involves fraud. Usually a supplier resends an unpaid invoice as a reminder, the copy is keyed in as a new bill, and both get paid. The money is often recoverable, but only if someone notices, and the longer it goes unnoticed the harder it becomes to get back. The article below explains why duplicates slip through, the matching rules that catch them, the controls that prevent them and what to do when one gets paid anyway. It also covers the supplier side, because many duplicate payments start with a confusing resend.</p>
 
 <h2>Why duplicate invoices get paid</h2>
 <p>Duplicate payments happen when a process allows the same obligation to enter the system twice and nothing compares the two. The usual causes:</p>
@@ -383,7 +383,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
 <li>Duplicate payments counted and reported each month.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Relying on the exact-match warning alone.</strong> It misses formatting variants, duplicate vendors and reissued invoices.</li>
 <li><strong>Blocking all look-alikes automatically.</strong> Genuine recurring invoices often share amounts; flag for review instead, or legitimate suppliers go unpaid.</li>
@@ -405,7 +405,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       "Touchless invoice processing explained: what counts as a touch, how to calculate your touchless rate, realistic targets and the ROI of fewer manual steps.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-ocr-data-extraction", "three-way-match", "accounts-payable-kpis"],
     faqs: [
       {
@@ -446,9 +446,9 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Touchless invoice processing is when a supplier invoice is captured, validated, matched, approved and scheduled for payment without anyone editing or approving it by hand. Your touchless rate is invoices with zero manual touches divided by total invoices. It depends on PO compliance, clean vendor data, structured or well-extracted invoices and sensible matching tolerances.</p>
+<p>Touchless invoice processing is when a supplier invoice is captured, validated, matched, approved and scheduled for payment without anyone editing or approving it by hand. Your touchless rate is invoices with zero manual touches divided by total invoices. It depends on PO compliance, clean vendor data, structured or well-extracted invoices and sensible matching tolerances.</p>
 
-<p>"Touchless" is the headline promise of almost every accounts payable automation product. It is a useful goal, because each time a person handles an invoice it costs money, adds days and introduces a chance of error. But the term is often used loosely, and a high touchless rate in one business can be impossible in another. This guide defines what a touch is, shows how to measure your rate, explains which invoices can realistically go through untouched, works through the ROI arithmetic and lays out a step-by-step path to improve. It finishes with what suppliers can do, because the easiest invoices to automate are the ones sent correctly in the first place.</p>
+<p>"Touchless" is the headline promise of almost every accounts payable automation product. It is a useful goal, because each time a person handles an invoice it costs money, adds days and introduces a chance of error. But the term is often used loosely, and a high touchless rate in one business can be impossible in another. The article below defines what a touch is, shows how to measure your rate, explains which invoices can realistically go through untouched, works through the ROI arithmetic and lays out a step-by-step path to improve. It finishes with what suppliers can do, because the easiest invoices to automate are the ones sent correctly in the first place.</p>
 
 <h2>What is touchless invoice processing?</h2>
 <p>A typical invoice passes through several stages: receipt, data capture, validation, coding to accounts and cost centers, matching to a purchase order and goods receipt, approval, posting and payment scheduling. In a manual process, a person does or checks every stage. In touchless invoice processing, software completes all of them under rules that people have set, and a human only steps in when something fails a check.</p>
@@ -575,7 +575,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
 <li>Monthly review of rate, exceptions and a sample of auto-approved invoices.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Chasing a vendor's headline percentage.</strong> Your mix of invoices sets your ceiling; benchmark by category instead.</li>
 <li><strong>Defining "touch" loosely.</strong> Excluding manual approvals or coding corrections inflates the rate and hides the work.</li>
@@ -596,7 +596,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       "Three-way match explained: how AP compares the purchase order, goods receipt and invoice, how to set tolerances, handle exceptions and when 2-way is enough.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "check-supplier-invoice-before-paying",
       "accounts-payable-process",
@@ -644,9 +644,9 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A three-way match compares the purchase order, the goods receipt and the supplier invoice before payment. If item, quantity and price agree within set tolerances, the invoice is approved automatically; if not, it is held as an exception. The 3-way match ensures you pay only for what you ordered, at the agreed price, and actually received.</p>
+<p>A three-way match compares the purchase order, the goods receipt and the supplier invoice before payment. If item, quantity and price agree within set tolerances, the invoice is approved automatically; if not, it is held as an exception. The 3-way match ensures you pay only for what you ordered, at the agreed price, and actually received.</p>
 
-<p>Three-way matching is one of the oldest and most effective controls in accounts payable. It stops you paying for goods that never arrived, catches price creep and over-billing, and makes duplicate invoices for the same order easy to spot. It is also the engine behind most AP automation, because a fully matched invoice is the safest kind to approve without a person. This guide explains the three documents, compares 2-way, 3-way and 4-way matching, walks through the process and tolerance arithmetic, and shows how to handle the exceptions that inevitably come up. It ends with advice for suppliers who want their invoices to match the first time.</p>
+<p>Three-way matching is one of the oldest and most effective controls in accounts payable. It stops you paying for goods that never arrived, catches price creep and over-billing, and makes duplicate invoices for the same order easy to spot. It is also the engine behind most AP automation, because a fully matched invoice is the safest kind to approve without a person. This article explains the three documents, compares 2-way, 3-way and 4-way matching, walks through the process and tolerance arithmetic, and shows how to handle the exceptions that inevitably come up. It ends with advice for suppliers who want their invoices to match the first time.</p>
 
 <h2>The three documents in a 3-way match</h2>
 <table><thead><tr><th>Document</th><th>Who creates it</th><th>What it proves</th><th>Key fields</th></tr></thead><tbody>
@@ -754,7 +754,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
 <li>Tolerance pass-throughs are reviewed by supplier each quarter.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Recording receipts late.</strong> Invoices arrive before receipts are logged and pile up as false exceptions.</li>
 <li><strong>Raising POs after the invoice arrives.</strong> A PO created to match an invoice controls nothing; it just copies the bill.</li>
@@ -776,7 +776,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       "Accounts payable KPIs with formulas and worked examples: cost per invoice, cycle time, DPO, touchless rate, discount capture and duplicate payment rate.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "accounts-payable-turnover-ratio",
       "days-sales-outstanding",
@@ -822,9 +822,9 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The most useful accounts payable KPIs are cost per invoice, invoice cycle time, invoices per FTE, touchless rate, exception rate, first-pass match rate, days payable outstanding (DPO), on-time payment rate, discount capture rate, duplicate payment rate, late fees paid and e-invoice share. Track five or six monthly, with consistent formulas, against your own baseline.</p>
+<p>The most useful accounts payable KPIs are cost per invoice, invoice cycle time, invoices per FTE, touchless rate, exception rate, first-pass match rate, days payable outstanding (DPO), on-time payment rate, discount capture rate, duplicate payment rate, late fees paid and e-invoice share. Track five or six monthly, with consistent formulas, against your own baseline.</p>
 
-<p>Accounts payable is often treated as a back-office cost center, measured only by whether suppliers complain. That leaves money on the table. The right accounts payable KPIs show how much each invoice costs to process, how fast bills move, whether you are paying on time or too early, how much discount you are leaving behind and how often errors such as duplicate payments get through. This guide lists 12 metrics, each with a formula, explains what good looks like in practical terms, and works through the arithmetic for the most important ones. It also covers which subset a small business should start with and the mistakes that make AP dashboards misleading.</p>
+<p>Accounts payable is often treated as a back-office cost center, measured only by whether suppliers complain. That leaves money on the table. The right accounts payable KPIs show how much each invoice costs to process, how fast bills move, whether you are paying on time or too early, how much discount you are leaving behind and how often errors such as duplicate payments get through. This article lists 12 metrics, each with a formula, explains what good looks like in practical terms, and works through the arithmetic for the most important ones. It also covers which subset a small business should start with and the mistakes that make AP dashboards misleading.</p>
 
 <h2>The 12 accounts payable KPIs at a glance</h2>
 <table><thead><tr><th>#</th><th>KPI</th><th>Formula</th><th>What it tells you</th></tr></thead><tbody>
@@ -937,7 +937,7 @@ export const AP_AUTOMATION_2026_POSTS: PostDraft[] = [
 <li>Targets set against your own baseline, reviewed quarterly.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Tracking too many metrics.</strong> Twenty KPIs means none get acted on. Pick a core set.</li>
 <li><strong>Chasing DPO alone.</strong> Stretching DPO by paying late looks good on a working-capital report and bad to every supplier.</li>

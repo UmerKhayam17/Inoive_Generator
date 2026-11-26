@@ -8,7 +8,7 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       "Write a demand letter for payment that gets results: what to include, a letter before action template, UK protocol rules, US tips and a worked example.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "client-not-paying-invoice",
       "small-claims-court-unpaid-invoice",
@@ -50,11 +50,11 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A demand letter for payment is a formal written request for a specific overdue amount by a firm deadline. It lists the invoices, the amount owed, any interest or fees you are entitled to, how to pay and what you will do if the debt stays unpaid. In the UK it is called a letter before action, and courts expect one before most claims.</p>
+<p>A demand letter for payment is a formal written request for a specific overdue amount by a firm deadline. It lists the invoices, the amount owed, any interest or fees you are entitled to, how to pay and what you will do if the debt stays unpaid. In the UK it is called a letter before action, and courts expect one before most claims.</p>
 
 <p>Most unpaid invoices get paid after a reminder or a phone call. The demand letter for payment is for the ones that do not. It is the last step before you spend money on a collection agency or a court claim, and it often works on its own because it shows the customer you are organised and serious. Before you write one, make sure the original invoice is correct and complete: a clear invoice from our <a href="/invoice-generator">free invoice generator</a> with a due date and payment details is the foundation every demand letter rests on.</p>
 
-<p>This guide explains when to send a demand letter, exactly what to include, the UK letter before action rules, how US practice differs, a worked example with interest, and a template you can adapt. If you are earlier in the process, start with our guide to <a href="/blog/client-not-paying-invoice">what to do when a client is not paying an invoice</a>.</p>
+<p>The article below explains when to send a demand letter, exactly what to include, the UK letter before action rules, how US practice differs, a worked example with interest, and a template you can adapt. If you are earlier in the process, start with our guide to <a href="/blog/client-not-paying-invoice">what to do when a client is not paying an invoice</a>.</p>
 
 <p><em>This is general information, not legal advice. Debt recovery rules vary by country and by US state, so check the rules where you and your customer are based.</em></p>
 
@@ -194,7 +194,7 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       "How to write a final notice before legal action for an unpaid invoice: timing, what to include, final demand for payment templates and rules to follow.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "overdue-invoice",
       "payment-reminder-emails",
@@ -236,11 +236,11 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A final notice before legal action is the last written warning to a customer with an overdue invoice. It lists the unpaid invoices, the total due including any agreed fees, a firm deadline (usually 7 to 14 days for businesses) and the step you will take next, such as a court claim. Keep it factual, accurate and polite.</p>
+<p>A final notice before legal action is the last written warning to a customer with an overdue invoice. It lists the unpaid invoices, the total due including any agreed fees, a firm deadline (usually 7 to 14 days for businesses) and the step you will take next, such as a court claim. Keep it factual, accurate and polite.</p>
 
 <p>By the time you are writing a final notice before legal action, you have probably sent two or three reminders and made a few calls. The final notice changes the tone from "please pay" to "this is your last chance before we take formal action". Done well, it gets a surprising number of invoices paid without any further cost. If you need to tidy up the invoice itself before sending, recreate it in our <a href="/invoice-generator">free invoice generator</a> with the original number and date so the paperwork is consistent.</p>
 
-<p>This guide covers when to send a final demand for payment, what it must say, a timeline table, a worked example with part payment and late fees, and two templates: one for business customers and one stricter version for individuals.</p>
+<p>The article below covers when to send a final demand for payment, what it must say, a timeline table, a worked example with part payment and late fees, and two templates: one for business customers and one stricter version for individuals.</p>
 
 <p><em>General information only, not legal advice. Collection rules differ between countries and between US states, and stricter rules usually apply to consumer debts.</em></p>
 
@@ -375,7 +375,7 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       "What a lien waiver is, conditional vs unconditional and progress vs final waivers, when to sign each, state form rules and a worked payment example.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "retainage-invoice",
@@ -423,11 +423,11 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A lien waiver is a signed release in which a contractor, subcontractor or supplier gives up mechanics lien rights for a stated amount, usually in exchange for payment. A conditional lien waiver takes effect only once you are paid. An unconditional waiver takes effect when signed, even if payment fails. Sign conditional waivers with your invoice, unconditional ones after funds clear.</p>
+<p>A lien waiver is a signed release in which a contractor, subcontractor or supplier gives up mechanics lien rights for a stated amount, usually in exchange for payment. A conditional lien waiver takes effect only once you are paid. An unconditional waiver takes effect when signed, even if payment fails. Sign conditional waivers with your invoice, unconditional ones after funds clear.</p>
 
 <p>If you work in US construction, lien waivers arrive with almost every payment. The owner, the general contractor or the construction lender wants proof that everyone below them has been paid, so nobody can file a lien on the property later. For the contractor signing them, a lien waiver is the most important piece of paper after the invoice itself, because the wrong form at the wrong time can give away your best collection tool. Keep your billing tidy first: issue each pay request as a numbered invoice from our <a href="/invoice-generator/usa">US invoice generator</a> so every waiver can reference a clear amount and date. If you bill in another currency or format, the main <a href="/invoice-generator">invoice generator</a> handles that too.</p>
 
-<p>This guide explains the four types of lien waiver, conditional vs unconditional in plain English, state form rules, a worked example tying waivers to a pay application, and a checklist before you sign. It complements our <a href="/blog/construction-invoice-guide">construction invoice guide</a>, which covers progress billing and retainage, and our <a href="/blog/mechanics-lien">mechanics lien guide</a>, which explains the lien rights you are waiving.</p>
+<p>The article below explains the four types of lien waiver, conditional vs unconditional in plain English, state form rules, a worked example tying waivers to a pay application, and a checklist before you sign. It complements our <a href="/blog/construction-invoice-guide">construction invoice guide</a>, which covers progress billing and retainage, and our <a href="/blog/mechanics-lien">mechanics lien guide</a>, which explains the lien rights you are waiving.</p>
 
 <p><em>General information, not legal advice. Lien and waiver laws vary significantly by state, and the property's state controls.</em></p>
 
@@ -554,7 +554,7 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       "How a mechanics lien works, who can file, preliminary notices, how to file step by step and state deadlines for California, Texas, Florida and New York.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "construction-invoice-guide",
@@ -601,9 +601,9 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A mechanics lien is a legal claim against a property filed by an unpaid contractor, subcontractor or supplier who improved it. To file one, send any required preliminary notices, record a lien claim with the county within your state's deadline (often about 90 days after completion), serve it on the owner, then release it when paid or sue to enforce it before it expires.</p>
+<p>A mechanics lien is a legal claim against a property filed by an unpaid contractor, subcontractor or supplier who improved it. To file one, send any required preliminary notices, record a lien claim with the county within your state's deadline (often about 90 days after completion), serve it on the owner, then release it when paid or sue to enforce it before it expires.</p>
 
-<p>For US contractors, the mechanics lien is the strongest collection tool there is. A lien clouds the property's title, so the owner cannot easily sell or refinance until your bill is settled. That leverage comes with strict rules: miss a notice or a deadline by a single day and the right may be gone. This guide explains how a mechanics lien works, who can claim one, how to file it step by step, and the deadlines in four big construction states, with worked date calculations. Make sure your billing records are complete first: every invoice, change order and payment should be documented, ideally with numbered invoices from our <a href="/invoice-generator/usa">US invoice generator</a>.</p>
+<p>For US contractors, the mechanics lien is the strongest collection tool there is. A lien clouds the property's title, so the owner cannot easily sell or refinance until your bill is settled. That leverage comes with strict rules: miss a notice or a deadline by a single day and the right may be gone. The article below explains how a mechanics lien works, who can claim one, how to file it step by step, and the deadlines in four big construction states, with worked date calculations. Make sure your billing records are complete first: every invoice, change order and payment should be documented, ideally with numbered invoices from our <a href="/invoice-generator/usa">US invoice generator</a>.</p>
 
 <p>If your invoices are not yet in order, rebuild them in the <a href="/invoice-generator">invoice generator</a> before you calculate any lien amount.</p>
 
@@ -719,7 +719,7 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       "How AIA G702 and G703 billing works: build a schedule of values, fill each column and line, calculate retainage and submit a pay application, with an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "construction-subcontractor-invoice-template",
@@ -767,9 +767,9 @@ export const COLLECTIONS_LEGAL_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AIA G702 and G703 billing is a standard US construction pay application. The G703 continuation sheet lists each line of the schedule of values with work completed and materials stored to date, and the G702 summary rolls those totals into the contract sum, retainage, previous payments and the current payment due, which the architect then certifies.</p>
+<p>AIA G702 and G703 billing is a standard US construction pay application. The G703 continuation sheet lists each line of the schedule of values with work completed and materials stored to date, and the G702 summary rolls those totals into the contract sum, retainage, previous payments and the current payment due, which the architect then certifies.</p>
 
-<p>If you have worked on a commercial building project in the US, you have probably been asked for an AIA pay application. The AIA G702 and its G703 continuation sheet are the forms architects, owners and lenders expect, because they show exactly how much of the job is done, how much has already been paid, and how much retainage is held. This guide explains each form, how to build the schedule of values, how to fill every column, and a full worked example where the numbers add up. For simpler jobs, a progress invoice from our <a href="/invoice-generator/usa">US invoice generator</a> may be all you need; AIA billing is the next level up.</p>
+<p>If you have worked on a commercial building project in the US, you have probably been asked for an AIA pay application. The AIA G702 and its G703 continuation sheet are the forms architects, owners and lenders expect, because they show exactly how much of the job is done, how much has already been paid, and how much retainage is held. This article explains each form, how to build the schedule of values, how to fill every column, and a full worked example where the numbers add up. For simpler jobs, a progress invoice from our <a href="/invoice-generator/usa">US invoice generator</a> may be all you need; AIA billing is the next level up.</p>
 
 <p>Whatever format your contract uses, the amounts start with accurate records of what was billed and paid, which our <a href="/invoice-generator">invoice generator</a> keeps in a clean, numbered PDF.</p>
 

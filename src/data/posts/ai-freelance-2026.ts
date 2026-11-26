@@ -8,7 +8,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       "AI tools for freelancers, organized by task: proposals, research, writing, design, admin and invoicing, with what each does well and what to check.",
     category: "freelancing",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-ai-assisted-work",
       "ai-generated-work-copyright",
@@ -53,11 +53,11 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The best AI tools for freelancers depend on the task. Use a general chat assistant for proposals, research summaries and first drafts, specialist tools for design, code and transcription, and automation tools for admin. Keep humans in charge of facts, client data and final quality, and use a dedicated invoice tool for billing.</p>
+<p>The best AI tools for freelancers depend on the task. Use a general chat assistant for proposals, research summaries and first drafts, specialist tools for design, code and transcription, and automation tools for admin. Keep humans in charge of facts, client data and final quality, and use a dedicated invoice tool for billing.</p>
 
 <p>Most lists of AI tools for freelancers are ranked brand roundups, and many are written by the companies selling those tools. That format ages quickly: products change names, merge, raise prices and add features every few months. A more useful approach is to start from the work you actually do each week and ask which type of tool helps with each task, what it does well, and where it tends to go wrong.</p>
 
-<p>This guide is organized that way. It walks through the main stages of a freelance business, from winning work to getting paid, and for each one explains the tool categories that help, a sample prompt you can adapt, and the checks you still need to do yourself. Brand names appear only as familiar examples, not endorsements. Features and plans change often, so confirm details on each provider's own site before you subscribe.</p>
+<p>The article below is organized that way. It walks through the main stages of a freelance business, from winning work to getting paid, and for each one explains the tool categories that help, a sample prompt you can adapt, and the checks you still need to do yourself. Brand names appear only as familiar examples, not endorsements. Features and plans change often, so confirm details on each provider's own site before you subscribe.</p>
 
 <h2>AI tools for freelancers at a glance</h2>
 <p>The table below maps common freelance tasks to the type of tool that helps and the risk to watch. Most freelancers need only two or three of these categories.</p>
@@ -196,7 +196,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       "AI-generated content copyright for freelancers: US Copyright Office rules, Thaler v. Perlmutter, UK computer-generated works and contract clauses.",
     category: "freelancing",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "illustration-pricing",
       "ugc-rates",
@@ -243,11 +243,11 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI-generated content copyright depends on human input. In the US, material made purely by AI is not protected, while your own edits, writing and creative arrangement can be. The UK has a special rule for computer-generated works that is under review. Freelancers should disclose AI use and draft contracts that assign rights only to the extent they exist.</p>
+<p>AI-generated content copyright depends on human input. In the US, material made purely by AI is not protected, while your own edits, writing and creative arrangement can be. The UK has a special rule for computer-generated works that is under review. Freelancers should disclose AI use and draft contracts that assign rights only to the extent they exist.</p>
 
 <p>If you use AI tools to produce text, images, code or video for clients, two questions follow: who owns the result, and what can you promise the client? The answers matter because most freelance contracts include a clause that transfers copyright to the client and a warranty that the work is original. If part of the deliverable has no copyright at all, those clauses may promise something you cannot give.</p>
 
-<p>This guide summarizes the rules on AI-generated content copyright in the United States and the United Kingdom as of October 2026, explains the leading court case, and gives practical contract and disclosure wording. It is general information, not legal advice. The law in this area is moving, so check the official sources linked below and speak to a lawyer for high-value or disputed work.</p>
+<p>This article summarizes the rules on AI-generated content copyright in the United States and the United Kingdom as of October 2026, explains the leading court case, and gives practical contract and disclosure wording. It is general information, not legal advice. The law in this area is moving, so check the official sources linked below and speak to a lawyer for high-value or disputed work.</p>
 
 <h2>The basic rule: copyright needs a human author</h2>
 <p>Copyright protects original works of authorship. In the US, the Copyright Office and the courts have long read "author" to mean a human being. That principle existed well before generative AI; the Office has historically refused to register works produced by nature, animals or purely mechanical processes.</p>
@@ -340,7 +340,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
 <li>Describe deliverables accurately on your invoice and in your <a href="/blog/invoice-terms-and-conditions">invoice terms and conditions</a>.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Assuming the AI tool's terms give you copyright.</strong> A provider can assign whatever rights it has, but it cannot create copyright the law does not recognize.</li>
 <li><strong>Promising exclusive ownership of generated logos or art.</strong> Clients may later find they cannot stop others using similar material.</li>
@@ -361,7 +361,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       "Use an AI logo generator to make a logo for your invoices and brand: how the tools work, trademark and copyright caveats, file formats and sizing for PDFs.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["professional-invoice-design-tips", "best-fonts-for-invoices", "letterhead-template"],
     faqs: [
       {
@@ -398,11 +398,11 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An AI logo generator turns your business name, industry and style choices into logo options in minutes. Pick a simple design, check the license and run a trademark search, then download a vector master plus a transparent PNG. Upload the PNG to your invoice template so every invoice carries the same brand.</p>
+<p>An AI logo generator turns your business name, industry and style choices into logo options in minutes. Pick a simple design, check the license and run a trademark search, then download a vector master plus a transparent PNG. Upload the PNG to your invoice template so every invoice carries the same brand.</p>
 
 <p>A logo is often the first thing a client sees on your invoice, and a consistent mark makes even a one-person business look established. You no longer need a big budget to get one. An AI logo generator can produce dozens of options from a short description, and many small businesses and freelancers now start this way.</p>
 
-<p>The tools are fast, but speed brings its own problems: generic results, unclear rights, and low-resolution files that look blurry on a printed PDF. This guide explains how the tools work, how to get a better result, what the legal caveats are, and how to prepare files that look sharp on invoices, letterheads and everything else.</p>
+<p>The tools are fast, but speed brings its own problems: generic results, unclear rights, and low-resolution files that look blurry on a printed PDF. This article explains how the tools work, how to get a better result, what the legal caveats are, and how to prepare files that look sharp on invoices, letterheads and everything else.</p>
 
 <h2>How AI logo generators work</h2>
 <p>Most tools fall into two groups, and the difference affects both quality and rights.</p>
@@ -504,7 +504,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
 <li>The logo looks right in your chosen invoice template preview and in a printed test.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Choosing detail over clarity.</strong> Illustrated, gradient-heavy logos look good large and turn into smudges on an invoice.</li>
 <li><strong>Uploading a tiny screenshot.</strong> A 150-pixel image stretched across a header prints blurry. Export at the sizes above.</li>
@@ -526,7 +526,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       "AI agency invoice template for automation work: bill setup fees, monthly retainers, milestones and pass-through API and LLM usage costs, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["usage-based-billing-invoice", "retainer-invoice", "statement-of-work-template"],
     faqs: [
       {
@@ -563,11 +563,11 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An AI agency invoice should separate the work into clear lines: a one-time setup or build fee (or milestone), the monthly retainer for the period, and pass-through usage such as API, model or automation-platform costs shown at cost or with a disclosed markup. Add the service period, deposit credits, payment terms and any tax that applies.</p>
+<p>An AI agency invoice should separate the work into clear lines: a one-time setup or build fee (or milestone), the monthly retainer for the period, and pass-through usage such as API, model or automation-platform costs shown at cost or with a disclosed markup. Add the service period, deposit credits, payment terms and any tax that applies.</p>
 
 <p>AI automation agencies build chatbots, AI agents, document-processing pipelines and workflow automations for businesses. The billing is more complex than a typical service invoice because three kinds of charges mix on the same document: fixed build work, recurring support and variable usage that depends on how much the client's automations run.</p>
 
-<p>Get the invoice structure right and clients can see exactly what they are paying for each month. Get it wrong and you end up absorbing surprise API bills or arguing over what the retainer covers. This guide sets out a practical template, a fully worked sample invoice and the contract terms that make the invoice easy to defend.</p>
+<p>Get the invoice structure right and clients can see exactly what they are paying for each month. Get it wrong and you end up absorbing surprise API bills or arguing over what the retainer covers. The article below sets out a practical template, a fully worked sample invoice and the contract terms that make the invoice easy to defend.</p>
 
 <h2>The four charge types on an AI agency invoice</h2>
 <table>
@@ -658,7 +658,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
 </ul>
 <p>The UK government's guide to <a href="https://www.gov.uk/invoicing-and-taking-payment-from-customers" target="_blank" rel="noopener noreferrer">invoicing and taking payment from customers</a> lists the details invoices should include and is a useful baseline even outside the UK. If you are coming from a marketing background, our <a href="/blog/marketing-agency-invoice-template">marketing agency invoice template</a> shows a similar retainer-plus-project structure. For pricing the work itself, see our guide to <a href="/blog/invoice-ai-assisted-work">pricing AI-assisted work</a>.</p>
 
-<h2>AI agency invoice checklist</h2>
+<h2>Final checks for an AI agency invoice</h2>
 <ul>
 <li>Agency name, address, contact details and logo.</li>
 <li>Client's legal name, billing address and any PO number.</li>
@@ -672,7 +672,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
 <li>Reference to the statement of work or contract.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Folding the build into the retainer.</strong> It hides the value of the build and leaves you exposed if the client cancels after two months.</li>
 <li><strong>Carrying uncapped usage.</strong> A looping workflow can rack up provider charges before anyone notices. Set caps and alerts.</li>
@@ -694,7 +694,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       "How to use an AI business plan generator: prompts for each section, the SBA plan structure, and how to sanity-check AI financial projections for lenders.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["small-business-budget", "break-even-point", "cash-flow-statement"],
     faqs: [
       {
@@ -735,11 +735,11 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An AI business plan generator can draft each section of your plan from prompts, but the quality depends on the facts you give it. Use AI to structure and write, follow a standard format such as the SBA's traditional plan, then rebuild every financial projection in a spreadsheet and check it against your real costs, prices and capacity.</p>
+<p>An AI business plan generator can draft each section of your plan from prompts, but the quality depends on the facts you give it. Use AI to structure and write, follow a standard format such as the SBA's traditional plan, then rebuild every financial projection in a spreadsheet and check it against your real costs, prices and capacity.</p>
 
 <p>Writing a business plan used to mean days staring at a blank template. AI tools make the drafting faster: you can describe your idea, answer a few questions and get a complete-looking plan in minutes. That speed is useful, but it creates a new risk. An AI-drafted plan can look polished while containing invented market figures, unrealistic revenue and costs that do not add up.</p>
 
-<p>This guide shows how to use an AI business plan generator properly: what each type of tool does, a step-by-step process with prompts for each section, and a worked example of sanity-checking AI financial projections. It is general information, not financial or legal advice. If you are applying for a loan or investment, have an accountant or advisor review the numbers.</p>
+<p>This page shows how to use an AI business plan generator properly: what each type of tool does, a step-by-step process with prompts for each section, and a worked example of sanity-checking AI financial projections. It is general information, not financial or legal advice. If you are applying for a loan or investment, have an accountant or advisor review the numbers.</p>
 
 <h2>Types of AI business plan tools</h2>
 <table>
@@ -828,7 +828,7 @@ export const AI_FREELANCE_2026_POSTS: PostDraft[] = [
 <h2>Protecting your data</h2>
 <p>A business plan contains sensitive information: your strategy, financials and sometimes personal details. Check whether your AI tool stores conversations or uses them for training, and use opt-out or business settings where available. Use rounded or anonymized figures while drafting if you are unsure. Our guide to <a href="/blog/ai-data-privacy-financial-data">AI and financial data privacy</a> covers the practical precautions.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Accepting invented market data.</strong> AI tools can produce confident market sizes and growth rates with no real source. Delete any figure you cannot verify.</li>
 <li><strong>Revenue without capacity.</strong> Projections that exceed what your staff, equipment or hours can deliver, as in the coffee cart example.</li>

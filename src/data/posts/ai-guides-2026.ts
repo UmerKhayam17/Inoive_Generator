@@ -8,7 +8,7 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       "ChatGPT for small business: 25 practical uses across sales, marketing, admin and finance, with sample prompts, honest limits and a checklist to use it safely.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["chatgpt-prompts-for-finance", "ai-data-privacy-financial-data", "chatgpt-invoice"],
     faqs: [
       {
@@ -49,9 +49,9 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> ChatGPT for small business works best as a fast drafting and thinking assistant: customer replies, marketing copy, proposals, payment reminders, summaries, spreadsheet formulas and process checklists. It is weak at guaranteed facts, current laws and final numbers, so a person should review anything that goes to a customer, the bank or the tax office.</p>
+<p>ChatGPT for small business works best as a fast drafting and thinking assistant: customer replies, marketing copy, proposals, payment reminders, summaries, spreadsheet formulas and process checklists. It is weak at guaranteed facts, current laws and final numbers, so a person should review anything that goes to a customer, the bank or the tax office.</p>
 
-<p>Most small businesses do not need an AI strategy. They need fewer hours spent on emails, quotes and admin. This guide lists 25 concrete jobs you can hand to ChatGPT this week, grouped by area, with sample prompts you can adapt. It also covers the limits that matter for a small team, a worked example of the time you might save, and a checklist for using AI without leaking data or sending mistakes to customers.</p>
+<p>Most small businesses do not need an AI strategy. They need fewer hours spent on emails, quotes and admin. What follows lists 25 concrete jobs you can hand to ChatGPT this week, grouped by area, with sample prompts you can adapt. It also covers the limits that matter for a small team, a worked example of the time you might save, and a checklist for using AI without leaking data or sending mistakes to customers.</p>
 
 <h2>What ChatGPT is good at in a small business (and what it is not)</h2>
 <p>ChatGPT is a general-purpose language model. It predicts useful text based on your instructions, so it shines when the output is words or structure you can check quickly. It struggles when the answer depends on facts it may not have, on precise calculation, or on remembering your business records over time.</p>
@@ -187,7 +187,7 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       "ChatGPT prompts for finance and bookkeeping you can copy: expense categories, reconciliation, cash flow, aging and reports, plus checks to keep numbers right.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["chatgpt-for-excel", "ai-data-privacy-financial-data", "ai-bookkeeping"],
     faqs: [
       {
@@ -224,7 +224,7 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The most useful ChatGPT prompts for finance give the model a role, your context, the exact data, one clear task, an output format and an instruction to show its working. Use them to categorize expenses, prepare reconciliations, structure cash flow forecasts and explain reports, then verify every number and keep sensitive data out of the chat.</p>
+<p>The most useful ChatGPT prompts for finance give the model a role, your context, the exact data, one clear task, an output format and an instruction to show its working. Use them to categorize expenses, prepare reconciliations, structure cash flow forecasts and explain reports, then verify every number and keep sensitive data out of the chat.</p>
 
 <p>This is a prompt library for small business owners, freelancers and bookkeepers who already keep records and want help with the thinking and formatting around them. Every prompt uses placeholders in square brackets so you can swap in your own details without pasting real names or account numbers. If you need help creating a client invoice itself, our separate guide to <a href="/blog/chatgpt-invoice">making an invoice with ChatGPT</a> covers that; this page focuses on the bookkeeping and analysis around it.</p>
 
@@ -355,7 +355,7 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       "ChatGPT for Excel, made practical: prompts plus tested formulas for invoice trackers, due dates, aging buckets, VAT and SUMIFS reports you can copy today.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-tracker-spreadsheet",
       "how-to-make-an-invoice-in-excel",
@@ -396,7 +396,7 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Using ChatGPT for Excel works best when you describe your columns by letter, give one example row and the result you expect, and ask for the formula plus an explanation. Then test it on rows you can check by hand. This guide gives ready formulas for invoice trackers, due dates, aging buckets, VAT and SUMIFS reports.</p>
+<p>Using ChatGPT for Excel works best when you describe your columns by letter, give one example row and the result you expect, and ask for the formula plus an explanation. Then test it on rows you can check by hand. This page gives ready formulas for invoice trackers, due dates, aging buckets, VAT and SUMIFS reports.</p>
 
 <p>Spreadsheets are still where many small businesses keep their invoice log, expense list and cash forecast. AI chatbots are good at the part people find hardest: turning "total everything unpaid for this client" into a working formula. Below you will find a prompt pattern that produces fewer errors, a complete invoice tracker layout with formulas, a worked aging example with the arithmetic shown, and the mistakes that most often break AI-written formulas. If you want the basics of building an invoice sheet first, start with our guide on <a href="/blog/how-to-make-an-invoice-in-excel">how to make an invoice in Excel</a>.</p>
 
@@ -521,7 +521,7 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       "ChatGPT vs Claude vs Gemini for business: a neutral comparison of documents, data controls, integrations and team plans, plus a simple test to pick yours.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "chatgpt-for-small-business",
       "ai-data-privacy-financial-data",
@@ -562,7 +562,7 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the ChatGPT vs Claude vs Gemini decision, no assistant wins every business task. Choose based on fit: the tools your team already uses, the data controls on the plan you can afford, how each handles your documents and integrations, and how accurately each performs on your own real tasks in a short side-by-side trial.</p>
+<p>In the ChatGPT vs Claude vs Gemini decision, no assistant wins every business task. Choose based on fit: the tools your team already uses, the data controls on the plan you can afford, how each handles your documents and integrations, and how accurately each performs on your own real tasks in a short side-by-side trial.</p>
 
 <p>ChatGPT from OpenAI, Claude from Anthropic and Gemini from Google are the three general-purpose AI assistants most small businesses consider. All three can draft emails, summarize documents, explain spreadsheets and analyze uploaded files. They also change constantly: new models, new features and new plan names appear several times a year. So this comparison avoids model version numbers, prices and benchmark scores, which would be out of date within weeks. Instead it compares the things that decide whether a tool works in a business, and gives you a simple scoring method to run yourself. Everything below reflects the vendors' own pages at the time of writing; check them again before you buy.</p>
 
@@ -676,7 +676,7 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       "AI data privacy for financial data: compare consumer and business plans, training opt-outs and retention, GDPR basics and a redaction checklist you can use.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["chatgpt-prompts-for-finance", "chatgpt-vs-claude-vs-gemini", "invoice-scams"],
     faqs: [
       {
@@ -717,9 +717,9 @@ export const AI_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Using AI with financial data can be reasonably safe if you choose a plan whose terms exclude training on your data, understand how long chats are retained, share only what each task needs, and redact names, account numbers and IDs first. AI data privacy depends more on your plan, settings and habits than on which brand you use.</p>
+<p>Using AI with financial data can be reasonably safe if you choose a plan whose terms exclude training on your data, understand how long chats are retained, share only what each task needs, and redact names, account numbers and IDs first. AI data privacy depends more on your plan, settings and habits than on which brand you use.</p>
 
-<p>Small businesses increasingly paste invoices, expense exports and bank lines into AI assistants to save time. That is useful, but financial records combine two sensitive things: money details that criminals want, and personal data that privacy laws protect. This guide explains what actually happens to the data you share, how consumer and business plans differ, what GDPR expects, and how to redact a file before you upload it. It ends with a checklist you can adopt as a simple company policy. This is general information, not legal advice.</p>
+<p>Small businesses increasingly paste invoices, expense exports and bank lines into AI assistants to save time. That is useful, but financial records combine two sensitive things: money details that criminals want, and personal data that privacy laws protect. The article below explains what actually happens to the data you share, how consumer and business plans differ, what GDPR expects, and how to redact a file before you upload it. It ends with a checklist you can adopt as a simple company policy. This is general information, not legal advice.</p>
 
 <h2>What counts as sensitive financial data</h2>
 <p>Not every number is equally risky. Sorting data into three levels makes decisions faster.</p>

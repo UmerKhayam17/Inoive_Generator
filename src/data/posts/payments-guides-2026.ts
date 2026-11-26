@@ -8,7 +8,7 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       "Learn how to calculate salary increase percentage: raise formulas, new salary after a raise, compounding raises, inflation checks and spreadsheet formulas.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["salary-slip-format", "how-to-set-freelance-rates", "small-business-budget"],
     faqs: [
       {
@@ -49,9 +49,9 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To find a salary increase percentage, subtract the old salary from the new salary, divide by the old salary and multiply by 100. A raise from $50,000 to $53,000 is ($53,000 - $50,000) / $50,000 = 0.06, or 6%. To apply a raise, multiply the current salary by 1 plus the percentage.</p>
+<p>To find a salary increase percentage, subtract the old salary from the new salary, divide by the old salary and multiply by 100. A raise from $50,000 to $53,000 is ($53,000 - $50,000) / $50,000 = 0.06, or 6%. To apply a raise, multiply the current salary by 1 plus the percentage.</p>
 
-<p>Salary increase percentage is one of those numbers everyone talks about at review time and few people calculate carefully. Employees want to check an offer, managers need to plan a raise budget, and small business owners need to know what a pay rise will cost over a full year. Freelancers face the same math when they raise their rates. This guide covers every common calculation, from a single raise to compounding raises and inflation, with worked examples and spreadsheet formulas you can copy.</p>
+<p>Salary increase percentage is one of those numbers everyone talks about at review time and few people calculate carefully. Employees want to check an offer, managers need to plan a raise budget, and small business owners need to know what a pay rise will cost over a full year. Freelancers face the same math when they raise their rates. The article below covers every common calculation, from a single raise to compounding raises and inflation, with worked examples and spreadsheet formulas you can copy.</p>
 
 <h2>The salary increase percentage formula</h2>
 <p>The core formula is a standard percentage change:</p>
@@ -187,7 +187,7 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       "LLC vs sole proprietorship for US freelancers: compare liability, taxes, state fees, paperwork and invoices under a business name to choose the right structure.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "partnership-vs-llc",
       "how-to-start-an-llc",
@@ -236,7 +236,7 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the LLC vs sole proprietorship decision, a sole proprietorship is free and simple but offers no liability separation, while an LLC can protect personal assets from many business debts and claims at the cost of state fees and paperwork. Tax treatment is usually identical by default, so the choice mostly comes down to risk, cost and credibility.</p>
+<p>In the LLC vs sole proprietorship decision, a sole proprietorship is free and simple but offers no liability separation, while an LLC can protect personal assets from many business debts and claims at the cost of state fees and paperwork. Tax treatment is usually identical by default, so the choice mostly comes down to risk, cost and credibility.</p>
 
 <p>Most US freelancers start as sole proprietors without ever choosing to. The moment you take paid work under your own name, you are one. Sooner or later the question comes up: should I form an LLC? Clients may ask for one, a friend may recommend it, or you may simply want your work to look more established. This comparison explains what really changes when you move from a sole proprietorship to an LLC, what stays the same, and how each structure affects the way you invoice. It is general information, not legal or tax advice; your state's rules and your own situation matter.</p>
 
@@ -355,7 +355,7 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       "Stripe vs PayPal compared for small businesses: current US fees, invoicing, disputes, payouts and setup, with worked examples to see which costs you less.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "stripe-fees",
       "stripe-vs-square",
@@ -403,9 +403,9 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the Stripe vs PayPal comparison, standard US card fees are close: in October 2026 Stripe listed 2.9% + 30 cents and PayPal 2.99% + 49 cents. PayPal wins on customer familiarity and free invoices; Stripe wins on flexibility, developer tools and lower-cost bank debits. Your payment mix decides which is cheaper.</p>
+<p>In the Stripe vs PayPal comparison, standard US card fees are close: in October 2026 Stripe listed 2.9% + 30 cents and PayPal 2.99% + 49 cents. PayPal wins on customer familiarity and free invoices; Stripe wins on flexibility, developer tools and lower-cost bank debits. Your payment mix decides which is cheaper.</p>
 
-<p>Stripe and PayPal are the two names most small businesses consider first when they want to take card payments online or put a "pay now" button on an invoice. They overlap heavily, but they come from different directions. PayPal started as a consumer wallet that people already trust and log in to. Stripe started as a developer platform for building checkout into websites and apps. This guide compares the two on fees, invoicing, disputes, payouts and setup, with worked examples, so you can choose based on your own numbers rather than on brand loyalty.</p>
+<p>Stripe and PayPal are the two names most small businesses consider first when they want to take card payments online or put a "pay now" button on an invoice. They overlap heavily, but they come from different directions. PayPal started as a consumer wallet that people already trust and log in to. Stripe started as a developer platform for building checkout into websites and apps. This article compares the two on fees, invoicing, disputes, payouts and setup, with worked examples, so you can choose based on your own numbers rather than on brand loyalty.</p>
 <p><strong>A note on fees:</strong> the rates below come from the official US pricing pages as checked on October 27, 2026. PayPal's merchant fee page showed a last-updated date of October 1, 2026. Fees change, differ by country and can be negotiated at higher volumes, so check the <a href="https://stripe.com/pricing" target="_blank" rel="noopener noreferrer">Stripe pricing page</a> and the <a href="https://www.paypal.com/us/business/paypal-business-fees" target="_blank" rel="noopener noreferrer">PayPal merchant fees page</a> before you decide.</p>
 
 <h2>Stripe vs PayPal at a glance</h2>
@@ -519,7 +519,7 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       "How to create an invoice in QuickBooks Online step by step: add customers, products, terms and tax, customize the design, send it and record payment.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wave-vs-quickbooks",
       "quickbooks-payments-fees",
@@ -562,9 +562,9 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To create an invoice in QuickBooks Online, select + New (or + Create) and choose Invoice. Pick the customer, confirm the date, terms and due date, add each product or service with quantity and rate, check tax and totals, then choose Review and send to email it or Save and close to send it later.</p>
+<p>To create an invoice in QuickBooks Online, select + New (or + Create) and choose Invoice. Pick the customer, confirm the date, terms and due date, add each product or service with quantity and rate, check tax and totals, then choose Review and send to email it or Save and close to send it later.</p>
 
-<p>QuickBooks Online is one of the most widely used accounting tools for small businesses, and invoicing is one of the first things new users need to do. The good news is that the basic flow is short. The less obvious part is the setup around it: customer records, products and services, payment terms, sales tax and how payments are recorded. Get those right once and every future invoice takes a minute. This guide explains how to create an invoice in QuickBooks Online step by step, how to customize and send it, how to record payment, and the mistakes that cause the most trouble.</p>
+<p>QuickBooks Online is one of the most widely used accounting tools for small businesses, and invoicing is one of the first things new users need to do. The good news is that the basic flow is short. The less obvious part is the setup around it: customer records, products and services, payment terms, sales tax and how payments are recorded. Get those right once and every future invoice takes a minute. The article below explains how to create an invoice in QuickBooks Online step by step, how to customize and send it, how to record payment, and the mistakes that cause the most trouble.</p>
 <p>Intuit updates the QuickBooks interface regularly and some accounts show a newer invoice layout than others, so button names may differ slightly from what you see. The steps below use the terms in <a href="https://quickbooks.intuit.com/learn-support/en-us/getting-started/create-an-invoice/00/263025" target="_blank" rel="noopener noreferrer">Intuit's help article on creating invoices</a> as checked in October 2026.</p>
 
 <h2>Before you create your first invoice</h2>
@@ -693,7 +693,7 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       "How to handle chargebacks as a small business: why they happen, response deadlines, evidence that wins disputes, real costs and steps to prevent them.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-dispute", "how-to-accept-credit-card-payments", "stripe-vs-paypal"],
     faqs: [
       {
@@ -734,9 +734,9 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To handle chargebacks, respond before your processor's deadline, which is often 7 to 21 days, with evidence that directly answers the dispute reason: invoice, signed agreement, delivery proof and customer messages. Prevent chargebacks with clear billing descriptors, written terms, delivery records and quick refunds for genuine complaints.</p>
+<p>To handle chargebacks, respond before your processor's deadline, which is often 7 to 21 days, with evidence that directly answers the dispute reason: invoice, signed agreement, delivery proof and customer messages. Prevent chargebacks with clear billing descriptors, written terms, delivery records and quick refunds for genuine complaints.</p>
 
-<p>A chargeback can feel like a penalty for doing the work. A customer you invoiced and delivered for goes to their bank instead of to you, the money vanishes from your account, and a fee lands on top. For a small business or freelancer, a single lost dispute on a large invoice can wipe out a month's margin. The good news is that most chargebacks follow predictable patterns, many are preventable, and a well-organized response can win back money that would otherwise be lost. This guide explains how chargebacks work, how to respond step by step, what each dispute costs, and how to prevent them.</p>
+<p>A chargeback can feel like a penalty for doing the work. A customer you invoiced and delivered for goes to their bank instead of to you, the money vanishes from your account, and a fee lands on top. For a small business or freelancer, a single lost dispute on a large invoice can wipe out a month's margin. The good news is that most chargebacks follow predictable patterns, many are preventable, and a well-organized response can win back money that would otherwise be lost. This article explains how chargebacks work, how to respond step by step, what each dispute costs, and how to prevent them.</p>
 
 <h2>What is a chargeback and how does it work?</h2>
 <p>A chargeback is a reversal of a card payment initiated by the cardholder's bank (the issuer) after the customer disputes the charge. The card network pulls the funds back from the merchant's processor, which in turn debits your account for the disputed amount and a dispute fee. You then have a chance to submit evidence. The issuer decides the outcome.</p>
@@ -851,7 +851,7 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       "Payment plan agreement template with the clauses to include, an installment schedule example, and how to invoice each payment so the balance stays clear.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "promissory-note-template",
       "partial-payment-invoice",
@@ -893,9 +893,9 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A payment plan agreement is a signed document that lets a customer pay a balance in installments. It should state the total owed, any down payment, each installment amount and due date, payment methods, fees or interest, and what happens on default. Invoice each installment against the agreement so the remaining balance is always clear.</p>
+<p>A payment plan agreement is a signed document that lets a customer pay a balance in installments. It should state the total owed, any down payment, each installment amount and due date, payment methods, fees or interest, and what happens on default. Invoice each installment against the agreement so the remaining balance is always clear.</p>
 
-<p>Payment plans help in two common situations. Sometimes a customer wants to buy something larger than they can pay for at once, such as a renovation, a website or a course of treatment. Other times, an invoice is already overdue and the customer offers to pay in parts. In both cases, a written payment plan agreement turns a vague promise into specific obligations. This guide explains what to include, gives a template you can adapt, shows a worked installment schedule, and explains how to invoice each payment without losing track of the balance. It is general information, not legal advice; for large amounts or consumer credit, have a lawyer review your terms.</p>
+<p>Payment plans help in two common situations. Sometimes a customer wants to buy something larger than they can pay for at once, such as a renovation, a website or a course of treatment. Other times, an invoice is already overdue and the customer offers to pay in parts. In both cases, a written payment plan agreement turns a vague promise into specific obligations. What follows explains what to include, gives a template you can adapt, shows a worked installment schedule, and explains how to invoice each payment without losing track of the balance. It is general information, not legal advice; for large amounts or consumer credit, have a lawyer review your terms.</p>
 
 <h2>What is a payment plan agreement?</h2>
 <p>A payment plan agreement, sometimes called an installment agreement or payment arrangement, is a contract between a creditor (you) and a debtor (your customer) setting out how an amount will be paid over time. It can sit alongside the original sales contract or be a standalone document used to resolve an overdue invoice.</p>
@@ -1020,7 +1020,7 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       "How to accept Apple Pay and Google Pay as a business: in-person readers, Tap to Pay, online checkout and invoice links, plus fees, security and setup steps.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "tap-to-pay-on-iphone",
       "how-to-accept-credit-card-payments",
@@ -1062,9 +1062,9 @@ export const PAYMENTS_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To accept Apple Pay as a business, or Google Pay, you sign up with a payment provider that supports digital wallets. In person, use a contactless card reader or Tap to Pay on a compatible phone. Online and on invoices, turn on wallets in your provider's checkout or payment links. Most providers charge their normal card rate.</p>
+<p>To accept Apple Pay as a business, or Google Pay, you sign up with a payment provider that supports digital wallets. In person, use a contactless card reader or Tap to Pay on a compatible phone. Online and on invoices, turn on wallets in your provider's checkout or payment links. Most providers charge their normal card rate.</p>
 
-<p>Digital wallets have become an everyday way to pay. Customers hold a phone or watch near a reader, or tap a button on a checkout page, and the payment is done without typing a card number. For a business, accepting Apple Pay and Google Pay is mostly about choosing the right payment setup, because neither Apple nor Google signs merchants up directly. This guide explains how to accept Apple Pay as a business owner, how Google Pay works alongside it, what it costs, how wallet payments fit into invoicing, and the mistakes to avoid.</p>
+<p>Digital wallets have become an everyday way to pay. Customers hold a phone or watch near a reader, or tap a button on a checkout page, and the payment is done without typing a card number. For a business, accepting Apple Pay and Google Pay is mostly about choosing the right payment setup, because neither Apple nor Google signs merchants up directly. The article below explains how to accept Apple Pay as a business owner, how Google Pay works alongside it, what it costs, how wallet payments fit into invoicing, and the mistakes to avoid.</p>
 
 <h2>How Apple Pay and Google Pay work for businesses</h2>
 <p>Apple Pay and Google Pay are wallets that store a customer's existing debit or credit card on their device. When the customer pays, the wallet sends a token, a stand-in for the real card number, along with a one-time security code. The payment then travels through the card network like any other card transaction.</p>

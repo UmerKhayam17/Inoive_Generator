@@ -8,7 +8,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
       "A German invoice template (Rechnung) covering every § 14 UStG field: Steuernummer, Leistungsdatum, VAT breakdown, Kleinunternehmer wording and a filled sample.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Germany",
     related: ["french-invoice-template", "german-invoice-requirements", "germany-e-invoicing-xrechnung-zugferd"],
     faqs: [
@@ -36,7 +36,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>A German client rejects an invoice for reasons that would pass elsewhere: a missing delivery date, no tax number, or a VAT total that is not split by rate. German VAT law is strict about invoice content because the buyer's input tax deduction depends on it. A <strong>German invoice template</strong> (<em>Rechnungsvorlage</em>) with every field from § 14 UStG built in removes that risk. Fill in your Steuernummer or USt-IdNr., the Leistungsdatum and the net-VAT-gross breakdown, and the Rechnung is ready to send.</p>
 
-<p>This guide lists the mandatory fields with their German labels, gives a filled sample, covers the Kleinunternehmer and small-amount variants, and explains how e-invoicing changes things from 2027. It is general information, not tax advice; check your case with a Steuerberater.</p>
+<p>The article below lists the mandatory fields with their German labels, gives a filled sample, covers the Kleinunternehmer and small-amount variants, and explains how e-invoicing changes things from 2027. It is general information, not tax advice; check your case with a Steuerberater.</p>
 
 <h2>Mandatory fields on a German invoice (Pflichtangaben)</h2>
 <p>The required contents of a full invoice are set out in <a href="https://www.gesetze-im-internet.de/ustg_1980/__14.html" target="_blank" rel="noopener noreferrer">§ 14 UStG (Ausstellung von Rechnungen)</a>. In practice your template needs:</p>
@@ -127,7 +127,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
 <h2>Billing German clients from abroad</h2>
 <p>If you are not based in Germany but bill German businesses, your invoice follows your own country's rules, not § 14 UStG, for most cross-border B2B services. German clients will still expect the details their accountant needs, though: your VAT ID and theirs, a clear service period, net amounts and a reverse charge note where it applies. Using German labels next to English ones (Rechnungsnummer, Leistungszeitraum, Nettobetrag) makes the invoice easier to process. If you sell goods stored in Germany, or have a German VAT registration, the German rules apply in full, so get local advice.</p>
 
-<h2>Common mistakes on German invoices</h2>
+<h2>Where German invoices go wrong</h2>
 <ul>
 <li><strong>Missing Leistungsdatum.</strong> The most frequent reason invoices are sent back.</li>
 <li><strong>One VAT line for mixed rates.</strong> Net and tax must be split per rate.</li>
@@ -147,7 +147,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
       "A customs invoice declares the value of goods to customs. Learn the required fields, see a filled example and Canada's CI1 form, and avoid clearance delays.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["shipping-invoice-template", "commercial-invoice-template", "proforma-invoice-for-customs"],
     faqs: [
       {
@@ -178,7 +178,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>customs invoice</strong> is the document that tells border officials what you are shipping, what it is worth, where it was made and on what terms it was sold, so they can classify it and charge the right duty and tax. In most countries your commercial invoice does this job. A few, notably Canada, also have an official customs invoice form you can use instead. If the document is incomplete, the shipment usually waits at the border until someone fixes it.</p>
 
-<p>This guide explains how a customs invoice differs from a commercial invoice, the fields customs authorities expect, a filled-in example, how to complete Canada's CI1, and the errors that most often delay clearance. It is general information, not legal or customs advice; check current rules with the destination country's customs authority or your broker.</p>
+<p>The article below explains how a customs invoice differs from a commercial invoice, the fields customs authorities expect, a filled-in example, how to complete Canada's CI1, and the errors that most often delay clearance. It is general information, not legal or customs advice; check current rules with the destination country's customs authority or your broker.</p>
 
 <h2>Customs invoice vs commercial invoice</h2>
 <table>
@@ -303,7 +303,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
       "A shipping invoice template for online sellers: billing vs shipping address, delivery charges, tracking, tax on shipping and a filled sample with the math.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["shipping-and-handling-charges-invoice", "packing-slip-vs-invoice", "customs-invoice"],
     faqs: [
       {
@@ -330,7 +330,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>When a customer orders from your online store, they expect a clear record of what they bought, what they paid for delivery, and where it is going. A <strong>shipping invoice template</strong> gives every order that record in the same format: billing and shipping addresses, the items, the delivery method and charge, any tax, the total and a tracking number. It also helps when a parcel goes missing or a customer disputes a charge.</p>
 
-<p>This guide is written for small online sellers on marketplaces, social media or their own site. It covers the fields to include, a sample shipping invoice with the math, how to handle tax on delivery charges, and what changes for international orders.</p>
+<p>This article is written for small online sellers on marketplaces, social media or their own site. It covers the fields to include, a sample shipping invoice with the math, how to handle tax on delivery charges, and what changes for international orders.</p>
 
 <h2>What a shipping invoice includes</h2>
 <h3>Standard invoice fields</h3>
@@ -425,7 +425,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
 <h2>Platform invoices vs your own template</h2>
 <p>Marketplaces and store builders often create an invoice automatically. Check that it includes your tax ID, both addresses and the correct tax treatment of shipping. Our guide to <a href="/blog/ecommerce-invoice-shopify-woocommerce">ecommerce invoices on Shopify, WooCommerce and Amazon</a> covers what each platform produces. If you sell through social media or messaging apps, you will need your own template.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li>Only one address shown, so a gift buyer's invoice shows the recipient as the payer.</li>
 <li>Shipping folded into item prices, which makes tax and refunds harder to calculate.</li>
@@ -444,7 +444,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
       "A wholesale invoice template for selling to retailers: tiered bulk pricing, case quantities, trade discounts, payment terms and a filled sample with the math.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["retail-invoice-format", "wholesale-pricing", "discount-on-invoice"],
     faqs: [
       {
@@ -471,7 +471,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>Wholesale invoices carry more numbers than most: case quantities, tier prices, trade discounts, freight terms and longer payment windows. A <strong>wholesale invoice template</strong> organises those so a retailer's buyer can match the invoice to their purchase order and delivery note in one pass. It is the document that gets you paid for bulk orders, and it is also the record that shows what pricing each account received.</p>
 
-<p>This guide covers what to include, how to present bulk pricing and discounts, a filled sample with the math, the payment terms that suit trade accounts, and the mistakes that slow wholesale payments down.</p>
+<p>This post covers what to include, how to present bulk pricing and discounts, a filled sample with the math, the payment terms that suit trade accounts, and the mistakes that slow wholesale payments down.</p>
 
 <h2>Wholesale invoice vs retail invoice</h2>
 <table>
@@ -486,7 +486,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
 </table>
 <p>If you also sell direct to consumers, our <a href="/blog/retail-invoice-format">retail invoice format with sample</a> covers the other side.</p>
 
-<h2>What to include on a wholesale invoice</h2>
+<h2>Fields every wholesale invoice needs</h2>
 <ul>
 <li>Your business details and tax ID (VAT, GST, EIN or NTN as applicable)</li>
 <li>The buyer's legal name, billing address, delivery address and account number</li>
@@ -567,7 +567,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
 <h2>Keeping trade pricing consistent</h2>
 <p>Wholesale buyers compare invoices. If one retailer is charged $7.80 and another $8.10 for the same tier, expect a phone call. Keep a single dated price list, apply it the same way to every account, and record any special account pricing in writing. When prices change, give trade customers notice, state the effective date, and invoice orders placed before that date at the old price. A short note on the invoice, such as "Prices per trade price list dated 1 September 2026", removes any doubt about which prices apply.</p>
 
-<h2>Common wholesale invoicing mistakes</h2>
+<h2>Common wholesale invoice mistakes</h2>
 <ul>
 <li><strong>Cases and units mixed up</strong>: "10" with no indication of whether it means cases or bottles.</li>
 <li><strong>Invoicing ordered rather than shipped quantities</strong> when part of the order is backordered.</li>
@@ -586,7 +586,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
       "A retail invoice format for shops: required fields, a filled sample bill with tax math, when a simplified invoice works and how it differs from a tax invoice.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["wholesale-invoice-template", "tax-invoice-vs-retail-invoice", "sales-receipt-template"],
     faqs: [
       {
@@ -613,7 +613,7 @@ export const INVOICE_FORMATS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>retail invoice format</strong> is the layout a shop uses to bill an end consumer: the store's details, a bill number and date, the items with quantities and prices, any discount and tax, the total and how it was paid. Because the buyer cannot reclaim tax, it can be simpler than the tax invoice a business customer needs, but it still has to be accurate and consistent.</p>
 
-<p>This guide explains the fields to include, gives a filled retail bill with the tax math worked out, shows when a simplified invoice is enough and when a full tax invoice is needed, and lists common mistakes.</p>
+<p>This page explains the fields to include, gives a filled retail bill with the tax math worked out, shows when a simplified invoice is enough and when a full tax invoice is needed, and lists common mistakes.</p>
 
 <h2>Who uses a retail invoice?</h2>
 <ul>

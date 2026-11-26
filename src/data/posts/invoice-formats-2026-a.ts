@@ -8,7 +8,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
       "Use this monthly invoice template to bill ongoing services: required fields, a filled sample with the math, proration, numbering and due dates that work.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["weekly-invoice-template", "recurring-invoices-guide", "retainer-invoice"],
     faqs: [
       {
@@ -35,7 +35,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>monthly invoice template</strong> is a reusable invoice layout for billing a client once a month for ongoing work: a retainer, a maintenance contract, weekly cleaning, managed IT, bookkeeping or a subscription. It carries the same client details and fixed fee every month, while the invoice number, dates and any variable charges change. Set it up once, check the service period each time, and you can send a correct bill in a couple of minutes.</p>
 
-<p>This guide explains what a monthly invoice must show, gives a filled-in sample with the math worked out, covers proration for partial months, and lists the mistakes that most often delay payment on recurring bills.</p>
+<p>The article below explains what a monthly invoice must show, gives a filled-in sample with the math worked out, covers proration for partial months, and lists the mistakes that most often delay payment on recurring bills.</p>
 
 <h2>When a monthly invoice template makes sense</h2>
 <p>Monthly billing suits any relationship where the work continues past a single job. Typical examples:</p>
@@ -47,7 +47,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
 </ul>
 <p>If the work is billed every week instead, a <a href="/blog/weekly-invoice-template">weekly invoice template for contractors</a> keeps the periods shorter and the amounts smaller. If the job has a defined end and deliverables, a <a href="/blog/project-invoice-template">project-based invoice template</a> is usually a better fit than monthly billing.</p>
 
-<h2>What to include on a monthly invoice</h2>
+<h2>Fields every monthly invoice needs</h2>
 <p>A monthly invoice needs the same core fields as any invoice, plus one detail that is easy to forget: the service period. In the UK, the government's guidance on <a href="https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include" target="_blank" rel="noopener noreferrer">what an invoice must include</a> lists a unique number, your business name and address, the customer's name and address, a description of the charge, the supply date, the invoice date, the amounts, any VAT and the total owed. Other countries have similar rules.</p>
 <h3>Fields that stay the same each month</h3>
 <ul>
@@ -129,7 +129,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
 <h2>Keeping records for recurring invoices</h2>
 <p>Because monthly invoices look alike, a simple log saves time when a client asks what they have paid. For each client, track invoice number, period, amount, date sent, due date, date paid and any notes. At the end of the year, this log doubles as a check against your bank statements and makes it easy to produce a statement of account if a client's finance team requests one. Keep copies of the PDFs you sent, not just the template, so you can show exactly what the client received.</p>
 
-<h2>Common mistakes on monthly invoices</h2>
+<h2>Common monthly invoice mistakes</h2>
 <ul>
 <li><strong>Copying last month without changing the period.</strong> An invoice that still says "October" in November is the fastest way to get it rejected.</li>
 <li><strong>Duplicate invoice numbers.</strong> Duplicating the previous file and forgetting to update the number is common. Change it first, every time.</li>
@@ -149,7 +149,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
       "A weekly invoice template for contractors who bill by the week: fields to include, a filled sample with hours and overtime math, week-ending dates and terms.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["monthly-invoice-template", "timesheet-template", "how-to-invoice-for-hourly-work"],
     faqs: [
       {
@@ -274,7 +274,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
 <h2>What to do when a weekly invoice is late</h2>
 <p>Because invoices arrive every week, a single late payment can turn into three or four very quickly. Send a polite reminder the day after the due date, quoting the invoice number and week ending. If two invoices are overdue, raise it with your contact before starting the next week, and check whether your invoices are reaching the right accounts inbox. Many weekly payment problems turn out to be invoices sitting with the wrong person.</p>
 
-<h2>Common weekly invoicing mistakes</h2>
+<h2>Where weekly invoices go wrong</h2>
 <ul>
 <li><strong>Hours that do not match the timesheet.</strong> Even small differences stall approval.</li>
 <li><strong>Missing week-ending date.</strong> An invoice dated 16 November does not tell the client which week it covers.</li>
@@ -294,7 +294,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
       "A flat fee invoice bills one agreed price instead of hours. When to use it, what to include, a filled example with deposit math, and wording to avoid disputes.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["project-invoice-template", "fixed-price-vs-time-and-materials", "service-invoice-template"],
     faqs: [
       {
@@ -321,7 +321,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>flat fee invoice</strong> charges one agreed price for a defined job, such as $1,500 for a logo package or £350 for a tax return, instead of billing hours or materials. Use it when you can describe the scope clearly in advance and estimate your effort with confidence. The invoice itself is simple: a clear description of what the fee covers, any deposit already paid, and the balance due.</p>
 
-<p>This guide explains when flat-fee billing works well, what to put on the invoice, how to handle deposits and scope changes, and gives a complete worked example.</p>
+<p>This article explains when flat-fee billing works well, what to put on the invoice, how to handle deposits and scope changes, and gives a complete worked example.</p>
 
 <h2>Flat fee vs hourly billing</h2>
 <p>With hourly billing, the client pays for your time and carries the risk if the job takes longer. With a flat fee, the price is fixed and you carry that risk, but you also benefit if you work efficiently. Our comparison of <a href="/blog/fixed-price-vs-time-and-materials">fixed price vs time and materials contracts</a> covers the trade-offs in depth. In short:</p>
@@ -430,7 +430,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
 <li><strong>Explain change requests</strong>: "Work outside this scope will be quoted separately before it starts."</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li>Vague descriptions like "Services rendered" that give the client nothing to approve against.</li>
 <li>Adding unapproved extras to the final invoice, which almost always causes a dispute.</li>
@@ -448,7 +448,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
       "A project invoice template for billing by phase or milestone: required fields, a filled example with billed-to-date math, and tips to get paid faster.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["flat-fee-invoice", "milestone-payments", "progress-billing"],
     faqs: [
       {
@@ -475,7 +475,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>Consider a $12,000 website build paid in three stages. Each stage needs its own invoice, and each one should show the client where the project stands: what the contract is worth, what has been billed, what this invoice covers and what is left. A <strong>project invoice template</strong> is built for exactly that. It bills a defined job, or one phase of it, instead of a period of time, and keeps a running total across the whole project.</p>
 
-<p>This guide covers the fields a project-based invoice needs, the common billing structures, a filled example with the billed-to-date math, and the mistakes that slow approval on project work.</p>
+<p>The article below covers the fields a project-based invoice needs, the common billing structures, a filled example with the billed-to-date math, and the mistakes that slow approval on project work.</p>
 
 <h2>What makes a project invoice different</h2>
 <p>A standard invoice lists items and a total. A project invoice adds context that ties each bill to a larger agreement:</p>
@@ -564,7 +564,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
 <h2>Sending stage invoices so they get approved</h2>
 <p>Project invoices often go through more than one approver: the project lead confirms the work is done, then finance checks the budget code and pays. Make both jobs easy. Address the email to your project contact with finance copied, put the project number, stage and invoice number in the subject line, and attach the evidence for the stage, such as the approval email. One clear message with everything attached gets processed faster than an invoice followed by a separate thread of supporting documents.</p>
 
-<h2>Common project invoicing mistakes</h2>
+<h2>Project invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No running total.</strong> Without billed-to-date figures, clients have to rebuild the history themselves, and approval slows.</li>
 <li><strong>Billing a milestone before it is met.</strong> If the client has not approved the design, do not bill the design milestone.</li>
@@ -584,7 +584,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
       "A French invoice template (facture) with every mandatory mention: SIREN, TVA, late penalties, €40 indemnity, the 2026 e-invoicing additions and a filled sample.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "France",
     related: ["german-invoice-template", "french-invoice-requirements", "france-e-invoicing-reform"],
     faqs: [
@@ -719,7 +719,7 @@ export const INVOICE_FORMATS_2026_A_POSTS: PostDraft[] = [
 <h2>Billing foreign clients from France</h2>
 <p>When you bill a client outside France, the VAT treatment depends on whether they are a business or a consumer and where they are based. For B2B services to businesses in other EU countries, the general rule is that the customer accounts for VAT, and your invoice shows "Autoliquidation" with both VAT numbers. For services to businesses outside the EU, French VAT is often not charged either, and the invoice should state the legal basis. Goods shipped out of the EU are usually zero-rated exports, supported by proof of export. Because these cases have exceptions, confirm the correct wording with your accountant before you set up a template for international clients.</p>
 
-<h2>Common mistakes on French invoices</h2>
+<h2>Where French invoices go wrong</h2>
 <ul>
 <li>Leaving out the late penalty rate or the €40 indemnity, which are easy to forget on templates built for other countries.</li>
 <li>Omitting "Escompte : néant" when no discount is offered.</li>

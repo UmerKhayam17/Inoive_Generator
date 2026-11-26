@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       "Appraisal invoice template for real estate appraisers: AMC vs direct orders, report types, the new URAR, fees, retainers and two complete example invoices.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "home-inspection-invoice-template",
       "real-estate-commission-invoice",
@@ -49,9 +49,9 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An appraisal invoice template bills a lender, AMC or private client for a real estate appraisal. It shows the appraiser's details and license number, the client, property address, intended use, report type (for example, the redesigned URAR or an exterior-only report), effective date, fee, any rush or complexity surcharge, retainer received and balance due.</p>
+<p>An appraisal invoice template bills a lender, AMC or private client for a real estate appraisal. It shows the appraiser's details and license number, the client, property address, intended use, report type (for example, the redesigned URAR or an exterior-only report), effective date, fee, any rush or complexity surcharge, retainer received and balance due.</p>
 
-<p>Most mortgage appraisal work is billed through appraisal management company platforms, but appraisers still need their own invoice for direct lender orders, estate and divorce work, tax appeals and other private assignments. This guide covers how appraisal fees are set, the difference between AMC and direct work, the report types you will list on invoices in 2026, and two complete example invoices.</p>
+<p>Most mortgage appraisal work is billed through appraisal management company platforms, but appraisers still need their own invoice for direct lender orders, estate and divorce work, tax appeals and other private assignments. The article below covers how appraisal fees are set, the difference between AMC and direct work, the report types you will list on invoices in 2026, and two complete example invoices.</p>
 
 <h2>What is an appraisal invoice?</h2>
 <p>An appraisal invoice is a bill from a licensed or certified real estate appraiser, or an appraisal firm, for preparing an appraisal report. It identifies the assignment (property, client, intended use, report type and effective date) and the fee. Because appraisal reports are prepared under the Uniform Standards of Professional Appraisal Practice (USPAP), the invoice should never suggest that the fee depends on the value reached or on the loan closing.</p>
@@ -94,7 +94,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 </ul>
 <p>USPAP's Ethics Rule prohibits compensation contingent on reporting a predetermined result, a direction in value, a specific value or a subsequent event, such as the loan closing. So you will not see a "success fee" on a legitimate appraisal invoice. Fees in the examples below are illustrative; check local fee surveys and AMC schedules for your market.</p>
 
-<h2>What should an appraisal invoice include?</h2>
+<h2>What an appraisal invoice should include</h2>
 <table><thead><tr><th>Field</th><th>Example</th></tr></thead><tbody>
 <tr><td>Appraiser or firm</td><td>Name, address, phone, email, state license or certification number</td></tr>
 <tr><td>Client</td><td>Lender, AMC, attorney or individual, with address</td></tr>
@@ -161,7 +161,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 <p>Most residential fee appraisers are self-employed and report income on Schedule C, often through an LLC. AMCs and lenders typically send Form 1099-NEC when they pay a non-corporate appraiser $2,000 or more for services in 2026, so keep a W-9 on file with each panel. Because no tax is withheld, set aside money for <a href="/blog/quarterly-estimated-taxes-freelancers">quarterly estimated taxes</a> and track deductible costs: license renewals, continuing education, E&amp;O insurance, appraisal software, data subscriptions and mileage.</p>
 <p>USPAP's Record Keeping Rule requires a workfile for each assignment, retained for at least five years after preparation or two years after final disposition of any judicial proceeding in which you testified, whichever is later. Keeping the invoice and payment record in the workfile makes it easy to show the fee and engagement terms if a client or regulator asks.</p>
 
-<h2>Common appraisal invoicing mistakes</h2>
+<h2>Where appraisal invoices go wrong</h2>
 <ul>
 <li><strong>Language that implies a contingent fee.</strong> Avoid "due at closing" for private work and never tie any line to the value.</li>
 <li><strong>Missing license number.</strong> Many clients and attorneys want it on the invoice.</li>
@@ -192,7 +192,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       "Horse boarding invoice template for full, partial and pasture board, with farrier and vet pass-throughs, extra services, late fees and a sample monthly invoice.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["farm-invoice-template", "veterinary-invoice-template", "recurring-invoices-guide"],
     faqs: [
       {
@@ -229,9 +229,9 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A horse boarding invoice template bills a horse owner for monthly board and related care. It shows the horse's name, board type (full, partial, pasture or self-care), the monthly rate, extra services such as blanketing or supplement feeding, pass-through charges for farrier and vet visits, any late fee, the due date and the balance owed.</p>
+<p>A horse boarding invoice template bills a horse owner for monthly board and related care. It shows the horse's name, board type (full, partial, pasture or self-care), the monthly rate, extra services such as blanketing or supplement feeding, pass-through charges for farrier and vet visits, any late fee, the due date and the balance owed.</p>
 
-<p>Boarding barns live on predictable monthly income, but the bills that cause disputes are the extras: who paid the farrier, why there is a blanketing charge, whether supplements were included. A clear horse boarding invoice prevents those arguments. This guide explains how boarding is priced, what goes on the invoice, how to handle farrier and vet pass-throughs, and includes a complete monthly invoice example.</p>
+<p>Boarding barns live on predictable monthly income, but the bills that cause disputes are the extras: who paid the farrier, why there is a blanketing charge, whether supplements were included. A clear horse boarding invoice prevents those arguments. The article below explains how boarding is priced, what goes on the invoice, how to handle farrier and vet pass-throughs, and includes a complete monthly invoice example.</p>
 
 <h2>What is a horse boarding invoice?</h2>
 <p>A horse boarding invoice is the monthly bill a boarding stable, equestrian center or private farm sends to horse owners for keeping and caring for their horses. It covers the base board fee for the coming month and any additional services or pass-through costs from the previous month. Most barns bill on the first of the month, making it a <a href="/blog/recurring-invoices-guide">recurring invoice</a> similar to rent.</p>
@@ -247,7 +247,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 </tbody></table>
 <p>Rates vary hugely by region, facility (indoor arena, trails, show barn) and hay prices, so set your own based on costs. A practical approach is to calculate cost per horse per month for hay, grain, bedding, labor, insurance and facility, then add your margin; our guide to <a href="/blog/cost-plus-pricing">cost-plus pricing</a> walks through the method.</p>
 
-<h2>What should a horse boarding invoice include?</h2>
+<h2>What to include on a horse boarding invoice</h2>
 <ul>
 <li>Barn name, address, phone and email</li>
 <li>Owner name, billing address and email</li>
@@ -323,7 +323,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 <p>Boarding costs change through the year, and invoices should explain why. Winter brings blanketing, extra hay when pasture is dormant, and sometimes heated water buckets. Summer brings fly spray, fly masks and extra turnout changes. Rather than raising board unexpectedly, many barns keep a stable base rate and bill seasonal services as extras, or announce a hay surcharge with 30 days' notice when hay prices rise.</p>
 <p>If you do raise board, give written notice at least 30 days ahead and show the new rate starting on a clear date. A short note on the invoice the month before ("Board increases to $875 effective February 1, 2027 due to higher hay costs") avoids surprises and complaints.</p>
 
-<h2>Common horse boarding invoicing mistakes</h2>
+<h2>Horse boarding billing errors that delay payment</h2>
 <ul>
 <li><strong>Undocumented extras.</strong> Without a services log, owners dispute blanketing and holding charges.</li>
 <li><strong>Bundling pass-throughs into board.</strong> Show farrier and vet charges separately with dates.</li>
@@ -333,7 +333,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 <li><strong>No written agreement.</strong> Inclusions, notice and lien rights should be in writing.</li>
 </ul>
 
-<h2>Horse boarding invoice checklist</h2>
+<h2>Final checks for a horse boarding invoice</h2>
 <ul>
 <li>Barn and owner details, invoice number and board month</li>
 <li>Horse name and board type</li>
@@ -354,7 +354,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       "YouTube sponsorship invoice template: integration vs dedicated video fees, usage rights, exclusivity, FTC disclosure and net terms with brands, plus an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["influencer-invoice-template", "youtuber-taxes", "ugc-creator-invoice"],
     faqs: [
       {
@@ -395,9 +395,9 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A YouTube sponsorship invoice template bills a brand or agency for a sponsored video. It lists the deliverables (integration or dedicated video, length, publish date and link), extras such as usage rights, whitelisting and exclusivity, the fee for each, the PO number, deposit received, payment terms such as net 30, and the creator's payment details.</p>
+<p>A YouTube sponsorship invoice template bills a brand or agency for a sponsored video. It lists the deliverables (integration or dedicated video, length, publish date and link), extras such as usage rights, whitelisting and exclusivity, the fee for each, the PO number, deposit received, payment terms such as net 30, and the creator's payment details.</p>
 
-<p>Sponsorship deals are where many YouTube channels earn most of their income, but payments can drag on for months if the invoice does not match what the brand's finance team expects. This guide explains how YouTube sponsorships are priced, what to put on a sponsorship invoice, how to handle usage rights, exclusivity and FTC disclosure, and includes a complete example invoice.</p>
+<p>Sponsorship deals are where many YouTube channels earn most of their income, but payments can drag on for months if the invoice does not match what the brand's finance team expects. The article below explains how YouTube sponsorships are priced, what to put on a sponsorship invoice, how to handle usage rights, exclusivity and FTC disclosure, and includes a complete example invoice.</p>
 
 <h2>What is a YouTube sponsorship invoice?</h2>
 <p>A YouTube sponsorship invoice is a bill from a creator, or the creator's company, to a brand or agency for producing and publishing sponsored content. It confirms the deliverables in the sponsorship agreement and requests payment on the agreed terms. It works like an <a href="/blog/influencer-invoice-template">influencer invoice</a>, but long-form video has its own details: integration length, placement in the video, publish dates and video links.</p>
@@ -415,7 +415,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 </tbody></table>
 <p>Many brands and creators estimate a flat fee from expected views and a CPM (cost per thousand views). For example, if your videos average 80,000 views in the first 30 days and you and the brand agree on an illustrative $50 CPM for an integration, the fee would be 80 x $50 = $4,000. CPMs vary widely by niche, audience location and engagement, so treat this as a calculation method, not a market rate. Our guides to <a href="/blog/ugc-rates">UGC rates</a> and <a href="/blog/how-to-negotiate-freelance-rates">negotiating rates</a> can help you set and defend your price.</p>
 
-<h2>What should a YouTube sponsorship invoice include?</h2>
+<h2>What a YouTube sponsorship invoice should include</h2>
 <table><thead><tr><th>Field</th><th>Example</th></tr></thead><tbody>
 <tr><td>Creator or company</td><td>Legal name (or LLC), channel name, address, email</td></tr>
 <tr><td>Client</td><td>Brand legal entity or agency, AP contact</td></tr>
@@ -483,7 +483,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 <p>Many creators start invoicing under their own name and later form an LLC or corporation. The invoice should always show the legal entity that signed the contract and that will receive payment, along with the matching tax ID on the W-9. If you switch to an LLC mid-year, tell your brand contacts and agencies, send a new W-9, and update your invoice template and bank details at the same time, or payments may go to the wrong account or be held for verification.</p>
 <p>Use a consistent invoice number sequence across all brands, such as YT-2026-001 onward; the <a href="/tools/invoice-number-generator">invoice number generator</a> can help. A clean sequence makes it easy to reconcile payments from multiple agencies and to give your accountant a complete list of sponsorship income at year end.</p>
 
-<h2>Common YouTube sponsorship invoicing mistakes</h2>
+<h2>Where YouTube sponsorship invoices go wrong</h2>
 <ul>
 <li><strong>No PO number.</strong> Invoices without a PO often sit unpaid in AP queues.</li>
 <li><strong>Vague deliverables.</strong> "YouTube video, $6,000" does not let finance match the contract.</li>
@@ -514,7 +514,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       "Car wash invoice template for fleet washing accounts, per-vehicle pricing by class, memberships and mobile washing, with a monthly fleet invoice example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "car-detailing-invoice-template",
       "how-to-start-a-car-wash-business",
@@ -555,11 +555,11 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A car wash invoice template bills a customer or fleet account for vehicle washing services. For fleets, it lists each wash by date, vehicle or unit number and vehicle class, the per-vehicle price, add-ons like interiors or undercarriage, any minimum charge or volume discount, sales tax where it applies, the PO number, payment terms and the total due.</p>
+<p>A car wash invoice template bills a customer or fleet account for vehicle washing services. For fleets, it lists each wash by date, vehicle or unit number and vehicle class, the per-vehicle price, add-ons like interiors or undercarriage, any minimum charge or volume discount, sales tax where it applies, the PO number, payment terms and the total due.</p>
 
-<p>Retail car wash customers pay at the tunnel or kiosk and get a receipt. The invoicing work in this business comes from fleet accounts, business memberships and mobile fleet washing, where a monthly invoice can cover dozens or hundreds of vehicles. This guide explains how to price and invoice fleet washing, how memberships are billed, and includes a complete fleet invoice example.</p>
+<p>Retail car wash customers pay at the tunnel or kiosk and get a receipt. The invoicing work in this business comes from fleet accounts, business memberships and mobile fleet washing, where a monthly invoice can cover dozens or hundreds of vehicles. This article explains how to price and invoice fleet washing, how memberships are billed, and includes a complete fleet invoice example.</p>
 
-<h2>What is a car wash invoice?</h2>
+<h2>Car wash invoices explained</h2>
 <p>A car wash invoice is a bill from a car wash, mobile wash service or fleet washing company to a customer for vehicle cleaning. It differs from a point-of-sale receipt because payment is due later, usually for multiple washes over a billing period. Common customers include delivery and service companies, car dealerships, rental agencies, municipalities, property managers, and trucking companies.</p>
 <p>If your work goes deeper than a wash, such as paint correction or full interior details, our <a href="/blog/car-detailing-invoice-template">car detailing invoice template</a> covers that service. For washing buildings, equipment or lots, see our <a href="/blog/pressure-washing-invoice-template">pressure washing invoice template</a>.</p>
 
@@ -576,7 +576,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 <h3>Memberships and wash clubs</h3>
 <p>Unlimited wash memberships are a core revenue model for express tunnel car washes. Consumers pay a monthly fee charged automatically to a card and wash as often as they like, usually for one registered vehicle. Business memberships cover several company vehicles, often invoiced monthly instead of charged to a card. Membership billing works like a <a href="/blog/gym-membership-invoice-template">gym membership invoice</a>: plan name, billing period, renewal date and how to cancel. Many states have automatic renewal laws requiring clear disclosure of recurring charges and an easy way to cancel, so check the rules where you operate.</p>
 
-<h2>What should a car wash invoice include?</h2>
+<h2>Fields every car wash invoice needs</h2>
 <ul>
 <li>Business name, address, phone, email and logo</li>
 <li>Customer legal name, billing contact and address</li>
@@ -639,7 +639,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 <p>Even if most of your revenue is retail, a few customers will ask for a proper invoice or receipt, usually for business expense reimbursement. Your point-of-sale system should be able to print or email a receipt showing the business name, date, service, amount and tax. For customers who want a formal invoice after paying, issue one marked as paid, with the payment date and method; our <a href="/blog/payment-receipt-template">payment receipt template</a> covers what to include.</p>
 <p>Wash books, prepaid packages and gift cards are sold before the service is delivered. Record them as prepaid amounts and draw them down as customers wash. Some states have gift card rules covering expiration dates and fees, so check before putting an expiry on a prepaid wash package.</p>
 
-<h2>Common car wash invoicing mistakes</h2>
+<h2>Car wash invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No unit numbers.</strong> Fleet managers cannot verify washes without them, and payment stalls.</li>
 <li><strong>One price for all vehicles.</strong> Box trucks priced like sedans lose money.</li>
@@ -669,7 +669,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       "Boat repair invoice template for marine mechanics and boatyards: labor, parts, haul-out per foot, bottom paint, storage and winterization, with an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["auto-repair-invoice-template", "mobile-mechanic-invoice-template", "mechanics-lien"],
     faqs: [
       {
@@ -706,15 +706,15 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A boat repair invoice template bills a boat owner for marine service. It identifies the vessel (name, make, model, length, hull ID and engine serial numbers), lists labor by task with hours and rate, parts with part numbers, yard services like haul-out and bottom paint priced per foot, storage, shop supplies, disposal fees, tax, deposits and the balance due.</p>
+<p>A boat repair invoice template bills a boat owner for marine service. It identifies the vessel (name, make, model, length, hull ID and engine serial numbers), lists labor by task with hours and rate, parts with part numbers, yard services like haul-out and bottom paint priced per foot, storage, shop supplies, disposal fees, tax, deposits and the balance due.</p>
 
-<p>Marine repairs mix mechanical work, fiberglass, electrical systems and yard services, often on one job. Customers compare your invoice against the estimate, and marinas and lenders may need details for insurance claims. This guide explains how boat repair invoices are structured, how to price yard services per foot, how to handle parts, storage and liens, and includes a complete worked example.</p>
+<p>Marine repairs mix mechanical work, fiberglass, electrical systems and yard services, often on one job. Customers compare your invoice against the estimate, and marinas and lenders may need details for insurance claims. This article explains how boat repair invoices are structured, how to price yard services per foot, how to handle parts, storage and liens, and includes a complete worked example.</p>
 
-<h2>What is a boat repair invoice?</h2>
+<h2>How a boat repair invoice works</h2>
 <p>A boat repair invoice is a bill from a boatyard, marine service shop, marina or mobile marine mechanic to a boat owner for maintenance, repair or storage services. It documents the work performed on a specific vessel and engine, the parts installed and the charges due. A good marine invoice works the same way as an <a href="/blog/auto-repair-invoice-template">auto repair invoice</a>, with boat-specific additions: hull identification number (HIN), engine serial numbers and hours, and per-foot yard charges.</p>
 <p>Most jobs start with a <a href="/blog/work-order-template">work order</a> or written <a href="/blog/estimate-template">estimate</a>, which the invoice should mirror line for line.</p>
 
-<h2>What should a boat repair invoice include?</h2>
+<h2>Fields every boat repair invoice needs</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Shop or yard name, address, phone, email, sales tax permit if required</td></tr>
 <tr><td>Customer</td><td>Owner name, address, phone, email</td></tr>
@@ -798,7 +798,7 @@ export const INDUSTRY_POSTS_AD: PostDraft[] = [
 <p>Marine service generates waste that must be handled properly: used engine oil and filters, antifreeze, old batteries, bottom paint dust and scrapings, fuel, and solvents. Many yards charge a separate environmental or disposal fee to cover hazardous waste handling and recycling. Keep the fee proportionate and explain it on your rate sheet, for example a flat fee per oil change or a small percentage of labor with a cap. If you dispose of a specific item, such as an old battery or fuel tank, list it as its own line.</p>
 <p>Bottom paint work deserves extra care. Many antifouling paints contain copper or other biocides, and sanding dust and wash water from hull cleaning are regulated in many areas. Yards often use dust-free sanders and capture wash water, which costs money; reflecting it in your per-foot pricing is reasonable.</p>
 
-<h2>Common boat repair invoicing mistakes</h2>
+<h2>Common boat repair invoice mistakes</h2>
 <ul>
 <li><strong>Missing HIN and engine serials.</strong> Warranty claims and insurance claims need them.</li>
 <li><strong>Per-foot charges without the length.</strong> Owners cannot check the math.</li>

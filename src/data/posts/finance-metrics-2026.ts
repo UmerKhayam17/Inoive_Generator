@@ -8,7 +8,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       "Learn the working capital formula with worked examples, what a healthy ratio looks like, and how faster invoicing and better payment terms free up cash.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "current-ratio-vs-quick-ratio",
       "roi-formula",
@@ -52,9 +52,9 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The working capital formula is current assets minus current liabilities. It shows whether the cash, receivables and inventory you will turn into money within a year can cover the bills due in the same period. Invoicing affects it directly, because unpaid invoices sit in receivables until customers pay.</p>
+<p>The working capital formula is current assets minus current liabilities. It shows whether the cash, receivables and inventory you will turn into money within a year can cover the bills due in the same period. Invoicing affects it directly, because unpaid invoices sit in receivables until customers pay.</p>
 
-<p>Working capital is one of the first numbers a lender, investor or accountant looks at, and one of the most practical numbers an owner can track. It answers a simple question: if the next twelve months of obligations came due, could the business cover them from its short-term resources? This guide walks through the working capital formula, the related ratios, a full worked example, and the specific invoicing habits that make working capital more useful, not just bigger on paper.</p>
+<p>Working capital is one of the first numbers a lender, investor or accountant looks at, and one of the most practical numbers an owner can track. It answers a simple question: if the next twelve months of obligations came due, could the business cover them from its short-term resources? The article below walks through the working capital formula, the related ratios, a full worked example, and the specific invoicing habits that make working capital more useful, not just bigger on paper.</p>
 
 <h2>What working capital means</h2>
 
@@ -209,7 +209,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
 <li>Note any loan covenant thresholds and how close you are to them.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 
 <ul>
 <li><strong>Treating all receivables as cash.</strong> An invoice that is 120 days overdue is not equivalent to money in the bank. Consider an allowance for doubtful accounts, or at least a mental discount, when judging liquidity.</li>
@@ -236,7 +236,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       "Cash conversion cycle explained: the DIO + DSO − DPO formula, a worked example, benchmarks by business type, and practical ways to shorten it with invoicing.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["working-capital", "days-sales-outstanding", "accounts-payable-kpis"],
     faqs: [
       {
@@ -273,9 +273,9 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The cash conversion cycle measures how many days your cash is tied up between paying suppliers and collecting from customers. The formula is days inventory outstanding plus days sales outstanding minus days payables outstanding. Shorten it by selling stock faster, invoicing and collecting sooner, and using the full supplier terms you have agreed.</p>
+<p>The cash conversion cycle measures how many days your cash is tied up between paying suppliers and collecting from customers. The formula is days inventory outstanding plus days sales outstanding minus days payables outstanding. Shorten it by selling stock faster, invoicing and collecting sooner, and using the full supplier terms you have agreed.</p>
 
-<p>Profit tells you whether your business makes money. The cash conversion cycle tells you how long you have to wait for it. Two companies with identical margins can have very different cash needs if one collects in 20 days and the other in 70. This guide explains each part of the formula, works through an example with real arithmetic, and shows how billing decisions, which you control every day, move the number.</p>
+<p>Profit tells you whether your business makes money. The cash conversion cycle tells you how long you have to wait for it. Two companies with identical margins can have very different cash needs if one collects in 20 days and the other in 70. The article below explains each part of the formula, works through an example with real arithmetic, and shows how billing decisions, which you control every day, move the number.</p>
 
 <h2>What the cash conversion cycle measures</h2>
 
@@ -449,7 +449,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
 <li>Recalculate next month and record the result.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 
 <ul>
 <li><strong>Mixing periods.</strong> Using annual revenue with a quarterly receivables balance, or 365 days with quarterly figures, produces a meaningless number.</li>
@@ -472,7 +472,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       "Calculate the accounts receivable turnover ratio step by step, convert it to days, judge it against your payment terms, and learn practical ways to improve it.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "accounts-payable-turnover-ratio",
       "days-sales-outstanding",
@@ -514,9 +514,9 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The accounts receivable turnover ratio equals net credit sales divided by average accounts receivable. It shows how many times a year you collect your receivables. Divide 365 by the ratio to get the average days to collect, then compare that figure with your payment terms to see whether customers pay on time.</p>
+<p>The accounts receivable turnover ratio equals net credit sales divided by average accounts receivable. It shows how many times a year you collect your receivables. Divide 365 by the ratio to get the average days to collect, then compare that figure with your payment terms to see whether customers pay on time.</p>
 
-<p>Revenue is only useful once it turns into cash. The accounts receivable turnover ratio is one of the clearest ways to measure how quickly that happens. It takes two numbers most small businesses already have, sales and receivables, and turns them into a single figure you can track month to month. This guide shows how to calculate it, how to read it against your payment terms, what changes it, and what to do when it moves in the wrong direction.</p>
+<p>Revenue is only useful once it turns into cash. The accounts receivable turnover ratio is one of the clearest ways to measure how quickly that happens. It takes two numbers most small businesses already have, sales and receivables, and turns them into a single figure you can track month to month. This article shows how to calculate it, how to read it against your payment terms, what changes it, and what to do when it moves in the wrong direction.</p>
 
 <h2>What the accounts receivable turnover ratio measures</h2>
 
@@ -695,7 +695,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
 <li>Pick one action, such as faster invoicing or a new reminder step, and measure the effect next month.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 
 <ul>
 <li><strong>Using total revenue in a mixed business.</strong> If half your sales are card payments at the counter, including them can roughly double the ratio and hide slow invoice payers.</li>
@@ -718,7 +718,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       "Deferred revenue vs accrued revenue explained with invoicing examples, journal entries and a comparison table to record prepayments and unbilled work correctly.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "accrued-expenses",
       "revenue-recognition-asc-606",
@@ -764,9 +764,9 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the deferred revenue vs accrued revenue comparison, the difference is timing. Deferred revenue is billed or paid before you deliver, so it is a liability until earned. Accrued revenue is earned before you invoice, so it is an asset until billed. Both come from accrual accounting, which records revenue when it is earned, not when cash moves.</p>
+<p>In the deferred revenue vs accrued revenue comparison, the difference is timing. Deferred revenue is billed or paid before you deliver, so it is a liability until earned. Accrued revenue is earned before you invoice, so it is an asset until billed. Both come from accrual accounting, which records revenue when it is earned, not when cash moves.</p>
 
-<p>If you invoice annual retainers upfront, take project deposits, or bill monthly for work done the month before, you are already creating deferred or accrued revenue whether you track it or not. Getting the timing right matters for accurate monthly profit, clean month-end closes and fewer surprises when your accountant reviews the books. This guide explains both concepts with simple invoicing examples, journal entries and a side-by-side comparison.</p>
+<p>If you invoice annual retainers upfront, take project deposits, or bill monthly for work done the month before, you are already creating deferred or accrued revenue whether you track it or not. Getting the timing right matters for accurate monthly profit, clean month-end closes and fewer surprises when your accountant reviews the books. The article below explains both concepts with simple invoicing examples, journal entries and a side-by-side comparison.</p>
 
 <h2>Why timing creates two kinds of revenue</h2>
 
@@ -922,7 +922,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
 <li>Include both steps in your <a href="/blog/month-end-close-checklist">month-end close checklist</a>.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 
 <ul>
 <li><strong>Recording prepayments as revenue on receipt.</strong> A $12,000 annual payment booked as January revenue overstates January profit and understates the next eleven months.</li>
@@ -949,7 +949,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       "A practical month-end close checklist for small businesses: invoicing cutoff, bank reconciliation, receivables, payables, accruals and reports, with a timeline.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "trial-balance",
       "petty-cash-log",
@@ -992,9 +992,9 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A month-end close checklist is a repeatable list of steps to finalize your books each month: invoice all completed work, record bills, reconcile bank and card accounts, review receivables and payables, post accruals, check sales tax, and review the financial statements. Most small businesses can close within about a week of month end.</p>
+<p>A month-end close checklist is a repeatable list of steps to finalize your books each month: invoice all completed work, record bills, reconcile bank and card accounts, review receivables and payables, post accruals, check sales tax, and review the financial statements. Most small businesses can close within about a week of month end.</p>
 
-<p>Closing the books every month sounds like something only large finance teams do. In practice it is one of the most useful habits a small business can build. A monthly close catches missing invoices before customers forget what they owe, surfaces bank errors while they are still easy to fix, and turns your profit and loss statement into something you can actually trust. It also makes year end and tax filing far less stressful. This guide gives you a practical month-end close checklist, a suggested timeline, a worked reconciliation example and the mistakes to avoid.</p>
+<p>Closing the books every month sounds like something only large finance teams do. In practice it is one of the most useful habits a small business can build. A monthly close catches missing invoices before customers forget what they owe, surfaces bank errors while they are still easy to fix, and turns your profit and loss statement into something you can actually trust. It also makes year end and tax filing far less stressful. The article below gives you a practical month-end close checklist, a suggested timeline, a worked reconciliation example and the mistakes to avoid.</p>
 
 <h2>What a month-end close is and why it matters</h2>
 
@@ -1175,7 +1175,7 @@ export const FINANCE_METRICS_2026_POSTS: PostDraft[] = [
 </tbody>
 </table>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 
 <ul>
 <li><strong>Closing before every invoice is issued.</strong> Revenue lands in the wrong month and cash collection starts late.</li>

@@ -8,7 +8,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
       "How a profit sharing plan works for a small business in 2026: contribution limits, the 25% deduction cap, allocation formulas, vesting, tax credits and costs.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "solo-401k-vs-sep-ira",
@@ -44,7 +44,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
     content: `
 <p>A profit sharing plan lets a business put tax-deductible money into retirement accounts for its employees, and the owner, in whatever amount it chooses each year. There is no required contribution, so a company can give generously in a strong year and nothing in a weak one. For 2026, each participant can receive up to $72,000 in total annual additions, and the business can deduct contributions of up to 25% of eligible payroll.</p>
 
-<p>That flexibility makes a profit sharing plan popular with small businesses whose income swings from year to year: contractors, agencies, consultancies and service firms that invoice in lumps. This guide explains how the plan works, how contributions are divided, the 2026 limits, the tax credits that cut the setup cost, and a worked example with numbers. It is general information, not tax or legal advice, so check the design with a retirement plan professional or CPA before you adopt one.</p>
+<p>That flexibility makes a profit sharing plan popular with small businesses whose income swings from year to year: contractors, agencies, consultancies and service firms that invoice in lumps. The article below explains how the plan works, how contributions are divided, the 2026 limits, the tax credits that cut the setup cost, and a worked example with numbers. It is general information, not tax or legal advice, so check the design with a retirement plan professional or CPA before you adopt one.</p>
 
 <h2>How does a profit sharing plan work?</h2>
 <p>A profit sharing plan is a type of defined contribution plan. Each eligible employee has an individual account, and the employer decides each year how much to contribute in total. A formula written into the plan document then divides that total among the participants. The money grows tax-deferred until it is withdrawn, usually in retirement.</p>
@@ -135,7 +135,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
 <li><strong>File Form 5500</strong> each year. A one-participant plan covering only owners and spouses generally files Form 5500-EZ only once assets exceed $250,000.</li>
 </ol>
 
-<h2>Common mistakes to avoid</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Using the wrong definition of compensation.</strong> The plan document defines pay, for example whether bonuses count. Using a different figure is one of the most common operational errors.</li>
 <li><strong>Excluding eligible employees.</strong> Leaving out a part-time worker who met the eligibility rules can require a corrective contribution. SECURE 2.0 also expanded access for long-term part-time employees in plans with a 401(k) feature.</li>
@@ -157,7 +157,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
       "A severance agreement template for small employers, with the clauses to include, OWBPA rules for workers 40+, 2026 NLRB limits, tax withholding and an example.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "employee-handbook-template",
@@ -193,7 +193,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
     content: `
 <p>A severance agreement is a contract in which an employer pays a departing employee something extra, usually money and sometimes benefits, in exchange for a release of legal claims and a few promises about the future. No federal law requires severance, but a well-drafted agreement can turn an uncertain separation into a closed chapter for both sides. The details that matter most are the release language, the special rules for workers aged 40 and over, and how the payment is taxed.</p>
 
-<p>This guide gives you a severance agreement template outline you can adapt, explains each clause in plain English, covers the 2026 legal landscape and walks through a worked example of a severance payment. It is general information, not legal advice. Because a defective release can be unenforceable, have an employment lawyer review the agreement for your state before you use it.</p>
+<p>The article below gives you a severance agreement template outline you can adapt, explains each clause in plain English, covers the 2026 legal landscape and walks through a worked example of a severance payment. It is general information, not legal advice. Because a defective release can be unenforceable, have an employment lawyer review the agreement for your state before you use it.</p>
 
 <h2>What a severance agreement does</h2>
 <p>Think of it as a trade. The employee gives up the right to sue over the employment and its end; the employer gives "consideration" the employee was not already owed. That consideration cannot be final wages or accrued vacation that your state requires you to pay anyway. Our guide to <a href="/blog/final-paycheck-laws-by-state">final paycheck laws by state</a> explains what must be paid regardless of whether the employee signs.</p>
@@ -284,7 +284,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
 <h2>Negotiating changes to the agreement</h2>
 <p>Employees, particularly senior ones or those with lawyers, often ask for more weeks of pay, a longer COBRA subsidy, an agreed reference or a narrower non-compete. Decide in advance how much flexibility you have. Put any changes in a revised draft, and remember that a material change for an employee aged 40 or over restarts the 21 or 45 day consideration period. Changes that are not material, such as fixing a typo, do not.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Making final wages conditional on signing.</strong> Earned wages are owed no matter what.</li>
 <li><strong>Missing the age waiver rules</strong>, which can leave the release open to challenge on age claims while the employee keeps the money.</li>
@@ -309,7 +309,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
       "A termination letter template for employers, with sample wording for cause, layoff and probation, what to include, state notice rules, final pay and COBRA.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "employee-handbook-template",
@@ -414,7 +414,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
 <h2>COBRA and benefits</h2>
 <p>Federal COBRA applies to employers with 20 or more employees that offer a group health plan. The employer has 30 days to notify the plan administrator of a qualifying event such as termination, the administrator has 14 days to send the election notice, and the former employee has 60 days to elect coverage. Smaller employers may be covered by state continuation laws. Your letter should state when coverage ends and that continuation information will follow, but the formal COBRA notice is a separate document.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Giving a reason that does not match the file.</strong> Inconsistent explanations are a classic sign of pretext in discrimination cases.</li>
 <li><strong>Firing soon after protected activity</strong> such as a complaint, leave request or workers' compensation claim without strong documented reasons.</li>
@@ -449,7 +449,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
       "A job description template for small businesses: the sections to include, pay range rules by state, FLSA status, ADA essential functions and a full example.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "hiring-your-first-employee",
       "offer-letter-template",
@@ -484,7 +484,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
     content: `
 <p>A good job description template gives every role in your business the same clear structure: why the job exists, what the person will do, what they need to bring, how the role is paid and classified, and the conditions of the work. Writing it before you post an ad saves time in hiring, supports fair pay decisions, and gives you a defensible record if a classification or disability question ever comes up.</p>
 
-<p>This guide includes a fill-in-the-blanks template, a complete example for a small-business billing role, the pay transparency rules that now apply in many states, and tips for writing duties that attract the right people. If you are still deciding whether you need an employee at all, start with our guide to <a href="/blog/hiring-your-first-employee">hiring your first employee</a>.</p>
+<p>The article below includes a fill-in-the-blanks template, a complete example for a small-business billing role, the pay transparency rules that now apply in many states, and tips for writing duties that attract the right people. If you are still deciding whether you need an employee at all, start with our guide to <a href="/blog/hiring-your-first-employee">hiring your first employee</a>.</p>
 
 <h2>Why a written job description matters</h2>
 <ul>
@@ -583,7 +583,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
 <h2>Job descriptions for part-time and seasonal roles</h2>
 <p>Part-time and seasonal jobs deserve the same structure. State the expected hours per week, the season's start and end dates, and whether hours may change. Be precise about eligibility for benefits, since part-time employees may become eligible for a 401(k) under long-term part-time rules, and some states' paid sick leave laws cover every employee from the first hour.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Calling a role exempt because it is salaried.</strong> Salary alone does not make a job exempt.</li>
 <li><strong>Copying a big-company description</strong> that lists duties no one at your business does.</li>
@@ -627,7 +627,7 @@ export const HR_POLICIES_2026_POSTS: PostDraft[] = [
       "An employee onboarding checklist for small businesses: forms, deadlines and tasks before day one, the first week and the first 90 days, with a sample timeline.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "hiring-your-first-employee",
       "form-i-9",

@@ -8,7 +8,7 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       "Video editing rates for 2026: hourly, per-minute and per-project pricing, BLS wage benchmarks, a worked quote example and how to invoice edits and revisions.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "video-editing-invoice-template",
       "how-to-become-a-freelance-video-editor",
@@ -49,9 +49,9 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Video editing rates are usually quoted per hour, per finished minute or per project. As a benchmark, the US Bureau of Labor Statistics reported a 2024 median of $70,570 a year ($33.93 an hour) for film and video editors and camera operators. Freelancers typically charge more than that employee rate because they cover their own taxes, software and unpaid admin time.</p>
+<p>Video editing rates are usually quoted per hour, per finished minute or per project. As a benchmark, the US Bureau of Labor Statistics reported a 2024 median of $70,570 a year ($33.93 an hour) for film and video editors and camera operators. Freelancers typically charge more than that employee rate because they cover their own taxes, software and unpaid admin time.</p>
 
-<p>Pricing video work is hard because two projects that both end up as "a three-minute video" can take wildly different effort. This guide explains the main pricing models, gives benchmark data with sources, shows illustrative ranges you can sanity-check against, walks through a full quote with real numbers and ends with how to put video editing rates on an invoice clients will pay quickly.</p>
+<p>Pricing video work is hard because two projects that both end up as "a three-minute video" can take wildly different effort. What follows explains the main pricing models, gives benchmark data with sources, shows illustrative ranges you can sanity-check against, walks through a full quote with real numbers and ends with how to put video editing rates on an invoice clients will pay quickly.</p>
 
 <h2>What are video editing rates?</h2>
 
@@ -220,7 +220,7 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       "Web developer hourly rate in 2026: BLS wage data, freelance ranges by skill and region, a worked rate calculation, and how to bill and invoice development time.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "web-design-pricing",
       "how-to-become-a-freelance-web-developer",
@@ -261,9 +261,9 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A web developer hourly rate depends on skills, experience and market. BLS data shows US web developers earned a May 2024 median of $90,930 a year, roughly $43.70 an hour as employees. Freelancers usually charge more, often well above $75 an hour once overhead, taxes and unbillable time are priced in, with specialists charging far higher.</p>
+<p>A web developer hourly rate depends on skills, experience and market. BLS data shows US web developers earned a May 2024 median of $90,930 a year, roughly $43.70 an hour as employees. Freelancers usually charge more, often well above $75 an hour once overhead, taxes and unbillable time are priced in, with specialists charging far higher.</p>
 
-<p>Clients see a single number, but a developer's hourly rate has to pay for software, hardware, health insurance, self-employment tax and the many hours spent on sales and admin. This guide gives you official wage data, illustrative freelance ranges by experience and skill, a step-by-step rate calculation with real numbers and tips for billing and invoicing development work.</p>
+<p>Clients see a single number, but a developer's hourly rate has to pay for software, hardware, health insurance, self-employment tax and the many hours spent on sales and admin. This post gives you official wage data, illustrative freelance ranges by experience and skill, a step-by-step rate calculation with real numbers and tips for billing and invoicing development work.</p>
 
 <h2>What is a web developer hourly rate?</h2>
 
@@ -459,7 +459,7 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       "Translation rates per word in 2026: illustrative ranges by language pair and specialty, ATA and BLS benchmarks, minimum fees, a worked quote and invoicing tips.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "translation-invoice-template",
       "how-to-become-a-freelance-translator",
@@ -500,9 +500,9 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Translation rates are usually charged per source word, with higher prices for rare language pairs, specialized fields (legal, medical, patents) and rush deadlines. The American Translators Association's compensation survey is the main US benchmark. BLS data shows salaried US interpreters and translators earned a May 2024 median of $59,440 ($28.58 an hour).</p>
+<p>Translation rates are usually charged per source word, with higher prices for rare language pairs, specialized fields (legal, medical, patents) and rush deadlines. The American Translators Association's compensation survey is the main US benchmark. BLS data shows salaried US interpreters and translators earned a May 2024 median of $59,440 ($28.58 an hour).</p>
 
-<p>Per-word pricing looks simple, but a translator's rate has to account for research, terminology, review and the file handling around each job. This guide explains how translation rates work, which benchmarks to trust, illustrative ranges, minimums and surcharges, a worked quote and how to invoice translation work cleanly.</p>
+<p>Per-word pricing looks simple, but a translator's rate has to account for research, terminology, review and the file handling around each job. The article below explains how translation rates work, which benchmarks to trust, illustrative ranges, minimums and surcharges, a worked quote and how to invoice translation work cleanly.</p>
 
 <h2>What are translation rates?</h2>
 
@@ -657,7 +657,7 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       "Voice over rates in 2026: how the GVAA rate guide works, broadcast vs non-broadcast pricing, usage fees, per finished hour rates and a worked quote example.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "voice-over-invoice-template",
       "how-to-set-freelance-rates",
@@ -698,9 +698,9 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Voice over rates usually combine a session fee for the recording with a usage fee for how and where the audio is used. Non-broadcast work (corporate, e-learning, explainers) is often priced per script length or per finished hour, while commercials are priced by media, market and term. The free GVAA rate guide is the most widely used reference.</p>
+<p>Voice over rates usually combine a session fee for the recording with a usage fee for how and where the audio is used. Non-broadcast work (corporate, e-learning, explainers) is often priced per script length or per finished hour, while commercials are priced by media, market and term. The free GVAA rate guide is the most widely used reference.</p>
 
-<p>New voice actors often underprice because they quote for the time in the booth and forget usage. Clients, meanwhile, are confused when two similar scripts get very different quotes. This guide explains how voice over rates are built, what the GVAA rate guide covers, illustrative ranges, a worked quote and how to invoice so usage terms are on record.</p>
+<p>New voice actors often underprice because they quote for the time in the booth and forget usage. Clients, meanwhile, are confused when two similar scripts get very different quotes. This post explains how voice over rates are built, what the GVAA rate guide covers, illustrative ranges, a worked quote and how to invoice so usage terms are on record.</p>
 
 <h2>What are voice over rates?</h2>
 
@@ -847,7 +847,7 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       "Logo design cost in 2026: prices from DIY tools, marketplaces, contests, freelancers and agencies, what each includes, a worked quote and invoicing tips.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "graphic-design-pricing",
       "graphic-design-invoice-template",
@@ -888,9 +888,9 @@ export const PRICING_GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Logo design cost ranges from almost nothing with DIY or AI tools, to a few hundred dollars on marketplaces and contests (99designs logo contests run from roughly $250 to about $1,300 depending on tier), to several hundred to a few thousand dollars with an experienced freelancer, and much more with a branding agency.</p>
+<p>Logo design cost ranges from almost nothing with DIY or AI tools, to a few hundred dollars on marketplaces and contests (99designs logo contests run from roughly $250 to about $1,300 depending on tier), to several hundred to a few thousand dollars with an experienced freelancer, and much more with a branding agency.</p>
 
-<p>The wide spread in logo prices confuses buyers and makes designers second-guess their quotes. The difference is mostly in what you get: research, concepts, revisions, file formats, brand guidance and rights. This guide breaks logo design cost down by provider type, explains what drives the price, gives a worked quote and shows how designers should invoice a logo project.</p>
+<p>The wide spread in logo prices confuses buyers and makes designers second-guess their quotes. The difference is mostly in what you get: research, concepts, revisions, file formats, brand guidance and rights. This article breaks logo design cost down by provider type, explains what drives the price, gives a worked quote and shows how designers should invoice a logo project.</p>
 
 <h2>What does logo design cost include?</h2>
 

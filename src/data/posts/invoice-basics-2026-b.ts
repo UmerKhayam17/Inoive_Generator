@@ -8,7 +8,7 @@ export const INVOICE_BASICS_2026_B_POSTS: PostDraft[] = [
       "Refund invoice explained: why a refund is shown on a credit note, how to document full and partial refunds, tax reversal, a worked sample and common mistakes.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "credit-memo-vs-credit-note",
       "credit-note-guide",
@@ -43,7 +43,7 @@ export const INVOICE_BASICS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>There is no special "refund invoice" in accounting. When you give money back to a customer, you leave the original invoice untouched, issue a credit note (called a credit memo in the US) that references it, and then record the refund payment against that credit note. That is how you show a refund correctly: the invoice records the sale, the credit note reverses part or all of it, and your bank record shows the money going back.</p>
 
-<p>People search for a refund invoice because the customer, a marketplace or their own bookkeeping needs a document showing the money went back. This guide covers full refunds, partial refunds, how tax is reversed, a worked sample with the math, and the mistakes that leave your books out of balance. It is general information, not tax advice.</p>
+<p>People search for a refund invoice because the customer, a marketplace or their own bookkeeping needs a document showing the money went back. The article below covers full refunds, partial refunds, how tax is reversed, a worked sample with the math, and the mistakes that leave your books out of balance. It is general information, not tax advice.</p>
 
 <h2>Why a refund needs a credit note, not an edited invoice</h2>
 <p>Once an invoice is sent, it is part of your records and usually part of a tax return. If you edit it to a lower figure or delete it:</p>
@@ -131,7 +131,7 @@ Reason: Course cancelled by supplier. Full refund.</p>
 <h2>Refunds across accounting periods</h2>
 <p>If the original sale was in one month or VAT quarter and the refund happens in the next, do not go back and change the earlier period. The credit note is dated when it is issued, and the reduction in sales and tax is recorded in the period the credit note falls in. The earlier return stays as filed. This keeps your filed returns consistent with your records and is the approach most VAT and GST systems expect, though some have time limits for issuing credit notes, so check local guidance.</p>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li>Deleting or editing the original invoice.</li>
 <li>Refunding the net price but forgetting the tax, or reversing tax at today's rate instead of the rate on the original invoice.</li>
@@ -151,7 +151,7 @@ Reason: Course cancelled by supplier. Full refund.</p>
       "Negative invoice explained: when an invoice can show a minus total, why a credit note is usually better, negative line items, a worked sample and tax rules.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "refund-invoice",
       "credit-note-guide",
@@ -182,7 +182,7 @@ Reason: Course cancelled by supplier. Full refund.</p>
     content: `
 <p>An invoice can have a minus total, and plenty of software will let you create one, but it is rarely the best choice. A negative invoice means the seller owes the customer money, which contradicts what an invoice is: a request for payment. In almost every situation where the total would be below zero, the cleaner document is a credit note that references the original invoice.</p>
 
-<p>That said, negative <em>line items</em> on an invoice with a positive total are completely normal. This guide separates the two, explains when a negative invoice is acceptable, how tax rules treat it, and shows worked samples of both formats so you can pick the one your customer and accountant will accept.</p>
+<p>That said, negative <em>line items</em> on an invoice with a positive total are completely normal. The article below separates the two, explains when a negative invoice is acceptable, how tax rules treat it, and shows worked samples of both formats so you can pick the one your customer and accountant will accept.</p>
 
 <h2>Negative line items vs a negative invoice total</h2>
 <table><thead><tr><th>Situation</th><th>Normal?</th><th>Example</th></tr></thead><tbody>
@@ -264,7 +264,7 @@ Reason: Course cancelled by supplier. Full refund.</p>
 <p>Sometimes the customer, not the seller, starts the process. A buyer who receives short delivery or damaged goods may send the supplier a debit note claiming a reduction. The supplier checks the claim and, if it agrees, issues a credit note in response. Neither side should issue a negative invoice in this situation. The debit note is the buyer's claim; the credit note is the seller's acceptance, and the two documents together give both sets of books a clean record. If the supplier disagrees, the debit note simply remains a disputed claim until resolved, and the original invoice stands.</p>
 <p>The same logic applies to deductions taken without notice: if a customer pays $756 against a $1,260 invoice and says "we deducted the returns," issue the credit note so your ledger matches theirs.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li>Sending a negative invoice with no reference to the original invoice.</li>
 <li>Using negative quantities and negative prices on the same line, which produces a positive amount.</li>
@@ -283,7 +283,7 @@ Reason: Course cancelled by supplier. Full refund.</p>
       "Zero-dollar invoice guide: when a $0 invoice makes sense (free work, warranty, prepaid, credits), how to word it, a sample layout and records to keep.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "negative-invoice",
       "paid-invoice-template",
@@ -314,7 +314,7 @@ Reason: Course cancelled by supplier. Full refund.</p>
     content: `
 <p>A zero-dollar invoice records goods or services delivered with nothing left to pay. You send a $0 invoice when the work was free (warranty, pro bono, a trial or a sample), when it was fully prepaid, or when a credit covers the whole amount. It is not a pointless document: it records what was delivered, keeps your invoice numbers and job records in step, and gives the client a clear statement that no payment is due.</p>
 
-<p>This guide covers the common reasons to send a $0 invoice, how to word it so it shows the value you gave, a filled-in sample, tax and record-keeping points, and the mistakes to avoid.</p>
+<p>The article below covers the common reasons to send a $0 invoice, how to word it so it shows the value you gave, a filled-in sample, tax and record-keeping points, and the mistakes to avoid.</p>
 
 <h2>When a zero-dollar invoice makes sense</h2>
 <table><thead><tr><th>Situation</th><th>Why send a $0 invoice</th><th>Typical line wording</th></tr></thead><tbody>
@@ -393,7 +393,7 @@ Job: Boiler fault, 18 Park Lane. Original installation invoice INV-2026-0198, da
 
 <p>Pro bono work deserves a special mention. Charities and community groups often appreciate an invoice showing the full value with a 100% discount, because it lets them report the donated services to their board or funders. Ask whether they want one; some prefer a short letter confirming the value instead.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li>Skipping the invoice number because "it's free," leaving a gap between jobs and invoices.</li>
 <li>Showing all lines at $0.00 so the value of the work is invisible.</li>
@@ -412,7 +412,7 @@ Job: Boiler fault, 18 Park Lane. Original installation invoice INV-2026-0198, da
       "Invoicing an individual vs a company: what changes in customer details, tax, PO numbers, payment terms and consumer rules, with side-by-side sample invoices.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoicing-in-usd-pakistan-india",
       "po-number-on-invoice",
@@ -443,7 +443,7 @@ Job: Boiler fault, 18 Park Lane. Original installation invoice INV-2026-0198, da
     content: `
 <p>Picture two invoices for the same work: a website refresh for Maria Gomez, a self-employed yoga teacher paying from her own pocket, and the same job for Northbay Wellness Ltd, a clinic with an accounts payable team. The work is identical, but the invoices should not be. Invoicing an individual vs a company changes the customer details you need, how tax is shown, whether a purchase order is required, the payment terms you can expect and the consumer rules that may apply.</p>
 
-<p>This guide sets out those differences field by field, shows side-by-side sample invoices, and covers the edge cases, such as an employee booking on behalf of their company, or a sole trader who is legally both a person and a business.</p>
+<p>What follows sets out those differences field by field, shows side-by-side sample invoices, and covers the edge cases, such as an employee booking on behalf of their company, or a sole trader who is legally both a person and a business.</p>
 
 <h2>Invoicing an individual vs a company at a glance</h2>
 <table><thead><tr><th>Field or practice</th><th>Individual (consumer)</th><th>Company (business)</th></tr></thead><tbody>
@@ -518,7 +518,7 @@ Job: Boiler fault, 18 Park Lane. Original installation invoice INV-2026-0198, da
 
 <p>One more difference worth noting: individuals rarely keep invoices for long, while companies must keep them for several years for tax and audit. If a business customer asks for a copy months later, they need an exact copy with the same number and date, so keep a PDF archive of everything you send to both types of customer.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li>Using a company's brand name instead of its legal name, so the invoice cannot be matched to a supplier record.</li>
 <li>Leaving off the PO number a company gave you.</li>
@@ -538,7 +538,7 @@ Job: Boiler fault, 18 Park Lane. Original installation invoice INV-2026-0198, da
       "Invoicing in USD from Pakistan or India: required fields, GST export wording, bank details for foreign clients, a sample and proof of remittance.",
     category: "payments",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan and India",
     related: [
       "foreign-currency-invoice",
@@ -574,7 +574,7 @@ Job: Boiler fault, 18 Park Lane. Original installation invoice INV-2026-0198, da
     content: `
 <p>Most clients in the US, UK, Europe or the Gulf expect to be billed in US dollars, so invoicing in USD from Pakistan or India is normal and allowed for freelancers, agencies and software exporters. The invoice itself looks much like a domestic one, but a few things change: the currency must be stated clearly, the bank details must work for an international transfer, Indian GST-registered exporters need specific export wording, and you need to collect proof of remittance so the payment counts as export income.</p>
 
-<p>This guide walks through the fields, shows a filled-in USD invoice, covers the India-specific GST points and the Pakistan-specific banking points, and lists the mistakes that cause stuck payments. Tax and foreign exchange rules change often, so treat this as general information, not tax advice, and confirm details with your bank and accountant.</p>
+<p>This article walks through the fields, shows a filled-in USD invoice, covers the India-specific GST points and the Pakistan-specific banking points, and lists the mistakes that cause stuck payments. Tax and foreign exchange rules change often, so treat this as general information, not tax advice, and confirm details with your bank and accountant.</p>
 
 <h2>What a USD invoice from Pakistan or India should include</h2>
 <ul>
@@ -653,7 +653,7 @@ To: Brightline Analytics LLC, 900 Market Street, Suite 300, Wilmington, DE 19801
 
 <p>Once this routine is set up, later invoices take minutes: duplicate the last one, update the number, period and hours, and send.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li>Writing "$" without "USD," which can confuse clients in Canada, Australia or Singapore.</li>
 <li>Adding Indian GST or Pakistani sales tax to an export invoice without checking whether it applies.</li>

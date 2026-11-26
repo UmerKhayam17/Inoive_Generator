@@ -8,7 +8,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "Learn how to set freelance rates with a simple formula: cover costs, taxes and non-billable time, then choose hourly, day, project or retainer pricing.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freelance-hourly-rate-calculator",
       "video-editing-rates",
@@ -62,9 +62,9 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To set freelance rates, work out how much revenue you need in a year (your target take-home pay plus business costs plus a tax allowance), then divide it by the hours you can realistically bill. That gives you a minimum hourly rate. Adjust it up or down for your market, experience and the value of the work, and then decide whether to present it as an hourly, day, project or retainer price.</p>
+<p>To set freelance rates, work out how much revenue you need in a year (your target take-home pay plus business costs plus a tax allowance), then divide it by the hours you can realistically bill. That gives you a minimum hourly rate. Adjust it up or down for your market, experience and the value of the work, and then decide whether to present it as an hourly, day, project or retainer price.</p>
 
-<p>This guide walks through the rate formula step by step with a worked example, compares pricing models, and shows how your rate should appear on an invoice. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> turns your rate into a clean PDF invoice in a few minutes.</p>
+<p>This page walks through the rate formula step by step with a worked example, compares pricing models, and shows how your rate should appear on an invoice. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> turns your rate into a clean PDF invoice in a few minutes.</p>
 
 <h2>Why most freelancers set rates too low</h2>
 <p>The most common mistake is to take a previous salary, divide it by 2,080 working hours, and call that an hourly rate. A salaried employee is paid for holidays, sick days, training and admin. An employer also covers equipment, software, payroll taxes and often benefits. As a freelancer you pay for all of that yourself, and you only earn money in the hours a client is paying for.</p>
@@ -167,7 +167,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "Use this freelance contract template checklist: the 14 clauses on scope, payment, revisions, IP and termination that protect freelancers and their invoices.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freelance-payment-terms",
       "non-compete-agreement",
@@ -224,7 +224,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A freelance contract template should cover who the parties are, the exact scope of work, deliverables and deadlines, the fee and payment schedule, invoice terms, revisions, change requests, intellectual property, confidentiality, termination and how disputes are handled. A clear contract makes your invoices easier to approve and gives you something concrete to point to if a client pays late.</p>
+<p>A freelance contract template should cover who the parties are, the exact scope of work, deliverables and deadlines, the fee and payment schedule, invoice terms, revisions, change requests, intellectual property, confidentiality, termination and how disputes are handled. A clear contract makes your invoices easier to approve and gives you something concrete to point to if a client pays late.</p>
 
 <p>This article explains the 14 clauses most freelance agreements include, gives sample wording you can adapt, and shows how the contract connects to the invoices you send from our <a href="/invoice-generator">free invoice generator</a>. <strong>This is general information, not legal advice.</strong> Contract law varies by country and state, so have a qualified lawyer review your agreement before you rely on it, especially for large projects.</p>
 
@@ -309,7 +309,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "Learn what a retainer invoice is, how to bill monthly retainers and prepaid hours, how to handle unused time, and see worked retainer invoice examples.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "billing-cycle",
       "life-coach-invoice-template",
@@ -362,9 +362,9 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A retainer invoice is an invoice you send in advance to bill a client for a set amount of time, ongoing availability or a prepaid balance, usually at the start of each month. It shows the retainer period, what the fee covers, the amount due and the due date, and later invoices or statements show how the retained time or balance was used.</p>
+<p>A retainer invoice is an invoice you send in advance to bill a client for a set amount of time, ongoing availability or a prepaid balance, usually at the start of each month. It shows the retainer period, what the fee covers, the amount due and the due date, and later invoices or statements show how the retained time or balance was used.</p>
 
-<p>Below we explain the main types of retainer, what a retainer invoice should include, how to handle overage and unused hours, and worked examples with real numbers. You can create every invoice in this guide with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Below we explain the main types of retainer, what a retainer invoice should include, how to handle overage and unused hours, and worked examples with real numbers. You can create every invoice in this page with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is a retainer invoice?</h2>
 <p>A retainer is an arrangement where a client pays you regularly, in advance, to secure your time or services. The retainer invoice is the document that requests that payment. Unlike a normal invoice, which bills for work already delivered, a retainer invoice usually bills for a period that has not happened yet.</p>
@@ -454,7 +454,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "Client not paying an invoice? Follow 9 escalating steps, from a polite check-in to a formal demand letter and small claims, to recover what you are owed.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "promissory-note-template",
       "how-to-fire-a-client",
@@ -505,9 +505,9 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> If a client is not paying an invoice, first confirm they received it and that nothing on it is wrong, then follow a calm escalation: polite reminders, a phone call, a firm reminder citing your terms, a pause on further work, a payment plan if needed, a formal demand letter and, as a last resort, a collection agency or small claims court. Keep everything in writing so you have a clear record at each step.</p>
+<p>If a client is not paying an invoice, first confirm they received it and that nothing on it is wrong, then follow a calm escalation: polite reminders, a phone call, a firm reminder citing your terms, a pause on further work, a payment plan if needed, a formal demand letter and, as a last resort, a collection agency or small claims court. Keep everything in writing so you have a clear record at each step.</p>
 
-<p>This guide gives you a nine-step plan for a client not paying an invoice, with timings, sample wording and a comparison of your recovery options. If you need to reissue or correct an invoice along the way, use our <a href="/invoice-generator">free invoice generator</a> to create a clean PDF. <strong>This article is general information, not legal advice.</strong> Debt recovery rules differ by country and state, so speak to a lawyer or local advice service before taking legal action.</p>
+<p>This article gives you a nine-step plan for a client not paying an invoice, with timings, sample wording and a comparison of your recovery options. If you need to reissue or correct an invoice along the way, use our <a href="/invoice-generator">free invoice generator</a> to create a clean PDF. <strong>This article is general information, not legal advice.</strong> Debt recovery rules differ by country and state, so speak to a lawyer or local advice service before taking legal action.</p>
 
 <h2>First, find out why the invoice is unpaid</h2>
 <p>Most late payments are not deliberate. Before you assume the worst, check the usual causes:</p>
@@ -604,7 +604,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "How to create an independent contractor invoice as a 1099 worker: required fields, W-9 and tax ID tips, a worked example and mistakes US clients reject.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "notary-invoice-template",
@@ -656,9 +656,9 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An independent contractor invoice is the bill a self-employed 1099 worker sends a client to request payment for services. It should show your name or business name, the client's legal name, a unique invoice number, issue and due dates, itemized services with rates, the total, and how to pay. No taxes are normally withheld, so the client pays the full amount and you handle your own taxes.</p>
+<p>An independent contractor invoice is the bill a self-employed 1099 worker sends a client to request payment for services. It should show your name or business name, the client's legal name, a unique invoice number, issue and due dates, itemized services with rates, the total, and how to pay. No taxes are normally withheld, so the client pays the full amount and you handle your own taxes.</p>
 
-<p>This guide covers what US clients expect to see on an independent contractor invoice, how the W-9 and Form 1099 fit in, a worked example and the mistakes that delay payment. You can build yours with our <a href="/invoice-generator">free invoice generator</a> or the <a href="/invoice-generator/usa">USA invoice generator</a>, which defaults to US dollars and EIN fields. This is general information, not tax advice; confirm details with the IRS or a tax professional.</p>
+<p>The article below covers what US clients expect to see on an independent contractor invoice, how the W-9 and Form 1099 fit in, a worked example and the mistakes that delay payment. You can build yours with our <a href="/invoice-generator">free invoice generator</a> or the <a href="/invoice-generator/usa">USA invoice generator</a>, which defaults to US dollars and EIN fields. This is general information, not tax advice; confirm details with the IRS or a tax professional.</p>
 
 <h2>What makes an independent contractor invoice different</h2>
 <p>When you work as an employee, payroll handles everything. As an independent contractor, you are running a business, even if it is just you. That changes the paperwork in three ways:</p>
@@ -739,7 +739,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "Get a free freelance invoice template and learn which fields to include, how to word line items, and see a filled-in example you can copy for your clients.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "podcast-editing-invoice-template",
       "freelance-writing-rates",
@@ -791,11 +791,11 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A freelance invoice template is a ready-made invoice layout with spaces for your details, your client's details, an invoice number, dates, itemized services, totals and payment instructions. Pick a free template, fill in each field, check the maths and send it as a PDF. Using the same template every time makes you look professional and makes your invoices faster to approve.</p>
+<p>A freelance invoice template is a ready-made invoice layout with spaces for your details, your client's details, an invoice number, dates, itemized services, totals and payment instructions. Pick a free template, fill in each field, check the maths and send it as a PDF. Using the same template every time makes you look professional and makes your invoices faster to approve.</p>
 
-<p>This guide shows which fields a freelance invoice template needs, how to choose a design, how to word line items, and a complete filled-in example. Every template mentioned here is available free in our <a href="/invoice-generator">invoice generator</a>, with automatic totals and PDF download.</p>
+<p>This article shows which fields a freelance invoice template needs, how to choose a design, how to word line items, and a complete filled-in example. Every template mentioned here is available free in our <a href="/invoice-generator">invoice generator</a>, with automatic totals and PDF download.</p>
 
-<h2>What a freelance invoice template should include</h2>
+<h2>What to include on a freelance invoice</h2>
 <p>Whatever your service, a good freelance invoice template has these sections:</p>
 <ol>
 <li><strong>Header:</strong> your name or business name, logo, address, email and phone.</li>
@@ -897,7 +897,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "Learn how to invoice without a business as an individual: what to put on the invoice, tax ID options, registration rules and a worked example for 2026.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoicing-individual-vs-company",
       "what-is-a-dba",
@@ -950,9 +950,9 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> You can invoice without a business by issuing the invoice in your own legal name. Include your name and contact details, the client's details, a unique invoice number, the date, a description of the work, the amount due, a due date and how to pay. In most countries an individual working for themselves is treated as a sole proprietor or sole trader automatically, but you may still need to register for tax and report the income.</p>
+<p>You can invoice without a business by issuing the invoice in your own legal name. Include your name and contact details, the client's details, a unique invoice number, the date, a description of the work, the amount due, a due date and how to pay. In most countries an individual working for themselves is treated as a sole proprietor or sole trader automatically, but you may still need to register for tax and report the income.</p>
 
-<p>This guide explains how to invoice as an individual, what changes when you have no company or trading name, the tax and registration basics in the US and UK, and a worked example. You can create the invoice itself in minutes with our <a href="/invoice-generator">free invoice generator</a>, no business account or sign-up required. This is general information, not tax or legal advice.</p>
+<p>This article explains how to invoice as an individual, what changes when you have no company or trading name, the tax and registration basics in the US and UK, and a worked example. You can create the invoice itself in minutes with our <a href="/invoice-generator">free invoice generator</a>, no business account or sign-up required. This is general information, not tax or legal advice.</p>
 
 <h2>Can you invoice as an individual?</h2>
 <p>Yes. An invoice is simply a request for payment that records what was supplied, by whom, to whom and for how much. Nothing about it requires a registered company. Freelancers, side-hustlers, tutors, babysitters, musicians, translators and people doing one-off consulting jobs send invoices in their own names every day. If you are new to the document itself, start with <a href="/blog/what-is-an-invoice">what an invoice is</a>.</p>
@@ -1031,7 +1031,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "Learn how milestone payments work, how to split a project into billing stages, what each milestone invoice needs, and see worked milestone billing examples.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "project-invoice-template",
       "ux-design-invoice-template",
@@ -1084,9 +1084,9 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Milestone payments divide a project's total fee into several payments, each due when a defined stage of work is completed and approved. Instead of waiting until the end to be paid, you invoice at each milestone, for example 30% upfront, 40% on design approval and 30% on final delivery. Milestone billing protects your cash flow and gives the client clear checkpoints.</p>
+<p>Milestone payments divide a project's total fee into several payments, each due when a defined stage of work is completed and approved. Instead of waiting until the end to be paid, you invoice at each milestone, for example 30% upfront, 40% on design approval and 30% on final delivery. Milestone billing protects your cash flow and gives the client clear checkpoints.</p>
 
-<p>This guide explains how milestone billing works, how to choose milestones and percentages, what each milestone invoice should show, and two worked examples. You can produce every milestone invoice in our <a href="/invoice-generator">free invoice generator</a> and download each one as a PDF.</p>
+<p>This article explains how milestone billing works, how to choose milestones and percentages, what each milestone invoice should show, and two worked examples. You can produce every milestone invoice in our <a href="/invoice-generator">free invoice generator</a> and download each one as a PDF.</p>
 
 <h2>What are milestone payments?</h2>
 <p>A milestone is a point in a project where a meaningful piece of work is finished: a wireframe set, a first draft, a working prototype, a site launch. With milestone payments, each of these points triggers an invoice for an agreed share of the total fee.</p>
@@ -1175,7 +1175,7 @@ export const FREELANCING_POSTS: PostDraft[] = [
       "Learn how to ask for payment politely and professionally, with ready-to-use scripts for emails, calls and messages at every stage, from before work to overdue.",
     category: "freelancing",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["friendly-payment-reminder", "payment-reminder-emails", "client-not-paying-invoice", "how-to-get-paid-faster"],
     faqs: [
       {
@@ -1220,9 +1220,9 @@ export const FREELANCING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To ask for payment politely, be brief, friendly and specific. Reference the invoice number, amount and due date, attach the invoice or a payment link, and ask one clear question such as "Could you let me know when this is scheduled for payment?" Keep the tone neutral, assume good faith and never apologise for asking to be paid for work you have done.</p>
+<p>To ask for payment politely, be brief, friendly and specific. Reference the invoice number, amount and due date, attach the invoice or a payment link, and ask one clear question such as "Could you let me know when this is scheduled for payment?" Keep the tone neutral, assume good faith and never apologise for asking to be paid for work you have done.</p>
 
-<p>This guide gives you a framework for asking for payment, word-for-word scripts for emails, phone calls and messages at each stage, and phrases to use or avoid. A clear invoice from our <a href="/invoice-generator">free invoice generator</a> makes every one of these conversations easier, because the facts are already on the page.</p>
+<p>The article below gives you a framework for asking for payment, word-for-word scripts for emails, phone calls and messages at each stage, and phrases to use or avoid. A clear invoice from our <a href="/invoice-generator">free invoice generator</a> makes every one of these conversations easier, because the facts are already on the page.</p>
 
 <h2>Why asking for payment feels awkward (and why it should not)</h2>
 <p>Many freelancers and small business owners feel uncomfortable asking for money. They worry about seeming pushy, damaging a relationship or implying the client is untrustworthy. In practice, most clients pay late because of process, not intent: an invoice is stuck awaiting approval, sent to the wrong person, or simply forgotten. A polite request is usually welcomed, because it solves a problem the client did not know they had.</p>

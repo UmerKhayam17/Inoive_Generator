@@ -8,7 +8,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
       "2027 tax brackets and standard deduction explained: confirmed 2026 IRS figures, projected 2027 inflation adjustments and a worked example for freelancers.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "federal-tax-brackets-2026",
@@ -42,7 +42,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The 2027 tax brackets keep the same seven rates as 2026, from 10% to 37%, but the income thresholds and the standard deduction rise with inflation. The IRS sets the official 2027 numbers in its annual revenue procedure each fall; until those are published, the confirmed 2026 figures are the safe planning baseline and projections point to roughly a 3% increase. This guide gives you both, explains how the brackets actually work, and shows a freelancer's full calculation.</p>
+<p>The 2027 tax brackets keep the same seven rates as 2026, from 10% to 37%, but the income thresholds and the standard deduction rise with inflation. The IRS sets the official 2027 numbers in its annual revenue procedure each fall; until those are published, the confirmed 2026 figures are the safe planning baseline and projections point to roughly a 3% increase. This page gives you both, explains how the brackets actually work, and shows a freelancer's full calculation.</p>
 
 <p>If you run a business, invoice clients, or simply want your withholding right, the numbers below tell you how much of each extra dollar you keep. This is general information, not tax advice; check with a tax professional for your situation.</p>
 
@@ -168,7 +168,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
       "401k limit 2027 guide for the self-employed: confirmed 2026 limits, what to expect for 2027, solo 401(k) and IRA math, catch-ups and a worked example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "solo-401k-vs-sep-ira",
@@ -204,7 +204,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
     content: `
 <p>For 2026 the 401(k) employee deferral limit is $24,500, the IRA limit is $7,500, and total solo 401(k) contributions can reach $72,000 before catch-ups. The 401k limit for 2027 is expected to rise, with Milliman projecting $25,500, but the IRS normally announces the official figure in early November. Self-employed people get the biggest benefit, because they can contribute as both employee and employer.</p>
 
-<p>This guide lists the confirmed numbers, shows what to expect for 2027, and walks through the math for a sole proprietor and an S corporation owner. It is general information, not tax advice; a tax professional can confirm the right plan for you.</p>
+<p>The article below lists the confirmed numbers, shows what to expect for 2027, and walks through the math for a sole proprietor and an S corporation owner. It is general information, not tax advice; a tax professional can confirm the right plan for you.</p>
 
 <h2>2027 401(k) limit: confirmed 2026 numbers and the 2027 outlook</h2>
 <p>The IRS announced the 2026 limits in its release <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500" target="_blank" rel="noopener noreferrer">401(k) limit increases to $24,500 for 2026</a>. The 2027 limits had not been released at the time of writing. Benefits consultants such as Milliman have published forecasts based on inflation data.</p>
@@ -278,7 +278,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
 <li><strong>Watch the $250,000 threshold.</strong> Once plan assets exceed $250,000 at year-end, you generally must file Form 5500-EZ.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Counting the deferral limit twice.</strong> The $24,500 limit is per person across all 401(k) and 403(b) plans. If you also defer at a day job, your solo 401(k) deferral room shrinks.</li>
 <li><strong>Using gross revenue instead of net profit.</strong> Contributions are based on net earnings after expenses and half of SE tax.</li>
@@ -323,7 +323,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
       "W4 form guide: fill out Form W-4 line by line, with the new deductions worksheet for tips, overtime and seniors, multiple jobs, side income and exemption.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "form-w-2",
@@ -357,7 +357,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Form W-4 tells your employer how much federal income tax to take out of each paycheck. Most people only need Step 1 and Step 5, while anyone with two jobs, children, side income or the new tips, overtime and senior deductions should complete Steps 2 through 4. This guide walks through the current W-4 form line by line, with examples, and explains what changes when a 2027 version arrives.</p>
+<p>Form W-4 tells your employer how much federal income tax to take out of each paycheck. Most people only need Step 1 and Step 5, while anyone with two jobs, children, side income or the new tips, overtime and senior deductions should complete Steps 2 through 4. The article below walks through the current W-4 form line by line, with examples, and explains what changes when a 2027 version arrives.</p>
 
 <p>Whether you are an employee filling one out or a small business owner collecting them from new hires, getting the W4 form right avoids surprise tax bills in April. This is general information, not tax advice.</p>
 
@@ -471,7 +471,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
       "HSA limits 2027 are final: $4,500 self-only and $9,000 family. See HDHP rules, catch-ups, the last-month rule and how self-employed people deduct HSA savings.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "self-employed-health-insurance-deduction",
@@ -635,7 +635,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
       "SIMPLE IRA guide for small business owners: who qualifies, 2026 limits and 2027 outlook, 3% match vs 2% contribution, setup deadlines and a worked example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "solo-401k-vs-sep-ira",
@@ -671,7 +671,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
     content: `
 <p>A SIMPLE IRA is the easiest retirement plan for a small business with employees: no annual Form 5500 filing, low setup cost, and employees save through payroll while the employer adds a 3% match or a 2% contribution. For 2026 employees can defer up to $17,000, and the 2027 limit is due from the IRS in November. If you want a plan in place for your team next year, now is the time to decide.</p>
 
-<p>This guide covers eligibility, limits, the two employer contribution formulas, setup step by step, and a payroll example with real numbers. It is general information, not tax or legal advice; a plan provider or tax professional can confirm the details for your business.</p>
+<p>The article below covers eligibility, limits, the two employer contribution formulas, setup step by step, and a payroll example with real numbers. It is general information, not tax or legal advice; a plan provider or tax professional can confirm the details for your business.</p>
 
 <h2>What is a SIMPLE IRA?</h2>
 <p>SIMPLE stands for Savings Incentive Match Plan for Employees. The employer adopts the plan, each eligible employee opens a SIMPLE IRA at a financial institution, and contributions go straight into those accounts. The IRS summarizes the rules on its <a href="https://www.irs.gov/retirement-plans/plan-sponsor/simple-ira-plan" target="_blank" rel="noopener noreferrer">SIMPLE IRA plan page</a>. The plan suits businesses that have outgrown owner-only options but do not want the testing and administration of a full 401(k).</p>
@@ -737,7 +737,7 @@ export const TAX_LIMITS_2027_POSTS: PostDraft[] = [
 <h2>How the plan fits into payroll</h2>
 <p>Employee deferrals reduce income tax withholding but are still subject to Social Security and Medicare, so they show in Box 12 of <a href="/blog/form-w-2">Form W-2</a> with code S. Employer contributions are not wages and are not subject to FICA. Factor the match into your overall cost of an employee alongside <a href="/blog/employer-payroll-taxes">employer payroll taxes</a> and benefits; if you are still building out payroll, start with <a href="/blog/how-to-do-payroll-yourself">how to do payroll yourself</a>.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Late deposits of deferrals.</strong> Employee money must go in promptly; late deposits are a prohibited transaction risk.</li>
 <li><strong>Excluding eligible part-timers</strong> who meet the $5,000 test.</li>

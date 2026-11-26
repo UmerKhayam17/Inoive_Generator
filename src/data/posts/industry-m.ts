@@ -5,10 +5,10 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
     slug: "concrete-invoice-template",
     title: "Concrete Invoice Template: Bill Slabs, Driveways and Patios",
     description:
-      "Use this concrete invoice template to bill slabs, driveways and patios by the square foot, with 2026 price ranges, deposit rules and a worked sample invoice.",
+      "This concrete invoice template helps you bill slabs, driveways and patios by the square foot, with 2026 price ranges, deposit rules and a worked sample invoice.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "building-materials-invoice-template",
       "masonry-invoice-template",
@@ -52,13 +52,13 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A concrete invoice template lists your business and licence details, the client and job address, a unique invoice number, and each part of the work as its own line: tear-out and haul-away, base preparation, the pour priced per square foot, finish upgrades, reinforcement and permits. It then shows tax if due, deposits received, the balance and your payment terms.</p>
+<p>A concrete invoice template lists your business and licence details, the client and job address, a unique invoice number, and each part of the work as its own line: tear-out and haul-away, base preparation, the pour priced per square foot, finish upgrades, reinforcement and permits. It then shows tax if due, deposits received, the balance and your payment terms.</p>
 
 <p>Concrete work is expensive, physical and hard to undo. Once a slab is poured, the client cannot inspect what is under it, so the invoice is often the only record of the base depth, the reinforcement and the finish they paid for. A clear concrete invoice protects you if a crack appears two winters later, and it gets you paid faster because the client can see exactly where the money went. You can build one in a few minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide covers what to put on a concrete invoice, how to price per square foot and per cubic yard, typical 2026 price ranges, deposit and progress billing rules, a full worked example, and the billing mistakes that cause disputes.</p>
+<p>This article covers what to put on a concrete invoice, how to price per square foot and per cubic yard, typical 2026 price ranges, deposit and progress billing rules, a full worked example, and the billing mistakes that cause disputes.</p>
 
-<h2>What a concrete invoice template should include</h2>
+<h2>What a concrete invoice should include</h2>
 <p>A homeowner should be able to read your concrete invoice and match every line to something they saw happen on site. Include:</p>
 <ul>
 <li><strong>Business details:</strong> trading name, address, phone, email, logo and your contractor licence number where your state requires it.</li>
@@ -156,7 +156,7 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
 </ul>
 <p>If you also take on general repair work between pours, our <a href="/blog/handyman-rates">handyman rates guide</a> can help you price the small jobs that fill the gaps.</p>
 
-<h2>Create your concrete invoice</h2>
+<h2>Build your concrete invoice in minutes</h2>
 <p>A good concrete invoice template does three things: it shows what is under the surface, it ties every dollar to the contract or a change order, and it makes the balance due impossible to misread. List the work by square foot, record deposits as amount paid, add tax only where your state requires it, and send the invoice the day you finish. Build your next concrete invoice in the <a href="/invoice-generator">free invoice generator</a> and download a PDF ready to send.</p>
 `,
   },
@@ -164,10 +164,10 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
     slug: "fencing-invoice-template",
     title: "Fence Invoice Template: Bill Fence Installation by the Foot",
     description:
-      "Use this fence invoice template to bill installation by the linear foot, gates and removal, with 2026 fence installation cost per foot ranges and a sample.",
+      "With this fence invoice template you can bill installation by the linear foot, gates and removal, with 2026 fence installation cost per foot ranges and a sample.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "welding-invoice-template",
       "contractor-invoice-template",
@@ -210,13 +210,13 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A fence invoice template shows your business details, the client and property address, a unique invoice number, the fence type and height, the linear footage multiplied by your price per foot, each gate as its own line, old fence removal and any extras, then deposits paid, the balance due and payment terms. Bill fence installation by the linear foot.</p>
+<p>A fence invoice template shows your business details, the client and property address, a unique invoice number, the fence type and height, the linear footage multiplied by your price per foot, each gate as its own line, old fence removal and any extras, then deposits paid, the balance due and payment terms. Bill fence installation by the linear foot.</p>
 
 <p>Fencing is one of the easiest trades to quote and one of the easiest to argue about afterwards. The client remembers "about $30 a foot" and forgets the two gates, the rock you hit on the back line and the old chain link you hauled away. A clear fence invoice template turns those details into separate, agreed lines. You can create one in minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide covers what to put on a fence invoice, how to calculate linear footage, typical 2026 fence installation cost per foot, deposits and payment terms, a worked example, and the billing mistakes that slow down payment.</p>
+<p>The article below covers what to put on a fence invoice, how to calculate linear footage, typical 2026 fence installation cost per foot, deposits and payment terms, a worked example, and the billing mistakes that slow down payment.</p>
 
-<h2>What a fence invoice template should include</h2>
+<h2>What a fence invoice should include</h2>
 <p>A fence invoice needs enough detail that the homeowner can walk the property line and tick off every item. Include:</p>
 <ul>
 <li><strong>Your business details:</strong> name, address, phone, email, logo and contractor licence number where required.</li>
@@ -315,7 +315,7 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
 <li><strong>Late invoicing.</strong> Send the invoice the day the job is finished. If you are building a fencing business from scratch, our guide on <a href="/blog/how-to-start-a-handyman-business">how to start a handyman business</a> covers setting up billing habits early.</li>
 </ul>
 
-<h2>Create your fence invoice</h2>
+<h2>Make your fence invoice now</h2>
 <p>A fence invoice template works when it mirrors the job on the ground: footage at your rate per foot, every gate on its own line, removal and site extras listed, and deposits shown so the balance is clear. Measure what you built, bill it the day you finish and keep tax to what your state actually requires. Create your next fence invoice with the <a href="/invoice-generator">free invoice generator</a> and download it as a PDF in minutes.</p>
 `,
   },
@@ -323,10 +323,10 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
     slug: "appliance-repair-invoice-template",
     title: "Appliance Repair Invoice Template: Diagnostic Fees and Parts",
     description:
-      "Use this appliance repair invoice template to bill diagnostic fees, labour and parts clearly, with 2026 service call ranges, warranty notes and a worked sample.",
+      "With this appliance repair invoice template you can bill diagnostic fees, labour and parts clearly, with 2026 service call ranges, warranty notes and a worked sample.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "phone-repair-invoice-template",
       "hvac-invoice-template",
@@ -369,13 +369,13 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An appliance repair invoice template lists your business details, the customer and service address, an invoice number, the appliance brand, model and serial number, the fault found, the diagnostic fee, labour hours and rate, each part with its part number, any tax, the total and your warranty. Show a credited diagnostic fee as a separate discount.</p>
+<p>An appliance repair invoice template lists your business details, the customer and service address, an invoice number, the appliance brand, model and serial number, the fault found, the diagnostic fee, labour hours and rate, each part with its part number, any tax, the total and your warranty. Show a credited diagnostic fee as a separate discount.</p>
 
 <p>Appliance repair customers are usually stressed. The fridge is warm, the washer is full of water or the oven died the day before a dinner party. They want a fast fix and a bill that makes sense. A clear appliance repair invoice template shows what you found, what you replaced and why it cost what it did. You can create one on site in a couple of minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide covers what to put on an appliance repair invoice, how to handle the diagnostic fee, typical 2026 service call and labour ranges, billing parts and tax, a worked example with real numbers, and the mistakes that lead to disputes.</p>
+<p>This page covers what to put on an appliance repair invoice, how to handle the diagnostic fee, typical 2026 service call and labour ranges, billing parts and tax, a worked example with real numbers, and the mistakes that lead to disputes.</p>
 
-<h2>What an appliance repair invoice template should include</h2>
+<h2>What to include on an appliance repair invoice</h2>
 <p>Your invoice is also your service record. If the same appliance fails again in two months, it is the document you and the customer will both look at first. Include:</p>
 <ul>
 <li><strong>Business details:</strong> name, phone, email, address and logo. Add any state or local licence number you hold.</li>
@@ -463,7 +463,7 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
 <li><strong>Waiting to invoice.</strong> Every day after the visit lowers the chance of fast payment.</li>
 </ul>
 
-<h2>Create your appliance repair invoice</h2>
+<h2>Start your appliance repair invoice</h2>
 <p>A good appliance repair invoice template records the appliance, explains the fault, lists labour and parts separately, shows the diagnostic fee and any credit honestly, and states your warranty. Do that on every job and you get paid faster, handle callbacks calmly and keep clean records for tax time. Build your next appliance repair invoice in the <a href="/invoice-generator">free invoice generator</a> and send the PDF before you leave the customer's home.</p>
 `,
   },
@@ -471,10 +471,10 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
     slug: "notary-invoice-template",
     title: "Notary Invoice Template: Mobile Notary and Loan Signing Fees",
     description:
-      "Use this notary invoice template to bill notarial acts, travel and loan signings within state fee caps, with 2026 examples, tax notes and a worked sample.",
+      "This notary invoice template helps you bill notarial acts, travel and loan signings within state fee caps, with 2026 examples, tax notes and a worked sample.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "legal-invoice-template",
@@ -517,13 +517,13 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A notary invoice template shows your name, commission number and state, the client, a unique invoice number, the appointment date and location, each notarial act with signatures and the fee per signature, then travel, printing or loan signing fees on separate lines, the total and payment terms. Keep notarial fees within your state's legal maximum and list them apart from service fees.</p>
+<p>A notary invoice template shows your name, commission number and state, the client, a unique invoice number, the appointment date and location, each notarial act with signatures and the fee per signature, then travel, printing or loan signing fees on separate lines, the total and payment terms. Keep notarial fees within your state's legal maximum and list them apart from service fees.</p>
 
 <p>Notary work looks simple to bill: count the signatures, multiply by the fee. In practice, mobile notaries and loan signing agents mix capped statutory fees with uncapped service fees, deal with title companies that pay in batches, and face tax rules that treat the two kinds of income differently. A clear notary invoice template keeps all of that straight. You can make one in a few minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide covers what to put on a notary invoice, state fee caps with examples, how to bill mobile notary travel and loan signings, a worked example, the self-employment tax point every notary should know, and common mistakes. This is general information, not legal or tax advice. Always check your own state's notary rules.</p>
+<p>This page covers what to put on a notary invoice, state fee caps with examples, how to bill mobile notary travel and loan signings, a worked example, the self-employment tax point every notary should know, and common mistakes. This is general information, not legal or tax advice. Always check your own state's notary rules.</p>
 
-<h2>What a notary invoice template should include</h2>
+<h2>What belongs on a notary invoice</h2>
 <p>A notary invoice needs to show the client what they paid for and show you, at tax time, which income came from notarial acts and which came from other services. Include:</p>
 <ul>
 <li><strong>Your details:</strong> name or business name, commission number, commissioning state and commission expiry date, phone and email.</li>
@@ -605,7 +605,7 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
 <h3>Pricing your notary services</h3>
 <p>Because the statutory fee for a notarial act is capped, a mobile notary's profit depends on the non-notarial fees and on how many appointments fit into a day. Work out your real cost per appointment: driving time, fuel and vehicle wear, printing, supplies, your journal and stamp, errors and omissions insurance, and any background check or certification costs your signing clients require. Divide your monthly fixed costs by the number of appointments you expect, add your travel cost per trip, and check that your typical invoice covers both with room for profit. If it does not, raise your travel or after-hours fees rather than trying to squeeze more from capped notarial fees, which you cannot legally do.</p>
 
-<h2>Common notary invoice mistakes</h2>
+<h2>Where notary invoices go wrong</h2>
 <ul>
 <li><strong>Charging above the state maximum.</strong> Combining notary and travel fees into one line can make a lawful total look like an unlawful per-signature fee.</li>
 <li><strong>Unagreed travel fees.</strong> Always agree travel and extras before the appointment.</li>
@@ -615,7 +615,7 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
 <li><strong>Slow invoicing for signings.</strong> Send the invoice the same day; batch payment cycles are long enough already.</li>
 </ul>
 
-<h2>Create your notary invoice</h2>
+<h2>Build your notary invoice in minutes</h2>
 <p>A good notary invoice template keeps statutory notarial fees, priced within your state's maximum, apart from travel, printing and loan signing fees, and records the details a title company or tax preparer needs. Agree extras in advance, number every invoice and match it to your journal. Create your next notary invoice in the <a href="/invoice-generator">free invoice generator</a> and send a professional PDF the same day.</p>
 `,
   },
@@ -623,10 +623,10 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
     slug: "bakery-invoice-template",
     title: "Bakery Invoice Template: Custom Cake Orders and Deposits",
     description:
-      "Use this bakery invoice template to bill custom cakes, wholesale orders and deposits, with pricing per serving, cottage food notes and a worked cake invoice.",
+      "This bakery invoice template helps you bill custom cakes, wholesale orders and deposits, with pricing per serving, cottage food notes and a worked cake invoice.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-home-bakery-business",
       "catering-invoice-template",
@@ -669,13 +669,13 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A bakery invoice template shows your business details and any cottage food or permit number, the customer, a unique invoice number, the pickup or delivery date, each cake or bakery item with size, flavour, servings and price, decorations and delivery fees, tax where it applies, the deposit already paid and the balance due. For custom cakes, invoice the deposit first, then the balance.</p>
+<p>A bakery invoice template shows your business details and any cottage food or permit number, the customer, a unique invoice number, the pickup or delivery date, each cake or bakery item with size, flavour, servings and price, decorations and delivery fees, tax where it applies, the deposit already paid and the balance due. For custom cakes, invoice the deposit first, then the balance.</p>
 
 <p>A custom cake is a promise made weeks in advance. The customer books a date, chooses flavours and a design, and trusts you to deliver something perfect on one specific day. You buy ingredients, spend hours on sugar work and turn down other orders to fit it in. A clear bakery invoice template, starting with a deposit invoice, protects that commitment on both sides. You can make one quickly with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide covers what to put on a bakery or cake invoice, how to price custom cakes per serving, deposits and cancellation terms, wholesale billing, cottage food rules, a worked wedding cake example, and the mistakes that cost home and small commercial bakers money.</p>
+<p>What follows covers what to put on a bakery or cake invoice, how to price custom cakes per serving, deposits and cancellation terms, wholesale billing, cottage food rules, a worked wedding cake example, and the mistakes that cost home and small commercial bakers money.</p>
 
-<h2>What a bakery invoice template should include</h2>
+<h2>Fields every bakery invoice needs</h2>
 <p>A cake invoice doubles as the order confirmation, so it needs more detail than a typical bill. Include:</p>
 <ul>
 <li><strong>Your business details:</strong> name, phone, email, social handle or website, and logo.</li>
@@ -755,7 +755,7 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
 <h2>Invoicing smaller orders and repeat customers</h2>
 <p>Not every order is a wedding cake. Birthday cakes, cookie boxes and cupcake orders are smaller but much more frequent, and the same habits still apply. For orders under a set amount, many bakers ask for full payment at booking instead of a deposit, which saves sending two invoices. Keep a simple price list for standard items, such as a 6-inch or 8-inch round cake, a dozen decorated cookies or a box of cupcakes, and use the same descriptions on every invoice so customers can compare and reorder easily. For regular customers, such as an office that orders a birthday cake every month, number every invoice in one running sequence and note the occasion in the description. That makes it easy to see order history, spot your best customers and total your sales at the end of the year for your tax return or any cottage food sales limit.</p>
 
-<h2>Common bakery invoice mistakes</h2>
+<h2>Bakery invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No deposit invoice.</strong> A date held on a verbal promise is the easiest way to lose a weekend of work.</li>
 <li><strong>Missing servings and flavours.</strong> The invoice is your order confirmation, so make it complete.</li>
@@ -765,7 +765,7 @@ export const INDUSTRY_POSTS_M: PostDraft[] = [
 <li><strong>Underpricing decoration time.</strong> Sugar work takes hours. Price it as its own line so customers see its value.</li>
 </ul>
 
-<h2>Create your bakery invoice</h2>
+<h2>Start your bakery invoice</h2>
 <p>A good bakery invoice template works as an order confirmation, a deposit request and a final bill in one: servings, flavours and decorations described clearly, deposits recorded, balance dates set and your cancellation policy in writing. Send the deposit invoice when the design is agreed and the balance invoice well before the event. Create your next cake or bakery invoice in the <a href="/invoice-generator">free invoice generator</a> and download a polished PDF in minutes.</p>
 `,
   },

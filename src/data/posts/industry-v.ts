@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_V: PostDraft[] = [
       "Printing invoice template for print shops and brokers: quantity tiers, setup and proof fees, paper stock, overruns, shipping and sales tax, with an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "printing-quotation-format",
       "screen-printing-invoice-template",
@@ -51,15 +51,15 @@ export const INDUSTRY_POSTS_V: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A printing invoice template bills a customer for a print job. It shows the job name, item specifications (size, paper stock, ink, finishing), quantity and the price tier used, plus setup, proof, design and rush fees, shipping or delivery, sales tax where applicable, any deposit and the balance due with payment terms.</p>
+<p>A printing invoice template bills a customer for a print job. It shows the job name, item specifications (size, paper stock, ink, finishing), quantity and the price tier used, plus setup, proof, design and rush fees, shipping or delivery, sales tax where applicable, any deposit and the balance due with payment terms.</p>
 
-<p>Print jobs are priced on a dozen variables, and clients compare your invoice with your estimate line by line. When the numbers do not match, payment stalls. This guide shows how print shops, print brokers and promotional product sellers can structure a printing invoice, how to handle quantity tiers, setup and proofs, and includes a full worked example.</p>
+<p>Print jobs are priced on a dozen variables, and clients compare your invoice with your estimate line by line. When the numbers do not match, payment stalls. This page shows how print shops, print brokers and promotional product sellers can structure a printing invoice, how to handle quantity tiers, setup and proofs, and includes a full worked example.</p>
 
 <h2>What is a printing invoice?</h2>
 <p>A printing invoice is the bill a commercial printer, digital print shop, sign shop, screen printer or print broker sends after producing a job. It confirms the specs that were printed, the quantity delivered and the charges, and it is usually matched against the client's approved estimate and purchase order.</p>
 <p>The workflow typically runs: estimate or quote, client approval and deposit, proof, approved proof, production, delivery, final invoice. Our <a href="/blog/estimate-template">estimate template</a> and the guide on <a href="/blog/quote-vs-estimate">quotes vs estimates</a> cover the first steps; this article covers the invoice.</p>
 
-<h2>What should a printing invoice include?</h2>
+<h2>What to include on a printing invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Header</td><td>Shop name, address, contact, sales tax permit number if required by your state</td></tr>
 <tr><td>Client and references</td><td>Client name, PO number, estimate number, job name</td></tr>
@@ -90,7 +90,7 @@ export const INDUSTRY_POSTS_V: PostDraft[] = [
 <h3>Rush and overruns</h3>
 <p>Rush production disrupts the schedule; see <a href="/blog/rush-fee">how to charge a rush fee</a>. For overruns and underruns, many printers' terms allow a variance (often up to 10%) and bill the delivered quantity. Put that rule in your terms of sale, and see our <a href="/blog/invoice-terms-and-conditions">invoice terms and conditions guide</a> for wording.</p>
 
-<h2>Example printing invoice</h2>
+<h2>A filled-in printing invoice</h2>
 <p>A local print shop invoices a dental practice for brochures and business cards. Prices are illustrative.</p>
 <p><strong>Invoice PRT-26-0588</strong> | Riverside Print Co., Sacramento, CA | Issued: October 28, 2026 | Due: November 27, 2026 (net 30)<br>
 Client: Brightsmile Dental Group | PO: BSD-221 | Estimate: EST-26-0412 | Job: Fall patient brochure</p>
@@ -119,7 +119,7 @@ Client: Brightsmile Dental Group | PO: BSD-221 | Estimate: EST-26-0412 | Job: Fa
 </ul>
 <p>This is general information, not tax advice; check your state department of revenue.</p>
 
-<h2>How to create a printing invoice step by step</h2>
+<h2>Step by step: writing a printing invoice</h2>
 <ol>
 <li><strong>Start from the approved estimate.</strong> Copy specs and pricing so the invoice matches.</li>
 <li><strong>Update quantities</strong> to what was actually delivered, within your overs/unders policy.</li>
@@ -143,7 +143,7 @@ Client: Brightsmile Dental Group | PO: BSD-221 | Estimate: EST-26-0412 | Job: Fa
 <h2>Print brokers and promotional products</h2>
 <p>If you are a print broker or promotional products distributor, you buy from a printer and resell to the client. Your supplier invoices you (often without tax, against your resale certificate), and you invoice the client with your markup, collecting sales tax where it applies. Keep supplier costs, decoration charges and freight off your client invoice unless your agreement is cost-plus. Your client sees your price per piece, setup and shipping; your margin stays internal. Promotional items with decoration usually carry a setup or screen charge per color or per location, so list those as separate lines, just like printing setup fees.</p>
 
-<h2>Common printing invoice mistakes</h2>
+<h2>Printing billing errors that delay payment</h2>
 <ul>
 <li><strong>Specs that differ from the estimate</strong> without explanation.</li>
 <li><strong>Billing the ordered quantity</strong> when you delivered fewer.</li>
@@ -188,7 +188,7 @@ Client: Brightsmile Dental Group | PO: BSD-221 | Estimate: EST-26-0412 | Job: Fa
       "Tailoring invoice template for alterations shops and seamstresses: per-garment pricing, rush fees, pickup dates and unclaimed item policy, with an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "boutique-invoice-template",
       "embroidery-invoice-template",
@@ -231,9 +231,9 @@ Client: Brightsmile Dental Group | PO: BSD-221 | Estimate: EST-26-0412 | Job: Fa
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A tailoring invoice template bills a customer for alterations or custom tailoring. It lists each garment, the work done on it (hem, take in, zipper replacement), the price per task, materials, any rush fee, fittings, the deposit paid and the balance, plus the drop-off and pickup dates and your unclaimed item policy.</p>
+<p>A tailoring invoice template bills a customer for alterations or custom tailoring. It lists each garment, the work done on it (hem, take in, zipper replacement), the price per task, materials, any rush fee, fittings, the deposit paid and the balance, plus the drop-off and pickup dates and your unclaimed item policy.</p>
 
-<p>Alterations work is small-ticket and high-volume: a dozen hems, a jacket sleeve, a bridesmaid dress with a deadline. The paperwork has to be fast, and it has to protect you when a garment goes unclaimed or a customer disputes the price. This guide shows what to put on an alterations invoice, a per-garment pricing structure, and a worked example.</p>
+<p>Alterations work is small-ticket and high-volume: a dozen hems, a jacket sleeve, a bridesmaid dress with a deadline. The paperwork has to be fast, and it has to protect you when a garment goes unclaimed or a customer disputes the price. This article shows what to put on an alterations invoice, a per-garment pricing structure, and a worked example.</p>
 
 <h2>What is a tailoring or alterations invoice?</h2>
 <p>An alterations invoice is a bill from a tailor, seamstress or alterations shop for modifying garments. It is often combined with the claim ticket the customer gets at drop-off: the ticket records what will be done and the price, and the invoice (or receipt) confirms the final charges at pickup. Custom tailoring, where you make a garment from scratch, follows the same pattern with a larger deposit.</p>
@@ -246,7 +246,7 @@ Client: Brightsmile Dental Group | PO: BSD-221 | Estimate: EST-26-0412 | Job: Fa
 </ul>
 <p>Service businesses with similar walk-in workflows, like salons, use comparable paperwork; see the <a href="/blog/salon-invoice-template">salon invoice template</a>.</p>
 
-<h2>What to include on a tailoring invoice</h2>
+<h2>What belongs on a tailoring invoice</h2>
 <table><thead><tr><th>Field</th><th>Example</th><th>Why</th></tr></thead><tbody>
 <tr><td>Shop details</td><td>Name, address, phone, hours</td><td>Customer knows where to pick up</td></tr>
 <tr><td>Ticket or invoice number</td><td>ALT-4821</td><td>Matches the tag on the garment</td></tr>
@@ -286,7 +286,7 @@ Client: Brightsmile Dental Group | PO: BSD-221 | Estimate: EST-26-0412 | Job: Fa
 <li><strong>Rush service</strong> pricing and availability. See our guide on <a href="/blog/rush-fee">rush fees</a>.</li>
 </ul>
 
-<h2>Example alterations invoice</h2>
+<h2>Sample alterations invoice</h2>
 <p>A customer drops off items for a wedding, including a rush job on a suit. Prices are illustrative.</p>
 <p><strong>Invoice ALT-4821</strong> | Stitch and Press Alterations, Austin, TX | Drop-off: October 21, 2026 | Ready: October 25, 2026 (rush) | Issued at pickup: October 25, 2026<br>
 Customer: Marcus Bell, (512) 555-0147</p>
@@ -344,7 +344,7 @@ Customer: Marcus Bell, (512) 555-0147</p>
 <h2>Custom garments and materials</h2>
 <p>When you make a garment from scratch, the customer is buying both labor and goods. List fabric, lining, interfacing and notions as material lines (yardage x price per yard) and pattern drafting and construction as labor. This makes the invoice easier to understand and helps with sales tax, since materials incorporated into a new garment are usually taxable in states with sales tax, even where alteration labor is not.</p>
 
-<h2>Common tailoring invoice mistakes</h2>
+<h2>Tailoring billing errors that delay payment</h2>
 <ul>
 <li><strong>No measurements on the ticket</strong>, which turns "too short" into an argument.</li>
 <li><strong>One total for many garments</strong> with no itemization.</li>
@@ -374,7 +374,7 @@ Customer: Marcus Bell, (512) 555-0147</p>
 </ul>
 <p>If you use a phone or tablet for payments, our guide to <a href="/blog/card-readers-for-small-business">card readers for small businesses</a> compares the common options.</p>
 
-<h2>Create your alterations invoice</h2>
+<h2>Start your alterations invoice</h2>
 <p>A tailoring invoice template with per-garment lines, measurements, a visible rush fee and a printed pickup policy makes each job easy to price and easy to defend. If you keep a separate cleaning or laundry service, a <a href="/blog/service-invoice-template">service invoice template</a> keeps those bills consistent too. Create yours in our <a href="/invoice-generator">free invoice generator</a>: no sign-up, the PDF is built in your browser, and you can download it, print it and hand it over at the counter.</p>
 `,
   },
@@ -385,7 +385,7 @@ Customer: Marcus Bell, (512) 555-0147</p>
       "Staffing agency invoice template: bill rate vs pay rate, markup, timesheets, overtime and conversion fees, with a weekly invoice example and the math behind it.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "manpower-supply-invoice-format",
       "recruiter-invoice-template",
@@ -428,11 +428,11 @@ Customer: Marcus Bell, (512) 555-0147</p>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A staffing agency invoice bills a client for temporary or contract workers. It lists each worker, the week worked, regular and overtime hours from approved timesheets, the bill rate for each, the total per worker and the invoice total, plus the client's PO or cost center and payment terms. The pay rate and markup stay internal.</p>
+<p>A staffing agency invoice bills a client for temporary or contract workers. It lists each worker, the week worked, regular and overtime hours from approved timesheets, the bill rate for each, the total per worker and the invoice total, plus the client's PO or cost center and payment terms. The pay rate and markup stay internal.</p>
 
-<p>Staffing runs on thin margins and weekly payroll. If invoices go out late or do not match the client's timesheets, you are paying workers out of your own cash for weeks. This guide explains bill rate vs pay rate, how to calculate markup, overtime and conversion fees, and shows a complete weekly staffing invoice with the math.</p>
+<p>Staffing runs on thin margins and weekly payroll. If invoices go out late or do not match the client's timesheets, you are paying workers out of your own cash for weeks. The article below explains bill rate vs pay rate, how to calculate markup, overtime and conversion fees, and shows a complete weekly staffing invoice with the math.</p>
 
-<h2>What is a staffing agency invoice?</h2>
+<h2>How a staffing agency invoice works</h2>
 <p>A staffing agency invoice is a weekly (sometimes biweekly) bill from a staffing firm to a client business for the hours worked by temporary, contract or temp-to-hire workers placed with that client. The agency is usually the employer of record: it pays wages, withholds taxes and carries workers' compensation, then recovers all of that through the bill rate.</p>
 <p>It differs from a standard <a href="/blog/independent-contractor-invoice">independent contractor invoice</a>: the workers are agency employees, not freelancers billing for themselves. It is closer to a <a href="/blog/time-and-materials-invoice">time and materials invoice</a>, where hours are multiplied by agreed rates.</p>
 
@@ -526,7 +526,7 @@ Client: Midway Distribution Inc. | PO: MD-7781 | Cost center: Warehouse 2</p>
 </tbody></table>
 <p>Whatever you choose, include a clause allowing rate adjustments when statutory costs change, such as minimum wage increases, new paid leave laws or higher state unemployment rates. Those changes can wipe out a thin margin halfway through a contract.</p>
 
-<h2>Common staffing invoice mistakes</h2>
+<h2>Where staffing invoices go wrong</h2>
 <ul>
 <li><strong>Invoicing unapproved hours</strong>, which leads to short payments.</li>
 <li><strong>Mixing up markup and margin</strong> when quoting.</li>
@@ -549,7 +549,7 @@ Client: Midway Distribution Inc. | PO: MD-7781 | Cost center: Warehouse 2</p>
 <li><strong>Late fees</strong> as allowed by the contract, applied consistently.</li>
 </ul>
 
-<h2>Staffing invoice checklist</h2>
+<h2>Before you send: staffing invoice checks</h2>
 <ol>
 <li>Week ending date and client references (PO, cost center, department) are shown.</li>
 <li>Every line matches an approved timesheet.</li>
@@ -571,7 +571,7 @@ Client: Midway Distribution Inc. | PO: MD-7781 | Cost center: Warehouse 2</p>
       "SaaS invoice template for subscription software: plans, seats, usage charges, proration, annual billing and sales tax on SaaS, with a worked proration example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["prorated-invoice", "usage-based-billing-invoice", "recurring-invoices-guide"],
     faqs: [
       {
@@ -608,11 +608,11 @@ Client: Midway Distribution Inc. | PO: MD-7781 | Cost center: Warehouse 2</p>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A SaaS invoice template bills a customer for subscription software. It shows the plan, billing period, number of seats or licenses, unit price, metered usage and overages, proration for mid-cycle changes, discounts, sales tax or VAT by location, the total, and whether it was auto-charged or is due by a date under payment terms.</p>
+<p>A SaaS invoice template bills a customer for subscription software. It shows the plan, billing period, number of seats or licenses, unit price, metered usage and overages, proration for mid-cycle changes, discounts, sales tax or VAT by location, the total, and whether it was auto-charged or is due by a date under payment terms.</p>
 
-<p>Most subscription billing platforms generate invoices automatically, but small SaaS companies, agencies reselling software and founders invoicing their first enterprise customer often need to build invoices by hand. Even with automation, you need to know what a correct SaaS invoice contains. This guide covers subscriptions, seats, usage, proration, annual contracts, sales tax on SaaS and a fully worked example.</p>
+<p>Most subscription billing platforms generate invoices automatically, but small SaaS companies, agencies reselling software and founders invoicing their first enterprise customer often need to build invoices by hand. Even with automation, you need to know what a correct SaaS invoice contains. The article below covers subscriptions, seats, usage, proration, annual contracts, sales tax on SaaS and a fully worked example.</p>
 
-<h2>What is a SaaS subscription invoice?</h2>
+<h2>How a SaaS subscription invoice works</h2>
 <p>A SaaS invoice is a recurring bill for access to software delivered online. Unlike a one-time sale, it covers a <strong>service period</strong> (a month, quarter or year), and the amount can change each period as seats, plan tier or usage change. It follows the logic of a <a href="/blog/recurring-invoices-guide">recurring invoice</a>, with extra lines for metered usage and mid-period adjustments.</p>
 <p>Common SaaS pricing models and how they appear on invoices:</p>
 <table><thead><tr><th>Model</th><th>Invoice line</th><th>Billed</th></tr></thead><tbody>
@@ -624,7 +624,7 @@ Client: Midway Distribution Inc. | PO: MD-7781 | Cost center: Warehouse 2</p>
 </tbody></table>
 <p>For a deeper look at metered pricing, see our <a href="/blog/usage-based-billing-invoice">usage-based billing invoice guide</a>.</p>
 
-<h2>What to include on a SaaS invoice</h2>
+<h2>What a SaaS invoice should include</h2>
 <ul>
 <li><strong>Seller details:</strong> legal company name, address, tax registration numbers (sales tax permits, VAT number if registered).</li>
 <li><strong>Customer details:</strong> legal name, billing address, customer VAT number for EU B2B, PO number if required.</li>
@@ -709,7 +709,7 @@ Customer: Harbor Freight Brokers LLC, Seattle, WA | PO: HFB-2026-55</p>
 </tbody></table>
 <p>Many billing systems invoice this immediately; others add it to the next regular invoice. Either way, show both the credit and the charge with their date ranges. If you only show the net $33.33, support will get a ticket asking where it came from.</p>
 
-<h2>Common SaaS invoicing mistakes</h2>
+<h2>SaaS billing errors that delay payment</h2>
 <ul>
 <li><strong>No service period</strong> on lines, so customers cannot tell what they paid for.</li>
 <li><strong>Unexplained proration amounts.</strong> Show the dates.</li>
@@ -745,7 +745,7 @@ Customer: Harbor Freight Brokers LLC, Seattle, WA | PO: HFB-2026-55</p>
       "Gym membership invoice template for gyms and studios: monthly dues, enrollment fees, personal training packages, freezes and recurring billing done right.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "membership-fee-receipt",
       "personal-trainer-invoice-template",
@@ -787,11 +787,11 @@ Customer: Harbor Freight Brokers LLC, Seattle, WA | PO: HFB-2026-55</p>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A gym membership invoice records a member's charges for a billing period: monthly or annual dues, enrollment or annual fees, add-ons like personal training, classes or towel service, freezes and discounts, tax where applicable, and whether the amount was auto-drafted or is due. It also summarizes key terms like cancellation and freeze rules.</p>
+<p>A gym membership invoice records a member's charges for a billing period: monthly or annual dues, enrollment or annual fees, add-ons like personal training, classes or towel service, freezes and discounts, tax where applicable, and whether the amount was auto-drafted or is due. It also summarizes key terms like cancellation and freeze rules.</p>
 
-<p>Gyms, boutique studios and climbing walls live on recurring revenue, and most members pay by automatic draft. Invoices and receipts may seem optional, but they prevent chargebacks, satisfy corporate wellness programs and settle disputes about fees. This guide shows what a gym membership invoice should contain, how to bill training packages and freezes, legal points on recurring billing, and a worked example.</p>
+<p>Gyms, boutique studios and climbing walls live on recurring revenue, and most members pay by automatic draft. Invoices and receipts may seem optional, but they prevent chargebacks, satisfy corporate wellness programs and settle disputes about fees. This article shows what a gym membership invoice should contain, how to bill training packages and freezes, legal points on recurring billing, and a worked example.</p>
 
-<h2>What is a gym membership invoice?</h2>
+<h2>What a gym membership invoice covers</h2>
 <p>A gym membership invoice is a bill or paid statement for access to a fitness facility over a set period. For members on automatic draft, it often serves as a receipt, showing the charge and the card or account used. For corporate accounts and members who pay manually, it is a true invoice with a due date.</p>
 <p>It covers several kinds of charges:</p>
 <table><thead><tr><th>Charge</th><th>How it is billed</th><th>Frequency</th></tr></thead><tbody>
@@ -805,7 +805,7 @@ Customer: Harbor Freight Brokers LLC, Seattle, WA | PO: HFB-2026-55</p>
 <tr><td>Late or failed payment fee</td><td>Per occurrence, if in contract</td><td>As needed</td></tr>
 </tbody></table>
 
-<h2>What to include on a gym membership invoice</h2>
+<h2>Fields every gym membership invoice needs</h2>
 <ul>
 <li><strong>Gym details:</strong> legal business name, address, phone, email.</li>
 <li><strong>Member details:</strong> name, member ID, membership type (individual, couple, family, student).</li>
@@ -828,7 +828,7 @@ Customer: Harbor Freight Brokers LLC, Seattle, WA | PO: HFB-2026-55</p>
 </ol>
 <p>Our guide to <a href="/blog/personal-trainer-rates">personal trainer rates</a> covers pricing, and <a href="/blog/cancellation-fee-invoice">cancellation fee invoices</a> show how to bill no-shows.</p>
 
-<h2>Example gym membership invoice</h2>
+<h2>A filled-in gym membership invoice</h2>
 <p>A member on monthly dues with an add-on and a training package, paid by automatic draft. Prices are illustrative.</p>
 <p><strong>Invoice GYM-26-11-2047</strong> | Northside Strength and Fitness LLC, Columbus, OH | Invoice date: November 1, 2026 | Billing period: November 1 to 30, 2026<br>
 Member: Priya Shah | Member ID: 20471 | Membership: Individual, month-to-month</p>
@@ -905,7 +905,7 @@ Member: Priya Shah | Member ID: 20471 | Membership: Individual, month-to-month</
 </tbody></table>
 <p>When a draft fails, retry it, notify the member the same day and give a short window to update their payment method before charging a returned payment fee. Any late or returned payment fee must be in the membership agreement, and some states limit the amount. For processing costs, see our overview of <a href="/blog/credit-card-processing-fees">credit card processing fees</a>.</p>
 
-<h2>Gym membership invoice checklist</h2>
+<h2>Final checks for a gym membership invoice</h2>
 <ol>
 <li>Member name, ID and membership type are correct.</li>
 <li>Billing period dates are shown.</li>

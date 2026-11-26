@@ -8,7 +8,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
       "A PTO policy template for small businesses: accrual vs lump sum vs unlimited, carryover caps, payout at termination, sick leave laws and a worked example.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "employee-handbook-template",
@@ -44,7 +44,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
     content: `
 <p>A PTO policy tells employees how much paid time off they get, how it is earned, how to request it, what happens to unused time and whether it is paid out when they leave. Federal law does not require paid vacation, but state sick leave laws, final pay rules and simple fairness make a written policy essential once you have even one employee. The right design for a small business is usually a simple accrual with a cap, clear request rules and a payout rule that matches your state.</p>
 
-<p>This guide includes a PTO policy template you can adapt, compares accrual, lump-sum and unlimited models, explains the state rules that most often trip employers up, and walks through a worked example of accrual and payout. It is general information, not legal advice; leave laws vary widely by state and city, so check the rules where your employees work.</p>
+<p>This post includes a PTO policy template you can adapt, compares accrual, lump-sum and unlimited models, explains the state rules that most often trip employers up, and walks through a worked example of accrual and payout. It is general information, not legal advice; leave laws vary widely by state and city, so check the rules where your employees work.</p>
 
 <h2>Types of PTO policy: which fits your business?</h2>
 <table><thead><tr><th>Model</th><th>How it works</th><th>Pros</th><th>Cons</th></tr></thead><tbody>
@@ -144,7 +144,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
       "Exempt vs non-exempt employees explained: the 2026 FLSA salary threshold, duties tests, state salary levels, overtime math and common misclassification traps.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "no-tax-on-overtime",
@@ -180,7 +180,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
     content: `
 <p>Exempt employees are not entitled to overtime pay under the Fair Labor Standards Act; non-exempt employees are, at one and a half times their regular rate for hours over 40 in a workweek. Whether a role is exempt depends on three things together: how the person is paid, how much, and what they actually do. In 2026 the federal salary floor for most exemptions is $684 a week, but several states set much higher levels, and getting the classification wrong is one of the most expensive payroll mistakes a small business can make.</p>
 
-<p>This guide explains the exempt vs non-exempt tests, lists the 2026 federal and state salary thresholds, works through the overtime cost of a real-looking example, and covers the edge cases that catch employers out. It is general information, not legal or tax advice; for a borderline role, ask an employment attorney or payroll professional.</p>
+<p>This article explains the exempt vs non-exempt tests, lists the 2026 federal and state salary thresholds, works through the overtime cost of a real-looking example, and covers the edge cases that catch employers out. It is general information, not legal or tax advice; for a borderline role, ask an employment attorney or payroll professional.</p>
 
 <h2>Exempt vs non-exempt: the key differences</h2>
 <table><thead><tr><th></th><th>Exempt</th><th>Non-exempt</th></tr></thead><tbody>
@@ -289,7 +289,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
       "Worker misclassification penalties explained: IRS Section 3509 rates, back overtime, state fines, the VCSP settlement program, a cost example and how to fix it.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "w2-vs-1099",
@@ -325,7 +325,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
     content: `
 <p>Worker misclassification penalties hit from several directions at once: the IRS for unpaid payroll taxes, the Department of Labor or the worker for unpaid minimum wage and overtime, and the state for unemployment insurance, workers' compensation and its own fines. Treating an employee as an independent contractor can turn a few years of 1099 payments into a bill worth a large share of what you paid the worker. The good news is that the IRS offers reduced rates for honest mistakes and a settlement program for businesses that fix the problem voluntarily.</p>
 
-<p>This guide breaks down each layer of misclassification penalties, works through the numbers for one worker, explains the Voluntary Classification Settlement Program, and gives a step-by-step plan if you think you have a problem. It is general information, not legal or tax advice. Misclassification cases are fact-specific, so speak with an employment lawyer or tax professional about your situation.</p>
+<p>The article below breaks down each layer of misclassification penalties, works through the numbers for one worker, explains the Voluntary Classification Settlement Program, and gives a step-by-step plan if you think you have a problem. It is general information, not legal or tax advice. Misclassification cases are fact-specific, so speak with an employment lawyer or tax professional about your situation.</p>
 
 <h2>How misclassification happens</h2>
 <p>Most small businesses do not set out to misclassify anyone. Common paths include:</p>
@@ -449,7 +449,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
       "Final paycheck laws by state for 2026: when final wages are due after firing or quitting, what to include, vacation payout, penalties and a 50-state table.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-make-a-pay-stub",
@@ -620,7 +620,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
       "Wage garnishment for employers: types of orders, federal limits on how much to withhold, child support and tax levies, a calculation example and your duties.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-do-payroll-yourself",
@@ -656,7 +656,7 @@ export const HR_COMPLIANCE_2026_POSTS: PostDraft[] = [
     content: `
 <p>A wage garnishment is a legal order requiring an employer to withhold part of an employee's pay and send it to a creditor or government agency until a debt is paid. As the employer, you are not a party to the debt, but you are legally responsible for following the order exactly: withholding the right amount, paying it on time and protecting the employee from retaliation. Federal law caps ordinary garnishments at 25% of disposable earnings, and different limits apply to child support, taxes and federal debts.</p>
 
-<p>This guide explains each type of wage garnishment, the federal limits and how to calculate them, the priority rules when several orders arrive, a worked example, and the step-by-step process for handling an order. It is general information, not legal advice; state garnishment laws vary, so check the rules in the state where the employee works.</p>
+<p>This article explains each type of wage garnishment, the federal limits and how to calculate them, the priority rules when several orders arrive, a worked example, and the step-by-step process for handling an order. It is general information, not legal advice; state garnishment laws vary, so check the rules in the state where the employee works.</p>
 
 <h2>Types of wage garnishment</h2>
 <table><thead><tr><th>Type</th><th>Who issues it</th><th>Federal limit on withholding</th></tr></thead><tbody>

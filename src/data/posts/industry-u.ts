@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_U: PostDraft[] = [
       "Speaker invoice template for keynotes, workshops and panels: bill your speaking fee or honorarium, travel and per diem, collect a W-9 and get paid on time.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "consulting-invoice-template",
       "reimbursable-expenses-invoice",
@@ -49,11 +49,11 @@ export const INDUSTRY_POSTS_U: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A speaker invoice template is a bill for a keynote, workshop, panel or training session. It lists the event, date and session, your speaking fee or honorarium, any deposit already paid, and travel costs such as airfare, hotel and per diem, followed by payment terms, a due date and how to pay.</p>
+<p>A speaker invoice template is a bill for a keynote, workshop, panel or training session. It lists the event, date and session, your speaking fee or honorarium, any deposit already paid, and travel costs such as airfare, hotel and per diem, followed by payment terms, a due date and how to pay.</p>
 
-<p>Event organizers, associations and universities pay hundreds of speakers a year, and their finance teams need clean paperwork. A clear speaker invoice gets you paid faster and avoids the back and forth about receipts and tax forms. This guide explains what to include, shows a filled-in speaking fee invoice with real numbers, and covers deposits, honorariums, W-9s and cancellation fees.</p>
+<p>Event organizers, associations and universities pay hundreds of speakers a year, and their finance teams need clean paperwork. A clear speaker invoice gets you paid faster and avoids the back and forth about receipts and tax forms. This article explains what to include, shows a filled-in speaking fee invoice with real numbers, and covers deposits, honorariums, W-9s and cancellation fees.</p>
 
-<h2>What is a speaker invoice?</h2>
+<h2>What a speaker invoice covers</h2>
 <p>A speaker invoice (also called a speaking fee invoice or honorarium invoice) is a request for payment from a professional speaker to the organization that booked them. It turns the terms in your speaking agreement into a document accounts payable can process: who you are, what you delivered, what it costs and when it is due.</p>
 <p>Like any invoice, it needs a unique number, an issue date and the legal names of both parties. If you are new to the basics, our guide to <a href="/blog/what-is-an-invoice">what an invoice is and what it must show</a> covers the universal fields. Speaker invoices add a few event-specific details:</p>
 <ul>
@@ -158,7 +158,7 @@ Event: MFMA Annual Conference, keynote "Running Lean Buildings", October 29, 202
 </tbody></table>
 <p>Each invoice gets its own number, but all should carry the same event reference so the client can see the full history at a glance.</p>
 
-<h2>Common speaker invoicing mistakes</h2>
+<h2>Speaker billing errors that delay payment</h2>
 <ul>
 <li><strong>Missing the PO number.</strong> Large organizations route invoices by PO; without it, yours sits in a queue.</li>
 <li><strong>Sending expenses without receipts.</strong> Expect a rejection and a resubmission cycle.</li>
@@ -181,7 +181,7 @@ Event: MFMA Annual Conference, keynote "Running Lean Buildings", October 29, 202
       "Private investigator invoice template: bill hourly surveillance, mileage, database searches and reports, apply the retainer, and keep case details confidential.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["legal-invoice-template", "retainer-invoice", "security-services-invoice-template"],
     faqs: [
       {
@@ -218,11 +218,11 @@ Event: MFMA Annual Conference, keynote "Running Lean Buildings", October 29, 202
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A private investigator invoice template bills a client for investigative work: hourly surveillance and research, travel time, mileage, database or records fees, report writing and court time. It shows the case number, dates and hours, applies any retainer, and states the balance due without revealing confidential case findings.</p>
+<p>A private investigator invoice template bills a client for investigative work: hourly surveillance and research, travel time, mileage, database or records fees, report writing and court time. It shows the case number, dates and hours, applies any retainer, and states the balance due without revealing confidential case findings.</p>
 
-<p>Private investigation is an hourly business with a lot of small costs: miles driven, records ordered, video storage, sometimes a second operative. Clients range from worried individuals to insurance carriers and law firms, and each wants a different level of detail. This guide shows how to structure a PI invoice, how to bill against a retainer, and includes a worked example with real numbers.</p>
+<p>Private investigation is an hourly business with a lot of small costs: miles driven, records ordered, video storage, sometimes a second operative. Clients range from worried individuals to insurance carriers and law firms, and each wants a different level of detail. This article shows how to structure a PI invoice, how to bill against a retainer, and includes a worked example with real numbers.</p>
 
-<h2>What is a private investigator invoice?</h2>
+<h2>How a private investigator invoice works</h2>
 <p>A private investigator invoice is the bill a licensed investigator or agency sends after (or during) a case. It lists billable time, expenses and fees, subtracts any retainer, and asks for payment by a set date. It is different from your investigative report: the report contains findings, the invoice contains only what is needed to justify the charges.</p>
 <p>Typical PI clients include:</p>
 <ul>
@@ -233,7 +233,7 @@ Event: MFMA Annual Conference, keynote "Running Lean Buildings", October 29, 202
 </ul>
 <p>The structure is close to a <a href="/blog/legal-invoice-template">legal invoice</a>: time entries by date and task, then expenses. Agencies that also provide guards or patrol should keep those on a separate <a href="/blog/security-services-invoice-template">security services invoice</a>.</p>
 
-<h2>What to include on a PI invoice</h2>
+<h2>What a PI invoice should include</h2>
 <table><thead><tr><th>Field</th><th>Example</th><th>Notes</th></tr></thead><tbody>
 <tr><td>Agency name and license number</td><td>Northline Investigations, License #A-12345</td><td>Check your state board's rules on displaying it</td></tr>
 <tr><td>Client and reference</td><td>Harper and Cole LLP, matter 24-0391</td><td>Use the client's matter or claim number</td></tr>
@@ -288,7 +288,7 @@ Client: Harper and Cole LLP, Attn: Billing | Matter: 24-0391 | Case: NI-2026-118
 </tbody></table>
 <p>The math: hours total 25.0 (2.5 + 8 + 9.5 + 3 + 2), 17.5 of them surveillance at $95 and 7.5 other work at $85, for $2,300.00 of labor. Add $134.85 mileage (186 x $0.725) and $70.75 of expenses to reach $2,505.60, then subtract the $2,000 retainer. The descriptions identify the activity but say nothing about the subject or what was observed.</p>
 
-<h2>How to create a PI invoice step by step</h2>
+<h2>Step by step: writing a PI invoice</h2>
 <ol>
 <li><strong>Log time daily.</strong> Record date, start and end time, activity and investigator. A <a href="/blog/timesheet-template">timesheet template</a> works if you have no case software.</li>
 <li><strong>Log miles and keep receipts.</strong> Odometer readings or GPS logs support mileage lines.</li>
@@ -323,7 +323,7 @@ Client: Harper and Cole LLP, Attn: Billing | Matter: 24-0391 | Case: NI-2026-118
 </ol>
 <p>Some states have specific rules for how licensed investigators handle client funds, so check with your licensing board. Clear retainer statements are also your best defense if a client later disputes the bill.</p>
 
-<h2>Common mistakes on private investigator invoices</h2>
+<h2>Private investigator invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Revealing findings in line items.</strong> "Subject seen at bar" belongs in the report, not the invoice.</li>
 <li><strong>Not showing the retainer.</strong> Clients need to see how their advance was used.</li>
@@ -359,7 +359,7 @@ Client: Harper and Cole LLP, Attn: Billing | Matter: 24-0391 | Case: NI-2026-118
       "Tax preparation invoice template for preparers, EAs and CPAs: per-form pricing, engagement letters, Section 7216 consent and an example invoice with totals.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bookkeeping-services-invoice-template",
       "invoice-payment-terms",
@@ -400,11 +400,11 @@ Client: Harper and Cole LLP, Attn: Billing | Matter: 24-0391 | Case: NI-2026-118
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A tax preparation invoice is the bill a tax preparer, enrolled agent or CPA sends for preparing returns. It lists each return and form prepared (for example Form 1040, Schedule C, a state return), the fee for each, any hourly extras such as notice responses, the total, and payment terms that usually require payment before filing.</p>
+<p>A tax preparation invoice is the bill a tax preparer, enrolled agent or CPA sends for preparing returns. It lists each return and form prepared (for example Form 1040, Schedule C, a state return), the fee for each, any hourly extras such as notice responses, the total, and payment terms that usually require payment before filing.</p>
 
-<p>Tax season compresses a year of billing into a few months. If your invoices are inconsistent, you spend March answering "why did my fee go up?" instead of preparing returns. This guide covers how to structure a tax preparation invoice, per-form pricing, engagement letters, ethics rules that affect fees, and an example invoice with real totals.</p>
+<p>Tax season compresses a year of billing into a few months. If your invoices are inconsistent, you spend March answering "why did my fee go up?" instead of preparing returns. This article covers how to structure a tax preparation invoice, per-form pricing, engagement letters, ethics rules that affect fees, and an example invoice with real totals.</p>
 
-<h2>What is a tax preparation invoice?</h2>
+<h2>What a tax preparation invoice covers</h2>
 <p>A tax preparation invoice is a request for payment for tax services: preparing and filing federal, state and local returns, plus related work such as extensions, estimated tax vouchers, amended returns and IRS correspondence. It is usually generated when the return is ready for client review.</p>
 <p>Who sends one:</p>
 <ul>
@@ -413,7 +413,7 @@ Client: Harper and Cole LLP, Attn: Billing | Matter: 24-0391 | Case: NI-2026-118
 <li><strong>CPAs and accounting firms</strong>, who often bill tax work alongside bookkeeping. If you also keep the books, see the <a href="/blog/bookkeeping-services-invoice-template">bookkeeping services invoice template</a>.</li>
 </ul>
 
-<h2>What should a tax preparation invoice include?</h2>
+<h2>What a tax preparation invoice should include</h2>
 <table><thead><tr><th>Element</th><th>Example</th></tr></thead><tbody>
 <tr><td>Practice details</td><td>Firm name, address, phone, email; credential (EA, CPA)</td></tr>
 <tr><td>Client details</td><td>Client name(s) as on the return, address</td></tr>
@@ -461,7 +461,7 @@ Client: Harper and Cole LLP, Attn: Billing | Matter: 24-0391 | Case: NI-2026-118
 <h2>The engagement letter: your invoice's foundation</h2>
 <p>An engagement letter should list the returns you will prepare and the tax year, the client's responsibilities (complete documents by a date, accuracy of information), exclusions (for example, foreign reporting or prior years), your fee schedule or estimate, when payment is due, and what happens if the client goes quiet. When your invoice says "per engagement letter dated February 3, 2026", most fee questions answer themselves. A general <a href="/blog/service-agreement-template">service agreement template</a> can be adapted if you do not have one.</p>
 
-<h2>Example tax preparation invoice</h2>
+<h2>A filled-in tax preparation invoice</h2>
 <p>A self-employed graphic designer with one rental property, using the illustrative fees above.</p>
 <p><strong>Invoice TX26-0412</strong> | Clearpath Tax Services, Enrolled Agent | Issued: April 2, 2026 | Due: on or before e-file authorization<br>
 Client: Jordan and Sam Patel | Client ID: 1043 | Tax year: 2025</p>
@@ -508,7 +508,7 @@ Client: Jordan and Sam Patel | Client ID: 1043 | Tax year: 2025</p>
 <p>Business returns (Form 1065, 1120-S and 1120) usually cost more than individual returns and are less predictable, because the quality of the books drives the time. Many preparers quote a base fee for the return that assumes reconciled books and a trial balance, then add hourly charges for bookkeeping cleanup. Separate those clearly on the invoice: "Form 1120-S preparation" as one line, "Year-end bookkeeping adjustments, 6.5 hours" as another. Each Schedule K-1 is often priced per partner or shareholder.</p>
 <p>When you prepare both the business return and the owners' personal returns, send separate invoices to each taxpayer. The business pays for its return and the owner pays for theirs, which keeps deductions clean and avoids mixing personal and business expenses. Business clients that need monthly help are usually better served by a bookkeeping engagement billed monthly, as in the bookkeeping template linked above.</p>
 
-<h2>Common tax prep invoicing mistakes</h2>
+<h2>Tax prep billing errors that delay payment</h2>
 <ul>
 <li><strong>One-line invoices.</strong> "Tax return: $650" leads to fee disputes. Itemize forms.</li>
 <li><strong>Surprise increases.</strong> If this year's fee is higher, show what changed (a new Schedule C, a rental).</li>
@@ -539,7 +539,7 @@ Client: Jordan and Sam Patel | Client ID: 1043 | Tax year: 2025</p>
       "Bartending invoice template for weddings and private events: hourly rates, minimums, setup, travel, gratuity and bar supplies, with a full example invoice.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "catering-invoice-template",
       "event-planner-invoice-template",
@@ -580,11 +580,11 @@ Client: Jordan and Sam Patel | Client ID: 1043 | Tax year: 2025</p>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A bartending invoice template bills a client for bar service at a wedding, party or corporate event. It lists the event date and venue, bartender hours at your hourly rate (with any minimum), setup and breakdown, travel, bar supplies or rentals, any service charge, the deposit paid, and the balance due with payment terms.</p>
+<p>A bartending invoice template bills a client for bar service at a wedding, party or corporate event. It lists the event date and venue, bartender hours at your hourly rate (with any minimum), setup and breakdown, travel, bar supplies or rentals, any service charge, the deposit paid, and the balance due with payment terms.</p>
 
-<p>Mobile bartending looks simple: show up, pour, leave. But the bill usually includes more than hours: a minimum booking, prep time, travel to a barn venue an hour away, a rented bar, cups and ice, a second bartender for the rush. This guide explains how to invoice each piece, how to handle gratuity correctly, and what alcohol rules mean for your paperwork.</p>
+<p>Mobile bartending looks simple: show up, pour, leave. But the bill usually includes more than hours: a minimum booking, prep time, travel to a barn venue an hour away, a rented bar, cups and ice, a second bartender for the rush. This article explains how to invoice each piece, how to handle gratuity correctly, and what alcohol rules mean for your paperwork.</p>
 
-<h2>What is a bartending invoice?</h2>
+<h2>Bartending invoices explained</h2>
 <p>A bartending invoice is the request for payment a bartender or mobile bar company sends to the event host, planner or venue. It is usually issued twice: a deposit invoice when the booking is confirmed and a final invoice before or right after the event. It works alongside a contract that sets the hours, guest count, bar menu and policies.</p>
 <p>Bartenders often work as part of a larger event team. A <a href="/blog/catering-invoice-template">catering invoice</a> covers food, an <a href="/blog/event-planner-invoice-template">event planner invoice</a> covers coordination, and a <a href="/blog/dj-invoice-template">DJ invoice</a> covers music. Keeping your invoice separate and clear helps the host track their budget.</p>
 
@@ -693,7 +693,7 @@ Client: Alex Morgan | Event: Morgan-Lee wedding reception, October 31, 2026, 5:0
 <li><strong>Collecting the balance after the event</strong> with no card on file, which invites slow payment.</li>
 </ul>
 
-<h2>Bartending invoice checklist</h2>
+<h2>Before you send: bartending invoice checks</h2>
 <ol>
 <li>Event date, start and end times and venue address match the contract.</li>
 <li>Guest count and number of bartenders are stated.</li>
@@ -718,7 +718,7 @@ Client: Alex Morgan | Event: Morgan-Lee wedding reception, October 31, 2026, 5:0
       "Farm invoice template for produce, livestock, eggs and hay sales: units, wholesale pricing, PACA trust wording and agricultural sales tax exemptions explained.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "horse-boarding-invoice-template",
       "bill-of-sale-template",
@@ -760,11 +760,11 @@ Client: Alex Morgan | Event: Morgan-Lee wedding reception, October 31, 2026, 5:0
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A farm invoice template is a bill for agricultural products such as produce, eggs, meat, hay or livestock. It lists the buyer, delivery date, each product with its unit (pounds, cases, bushels, head), quantity and price, any delivery charge, sales tax only on taxable items, the total and payment terms, plus a PACA trust statement for fresh produce sold wholesale.</p>
+<p>A farm invoice template is a bill for agricultural products such as produce, eggs, meat, hay or livestock. It lists the buyer, delivery date, each product with its unit (pounds, cases, bushels, head), quantity and price, any delivery charge, sales tax only on taxable items, the total and payment terms, plus a PACA trust statement for fresh produce sold wholesale.</p>
 
-<p>Farm sales come in every shape: a weekly restaurant order, a pallet of squash to a grocer, a steer sold by hanging weight, 200 bales of hay picked up off the field. A good farm invoice handles all of them with the same clear structure. This guide covers what to include, units and pricing, tax exemptions for agriculture, federal rules for produce and livestock, and a worked wholesale example.</p>
+<p>Farm sales come in every shape: a weekly restaurant order, a pallet of squash to a grocer, a steer sold by hanging weight, 200 bales of hay picked up off the field. A good farm invoice handles all of them with the same clear structure. This post covers what to include, units and pricing, tax exemptions for agriculture, federal rules for produce and livestock, and a worked wholesale example.</p>
 
-<h2>What is a farm invoice?</h2>
+<h2>What a farm invoice covers</h2>
 <p>A farm invoice is a document a farm or ranch sends a buyer to record a sale and request payment. It is used for wholesale and account customers (restaurants, grocers, distributors, food hubs, schools, other farms) rather than walk-up retail, where a receipt is normal.</p>
 <p>It often travels with other paperwork:</p>
 <ul>
@@ -816,7 +816,7 @@ Client: Alex Morgan | Event: Morgan-Lee wedding reception, October 31, 2026, 5:0
 <h3>Prompt payment for livestock</h3>
 <p>The Packers and Stockyards Act generally requires packers, market agencies and dealers buying livestock to pay by the close of the next business day after purchase and transfer of possession, unless the seller agrees otherwise in writing. Many states also require brand inspection or health papers for certain animal sales.</p>
 
-<h2>Example wholesale farm invoice</h2>
+<h2>Sample wholesale farm invoice</h2>
 <p>A weekly delivery to a restaurant, which is buying for resale (prepared meals), so produce is exempt with a resale certificate on file. Prices are illustrative.</p>
 <p><strong>Invoice HOF-2026-311</strong> | Hollow Oak Farm, Viroqua, WI | Invoice date: October 27, 2026 | Delivered: October 27, 2026 | Due: November 10, 2026 (net 14)<br>
 Bill to: Driftless Table Restaurant | PO: DT-1042</p>
@@ -865,7 +865,7 @@ Bill to: Driftless Table Restaurant | PO: DT-1042</p>
 </tbody></table>
 <p>Processing, cutting and wrapping are often paid by the buyer directly to the processor, which keeps the farm's invoice limited to the animal itself. Say clearly on the invoice and in your order terms who pays the processor, and whether the price is on live weight, hanging weight or packaged weight, since each gives a very different number. Whether meat must be processed at a USDA-inspected or custom-exempt facility depends on how it is sold; check USDA FSIS and your state's rules.</p>
 
-<h2>Common farm invoicing mistakes</h2>
+<h2>Farm invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Invoicing the ordered quantity instead of the delivered quantity.</strong></li>
 <li><strong>Charging sales tax on exempt food</strong>, or missing tax on flowers and plants.</li>

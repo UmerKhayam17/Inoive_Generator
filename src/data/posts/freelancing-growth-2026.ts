@@ -9,7 +9,7 @@ export const FREELANCING_GROWTH_2026_POSTS: PostDraft[] = [
     category: "freelancing",
     jurisdiction: "Pakistan",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sole-proprietorship-registration-pakistan",
       "freelancer-digital-account-pakistan",
@@ -56,11 +56,11 @@ export const FREELANCING_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start freelancing in Pakistan, pick one in-demand skill, build three to five portfolio samples, create profiles on one or two platforms, open a bank account that can receive foreign payments, and send clear invoices. Once income is regular, register with the FBR and consider PSEB registration for the lower export tax rate.</p>
+<p>To start freelancing in Pakistan, pick one in-demand skill, build three to five portfolio samples, create profiles on one or two platforms, open a bank account that can receive foreign payments, and send clear invoices. Once income is regular, register with the FBR and consider PSEB registration for the lower export tax rate.</p>
 
 <p>Freelancing in Pakistan has grown from a side hustle into a serious career path for students, graduates and professionals in every city. The appeal is obvious: you can work for clients in the US, UK, Gulf and Europe from home and earn in foreign currency. The hard part is not the idea. It is the practical setup that most guides skip: how to choose a skill that clients actually pay for, how to win the first job without reviews, how money gets from a client abroad into your Pakistani bank account, and what the tax and registration rules mean for you.</p>
 
-<p>This guide walks through each step in order, from picking a skill to filing your return, with a worked example showing how a payment shrinks between the client's invoice and your bank balance. It is general information, not tax or legal advice. Rules on export proceeds, PSEB registration and withholding tax change with each federal budget and State Bank circular, so check the official sources linked below before you rely on any rate.</p>
+<p>The article below walks through each step in order, from picking a skill to filing your return, with a worked example showing how a payment shrinks between the client's invoice and your bank balance. It is general information, not tax or legal advice. Rules on export proceeds, PSEB registration and withholding tax change with each federal budget and State Bank circular, so check the official sources linked below before you rely on any rate.</p>
 
 <h2>Step 1: Choose a skill clients already pay for</h2>
 <p>The most common mistake new freelancers make is trying to learn five skills at once. Clients hire specialists. Choose one skill, get good enough to deliver a complete project, and add related skills later.</p>
@@ -173,7 +173,7 @@ export const FREELANCING_GROWTH_2026_POSTS: PostDraft[] = [
       "How to get freelance clients: 12 proven methods, from referrals and cold outreach to platforms and content, plus a pipeline example and a weekly checklist.",
     category: "freelancing",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "google-business-profile",
       "best-freelance-websites",
@@ -218,11 +218,11 @@ export const FREELANCING_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The most reliable ways to get freelance clients are your existing network, referrals from happy clients, targeted proposals on marketplaces, personalized cold outreach, LinkedIn, partnerships with agencies, and inbound leads from a portfolio and content. Pick two or three methods that fit your skill, track results weekly and double down on what works.</p>
+<p>The most reliable ways to get freelance clients are your existing network, referrals from happy clients, targeted proposals on marketplaces, personalized cold outreach, LinkedIn, partnerships with agencies, and inbound leads from a portfolio and content. Pick two or three methods that fit your skill, track results weekly and double down on what works.</p>
 
 <p>Every freelancer eventually faces the same question: how do I get clients consistently, not just once? Skill alone does not fill a calendar. The freelancers who stay busy treat finding work as a regular part of the job, with a small, repeatable system rather than a frantic search whenever a project ends.</p>
 
-<p>This guide covers how to get freelance clients with twelve methods that work across writing, design, development, marketing and other services. For each, you will see who it suits, what it costs in time or money and how to start this week. There is also an illustrative pipeline example with the arithmetic shown, a list of common mistakes and a weekly checklist. No method here is a shortcut, and none comes with an income guarantee; they are ways to create more chances to be hired.</p>
+<p>This post covers how to get freelance clients with twelve methods that work across writing, design, development, marketing and other services. For each, you will see who it suits, what it costs in time or money and how to start this week. There is also an illustrative pipeline example with the arithmetic shown, a list of common mistakes and a weekly checklist. No method here is a shortcut, and none comes with an income guarantee; they are ways to create more chances to be hired.</p>
 
 <h2>Before you look for clients: get three things ready</h2>
 <ol>
@@ -349,7 +349,7 @@ export const FREELANCING_GROWTH_2026_POSTS: PostDraft[] = [
       "Use this freelance proposal template to write proposals that win: key sections, tiered pricing, short marketplace bids vs full proposals, and a worked example.",
     category: "freelancing",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "client-intake-form",
       "best-freelance-websites",
@@ -393,11 +393,11 @@ export const FREELANCING_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A winning freelance proposal template starts with the client's problem and goals, then sets out your approach, deliverables, timeline, pricing options, payment terms, proof and a clear next step. Keep marketplace bids short and specific; save full, structured proposals for direct clients after a discovery call.</p>
+<p>A winning freelance proposal template starts with the client's problem and goals, then sets out your approach, deliverables, timeline, pricing options, payment terms, proof and a clear next step. Keep marketplace bids short and specific; save full, structured proposals for direct clients after a discovery call.</p>
 
 <p>A proposal is often the moment a prospect decides whether you are the right freelancer or just another applicant. Good work and fair prices are not enough if the proposal buries them under a generic introduction. The proposals that win make the client feel understood, show a clear plan and make saying yes easy.</p>
 
-<p>This guide gives you a freelance proposal template you can adapt for any service, explains each section, compares short marketplace bids with full proposals, shows how to present pricing options with a worked example, and lists the mistakes that quietly lose projects. Once the client accepts, you will also see how the proposal connects to your contract, statement of work and first invoice.</p>
+<p>This post gives you a freelance proposal template you can adapt for any service, explains each section, compares short marketplace bids with full proposals, shows how to present pricing options with a worked example, and lists the mistakes that quietly lose projects. Once the client accepts, you will also see how the proposal connects to your contract, statement of work and first invoice.</p>
 
 <h2>Two kinds of proposal: short bids vs full proposals</h2>
 <p>Freelancers write two very different documents, both called proposals. Using the wrong one is a common reason for silence.</p>
@@ -547,7 +547,7 @@ export const FREELANCING_GROWTH_2026_POSTS: PostDraft[] = [
     category: "payments",
     jurisdiction: "Pakistan",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "jazzcash-easypaisa-business-account",
       "raast-business-payments-pakistan",
@@ -593,11 +593,11 @@ export const FREELANCING_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A payment gateway in Pakistan usually comes from one of four sources: a bank's e-commerce gateway, a State Bank-licensed payment service provider or aggregator, a JazzCash or Easypaisa merchant account, or Raast QR through your bank. Stripe and PayPal are not available to Pakistani businesses at the time of writing, so compare local options carefully.</p>
+<p>A payment gateway in Pakistan usually comes from one of four sources: a bank's e-commerce gateway, a State Bank-licensed payment service provider or aggregator, a JazzCash or Easypaisa merchant account, or Raast QR through your bank. Stripe and PayPal are not available to Pakistani businesses at the time of writing, so compare local options carefully.</p>
 
 <p>Choosing a payment gateway in Pakistan is more complicated than in many countries. Cash on delivery remains common, customers split between cards, mobile wallets and bank transfers, and the global names many tutorials assume, such as Stripe and PayPal, do not serve Pakistani businesses. At the same time, the local market has changed quickly: licensed payment providers now bundle cards, wallets and bank accounts in one checkout, and the State Bank of Pakistan's Raast instant payment system has added QR and request-to-pay options for merchants.</p>
 
-<p>This guide explains the main categories of payment gateway available to online businesses in Pakistan, what each is good for, the documents providers typically ask for, the fees you should ask about, a worked cost example and the limitations for international payments. We do not recommend a specific provider or have any commercial relationship with one. Fees and features change often, so treat everything here as a starting point and confirm details with providers in writing.</p>
+<p>This article explains the main categories of payment gateway available to online businesses in Pakistan, what each is good for, the documents providers typically ask for, the fees you should ask about, a worked cost example and the limitations for international payments. We do not recommend a specific provider or have any commercial relationship with one. Fees and features change often, so treat everything here as a starting point and confirm details with providers in writing.</p>
 
 <h2>What a payment gateway does</h2>
 <p>A payment gateway is the service that takes a customer's payment details at checkout, sends the transaction for authorization and reports the result back to your website or app. Behind it sit other parties: the acquiring bank that holds your merchant relationship, card networks such as Visa and Mastercard, wallet operators and the switches that connect banks. In Pakistan, many providers combine these roles into one product, so "gateway" is often used loosely to mean "the way my website accepts online payments."</p>

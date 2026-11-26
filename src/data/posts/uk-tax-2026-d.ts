@@ -8,7 +8,7 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       "How to get a UTR number from HMRC in 2026: register for Self Assessment, when it arrives, where to find a lost UTR and how it fits on your invoices and CIS.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "self-assessment-tax-return-uk",
@@ -51,9 +51,9 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To get a UTR number, register for Self Assessment with HMRC, for example as a sole trader. HMRC then posts your 10-digit Unique Taxpayer Reference, usually about 15 days after you register. If you already have one, find it in your HMRC online account, the HMRC app, old tax returns or HMRC letters.</p>
+<p>To get a UTR number, register for Self Assessment with HMRC, for example as a sole trader. HMRC then posts your 10-digit Unique Taxpayer Reference, usually about 15 days after you register. If you already have one, find it in your HMRC online account, the HMRC app, old tax returns or HMRC letters.</p>
 
-<p>Your Unique Taxpayer Reference, or UTR, is the number HMRC uses to match you to your Self Assessment record. You cannot file a return without it, construction contractors need it to pay you at the lower CIS rate, and some clients ask for it before they set you up as a supplier. This guide explains how to get a UTR number for the first time, how long it takes in 2026, where to find a lost one and how it relates to the details on your <a href="/invoice-generator">invoices</a>.</p>
+<p>Your Unique Taxpayer Reference, or UTR, is the number HMRC uses to match you to your Self Assessment record. You cannot file a return without it, construction contractors need it to pay you at the lower CIS rate, and some clients ask for it before they set you up as a supplier. What follows explains how to get a UTR number for the first time, how long it takes in 2026, where to find a lost one and how it relates to the details on your <a href="/invoice-generator">invoices</a>.</p>
 
 <p><strong>Important:</strong> This is general information about UK tax administration as of 2026, not tax advice. Check GOV.UK or speak to a qualified adviser about your own situation.</p>
 
@@ -171,7 +171,7 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       "How to register as self-employed in the UK in 2026: the £1,000 rule, the 5 October deadline, sole trader registration step by step and the tax you will pay.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "self-assessment-late-penalty",
@@ -219,9 +219,9 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To register as self-employed in the UK, use the free GOV.UK sole trader registration service once you earn more than £1,000 from self-employment in a tax year. You need your National Insurance number, and you must register by 5 October after the end of that tax year. HMRC then posts your UTR.</p>
+<p>To register as self-employed in the UK, use the free GOV.UK sole trader registration service once you earn more than £1,000 from self-employment in a tax year. You need your National Insurance number, and you must register by 5 October after the end of that tax year. HMRC then posts your UTR.</p>
 
-<p>Registering as self-employed is the official start of life as a sole trader. It sets up your Self Assessment record, your National Insurance as self-employed and the Unique Taxpayer Reference you will use for years. This guide explains when you need to register, how sole trader registration works step by step, what it costs (nothing), the 2026 to 2027 tax rates you will pay and what to do in your first months, including sending your first invoice with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Registering as self-employed is the official start of life as a sole trader. It sets up your Self Assessment record, your National Insurance as self-employed and the Unique Taxpayer Reference you will use for years. This article explains when you need to register, how sole trader registration works step by step, what it costs (nothing), the 2026 to 2027 tax rates you will pay and what to do in your first months, including sending your first invoice with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information as of 2026, not tax or legal advice. Rules differ for partnerships, limited companies and some special cases. Check GOV.UK or a qualified adviser for your situation.</p>
 
@@ -349,7 +349,7 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       "CIS invoice template guide for UK subcontractors: the 20% and 30% CIS deduction, labour vs materials, reverse charge VAT wording and worked examples.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "construction-invoice-guide",
@@ -396,9 +396,9 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A CIS invoice template is a construction invoice that splits labour from materials and shows the Construction Industry Scheme deduction: 20% of labour for registered subcontractors, 30% if unregistered, nothing with gross payment status. If both parties are VAT registered, it usually also needs domestic reverse charge wording instead of charging VAT.</p>
+<p>A CIS invoice template is a construction invoice that splits labour from materials and shows the Construction Industry Scheme deduction: 20% of labour for registered subcontractors, 30% if unregistered, nothing with gross payment status. If both parties are VAT registered, it usually also needs domestic reverse charge wording instead of charging VAT.</p>
 
-<p>Invoicing under CIS trips up many tradespeople because three different rules meet on one page: the CIS deduction, materials that are excluded from it, and VAT that may or may not be reverse charged. Get it wrong and you either get paid the wrong amount or create a VAT problem for your contractor. This guide explains what a CIS invoice template must include, how the CIS deduction 20% works, how the domestic reverse charge changes the layout, and gives worked examples you can copy into our <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
+<p>Invoicing under CIS trips up many tradespeople because three different rules meet on one page: the CIS deduction, materials that are excluded from it, and VAT that may or may not be reverse charged. Get it wrong and you either get paid the wrong amount or create a VAT problem for your contractor. This page explains what a CIS invoice template must include, how the CIS deduction 20% works, how the domestic reverse charge changes the layout, and gives worked examples you can copy into our <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information as of 2026, not tax advice. CIS and the VAT reverse charge have detailed rules and exceptions. Check HMRC guidance or a qualified adviser for your situation.</p>
 
@@ -428,7 +428,7 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
 </ul>
 <p>Everything else, essentially your labour and profit, is subject to the deduction. If your invoice shows one lump sum, the contractor may deduct from all of it, or estimate materials. Show them separately and keep receipts: the contractor may ask for them. The official page on <a href="https://www.gov.uk/what-you-must-do-as-a-cis-subcontractor/get-paid" target="_blank" rel="noopener noreferrer">getting paid as a CIS subcontractor</a> lists the exclusions.</p>
 
-<h2>What to include on a CIS invoice template</h2>
+<h2>What a CIS invoice should include</h2>
 <p>A compliant CIS invoice builds on a normal UK invoice. Include:</p>
 <ol>
 <li><strong>Your details:</strong> name or trading name, address, contact details and, if registered, your VAT number.</li>
@@ -503,7 +503,7 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
 </table>
 <p>Notice the CIS deduction is £400 in every case where Dan is registered. VAT never changes it, because it is worked out on labour only. Need to check VAT figures quickly? Our post on <a href="/blog/how-to-calculate-vat">how to calculate VAT</a> shows the formulas.</p>
 
-<h2>How to create a CIS invoice step by step</h2>
+<h2>Filling in a CIS invoice, step by step</h2>
 <ol>
 <li>Open the <a href="/invoice-generator">free invoice generator</a> and choose a clear layout such as the <a href="/invoice-templates/corporate">corporate invoice template</a>.</li>
 <li>Add your business details, UTR and VAT number (if registered).</li>
@@ -535,7 +535,7 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
 <p>As a sole trader, add up the deductions on your monthly statements and enter the total on your Self Assessment return. It is set against your Income Tax and Class 4 National Insurance, and any excess is repaid. Many subcontractors are due refunds, especially those with high <a href="/blog/allowable-expenses-self-employed-uk">allowable expenses</a> such as vans and tools. Our <a href="/blog/self-assessment-tax-return-uk">Self Assessment tax return guide</a> explains filing. Limited companies instead offset deductions through their monthly payroll submissions.</p>
 <p>If you have not yet registered as self-employed, do that first: see <a href="/blog/how-to-register-as-self-employed-uk">how to register as self-employed in the UK</a>, then register for CIS with your UTR.</p>
 
-<h2>Create your CIS invoice</h2>
+<h2>Make your CIS invoice now</h2>
 <p>A good CIS invoice template does three things: separates labour from materials, shows the CIS deduction at the right rate, and handles VAT correctly, with reverse charge wording where both parties are VAT registered. Set it up once and every monthly invoice becomes a two-minute job. Build yours now with our free <a href="/invoice-generator">invoice generator</a>, then save it for the next valuation. No sign-up is needed, and your PDF invoice is ready to send in a few minutes.</p>
 `,
   },
@@ -546,7 +546,7 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       "Payments on account explained for 2026: who pays them, the 31 January and 31 July deadlines, a first-year worked example and how to reduce them safely.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "self-assessment-late-penalty",
@@ -590,9 +590,9 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Payments on account are two advance payments towards your next Self Assessment bill, each usually half of last year's Income Tax and Class 4 National Insurance. They are due on 31 January and 31 July. You pay them if last year's bill was £1,000 or more, unless over 80% was collected at source.</p>
+<p>Payments on account are two advance payments towards your next Self Assessment bill, each usually half of last year's Income Tax and Class 4 National Insurance. They are due on 31 January and 31 July. You pay them if last year's bill was £1,000 or more, unless over 80% was collected at source.</p>
 
-<p>Payments on account are the part of Self Assessment that surprises new sole traders most. You file your first return, expect to pay one year's tax, and HMRC asks for half as much again. This guide explains how payments on account work in 2026, who pays them, the deadlines for the 2026 to 2027 tax year, how to reduce payments on account if your income falls, and how to plan so January never comes as a shock. If you are still setting up, keep invoicing steady with our <a href="/invoice-generator">free invoice generator</a> and put tax aside as you go.</p>
+<p>Payments on account are the part of Self Assessment that surprises new sole traders most. You file your first return, expect to pay one year's tax, and HMRC asks for half as much again. The article below explains how payments on account work in 2026, who pays them, the deadlines for the 2026 to 2027 tax year, how to reduce payments on account if your income falls, and how to plan so January never comes as a shock. If you are still setting up, keep invoicing steady with our <a href="/invoice-generator">free invoice generator</a> and put tax aside as you go.</p>
 
 <p><strong>Important:</strong> This is general information as of 2026, not tax advice. Your own figures depend on your income, reliefs and where in the UK you live. Check GOV.UK or a qualified adviser before acting.</p>
 
@@ -702,7 +702,7 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       "Allowable expenses for the self-employed, UK 2026: the HMRC list, simplified expenses flat rates (55p a mile), the £1,000 trading allowance and an example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "how-to-track-business-expenses",
@@ -749,9 +749,9 @@ export const UK_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Allowable expenses for the self-employed are business running costs you deduct from income to reduce taxable profit: office costs, travel, uniforms, staff, stock, insurance and bank charges, premises, advertising, subscriptions and training. You can use simplified expenses flat rates for vehicles and home working, or the £1,000 trading allowance instead, but not both.</p>
+<p>Allowable expenses for the self-employed are business running costs you deduct from income to reduce taxable profit: office costs, travel, uniforms, staff, stock, insurance and bank charges, premises, advertising, subscriptions and training. You can use simplified expenses flat rates for vehicles and home working, or the £1,000 trading allowance instead, but not both.</p>
 
-<p>Every pound of allowable expense you claim reduces the profit you pay Income Tax and National Insurance on. For a basic-rate sole trader that is a 26% saving on each pound, so missing expenses is expensive. This guide sets out what counts as an allowable expense for the self-employed in the UK in 2026, the simplified expenses flat rates for 2026 to 2027, what you cannot claim, and a worked example. It pairs well with good records: issue numbered invoices with our <a href="/invoice-generator">invoice generator</a> and keep every receipt.</p>
+<p>Every pound of allowable expense you claim reduces the profit you pay Income Tax and National Insurance on. For a basic-rate sole trader that is a 26% saving on each pound, so missing expenses is expensive. This article sets out what counts as an allowable expense for the self-employed in the UK in 2026, the simplified expenses flat rates for 2026 to 2027, what you cannot claim, and a worked example. It pairs well with good records: issue numbered invoices with our <a href="/invoice-generator">invoice generator</a> and keep every receipt.</p>
 
 <p><strong>Important:</strong> This is general information as of 2026, not tax advice. The rules here apply to sole traders and partners; limited companies follow Corporation Tax rules. Check GOV.UK or a qualified adviser for your situation.</p>
 

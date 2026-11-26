@@ -8,7 +8,7 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       "The IRS mileage rate for 2026 is 72.5 cents per mile to June 30 and 76 cents from July 1. See every rate, a worked example and how to bill mileage.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "doordash-taxes",
@@ -58,9 +58,9 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The IRS mileage rate for 2026 is 72.5 cents per business mile for driving from January 1 to June 30, 2026, and 76 cents per mile from July 1 to December 31, 2026, after a mid-year increase for fuel prices. The charitable rate is 14 cents, and the medical and military moving rate rose from 20.5 to 23.5 cents on July 1.</p>
+<p>The IRS mileage rate for 2026 is 72.5 cents per business mile for driving from January 1 to June 30, 2026, and 76 cents per mile from July 1 to December 31, 2026, after a mid-year increase for fuel prices. The charitable rate is 14 cents, and the medical and military moving rate rose from 20.5 to 23.5 cents on July 1.</p>
 
-<p>If you drive for your business, the IRS mileage rate 2026 is one of the simplest deductions you can claim, but this year it comes with a twist: two business rates in one tax year. This guide sets out every 2026 standard mileage rate, explains who can use it, walks through a worked example with real numbers and shows how to bill clients for travel on a clean line item using our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>If you drive for your business, the IRS mileage rate 2026 is one of the simplest deductions you can claim, but this year it comes with a twist: two business rates in one tax year. This article sets out every 2026 standard mileage rate, explains who can use it, walks through a worked example with real numbers and shows how to bill clients for travel on a clean line item using our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Mileage rules differ for employees, rideshare drivers and fleet owners, so check the IRS guidance or a tax professional for your situation.</p>
 
@@ -193,7 +193,7 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       "2026 tax brackets for single, joint and head of household filers, the $16,100 standard deduction, and a worked example for self-employed taxpayers.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "federal-tax-brackets-2027",
@@ -237,9 +237,9 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The 2026 tax brackets keep seven federal rates, 10% to 37%. For single filers, 10% covers taxable income up to $12,400, 12% up to $50,400 and 22% up to $105,700, with 37% starting above $640,600 ($768,700 for joint filers). The 2026 standard deduction is $16,100 single, $32,200 married filing jointly and $24,150 head of household.</p>
+<p>The 2026 tax brackets keep seven federal rates, 10% to 37%. For single filers, 10% covers taxable income up to $12,400, 12% up to $50,400 and 22% up to $105,700, with 37% starting above $640,600 ($768,700 for joint filers). The 2026 standard deduction is $16,100 single, $32,200 married filing jointly and $24,150 head of household.</p>
 
-<p>These are the figures you will use on the return you file in spring 2027, and the ones to plan with now for withholding and quarterly payments. This guide gives the full 2026 tax brackets for every filing status, the standard deduction and related amounts, and a worked example showing how a self-employed person's income actually gets taxed. If you freelance, the brackets are only half the story, so we cover self-employment tax too. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> helps you keep income records clean from the first invoice.</p>
+<p>These are the figures you will use on the return you file in spring 2027, and the ones to plan with now for withholding and quarterly payments. The article below gives the full 2026 tax brackets for every filing status, the standard deduction and related amounts, and a worked example showing how a self-employed person's income actually gets taxed. If you freelance, the brackets are only half the story, so we cover self-employment tax too. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> helps you keep income records clean from the first invoice.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Figures come from IRS Revenue Procedure 2025-32 and IRS announcements; your result depends on your full return.</p>
 
@@ -392,7 +392,7 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       "A resale certificate lets you buy inventory without paying sales tax. Learn who qualifies, how to get one, how sellers accept it and how to avoid misuse.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "printing-services-invoice-template",
@@ -441,9 +441,9 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A resale certificate is a form a registered business gives its supplier to buy goods tax-free because it will resell them. The buyer lists its sales tax permit number and signs that the items are for resale; the supplier keeps the certificate on file instead of collecting sales tax. Tax is then collected once, from the final customer.</p>
+<p>A resale certificate is a form a registered business gives its supplier to buy goods tax-free because it will resell them. The buyer lists its sales tax permit number and signs that the items are for resale; the supplier keeps the certificate on file instead of collecting sales tax. Tax is then collected once, from the final customer.</p>
 
-<p>If you buy inventory to sell, paying sales tax at purchase and then collecting it again from your customer would tax the same product twice. A resale certificate, sometimes called a reseller permit, resale license or reseller certificate, prevents that. This guide explains who qualifies, how to get and use one, what sellers must check before accepting one, and how to show a resale sale correctly on an invoice made with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>If you buy inventory to sell, paying sales tax at purchase and then collecting it again from your customer would tax the same product twice. A resale certificate, sometimes called a reseller permit, resale license or reseller certificate, prevents that. This article explains who qualifies, how to get and use one, what sellers must check before accepting one, and how to show a resale sale correctly on an invoice made with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Sales tax is set state by state, and resale rules differ in the details, so confirm with your state tax agency.</p>
 
@@ -558,7 +558,7 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       "Learn how to calculate sales tax with the simple formula, combined state and local rates, discounts, shipping and reverse calculation, with worked examples.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "sales-tax-by-state",
@@ -602,9 +602,9 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To calculate sales tax, convert the rate to a decimal and multiply it by the taxable price: sales tax = price x rate. At 8.25%, a $200 sale has $200 x 0.0825 = $16.50 tax, for a $216.50 total. For the total in one step, multiply by 1 plus the rate. To remove tax from a total, divide by 1 plus the rate.</p>
+<p>To calculate sales tax, convert the rate to a decimal and multiply it by the taxable price: sales tax = price x rate. At 8.25%, a $200 sale has $200 x 0.0825 = $16.50 tax, for a $216.50 total. For the total in one step, multiply by 1 plus the rate. To remove tax from a total, divide by 1 plus the rate.</p>
 
-<p>Knowing how to calculate sales tax correctly matters every time you invoice. Undercharge and you pay the difference yourself; overcharge and you owe it to the state and risk annoying customers. This guide covers the basic sales tax formula, combined state and local rates, discounts, shipping, rounding and reverse calculation, with worked examples. Our <a href="/invoice-generator">free invoice generator</a> applies the rate for you, and the <a href="/tools/sales-tax-calculator">sales tax calculator</a> is there for quick checks.</p>
+<p>Knowing how to calculate sales tax correctly matters every time you invoice. Undercharge and you pay the difference yourself; overcharge and you owe it to the state and risk annoying customers. This article covers the basic sales tax formula, combined state and local rates, discounts, shipping, rounding and reverse calculation, with worked examples. Our <a href="/invoice-generator">free invoice generator</a> applies the rate for you, and the <a href="/tools/sales-tax-calculator">sales tax calculator</a> is there for quick checks.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Sales tax rates and taxability rules are set by each state and locality and change during the year; confirm current rates with your state tax agency.</p>
 
@@ -740,7 +740,7 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       "How the self-employed health insurance deduction works: who qualifies, eligible premiums, the net profit limit, Form 7206 line by line and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "hsa-contribution-limits-2027",
@@ -788,9 +788,9 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The self-employed health insurance deduction lets freelancers, sole proprietors, partners and more-than-2% S corporation shareholders deduct medical, dental, vision and qualified long-term care premiums for themselves, a spouse and dependents. It is claimed on Schedule 1 of Form 1040, often via Form 7206, and is limited to net profit from the business, minus related deductions.</p>
+<p>The self-employed health insurance deduction lets freelancers, sole proprietors, partners and more-than-2% S corporation shareholders deduct medical, dental, vision and qualified long-term care premiums for themselves, a spouse and dependents. It is claimed on Schedule 1 of Form 1040, often via Form 7206, and is limited to net profit from the business, minus related deductions.</p>
 
-<p>Buying your own health insurance is one of the biggest costs of working for yourself, so this deduction is worth getting right. It lowers your income tax even if you take the standard deduction. This guide explains who qualifies, which premiums count, how the profit limit works, how to complete Form 7206 and where people commonly go wrong, with a worked example. If you are just starting out, track every payment from day one: sending numbered invoices with our <a href="/invoice-generator">free invoice generator</a> makes your profit figure easy to prove.</p>
+<p>Buying your own health insurance is one of the biggest costs of working for yourself, so this deduction is worth getting right. It lowers your income tax even if you take the standard deduction. The article below explains who qualifies, which premiums count, how the profit limit works, how to complete Form 7206 and where people commonly go wrong, with a worked example. If you are just starting out, track every payment from day one: sending numbered invoices with our <a href="/invoice-generator">free invoice generator</a> makes your profit figure easy to prove.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. At the time of writing, the 2025 Form 7206 and instructions are the latest final versions; check the 2026 versions when they are released.</p>
 
@@ -894,7 +894,7 @@ export const US_TAX_2026_D_POSTS: PostDraft[] = [
 <p>If you own more than 2% of an S corporation, the company should pay or reimburse your premiums and include them in your W-2 wages (box 1, but not Social Security and Medicare wages). You then claim the self-employed health insurance deduction on your personal return, using your S corporation Medicare wages as the limit on Form 7206 line 11.</p>
 <p>If you have employees and pay for their coverage, that is generally a business expense on your return, not this deduction. Our list of <a href="/blog/business-expense-categories">business expense categories</a> shows where it goes.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Claiming months when subsidized coverage was available</strong> through a spouse or second job.</li>
 <li><strong>Deducting premiums on Schedule C</strong> instead of Schedule 1, which wrongly lowers self-employment tax.</li>

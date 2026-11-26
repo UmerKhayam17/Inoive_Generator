@@ -8,7 +8,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
       "Customer acquisition cost explained: the CAC formula, what to include, LTV:CAC and payback benchmarks, worked examples and practical ways to lower CAC.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-lifetime-value",
       "contribution-margin",
@@ -43,7 +43,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
     content: `
 <p>Customer acquisition cost (CAC) is what you spend, on average, to win one new paying customer. You calculate it by adding up sales and marketing costs for a period and dividing by the number of new customers won in that same period. On its own the number says little; next to customer lifetime value and payback period, it tells you whether growth is making money or quietly burning it.</p>
 
-<p>This guide covers the CAC formula, what belongs in the cost side, the benchmarks people quote (and where they come from), a worked example for a small service business, and the practical levers that bring CAC down without starving growth.</p>
+<p>This page covers the CAC formula, what belongs in the cost side, the benchmarks people quote (and where they come from), a worked example for a small service business, and the practical levers that bring CAC down without starving growth.</p>
 
 <h2>The customer acquisition cost formula</h2>
 <p>The basic formula is simple:</p>
@@ -142,7 +142,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
       "The Profit First method explained: how to set up the accounts, target allocation percentages by revenue, the 10/25 rule, quarterly distributions and a worked example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-pay-yourself-as-a-business-owner",
       "cash-flow-management",
@@ -177,7 +177,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
     content: `
 <p>The Profit First method flips the usual formula of revenue minus expenses equals profit. Instead, every time money comes in, you move a fixed percentage into profit, owner's pay and tax accounts first, and run the business on what is left. It was popularized by Mike Michalowicz in his book <em>Profit First</em>, and it works because it uses bank accounts, not willpower, to stop operating costs from swallowing everything.</p>
 
-<p>This guide explains how to set up Profit First, the target allocation percentages most people use, the 10/25 transfer rhythm, quarterly distributions and a worked example for a small service business. It also covers where the system falls short and how it fits with invoicing and taxes.</p>
+<p>This page explains how to set up Profit First, the target allocation percentages most people use, the 10/25 transfer rhythm, quarterly distributions and a worked example for a small service business. It also covers where the system falls short and how it fits with invoicing and taxes.</p>
 
 <h2>How the Profit First method works</h2>
 <p>Traditional accounting reports profit after the fact. Profit First treats profit as a line item you pay first. The logic borrows from Parkinson's law: spending expands to fill the money available. If the operating account only ever sees 30% to 50% of revenue, you naturally find leaner ways to operate.</p>
@@ -285,7 +285,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
       "Wholesale pricing formula explained with worked examples: cost-based and retail-backward methods, typical margins, tiered pricing, minimums and wholesale invoices.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wholesale-invoice-template",
       "markup-vs-margin",
@@ -321,7 +321,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
     content: `
 <p>A wholesale price is what you charge a retailer or reseller who buys in volume and resells to end customers. The standard wholesale pricing formula is unit cost divided by one minus your target margin, then checked against the retail price your stockists need to hit. Get both sides right and wholesale becomes a reliable volume channel; get either wrong and you either lose money on every case or price yourself out of shops.</p>
 
-<p>This guide covers the two main wholesale pricing formulas, typical margins, tiered and volume pricing, worked examples for a small product brand, and the paperwork that comes with selling wholesale, including resale certificates and wholesale invoices.</p>
+<p>This post covers the two main wholesale pricing formulas, typical margins, tiered and volume pricing, worked examples for a small product brand, and the paperwork that comes with selling wholesale, including resale certificates and wholesale invoices.</p>
 
 <h2>Wholesale vs retail: how the price chain works</h2>
 <p>A typical product passes through three prices:</p>
@@ -433,7 +433,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
       "Keystone pricing means doubling the wholesale cost for a 50% margin. Learn the formula, when keystone pricing works, when it fails, and worked retail examples.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "markup-vs-margin",
       "how-to-price-a-product",
@@ -464,7 +464,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
     content: `
 <p>Keystone pricing is the retail rule of thumb of doubling what you paid for an item: buy at $15, sell at $30. That gives a 100% markup on cost and a 50% gross margin on the selling price. It is fast, easy to explain to staff and good enough for many independent shops, but it breaks down for fast-moving commodities, luxury goods and products with high handling costs.</p>
 
-<p>This guide explains the keystone pricing formula, the difference between markup and margin, variations like keystone plus and triple keystone, worked examples, and how to tell when doubling cost actually works for your business.</p>
+<p>The article below explains the keystone pricing formula, the difference between markup and margin, variations like keystone plus and triple keystone, worked examples, and how to tell when doubling cost actually works for your business.</p>
 
 <h2>The keystone pricing formula</h2>
 <p><strong>Retail price = wholesale cost x 2</strong></p>
@@ -571,7 +571,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
       "How a MAP pricing policy works: what minimum advertised price covers, the Colgate doctrine, a MAP policy template outline, enforcement steps and common mistakes.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-price-a-product",
@@ -607,7 +607,7 @@ export const PRICING_PROFIT_2026_POSTS: PostDraft[] = [
     content: `
 <p>A MAP pricing policy sets the minimum advertised price at which resellers may promote a manufacturer's products. It does not control what a retailer ultimately charges at checkout; it controls the price shown in ads, listings and marketing. Brands use MAP to stop online price wars that push stockists away, and in the US a well-drafted, unilaterally enforced policy is generally lawful.</p>
 
-<p>This guide explains what MAP covers, how it differs from MSRP and resale price maintenance, the legal background, a practical template outline, an enforcement process and the mistakes that get brands into trouble. This is general information, not legal advice; antitrust law is fact-specific, so have a lawyer review your policy before you publish it.</p>
+<p>This article explains what MAP covers, how it differs from MSRP and resale price maintenance, the legal background, a practical template outline, an enforcement process and the mistakes that get brands into trouble. This is general information, not legal advice; antitrust law is fact-specific, so have a lawyer review your policy before you publish it.</p>
 
 <h2>What is a MAP pricing policy?</h2>
 <p>MAP stands for minimum advertised price. A manufacturer or brand publishes a policy stating the lowest price at which authorized resellers may advertise each product, and the consequences for advertising below it. Typical reasons for adopting MAP:</p>

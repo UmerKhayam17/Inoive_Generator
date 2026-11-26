@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       "How to start a wedding planning business in 2026: services and packages, startup costs, contracts, deposit schedules and how to price and invoice couples.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wedding-planner-invoice-template",
       "how-to-start-an-event-planning-business",
@@ -53,9 +53,9 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a wedding planning business, choose your services (full planning, partial planning or day-of coordination), register the business, get liability insurance, write a contract with a clear deposit and cancellation schedule, set flat package prices, and build a vendor network. Most planners start from home for a few thousand dollars and book first clients through venues and referrals.</p>
+<p>To start a wedding planning business, choose your services (full planning, partial planning or day-of coordination), register the business, get liability insurance, write a contract with a clear deposit and cancellation schedule, set flat package prices, and build a vendor network. Most planners start from home for a few thousand dollars and book first clients through venues and referrals.</p>
 
-<p>Wedding planning looks glamorous from the outside, but it is a service business that lives or dies on organization, contracts and cash flow. Couples pay you over many months, vendors expect you to know their timelines, and one bad cancellation clause can wipe out a season's profit. This guide covers how to start a wedding planning business step by step: what services to offer, what it costs, how to price packages, what your contract needs, and how to invoice couples so deposits and final payments arrive on time.</p>
+<p>Wedding planning looks glamorous from the outside, but it is a service business that lives or dies on organization, contracts and cash flow. Couples pay you over many months, vendors expect you to know their timelines, and one bad cancellation clause can wipe out a season's profit. What follows covers how to start a wedding planning business step by step: what services to offer, what it costs, how to price packages, what your contract needs, and how to invoice couples so deposits and final payments arrive on time.</p>
 
 <h2>What Is a Wedding Planning Business?</h2>
 <p>A wedding planning business helps couples design, budget, book and run their wedding. The planner is usually not the venue, caterer or florist. Instead, the planner coordinates those vendors, manages the timeline and budget, and runs the day so the couple does not have to. Planners are paid a service fee by the couple, separate from what the couple pays each vendor directly.</p>
@@ -200,7 +200,7 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       "How to start a car wash business in 2026: mobile vs self-serve vs express tunnel, startup costs, water rules, membership pricing and invoicing fleet clients.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "car-wash-invoice-template",
       "how-to-start-a-car-detailing-business",
@@ -241,9 +241,9 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a car wash business, choose a model (mobile, self-serve bay, in-bay automatic or express tunnel), research local demand and water rules, estimate startup costs and financing, register the business, buy insurance and equipment, and set prices with memberships or fleet contracts for recurring revenue. Mobile washes start for a few thousand dollars; tunnels cost millions.</p>
+<p>To start a car wash business, choose a model (mobile, self-serve bay, in-bay automatic or express tunnel), research local demand and water rules, estimate startup costs and financing, register the business, buy insurance and equipment, and set prices with memberships or fleet contracts for recurring revenue. Mobile washes start for a few thousand dollars; tunnels cost millions.</p>
 
-<p>Car washes are one of the few service businesses where you can choose to start as a one-person mobile operator or build a heavily automated site that runs on monthly memberships. The model you pick decides almost everything else: how much money you need, how many staff you hire, what permits apply and how you bill customers. This guide explains how to start a car wash business, compares the main models, walks through costs and pricing with a worked example, and shows how to invoice fleet and commercial accounts.</p>
+<p>Car washes are one of the few service businesses where you can choose to start as a one-person mobile operator or build a heavily automated site that runs on monthly memberships. The model you pick decides almost everything else: how much money you need, how many staff you hire, what permits apply and how you bill customers. This article explains how to start a car wash business, compares the main models, walks through costs and pricing with a worked example, and shows how to invoice fleet and commercial accounts.</p>
 
 <h2>What Is a Car Wash Business?</h2>
 <p>A car wash business cleans vehicles for a fee, either at a fixed location or at the customer's home or workplace. Revenue comes from single washes, add-ons (tire shine, wax, interior vacuum), monthly memberships, and commercial contracts with fleets, dealerships and rental companies. It is related to, but different from, detailing, which focuses on slower, higher-value restoration work. If detailing interests you more, see our guide on <a href="/blog/how-to-start-a-car-detailing-business">how to start a car detailing business</a>.</p>
@@ -376,7 +376,7 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       "How to start a recruiting agency in 2026: pick a niche, set contingency or retained fees, write client agreements, handle guarantees and invoice placements.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "recruiter-invoice-template",
       "staffing-agency-invoice-template",
@@ -417,9 +417,9 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a recruiting agency, choose a niche you know, register the business, check state employment agency licensing, write a client fee agreement (contingency, usually a percentage of first-year salary, or retained), set up an applicant tracking system and sourcing tools, sign first clients, and invoice each placement on the start date with a clear guarantee.</p>
+<p>To start a recruiting agency, choose a niche you know, register the business, check state employment agency licensing, write a client fee agreement (contingency, usually a percentage of first-year salary, or retained), set up an applicant tracking system and sourcing tools, sign first clients, and invoice each placement on the start date with a clear guarantee.</p>
 
-<p>Recruiting is one of the lowest-cost businesses to start and one of the hardest to cash-flow. Your only real costs are tools and time, but you are paid only when a candidate starts, and that can be months after you begin a search. This guide covers how to start a recruiting agency in 2026: choosing a niche, contingency versus retained fees, the client agreement clauses that protect your fee, a worked example of placement revenue, and how to invoice placements so you get paid.</p>
+<p>Recruiting is one of the lowest-cost businesses to start and one of the hardest to cash-flow. Your only real costs are tools and time, but you are paid only when a candidate starts, and that can be months after you begin a search. This article covers how to start a recruiting agency in 2026: choosing a niche, contingency versus retained fees, the client agreement clauses that protect your fee, a worked example of placement revenue, and how to invoice placements so you get paid.</p>
 
 <h2>What Is a Recruiting Agency?</h2>
 <p>A recruiting agency (also called a search firm or headhunter) finds, screens and presents candidates to employers that need to fill permanent roles. When the employer hires your candidate, the candidate becomes the employer's employee and the employer pays you a placement fee. The candidate pays nothing. That is the key difference from a staffing agency, which employs temporary workers itself and bills hourly. If temporary staffing is your goal, see the <a href="/blog/staffing-agency-invoice-template">staffing agency invoice template</a> to understand how that billing differs.</p>
@@ -574,7 +574,7 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       "How to start a photo booth business in 2026: open-air vs 360 booths, equipment costs, package pricing, contracts, deposits and invoicing event clients.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "photo-booth-invoice-template",
       "how-to-start-an-event-planning-business",
@@ -611,9 +611,9 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a photo booth business, pick a booth type (open-air, enclosed, mirror or 360 video), buy reliable camera, lighting, software and printing gear, register the business and get liability insurance, build two to four packages priced by hours and features, use a contract with a deposit, and market through planners, venues and DJs.</p>
+<p>To start a photo booth business, pick a booth type (open-air, enclosed, mirror or 360 video), buy reliable camera, lighting, software and printing gear, register the business and get liability insurance, build two to four packages priced by hours and features, use a contract with a deposit, and market through planners, venues and DJs.</p>
 
-<p>Photo booths are a staple at weddings, corporate parties, proms and brand launches, and the business is easy to start part-time on weekends. The challenge is not the camera; it is pricing packages that cover travel, setup and gear wear, and running a booking process with deposits and contracts. This guide explains how to start a photo booth business step by step, with equipment costs, a worked pricing example, a sample invoice and the mistakes new operators make.</p>
+<p>Photo booths are a staple at weddings, corporate parties, proms and brand launches, and the business is easy to start part-time on weekends. The challenge is not the camera; it is pricing packages that cover travel, setup and gear wear, and running a booking process with deposits and contracts. This article explains how to start a photo booth business step by step, with equipment costs, a worked pricing example, a sample invoice and the mistakes new operators make.</p>
 
 <h2>What Is a Photo Booth Business?</h2>
 <p>A photo booth business rents a self-service or attended photo station for events. Guests take photos, GIFs or short videos, which are printed on site or shared digitally. The operator delivers, sets up, runs and packs up the booth, and often provides props, a backdrop, a custom print template and an online gallery. It is an event rental and entertainment service, so it shares a lot with <a href="/blog/how-to-start-an-event-planning-business">event planning</a> and party rentals in how clients book and pay.</p>
@@ -775,7 +775,7 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       "How to start a screen printing business in 2026: equipment costs, manual vs automatic presses, pricing per shirt with a worked example, and invoicing orders.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "screen-printing-invoice-template",
       "embroidery-invoice-template",
@@ -816,9 +816,9 @@ export const START_BUSINESS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a screen printing business, learn the process, set up a ventilated workspace, buy a manual press, flash dryer, exposure unit, screens and inks, register the business and a sales tax permit, open a wholesale blank apparel account, and price per shirt using garment cost, number of print colors, quantity and a screen setup fee.</p>
+<p>To start a screen printing business, learn the process, set up a ventilated workspace, buy a manual press, flash dryer, exposure unit, screens and inks, register the business and a sales tax permit, open a wholesale blank apparel account, and price per shirt using garment cost, number of print colors, quantity and a screen setup fee.</p>
 
-<p>Screen printing is a hands-on manufacturing business with low entry costs and real room to grow, from a garage press to a shop with automatic presses. The craft takes practice, but most failures come from pricing: forgetting setup time, ink and misprints, or quoting a 12-piece order at the same per-shirt price as a 200-piece order. This guide covers how to start a screen printing business, the equipment you need, how to price per shirt with a worked example, and how to quote and invoice orders.</p>
+<p>Screen printing is a hands-on manufacturing business with low entry costs and real room to grow, from a garage press to a shop with automatic presses. The craft takes practice, but most failures come from pricing: forgetting setup time, ink and misprints, or quoting a 12-piece order at the same per-shirt price as a 200-piece order. This article covers how to start a screen printing business, the equipment you need, how to price per shirt with a worked example, and how to quote and invoice orders.</p>
 
 <h2>What Is a Screen Printing Business?</h2>
 <p>Screen printing pushes ink through a stencil on a mesh screen onto fabric or another surface. Each color in a design needs its own screen, which is why setup is expensive and large runs of the same design are cheap per piece. Screen printing shops print t-shirts, hoodies, tote bags and uniforms for schools, teams, businesses, events, bands and online brands. Many shops also offer embroidery and direct-to-film (DTF) transfers.</p>

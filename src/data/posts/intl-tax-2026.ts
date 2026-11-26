@@ -8,7 +8,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
       "T4A slip guide for Canadian contractors and payers: box 048 fees for services, the $500 rule, the February deadline, e-filing and reconciling your income.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Canada",
     related: ["canada-self-employed-tax", "how-to-register-for-gst-hst-canada", "independent-contractor-invoice"],
     faqs: [
@@ -40,7 +40,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>A T4A slip is the information slip a Canadian business files with the CRA, and sends to you, to report certain payments, most often fees for services in box 048 when a payer paid you more than $500 in the calendar year. For a contractor, the T4A is a cross-check, not a bill: you report all of your self-employment income on Form T2125 whether or not a slip arrives. For a payer, it is a February filing deadline with real admin behind it.</p>
 
-<p>This guide explains the T4A from both sides: which boxes matter for contractors, when a business has to issue one, the e-filing rule that now applies to small payers, how to reconcile a slip against your invoices, and what to do when the figure looks wrong. It is general information, not tax advice; a Canadian accountant can confirm how it applies to your business.</p>
+<p>The article below explains the T4A from both sides: which boxes matter for contractors, when a business has to issue one, the e-filing rule that now applies to small payers, how to reconcile a slip against your invoices, and what to do when the figure looks wrong. It is general information, not tax advice; a Canadian accountant can confirm how it applies to your business.</p>
 
 <h2>What is a T4A slip?</h2>
 <p>T4A stands for Statement of Pension, Retirement, Annuity, and Other Income. Despite the name, it covers a wide range of payments, including pensions, scholarships, commissions to independent agents and fees for services. Each slip has a payer section, a recipient section and numbered boxes. The payer files a T4A Summary with all slips issued for the year.</p>
@@ -125,7 +125,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
       "How to get a CRA business number in 2026: who needs a BN, program accounts like RT and RP, registering online and showing it correctly on invoices.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Canada",
     related: ["how-to-register-for-gst-hst-canada", "canada-gst-hst-invoice-requirements", "tax-id-on-invoice"],
     faqs: [
@@ -153,7 +153,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>A CRA business number (BN) is a free 9-digit number that identifies your business to the Canada Revenue Agency and other government programs. You get one by registering through Business Registration Online, by phone or by mail, usually at the moment you sign up for your first CRA program account, such as GST/HST (RT) or payroll (RP). Corporations get one automatically when they incorporate; sole proprietors get one when they first need it or choose to.</p>
 
-<p>This guide explains when a freelancer or small business needs a BN, how program accounts work, the registration steps, and how to show the right number on invoices. It is general information, not tax or legal advice; check the CRA's pages or an accountant for your circumstances.</p>
+<p>The article below explains when a freelancer or small business needs a BN, how program accounts work, the registration steps, and how to show the right number on invoices. It is general information, not tax or legal advice; check the CRA's pages or an accountant for your circumstances.</p>
 
 <h2>What is a CRA business number?</h2>
 <p>The CRA describes the BN as a unique 9-digit number that identifies your business and is used to deal with federal, provincial, territorial and municipal programs. A business can have only one BN. The BN on its own is not a tax account. Tax accounts, called program accounts, are added to it and use a 15-character format:</p>
@@ -229,7 +229,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
 <p>When you incorporate federally or in most provinces, the BN is issued as part of incorporation and the corporation income tax (RC) account is opened automatically. You still need to add GST/HST and payroll accounts separately when they apply. Each corporation has its own BN, separate from its owner's.</p>
 <p>Businesses outside Canada that sell into Canada, for example digital services to Canadian consumers or goods through Canadian marketplaces, may also need a BN and GST/HST registration. Non-residents and people without a SIN follow the CRA's non-resident registration route rather than the standard BRO flow, and processing can take longer, so start early.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Registering a second BN</strong> for the same sole proprietorship. Add program accounts to the existing BN instead.</li>
 <li><strong>Showing the 9-digit BN only</strong> on invoices that charge GST/HST, instead of the full RT number.</li>
@@ -253,7 +253,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
       "PAYG instalments for Australian sole traders: entry thresholds, amount vs rate options, quarterly due dates, the 2026-27 GDP adjustment and an example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Australia",
     related: ["australia-gst-registration", "how-to-get-an-abn", "how-much-to-set-aside-for-taxes"],
     faqs: [
@@ -285,7 +285,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>PAYG instalments are regular prepayments of income tax that the ATO asks sole traders and investors to make during the year, so that tax on business and investment income is not all due in one lump after the tax return. You are entered automatically once your last return shows enough business or investment income and tax, and most sole traders then pay quarterly, either a fixed amount set by the ATO or a rate applied to what they actually earned. Every dollar paid is credited when you lodge your return.</p>
 
-<p>This guide explains who pays, how the two options work, the quarterly due dates, how the 2026-27 GDP adjustment affects your amount, when to vary, and a worked example with numbers. It is general information, not tax advice; a registered tax agent can look at your situation.</p>
+<p>This article explains who pays, how the two options work, the quarterly due dates, how the 2026-27 GDP adjustment affects your amount, when to vary, and a worked example with numbers. It is general information, not tax advice; a registered tax agent can look at your situation.</p>
 
 <h2>What are PAYG instalments?</h2>
 <p>Employees have tax withheld from each pay. Sole traders, contractors and people with significant investment income do not, so without instalments they would face their entire year's tax after lodging. Pay as you go (PAYG) instalments fix that by collecting tax through the year, based on either your last assessed tax or your current income.</p>
@@ -357,7 +357,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
 <h2>PAYG instalments vs PAYG withholding</h2>
 <p>The names are similar but the systems are different. PAYG <em>withholding</em> is tax a payer deducts from someone else's pay, such as employees' wages, or from contractors who do not quote an ABN. PAYG <em>instalments</em> are prepayments of your own income tax. A sole trader with employees may deal with both on the same activity statement. If your clients ask for your ABN on your invoices, that is to avoid having to withhold tax from your payments at the top rate.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Including GST in instalment income.</strong> Use the GST-exclusive amount.</li>
 <li><strong>Ignoring the notice</strong> because you plan to pay at tax time. Unpaid instalments attract GIC and can lead to penalties for late lodgment.</li>
@@ -379,7 +379,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
       "TPAR guide for Australian businesses: which industries must lodge, what to report about contractors, the 28 August deadline, penalties and contractor impact.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Australia",
     related: ["how-to-get-an-abn", "construction-subcontractor-invoice-template", "australia-tax-invoice-requirements"],
     faqs: [
@@ -407,7 +407,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>The Taxable Payments Annual Report (TPAR) is a yearly report Australian businesses in certain industries lodge with the ATO, listing each contractor they paid for specific services, the contractor's ABN, name and address, and the total paid including GST. It covers 1 July to 30 June and is due by 28 August. The ATO uses the data to check that contractors declare all their income, which is why both payers and contractors should care about it.</p>
 
-<p>This guide explains which businesses must lodge, what to include and exclude, how to prepare it from your records, penalties, and what TPAR means for you if you are the contractor being reported. It is general information, not tax advice; your tax or BAS agent can confirm how it applies to you.</p>
+<p>The article below explains which businesses must lodge, what to include and exclude, how to prepare it from your records, penalties, and what TPAR means for you if you are the contractor being reported. It is general information, not tax advice; your tax or BAS agent can confirm how it applies to you.</p>
 
 <h2>Who must lodge a TPAR?</h2>
 <p>The taxable payments reporting system covers businesses that pay contractors for these services:</p>
@@ -519,7 +519,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
       "Class 2 National Insurance in 2026/27: no longer compulsory, the £3.65 voluntary rate, the £7,105 threshold, the April 2026 abroad change and who should pay.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: ["class-4-national-insurance", "how-to-register-as-self-employed-uk", "self-assessment-tax-return-uk"],
     faqs: [
@@ -547,7 +547,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>Class 2 National Insurance is no longer a tax most sole traders pay. Since 6 April 2024, self-employed people with profits at or above the small profits threshold (£7,105 for 2026/27) are treated as having paid it, so they get State Pension credit for free, while those below the threshold can choose to pay voluntary Class 2 at £3.65 a week. From 6 April 2026, a further change removed voluntary Class 2 for most people living or working abroad.</p>
 
-<p>If you are self-employed in the UK, the practical question is no longer "how much Class 2 do I owe?" but "should I pay voluntarily, and does anything need to change on my tax return?" This guide explains the current rules, the April 2026 change for people abroad, who should pay, a worked example, and how Class 2 fits with Class 4. It is general information, not tax or financial advice; for your situation, check your National Insurance record on GOV.UK or speak to an accountant.</p>
+<p>If you are self-employed in the UK, the practical question is no longer "how much Class 2 do I owe?" but "should I pay voluntarily, and does anything need to change on my tax return?" The article below explains the current rules, the April 2026 change for people abroad, who should pay, a worked example, and how Class 2 fits with Class 4. It is general information, not tax or financial advice; for your situation, check your National Insurance record on GOV.UK or speak to an accountant.</p>
 
 <h2>What is Class 2 National Insurance?</h2>
 <p>National Insurance contributions build entitlement to the State Pension and some contributory benefits. Self-employed people historically paid two classes:</p>
@@ -610,7 +610,7 @@ export const INTL_TAX_2026_POSTS: PostDraft[] = [
 </tbody></table>
 <p>Aisha has no job and no credits, so she ticks the voluntary Class 2 option on her return: £189.80 for a qualifying year. Ben and Chloe do nothing about Class 2, because their profits are above the threshold and the qualifying year is credited automatically. Note how much depends on the profit figure: if Aisha's allowable expenses were overstated, she might wrongly fall below the threshold, so accurate invoices and expense records matter. Our guide to <a href="/blog/allowable-expenses-self-employed-uk">allowable expenses for the self-employed</a> shows what counts.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Paying voluntary Class 2 when not needed,</strong> because the year already counts through employment or credits.</li>
 <li><strong>Assuming you can still pay Class 2 from abroad</strong> after April 2026.</li>

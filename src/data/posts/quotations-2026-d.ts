@@ -8,7 +8,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
       "Landscaping estimate template for installs and maintenance: measuring beds and sod, material quantities, labor, a filled sample, seasonal terms and validity.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bill-of-quantities-format",
       "landscaping-invoice-template",
@@ -39,7 +39,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>landscaping estimate template</strong> is the document that turns a site walk into a priced plan: what you will remove, what you will install, how much material it takes and what the client pays. Because landscaping mixes labor, bulk materials, plants and equipment, a clear estimate shows quantities and units on every line, so the client can see why 6 cubic yards of mulch costs what it does.</p>
 
-<p>This guide covers measuring and material math, the line items for installs and maintenance, a filled-in sample for a front-yard refresh, and the seasonal and warranty terms that keep landscaping jobs profitable.</p>
+<p>This article covers measuring and material math, the line items for installs and maintenance, a filled-in sample for a front-yard refresh, and the seasonal and warranty terms that keep landscaping jobs profitable.</p>
 
 <h2>Types of landscaping estimates</h2>
 <ul>
@@ -162,7 +162,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
       "A plumbing estimate template for repairs and installs: flat-rate vs time and materials, parts lines, a water heater sample with math, permits and key terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "job-sheet-template",
       "plumbing-invoice-template",
@@ -193,7 +193,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>A leaking water heater, a slow drain in a basement, a kitchen remodel that needs new supply lines: each one starts with a <strong>plumbing estimate template</strong> that tells the customer what is wrong, what you propose and what it costs. The best plumbing estimates separate labor from parts, name the fixtures, flag permits and explain what happens if you open a wall and find more damage.</p>
 
-<p>This guide covers the two main pricing methods, the fields a plumbing estimate should carry, a worked water heater replacement sample, and the terms that protect you on jobs where the full picture only appears once work starts.</p>
+<p>This post covers the two main pricing methods, the fields a plumbing estimate should carry, a worked water heater replacement sample, and the terms that protect you on jobs where the full picture only appears once work starts.</p>
 
 <h2>Plumbing estimate vs quote</h2>
 <p>An estimate is your best calculation of the likely cost; a quote is a firm price. In plumbing the distinction matters, because so much of the system is hidden. A common approach is to quote fixed prices for clear-cut tasks and estimate the rest with a cap. If customers are confused by the terms, our explainer on <a href="/blog/quote-vs-estimate">quotes versus estimates</a> is a useful link to send them.</p>
@@ -285,7 +285,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
 </ul>
 <p>Adapt a full set of clauses from our <a href="/blog/quotation-terms-and-conditions">quotation terms and conditions</a> guide.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li>One line reading "replace water heater - $2,100" with no parts list, which makes price shopping against you easy.</li>
 <li>Leaving out permits and disposal, then adding them to the invoice.</li>
@@ -309,7 +309,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
       "Electrical estimate template for service upgrades and rewiring: per-device and per-hour pricing, a 200A panel sample with math, permits, code and terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bill-of-quantities-format",
       "electrician-invoice-template",
@@ -340,7 +340,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>Electrical customers rarely know what a load calculation or an AFCI breaker is, but they can read a clear list of what you will install and what it costs. An <strong>electrical estimate template</strong> provides that list: the scope, every major material, labor, permits and the terms that cover what an inspector or an opened wall might reveal. Done well, it also shows the customer you are licensed and working to code.</p>
 
-<p>This guide explains how electricians price work, the fields to include, a filled-in sample for a 200-amp service upgrade, and variations for EV chargers, rewiring and commercial projects.</p>
+<p>This article explains how electricians price work, the fields to include, a filled-in sample for a 200-amp service upgrade, and variations for EV chargers, rewiring and commercial projects.</p>
 
 <h2>Three ways to price electrical work</h2>
 <ol>
@@ -429,7 +429,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
 <li><strong>Change orders:</strong> any added device or circuit is written up and approved first; see our guide on <a href="/blog/scope-creep-change-order">controlling scope creep with change orders</a>.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li>Not recording the existing panel size and condition, which explains the price.</li>
 <li>Forgetting permit lead times in the schedule.</li>
@@ -452,7 +452,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
       "HVAC estimate template for replacements, repairs and maintenance: load sizing, equipment and labor lines, a heat pump sample with math, tax credits and terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "amc-invoice-format",
@@ -484,7 +484,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>When an air conditioner dies in July or a furnace fails in January, the customer will often decide on a replacement within a day. An <strong>HVAC estimate template</strong> that clearly shows the recommended equipment, why it is the right size, every installation line and the total gives them the confidence to sign quickly. It also protects you, because the scope is written down before you order a $5,000 unit.</p>
 
-<p>This guide covers the fields an HVAC estimate needs, how to present good-better-best options, a worked heat pump replacement sample, repair and maintenance variations, and the 2026 position on federal tax credits.</p>
+<p>The article below covers the fields an HVAC estimate needs, how to present good-better-best options, a worked heat pump replacement sample, repair and maintenance variations, and the 2026 position on federal tax credits.</p>
 
 <h2>Types of HVAC estimates</h2>
 <ul>
@@ -604,7 +604,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
       "Auto repair estimate template with vehicle details, labor hours, part types, shop supplies, a brake job sample with math, customer approval and state rules.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "auto-parts-invoice-template",
@@ -636,7 +636,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>A customer drops off a car with a grinding noise from the front wheels. Before a technician touches a bolt, the shop needs an <strong>auto repair estimate template</strong> filled in with the vehicle details, what was found, what will be replaced, the parts and labor cost and the customer's signature. In several states that written estimate is a legal requirement, and everywhere it is the document that stops "I never agreed to that" at pickup.</p>
 
-<p>This guide covers the fields an auto repair estimate needs, how labor and parts are priced, a filled-in brake job sample, how to handle additional work found mid-repair, and the state rules shops should know about.</p>
+<p>What follows covers the fields an auto repair estimate needs, how labor and parts are priced, a filled-in brake job sample, how to handle additional work found mid-repair, and the state rules shops should know about.</p>
 
 <h2>What an auto repair estimate is</h2>
 <p>An auto repair estimate is a written statement of the repairs a shop proposes and their expected cost, given to the customer for approval before work starts. Once signed, it becomes the authorization for the repair order. The final document, the invoice, must then match what was approved plus any additional work the customer agreed to. The <a href="/blog/auto-repair-invoice-template">auto repair invoice template</a> shows that final step.</p>
@@ -730,7 +730,7 @@ export const QUOTATIONS_2026_D_POSTS: PostDraft[] = [
 <li><strong>Body shops:</strong> estimates are often prepared for insurers, with panel-by-panel labor (body, refinish, mechanical) and paint materials. Keep the customer's authorization separate from the insurer's approval.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li>Not recording the odometer and VIN, which matter for warranty and disputes.</li>
 <li>Combining parts and labor into one price per job.</li>

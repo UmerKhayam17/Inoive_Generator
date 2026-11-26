@@ -8,7 +8,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       "Interim invoice vs final invoice: when to bill for work in progress, how to deduct earlier payments and retention, with a worked example and a checklist.",
     category: "comparisons",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "aia-g702-g703-billing",
       "construction-invoice-guide",
@@ -58,9 +58,9 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An interim invoice bills for part of a project while work is still in progress, based on work completed, a milestone or a schedule of payments. A final invoice is issued when the job is finished: it shows the full contract value, deducts every interim invoice already billed, releases any retention and asks for the remaining balance.</p>
+<p>An interim invoice bills for part of a project while work is still in progress, based on work completed, a milestone or a schedule of payments. A final invoice is issued when the job is finished: it shows the full contract value, deducts every interim invoice already billed, releases any retention and asks for the remaining balance.</p>
 
-<p>Long jobs rarely wait until the end to get paid. Builders, consultants, agencies and software developers all bill along the way, and the way you structure those interim invoices decides whether the final invoice is a clean close-out or a month of reconciliation emails. This guide compares the two documents side by side and walks through a worked example with real numbers. You can produce both types in our <a href="/invoice-generator">free invoice generator</a> by changing the line descriptions and using the amount-paid field.</p>
+<p>Long jobs rarely wait until the end to get paid. Builders, consultants, agencies and software developers all bill along the way, and the way you structure those interim invoices decides whether the final invoice is a clean close-out or a month of reconciliation emails. This article compares the two documents side by side and walks through a worked example with real numbers. You can produce both types in our <a href="/invoice-generator">free invoice generator</a> by changing the line descriptions and using the amount-paid field.</p>
 
 <h2>What is an interim invoice?</h2>
 <p>An interim invoice is a bill for a portion of a larger contract, issued before the work is complete. The word "interim" simply means "in the meantime". Depending on your industry you will also hear it called a progress invoice, a progress billing, a stage payment invoice or an interim payment application.</p>
@@ -176,7 +176,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       "How a self billing invoice works under HMRC rules: the written self-billing agreement, mandatory VAT wording, records to keep, an example and EU rules compared.",
     category: "invoicing-basics",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: ["vat-invoice-guide", "remittance-advice", "sole-trader-invoice-uk"],
     faqs: [
@@ -222,9 +222,9 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A self billing invoice is an invoice the customer prepares on behalf of the supplier, then sends to the supplier with payment. In the UK it is allowed for VAT when both parties sign a written self-billing agreement, the invoice shows the supplier's VAT details and the statement "The VAT shown is your output tax due to HMRC", and the customer keeps proper records.</p>
+<p>A self billing invoice is an invoice the customer prepares on behalf of the supplier, then sends to the supplier with payment. In the UK it is allowed for VAT when both parties sign a written self-billing agreement, the invoice shows the supplier's VAT details and the statement "The VAT shown is your output tax due to HMRC", and the customer keeps proper records.</p>
 
-<p>Self-billing flips the usual invoicing flow. Instead of waiting for dozens of suppliers to send invoices in different formats, the customer, who already knows what was delivered, raises the invoice itself. It is common with hauliers, growers, scrap metal dealers, subcontractors, publishers paying royalties and platforms paying sellers. This guide explains the HMRC rules, what the agreement must say, what the invoice must show and how the EU approach compares. If you need a standard UK VAT invoice instead, see our <a href="/blog/vat-invoice-guide">VAT invoice guide</a>.</p>
+<p>Self-billing flips the usual invoicing flow. Instead of waiting for dozens of suppliers to send invoices in different formats, the customer, who already knows what was delivered, raises the invoice itself. It is common with hauliers, growers, scrap metal dealers, subcontractors, publishers paying royalties and platforms paying sellers. The article below explains the HMRC rules, what the agreement must say, what the invoice must show and how the EU approach compares. If you need a standard UK VAT invoice instead, see our <a href="/blog/vat-invoice-guide">VAT invoice guide</a>.</p>
 
 <h2>What is a self billing invoice?</h2>
 <p>A self-billing invoice (also written self billing invoice or self-billed invoice) is a VAT invoice issued by the customer for goods or services it has received from a supplier. The customer calculates the amount, issues the invoice in the supplier's name, pays it and sends a copy to the supplier. The supplier records the invoice as its own sale and accounts for any VAT shown on it.</p>
@@ -340,7 +340,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       "How to make a partial payment invoice: show amount paid and balance due, split a bill into installments, record short payments and avoid double billing.",
     category: "invoicing-basics",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "advance-payment-receipt",
       "progress-billing",
@@ -394,7 +394,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A partial payment invoice shows the invoice total, each amount the client has already paid with its date, and the balance due that remains. Keep the original invoice number, add an "Amount paid" line under the total, show "Balance due" in bold, and restate the due date for the remainder or the agreed installment schedule.</p>
+<p>A partial payment invoice shows the invoice total, each amount the client has already paid with its date, and the balance due that remains. Keep the original invoice number, add an "Amount paid" line under the total, show "Balance due" in bold, and restate the due date for the remainder or the agreed installment schedule.</p>
 
 <p>Clients pay in parts for many reasons: a deposit up front, an agreed payment plan, a disputed line held back or simply a short payment. Whatever the reason, your invoice needs to show exactly what has been received and what is still owed, or you will end up chasing the wrong figure. Our <a href="/invoice-generator">free invoice generator</a> has an "Amount already paid" field that subtracts payments from the total and shows the balance due automatically.</p>
 
@@ -503,7 +503,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       "What an invoice reference number is, how it differs from an invoice number, payment references, India's IRN and ZATCA UUIDs, with formats and examples.",
     category: "invoicing-basics",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quotation-number-format", "invoice-numbering-system", "po-number-on-invoice", "india-e-invoice-limit"],
     faqs: [
       {
@@ -548,9 +548,9 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice reference number is the unique code that identifies an invoice, most often the invoice number itself, such as INV-2026-0142. The term is also used for related codes on the same document: the customer's PO or job reference, the payment reference to quote on a bank transfer, and government-issued IDs such as India's IRN or a ZATCA UUID.</p>
+<p>An invoice reference number is the unique code that identifies an invoice, most often the invoice number itself, such as INV-2026-0142. The term is also used for related codes on the same document: the customer's PO or job reference, the payment reference to quote on a bank transfer, and government-issued IDs such as India's IRN or a ZATCA UUID.</p>
 
-<p>Because "reference number" means different things to different people, it causes a surprising number of payment delays. A supplier asks for "the reference", the client quotes their own PO number, and the payment sits unmatched. This guide sorts out the terms, shows formats that work, and explains where the government-issued references fit. You can add an invoice number and any references in our <a href="/invoice-generator">free invoice generator</a>, and the <a href="/tools/invoice-number-generator">invoice number generator</a> suggests a format.</p>
+<p>Because "reference number" means different things to different people, it causes a surprising number of payment delays. A supplier asks for "the reference", the client quotes their own PO number, and the payment sits unmatched. The article below sorts out the terms, shows formats that work, and explains where the government-issued references fit. You can add an invoice number and any references in our <a href="/invoice-generator">free invoice generator</a>, and the <a href="/tools/invoice-number-generator">invoice number generator</a> suggests a format.</p>
 
 <h2>What is an invoice reference number?</h2>
 <p>In everyday use, the invoice reference number is the identifier the seller gives to an invoice so that both sides can find it later. Tax rules in most countries require every invoice to carry a unique, sequential number; the UK's VAT rules, the EU VAT Directive and GST regimes all include it among the mandatory fields. That number is the reference accounts payable will use when they approve and pay your bill, and the reference you will search for when a payment arrives.</p>
@@ -651,7 +651,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       "How to make a prorated invoice: pro rata calculation methods for rent, subscriptions and retainers, daily rate formulas, worked examples and common mistakes.",
     category: "invoicing-basics",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "saas-subscription-invoice-template",
       "usage-based-billing-invoice",
@@ -702,7 +702,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A prorated invoice charges only for the part of a billing period actually used. To calculate it, find the daily rate (the period price divided by the days in that period) and multiply it by the days used. For example, $1,500 monthly rent for 13 days of a 30-day month is $1,500 ÷ 30 × 13 = $650.</p>
+<p>A prorated invoice charges only for the part of a billing period actually used. To calculate it, find the daily rate (the period price divided by the days in that period) and multiply it by the days used. For example, $1,500 monthly rent for 13 days of a 30-day month is $1,500 ÷ 30 × 13 = $650.</p>
 
 <p>Proration comes up whenever a recurring charge does not line up neatly with your billing cycle: a tenant moving in mid-month, a client upgrading a subscription, a retainer starting on the 15th or a contract ending early. The maths is simple, but the method you choose changes the answer, so it is worth agreeing it up front. Once you have the figure, our <a href="/invoice-generator">free invoice generator</a> lets you show the full price, the period covered and the prorated amount on one line.</p>
 
@@ -825,7 +825,7 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       "How to issue a foreign currency invoice: choosing USD or local currency, showing the exchange rate, UK and EU rules for VAT in foreign currency, and FX gains.",
     category: "invoicing-basics",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "invoicing-in-usd-pakistan-india",
@@ -877,9 +877,9 @@ export const BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A foreign currency invoice is an invoice priced in a currency other than your own, such as a UK freelancer billing in USD. Choose the currency in the contract, write the ISO code next to every amount, state the amount due in one currency only, and, where VAT applies, show the VAT in the local currency using an accepted exchange rate.</p>
+<p>A foreign currency invoice is an invoice priced in a currency other than your own, such as a UK freelancer billing in USD. Choose the currency in the contract, write the ISO code next to every amount, state the amount due in one currency only, and, where VAT applies, show the VAT in the local currency using an accepted exchange rate.</p>
 
-<p>Billing in another currency can win you clients who want predictable costs, but it moves currency risk and conversion fees onto your side of the table. It also brings tax rules that many freelancers miss, especially for VAT. This guide covers which currency to bill in, how to show exchange rates, the UK and EU rules on VAT in foreign currency, and how to account for exchange gains and losses. For the broader topic of tax, contracts and payments across borders, see our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a>.</p>
+<p>Billing in another currency can win you clients who want predictable costs, but it moves currency risk and conversion fees onto your side of the table. It also brings tax rules that many freelancers miss, especially for VAT. The article below covers which currency to bill in, how to show exchange rates, the UK and EU rules on VAT in foreign currency, and how to account for exchange gains and losses. For the broader topic of tax, contracts and payments across borders, see our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a>.</p>
 
 <h2>What is a foreign currency invoice?</h2>
 <p>A foreign currency invoice is any invoice where the amount due is stated in a currency other than the currency you keep your books in. A US agency invoicing a German client in euros, a Pakistani developer billing an American company in USD and a UK consultant billing a Dubai client in dirhams all issue foreign currency invoices. The invoice is otherwise identical to a domestic one; the differences are in the currency labels, the exchange rate notes and how you record it.</p>

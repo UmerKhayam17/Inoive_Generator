@@ -8,7 +8,7 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       "Learn what operating expenses are, see common OpEx examples, use the formula with a worked example, and avoid the classification mistakes that distort profit.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-calculate-net-income",
       "capex-vs-opex",
@@ -54,9 +54,9 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Operating expenses (OpEx) are the costs of running a business day to day that are not part of the direct cost of the goods or services sold, such as rent, salaries, software, marketing and insurance. The basic formula is: operating expenses = revenue − cost of goods sold − operating profit.</p>
+<p>Operating expenses (OpEx) are the costs of running a business day to day that are not part of the direct cost of the goods or services sold, such as rent, salaries, software, marketing and insurance. The basic formula is: operating expenses = revenue − cost of goods sold − operating profit.</p>
 
-<p>Every business has a set of costs that keep the lights on whether it sells one unit or a thousand. Knowing exactly what those costs are, and how they compare with revenue, is one of the fastest ways to understand whether a business can grow profitably. This guide defines OpEx in plain language, lists common examples by category, shows two ways to calculate the total with a worked example, and explains the classification mistakes that make profit look better or worse than it really is.</p>
+<p>Every business has a set of costs that keep the lights on whether it sells one unit or a thousand. Knowing exactly what those costs are, and how they compare with revenue, is one of the fastest ways to understand whether a business can grow profitably. The article below defines OpEx in plain language, lists common examples by category, shows two ways to calculate the total with a worked example, and explains the classification mistakes that make profit look better or worse than it really is.</p>
 
 <p>A quick note on scope: our <a href="/invoice-generator">free invoice generator</a> creates PDF invoices in your browser. It does not track spending or produce financial reports, so for the calculations below you will use your bookkeeping software or a spreadsheet.</p>
 
@@ -194,7 +194,7 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       "Learn how to calculate depreciation with straight-line, declining balance and units-of-production methods, worked examples, and US and UK tax notes for 2026.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "equipment-financing",
       "standard-mileage-vs-actual-expenses",
@@ -242,9 +242,9 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Here is how to calculate depreciation with the straight-line method: subtract the asset's salvage value from its cost and divide by its useful life: (cost − salvage value) ÷ useful life = annual depreciation. Declining balance and units-of-production methods spread the same cost differently, front-loading it or tying it to actual use.</p>
+<p>Here is how to calculate depreciation with the straight-line method: subtract the asset's salvage value from its cost and divide by its useful life: (cost − salvage value) ÷ useful life = annual depreciation. Declining balance and units-of-production methods spread the same cost differently, front-loading it or tying it to actual use.</p>
 
-<p>When you buy a laptop, a van or a piece of machinery, the cost does not belong to a single month. The asset helps you earn revenue for years, so accounting spreads its cost across that period. This guide explains how to calculate depreciation step by step using the three most common methods, with a worked example for each, plus a comparison table, a checklist and the mistakes that trip up small businesses. It finishes with short notes on US tax depreciation (MACRS and Section 179) and UK capital allowances.</p>
+<p>When you buy a laptop, a van or a piece of machinery, the cost does not belong to a single month. The asset helps you earn revenue for years, so accounting spreads its cost across that period. The article below explains how to calculate depreciation step by step using the three most common methods, with a worked example for each, plus a comparison table, a checklist and the mistakes that trip up small businesses. It finishes with short notes on US tax depreciation (MACRS and Section 179) and UK capital allowances.</p>
 
 <p>Depreciation is a bookkeeping and tax topic, so you will do these calculations in a spreadsheet or accounting software. Our <a href="/invoice-generator">free invoice generator</a> builds PDF invoices; it does not keep asset registers or books.</p>
 
@@ -361,7 +361,7 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       "Use the ROI formula to calculate return on investment for equipment, marketing and hires, with worked examples, annualized ROI and the mistakes to avoid.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-lifetime-value",
       "break-even-point",
@@ -403,9 +403,9 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The ROI formula is ROI = (net return ÷ cost of investment) × 100, where net return is the total gain minus the cost. Spend $10,000 and get $13,000 back and your return on investment is ($13,000 − $10,000) ÷ $10,000 × 100 = 30%. Annualize it to compare investments of different lengths.</p>
+<p>The ROI formula is ROI = (net return ÷ cost of investment) × 100, where net return is the total gain minus the cost. Spend $10,000 and get $13,000 back and your return on investment is ($13,000 − $10,000) ÷ $10,000 × 100 = 30%. Annualize it to compare investments of different lengths.</p>
 
-<p>Small businesses make investment decisions all the time: a new piece of equipment, a marketing campaign, a software tool, a first hire. Return on investment (ROI) is the simplest way to compare those choices on the same scale. This guide explains the formula, shows how to define gains and costs honestly, works through three examples with the arithmetic shown, covers annualized ROI and related metrics, and lists the mistakes that make ROI figures misleading.</p>
+<p>Small businesses make investment decisions all the time: a new piece of equipment, a marketing campaign, a software tool, a first hire. Return on investment (ROI) is the simplest way to compare those choices on the same scale. What follows explains the formula, shows how to define gains and costs honestly, works through three examples with the arithmetic shown, covers annualized ROI and related metrics, and lists the mistakes that make ROI figures misleading.</p>
 
 <p>One note before you start: the numbers you need come from your books, bank records and invoices. Our <a href="/invoice-generator">free invoice generator</a> creates PDF invoices in your browser, but it does not calculate ROI or keep financial records, so use a spreadsheet for the calculations below.</p>
 
@@ -550,7 +550,7 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       "Learn how to price a product step by step: calculate true unit cost, compare 7 pricing strategies with worked examples, and test prices without losing margin.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "print-on-demand-business",
       "how-to-start-a-candle-business",
@@ -600,9 +600,9 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Here is how to price a product: first calculate its full unit cost, including materials, labor, packaging, fees and a share of overhead. Add a markup to set your minimum price, check what competitors charge, then position your price according to the value customers see. Test, measure margin and adjust.</p>
+<p>Here is how to price a product: first calculate its full unit cost, including materials, labor, packaging, fees and a share of overhead. Add a markup to set your minimum price, check what competitors charge, then position your price according to the value customers see. Test, measure margin and adjust.</p>
 
-<p>Pricing is one of the few decisions that changes profit immediately. Set a price too low and every sale quietly loses money once overhead is counted; set it too high and customers walk away. This guide explains how to price a product in a practical sequence: work out what it really costs, compare seven common pricing strategies with worked examples, check the result against your break-even point, and avoid the mistakes that most often erode margin.</p>
+<p>Pricing is one of the few decisions that changes profit immediately. Set a price too low and every sale quietly loses money once overhead is counted; set it too high and customers walk away. The article below explains how to price a product in a practical sequence: work out what it really costs, compare seven common pricing strategies with worked examples, check the result against your break-even point, and avoid the mistakes that most often erode margin.</p>
 
 <p>Once you have a price, you will need to bill it correctly. Our <a href="/invoice-generator">free invoice generator</a> builds professional PDF invoices in your browser with line items, discounts and tax. It does not set prices or track inventory for you, so the analysis below is yours to run in a spreadsheet.</p>
 
@@ -738,7 +738,7 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       "Build an inventory spreadsheet in Excel or Google Sheets with our column template, reorder point and safety stock formulas, FIFO costing and a setup checklist.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "stock-register-format",
       "inventory-turnover-ratio",
@@ -781,9 +781,9 @@ export const BUSINESS_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An inventory spreadsheet tracks each product's SKU, cost, quantity on hand and reorder point in one row, with a separate log of stock movements. Formulas calculate stock levels, flag items to reorder using reorder point = (daily usage × lead time) + safety stock, and total inventory value at cost.</p>
+<p>An inventory spreadsheet tracks each product's SKU, cost, quantity on hand and reorder point in one row, with a separate log of stock movements. Formulas calculate stock levels, flag items to reorder using reorder point = (daily usage × lead time) + safety stock, and total inventory value at cost.</p>
 
-<p>Before paying for inventory software, many small businesses start with a spreadsheet, and for good reason: it is free, flexible and easy to understand. Built carefully, it can tell you what you have, what it is worth and when to reorder. Built carelessly, it becomes a list of numbers nobody trusts. This guide gives you a column-by-column inventory management spreadsheet template for Excel or Google Sheets, the formulas for reorder points and safety stock, a FIFO costing example, a setup checklist and the mistakes to avoid.</p>
+<p>Before paying for inventory software, many small businesses start with a spreadsheet, and for good reason: it is free, flexible and easy to understand. Built carefully, it can tell you what you have, what it is worth and when to reorder. Built carelessly, it becomes a list of numbers nobody trusts. The article below gives you a column-by-column inventory management spreadsheet template for Excel or Google Sheets, the formulas for reorder points and safety stock, a FIFO costing example, a setup checklist and the mistakes to avoid.</p>
 
 <p>A note on scope: our <a href="/invoice-generator">free invoice generator</a> creates PDF invoices in your browser. It does not track stock or connect to a spreadsheet, so you will update inventory separately when you buy and sell.</p>
 

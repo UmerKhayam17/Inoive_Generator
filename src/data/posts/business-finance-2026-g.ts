@@ -8,7 +8,7 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       "Small business insurance explained: general liability, professional liability, BOP, workers comp and cyber, with 2026 median costs and a checklist to buy right.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-continuity-plan",
       "workers-compensation-insurance",
@@ -50,9 +50,9 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Business insurance is a set of policies that pay for claims, lawsuits and losses your business could not easily absorb. Most small businesses start with general liability, add professional liability if they give advice or services, carry workers' compensation once they hire, and often bundle liability and property into a business owner's policy (BOP).</p>
+<p>Business insurance is a set of policies that pay for claims, lawsuits and losses your business could not easily absorb. Most small businesses start with general liability, add professional liability if they give advice or services, carry workers' compensation once they hire, and often bundle liability and property into a business owner's policy (BOP).</p>
 
-<p>Small business insurance is one of those costs owners put off until a client contract or a landlord demands a certificate. This guide explains each common policy in plain language, what it covers and does not cover, what policies typically cost in 2026 according to a named data source, and how to decide what you actually need. It ends with a buying checklist and the mistakes that lead to denied claims.</p>
+<p>Small business insurance is one of those costs owners put off until a client contract or a landlord demands a certificate. The article below explains each common policy in plain language, what it covers and does not cover, what policies typically cost in 2026 according to a named data source, and how to decide what you actually need. It ends with a buying checklist and the mistakes that lead to denied claims.</p>
 
 <h2>What is business insurance?</h2>
 <p>Business insurance (also called commercial insurance) transfers specific financial risks from your business to an insurer in exchange for a premium. Each policy covers defined events, up to defined limits, minus a deductible. No single policy covers everything, which is why insurers sell bundles and why it helps to think in terms of risks rather than product names.</p>
@@ -190,7 +190,7 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       "Workers comp insurance explained: state requirements (including the Texas opt-out), how premiums are priced per $100 of payroll, contractors and audits.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["employee-handbook-template", "business-insurance", "hiring-your-first-employee", "employer-payroll-taxes"],
     faqs: [
       {
@@ -227,9 +227,9 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Workers comp insurance pays medical bills and lost wages for employees injured on the job and protects the employer from most related lawsuits. Nearly every state requires it once you hire, with Texas the main exception, where private employers may opt out. Premiums are priced per $100 of payroll, based on each job's class code and your claims history.</p>
+<p>Workers comp insurance pays medical bills and lost wages for employees injured on the job and protects the employer from most related lawsuits. Nearly every state requires it once you hire, with Texas the main exception, where private employers may opt out. Premiums are priced per $100 of payroll, based on each job's class code and your claims history.</p>
 
-<p>Workers' compensation is often the first insurance a growing small business is legally required to carry. It is also one of the most confusing: rules are set by each state, rates depend on job classifications, and the bill is adjusted after the policy year by an audit. This guide covers who needs workers comp insurance, how premiums are calculated with a worked example, how contractors fit in, and how to avoid the mistakes that lead to fines and surprise audit bills.</p>
+<p>Workers' compensation is often the first insurance a growing small business is legally required to carry. It is also one of the most confusing: rules are set by each state, rates depend on job classifications, and the bill is adjusted after the policy year by an audit. What follows covers who needs workers comp insurance, how premiums are calculated with a worked example, how contractors fit in, and how to avoid the mistakes that lead to fines and surprise audit bills.</p>
 
 <h2>What is workers compensation insurance?</h2>
 <p>Workers' compensation is a no-fault system created by state law. When an employee is injured or becomes ill because of their job, the policy pays for medical care, a portion of lost wages, rehabilitation and, in the worst cases, death benefits to dependents. In exchange, the employee generally gives up the right to sue the employer for negligence. This trade-off is called the exclusive remedy rule.</p>
@@ -353,7 +353,7 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       "Small business grants in 2026: federal SBIR/STTR, state and local programs, private grant contests, how to apply on Grants.gov and how to spot grant scams.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "small-business-grants-for-women",
       "sba-loans",
@@ -395,9 +395,9 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Small business grants are funds you do not repay, awarded by government agencies, nonprofits or companies for specific purposes. Real options include federal SBIR and STTR research awards, state and local economic development grants, and private grant contests. Grants are competitive and project-specific, and anyone asking you to pay a fee to receive one is likely running a scam.</p>
+<p>Small business grants are funds you do not repay, awarded by government agencies, nonprofits or companies for specific purposes. Real options include federal SBIR and STTR research awards, state and local economic development grants, and private grant contests. Grants are competitive and project-specific, and anyone asking you to pay a fee to receive one is likely running a scam.</p>
 
-<p>Free money is the most searched funding idea and the most misunderstood. There is no general federal grant for starting a business, but there are real programs worth applying for if your business fits. This guide covers where small business grants actually come from in 2026, how the SBIR and STTR programs work after their reauthorization, how to apply through Grants.gov and SAM.gov, a realistic worked example, and how to avoid grant scams.</p>
+<p>Free money is the most searched funding idea and the most misunderstood. There is no general federal grant for starting a business, but there are real programs worth applying for if your business fits. The article below covers where small business grants actually come from in 2026, how the SBIR and STTR programs work after their reauthorization, how to apply through Grants.gov and SAM.gov, a realistic worked example, and how to avoid grant scams.</p>
 
 <h2>What is a small business grant?</h2>
 <p>A grant is an award of money given for a specific purpose, with conditions on how it is spent and reported, that does not need to be repaid if you meet those conditions. That makes it different from a loan, which must be repaid with interest, and from equity investment, which gives up ownership.</p>
@@ -524,7 +524,7 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       "Business credit card guide: how they work, personal guarantees, credit reporting, rewards, fees and when a line of credit is better, with a cost example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["business-line-of-credit", "business-credit-score", "net-30-vendor-accounts"],
     faqs: [
       {
@@ -561,9 +561,9 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A business credit card is a revolving credit account issued in your business's name, used for business purchases and repaid monthly. Most small business cards require the owner's personal guarantee, report to business credit bureaus and offer rewards or employee cards. Pay the full statement balance each month and the card is low cost; carry a balance and it becomes expensive financing.</p>
+<p>A business credit card is a revolving credit account issued in your business's name, used for business purchases and repaid monthly. Most small business cards require the owner's personal guarantee, report to business credit bureaus and offer rewards or employee cards. Pay the full statement balance each month and the card is low cost; carry a balance and it becomes expensive financing.</p>
 
-<p>For most small businesses, a business credit card is the first credit line they ever open. It can keep spending organized, earn rewards on costs you already pay, and stretch your cash between paying suppliers and getting paid by clients. It can also quietly become high-interest debt. This guide explains how business credit cards work, how they differ from personal cards and from a line of credit, a worked cost example, and how to use one well.</p>
+<p>For most small businesses, a business credit card is the first credit line they ever open. It can keep spending organized, earn rewards on costs you already pay, and stretch your cash between paying suppliers and getting paid by clients. It can also quietly become high-interest debt. This post explains how business credit cards work, how they differ from personal cards and from a line of credit, a worked cost example, and how to use one well.</p>
 
 <h2>What is a business credit card and how does it work?</h2>
 <p>A business credit card works like a personal card: the issuer gives you a credit limit, you make purchases, you receive a monthly statement, and you pay at least the minimum by the due date. If you pay the full statement balance by the due date, you usually pay no interest on purchases because of the grace period. If you carry a balance, interest accrues at the card's APR.</p>
@@ -681,7 +681,7 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       "Inventory accounting explained: FIFO, LIFO, weighted average and specific ID with a worked example, perpetual vs periodic systems and IRS small business rules.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cost-of-goods-sold", "inventory-turnover-ratio", "inventory-management-spreadsheet"],
     faqs: [
       {
@@ -718,9 +718,9 @@ export const BUSINESS_FINANCE_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Inventory accounting is how a business values the goods it holds for sale and decides which costs move to cost of goods sold when items are sold. The main inventory costing methods are FIFO (first in, first out), LIFO (last in, first out), weighted average and specific identification. The choice changes reported profit, taxes and the balance sheet when purchase prices change.</p>
+<p>Inventory accounting is how a business values the goods it holds for sale and decides which costs move to cost of goods sold when items are sold. The main inventory costing methods are FIFO (first in, first out), LIFO (last in, first out), weighted average and specific identification. The choice changes reported profit, taxes and the balance sheet when purchase prices change.</p>
 
-<p>If you sell physical products, inventory is often your biggest asset and your biggest expense. Getting inventory accounting right decides whether your gross margin is real, whether your tax return is correct, and whether a lender trusts your balance sheet. This guide explains each inventory costing method with one worked example, compares perpetual and periodic systems, covers the IRS rules for small businesses, and lists the mistakes that distort profit.</p>
+<p>If you sell physical products, inventory is often your biggest asset and your biggest expense. Getting inventory accounting right decides whether your gross margin is real, whether your tax return is correct, and whether a lender trusts your balance sheet. This article explains each inventory costing method with one worked example, compares perpetual and periodic systems, covers the IRS rules for small businesses, and lists the mistakes that distort profit.</p>
 
 <h2>What is inventory accounting?</h2>
 <p>Inventory accounting tracks the cost of goods you buy or make for resale, from purchase through sale. It answers two questions every period:</p>

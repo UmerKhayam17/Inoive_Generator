@@ -9,7 +9,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "Pakistan",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "income-tax-return-pakistan-iris",
       "freelancer-tax-pakistan-2026",
@@ -50,9 +50,9 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The income tax slabs Pakistan uses for 2026-27 (tax year 2027) keep the first Rs 600,000 tax-free. Salaried individuals then pay 1%, 11%, 20%, 25%, 29%, 32% and 35% above Rs 7 million. Non-salaried individuals and AOPs are reported to keep the 15% to 45% scale. Rates apply from 1 July 2026.</p>
+<p>The income tax slabs Pakistan uses for 2026-27 (tax year 2027) keep the first Rs 600,000 tax-free. Salaried individuals then pay 1%, 11%, 20%, 25%, 29%, 32% and 35% above Rs 7 million. Non-salaried individuals and AOPs are reported to keep the 15% to 45% scale. Rates apply from 1 July 2026.</p>
 
-<p>The Federal Budget 2026-27 changed salaried tax more than any budget in recent years. The middle and upper bands were cut, two new bands were added, and the point where the 35% rate starts moved from Rs 4.1 million to Rs 7 million. This guide sets out the income tax slabs Pakistan applies for tax year 2027, explains who counts as salaried, and works through monthly and annual examples so you can check your own payslip. It also covers the slabs for business income and the surcharge rules, and it flags clearly where published figures are still unconfirmed.</p>
+<p>The Federal Budget 2026-27 changed salaried tax more than any budget in recent years. The middle and upper bands were cut, two new bands were added, and the point where the 35% rate starts moved from Rs 4.1 million to Rs 7 million. This article sets out the income tax slabs Pakistan applies for tax year 2027, explains who counts as salaried, and works through monthly and annual examples so you can check your own payslip. It also covers the slabs for business income and the surcharge rules, and it flags clearly where published figures are still unconfirmed.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. We compiled the slabs from published rate cards and reporting on the Finance Act 2026; we could not check every figure against the gazetted Act. Confirm the current rates on the <a href="https://www.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">Federal Board of Revenue website</a> or with a tax practitioner before you file or set payroll, and check the withholding statements in <a href="https://iris.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">IRIS</a> against your payslips.</p>
 
@@ -158,7 +158,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
 <li>Keep invoices, payslips and bank certificates for the year.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Applying the top rate to all income.</strong> Only the slice above each limit is taxed at that band's rate.</li>
 <li><strong>Using salaried rates on business income.</strong> If salary is 75% or less of taxable income, the much higher non-salaried scale usually applies.</li>
@@ -181,7 +181,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "Pakistan",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wealth-statement-pakistan",
       "how-to-pay-fbr-challan-psid",
@@ -228,9 +228,9 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To file an income tax return in Pakistan online, log in to FBR's IRIS portal or the Tax Asaan app, open the return for the tax year, enter income and tax withheld, complete the wealth statement, pay any balance through a PSID and submit. For tax year 2026, the 30 September deadline was extended to 31 October 2026.</p>
+<p>To file an income tax return in Pakistan online, log in to FBR's IRIS portal or the Tax Asaan app, open the return for the tax year, enter income and tax withheld, complete the wealth statement, pay any balance through a PSID and submit. For tax year 2026, the 30 September deadline was extended to 31 October 2026.</p>
 
-<p>Filing a return each year is what keeps you on the Active Taxpayer List, lowers the tax deducted on many transactions and lets you claim back excess withholding. The process looks intimidating the first time, but it follows the same pattern every year. This guide explains who must file an income tax return in Pakistan, the documents to gather, how to complete the IRIS form and the wealth statement step by step, how to pay tax due, and what happens if you miss the deadline. A worked example shows how a wealth reconciliation balances.</p>
+<p>Filing a return each year is what keeps you on the Active Taxpayer List, lowers the tax deducted on many transactions and lets you claim back excess withholding. The process looks intimidating the first time, but it follows the same pattern every year. This post explains who must file an income tax return in Pakistan, the documents to gather, how to complete the IRIS form and the wealth statement step by step, how to pay tax due, and what happens if you miss the deadline. A worked example shows how a wealth reconciliation balances.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. FBR changes the return forms, menus and deadlines each year. Use the official <a href="https://iris.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">IRIS portal</a>, check announcements on the <a href="https://www.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">FBR website</a>, and speak to a tax practitioner if your affairs are complex.</p>
 
@@ -323,7 +323,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
 <li>ATL status checked a few days after filing</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Leaving it to the last day.</strong> IRIS slows down near deadlines and payment confirmations can lag.</li>
 <li><strong>Ignoring the wealth statement.</strong> A return without a reconciled statement invites questions.</li>
@@ -345,7 +345,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "Pakistan",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-filer-pakistan",
       "income-tax-return-pakistan-iris",
@@ -387,16 +387,16 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The Active Taxpayer List (ATL) is FBR's list of people and businesses who filed their income tax return. Check your ATL status by texting ATL, a space and your 13-digit CNIC to 9966, or search by CNIC or NTN on FBR's website. Late filers must pay a surcharge, reportedly raised in 2026, to join.</p>
+<p>The Active Taxpayer List (ATL) is FBR's list of people and businesses who filed their income tax return. Check your ATL status by texting ATL, a space and your 13-digit CNIC to 9966, or search by CNIC or NTN on FBR's website. Late filers must pay a surcharge, reportedly raised in 2026, to join.</p>
 
-<p>Whether your name appears on the active taxpayer list affects how much tax banks, clients, property registrars and motor registration authorities deduct from you. For businesses, it also decides which withholding rate to apply when paying a supplier. This guide explains what the ATL is, how to check status by SMS and online, how and when you get on it, what the late-filing surcharge is after the Finance Act 2026, and what being a non-filer costs. A worked example shows the difference on a real invoice.</p>
+<p>Whether your name appears on the active taxpayer list affects how much tax banks, clients, property registrars and motor registration authorities deduct from you. For businesses, it also decides which withholding rate to apply when paying a supplier. This article explains what the ATL is, how to check status by SMS and online, how and when you get on it, what the late-filing surcharge is after the Finance Act 2026, and what being a non-filer costs. A worked example shows the difference on a real invoice.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. ATL rules, surcharges and withholding rates change with each Finance Act. Check the current position on the <a href="https://www.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">FBR website</a> and in <a href="https://iris.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">IRIS</a>, or with a tax practitioner.</p>
 
 <h2>What is the Active Taxpayer List?</h2>
 <p>The income tax ATL is a list FBR publishes of persons who have filed their income tax return for the latest completed tax year. Being on it is what people mean when they say someone is a "filer". It is not a separate registration: you get on the list by filing your return on time, or by filing late and paying the surcharge.</p>
 <p>FBR publishes the main list on 1 March each year, based on returns for the previous tax year. For example, a return for tax year 2026 (1 July 2025 to 30 June 2026) decides your place on the list published on 1 March 2027. Until that list is issued, the previous list remains in force, and late filers are added through periodic updates.</p>
-<p>FBR also maintains a separate sales tax ATL for sales tax registered persons who file their monthly returns. This guide focuses on the income tax list; if you are registered for sales tax, see our <a href="/blog/strn-registration-pakistan">STRN registration guide</a> as well.</p>
+<p>FBR also maintains a separate sales tax ATL for sales tax registered persons who file their monthly returns. This article focuses on the income tax list; if you are registered for sales tax, see our <a href="/blog/strn-registration-pakistan">STRN registration guide</a> as well.</p>
 
 <h2>How to check ATL status: three methods</h2>
 <table><thead><tr><th>Method</th><th>What you enter</th><th>Best for</th></tr></thead><tbody>
@@ -486,7 +486,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
 <li>For sales tax, also check the supplier on the sales tax ATL before claiming input tax</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Thinking an NTN makes you a filer.</strong> Registration alone does not put you on the list.</li>
 <li><strong>Checking once and assuming status for the year.</strong> The list changes with each update.</li>
@@ -508,7 +508,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "India",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "gst-late-fee-india",
       "input-tax-credit-gst",
@@ -556,9 +556,9 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> GST return filing for most regular taxpayers means GSTR-1 (sales) by the 11th and GSTR-3B (summary and payment) by the 20th of the following month. QRMP taxpayers with turnover up to Rs 5 crore file quarterly, by the 13th and the 22nd or 24th, and pay monthly. Late returns attract fees and 18% interest.</p>
+<p>GST return filing for most regular taxpayers means GSTR-1 (sales) by the 11th and GSTR-3B (summary and payment) by the 20th of the following month. QRMP taxpayers with turnover up to Rs 5 crore file quarterly, by the 13th and the 22nd or 24th, and pay monthly. Late returns attract fees and 18% interest.</p>
 
-<p>Every GST-registered business in India files returns, even in months with no sales. The system has become stricter since 2024: GSTR-3B now pulls liability from GSTR-1 and locks it, the Invoice Management System decides your input tax credit, and old returns face a three-year time bar. This guide explains which returns you file, the due dates, how GST return filing works step by step on the portal, late fees and interest with a worked example, the annual return, and the mistakes that cause notices.</p>
+<p>Every GST-registered business in India files returns, even in months with no sales. The system has become stricter since 2024: GSTR-3B now pulls liability from GSTR-1 and locks it, the Invoice Management System decides your input tax credit, and old returns face a three-year time bar. This page explains which returns you file, the due dates, how GST return filing works step by step on the portal, late fees and interest with a worked example, the annual return, and the mistakes that cause notices.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Due dates are often extended and GSTN changes portal rules through advisories. Check the return calendar on the official <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST portal</a> and notifications on <a href="https://cbic-gst.gov.in/" target="_blank" rel="noopener noreferrer">CBIC's GST site</a>, or ask a chartered accountant.</p>
 
@@ -646,7 +646,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
 <li>Filed returns and challans saved</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Wrong buyer GSTIN in GSTR-1.</strong> The buyer loses credit and will chase you for an amendment.</li>
 <li><strong>Using old rates.</strong> Many rates changed under GST 2.0 from 22 September 2025; see our guide to the <a href="/blog/gst-2-0-new-gst-rates">new GST rates</a>.</li>
@@ -668,7 +668,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "India",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "gst-composition-scheme",
       "gst-invoice-guide",
@@ -710,9 +710,9 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An HSN code classifies goods and a SAC code classifies services under India's GST. Businesses with turnover up to Rs 5 crore must show at least a 4-digit HSN code on B2B tax invoices; above Rs 5 crore, at least 6 digits on all invoices. Find codes with the GST portal's free Search HSN/SAC tool.</p>
+<p>An HSN code classifies goods and a SAC code classifies services under India's GST. Businesses with turnover up to Rs 5 crore must show at least a 4-digit HSN code on B2B tax invoices; above Rs 5 crore, at least 6 digits on all invoices. Find codes with the GST portal's free Search HSN/SAC tool.</p>
 
-<p>Every line on a GST tax invoice needs a classification code, and that code decides the GST rate. Get it wrong and you charge the wrong tax, your buyer's credit is at risk, and your GSTR-1 summary will not match. This guide explains what the HSN code and SAC code are, how they are structured, how to find the right one, how many digits you must show, where they go on an invoice and in GSTR-1, with a worked invoice example. For customs classification on export documents, see our separate guide to <a href="/blog/hs-code-on-commercial-invoice">HS codes on commercial invoices</a>; this article covers the GST side.</p>
+<p>Every line on a GST tax invoice needs a classification code, and that code decides the GST rate. Get it wrong and you charge the wrong tax, your buyer's credit is at risk, and your GSTR-1 summary will not match. The article below explains what the HSN code and SAC code are, how they are structured, how to find the right one, how many digits you must show, where they go on an invoice and in GSTR-1, with a worked invoice example. For customs classification on export documents, see our separate guide to <a href="/blog/hs-code-on-commercial-invoice">HS codes on commercial invoices</a>; this article covers the GST side.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Classification can be complex and rates change by notification. Confirm codes and rates using the <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST portal</a> and <a href="https://cbic-gst.gov.in/" target="_blank" rel="noopener noreferrer">CBIC's GST rate notifications</a>, or ask a chartered accountant.</p>
 
@@ -797,7 +797,7 @@ export const TAX_PK_IN_2026_POSTS: PostDraft[] = [
 <li>Codes reviewed whenever the GST Council changes rates</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Using a code from a supplier without checking.</strong> Suppliers make mistakes too, and you are responsible for your own invoice.</li>
 <li><strong>Stopping at four digits when rates differ below.</strong> Two six-digit codes in one heading can carry different rates.</li>

@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       "How to start a consulting business in 2026: pick a niche, set up the legal side, price your services, win first clients and invoice them, with a worked example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-recruiting-agency",
       "consulting-invoice-template",
@@ -55,9 +55,9 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a consulting business, choose a narrow niche where you have proven results, register the business (sole proprietorship or LLC), get an EIN and business bank account, buy professional liability insurance, set a rate floor from your costs and billable hours, package your services, win first clients from your network and invoice them on clear terms.</p>
+<p>To start a consulting business, choose a narrow niche where you have proven results, register the business (sole proprietorship or LLC), get an EIN and business bank account, buy professional liability insurance, set a rate floor from your costs and billable hours, package your services, win first clients from your network and invoice them on clear terms.</p>
 
-<p>That is the short version of how to start a consulting business. The rest of this guide walks through each step in order, with realistic numbers, a pricing worked example and the invoicing setup that keeps cash coming in. When you are ready to bill your first client, our free <a href="/invoice-generator">invoice generator</a> creates a professional invoice in a couple of minutes without an account.</p>
+<p>That is the short version of how to start a consulting business. The rest of this article walks through each step in order, with realistic numbers, a pricing worked example and the invoicing setup that keeps cash coming in. When you are ready to bill your first client, our free <a href="/invoice-generator">invoice generator</a> creates a professional invoice in a couple of minutes without an account.</p>
 
 <p>Consulting is attractive because the startup costs are low and the expertise you already have is the product. According to the <a href="https://www.bls.gov/ooh/business-and-financial/management-analysts.htm" target="_blank" rel="noopener noreferrer">BLS profile for management analysts</a>, the median pay for the occupation was $101,860 in May 2025, employment is projected to grow 10% from 2025 to 2035, and about 14% of management analysts are self-employed. Independent consultants earn far more or far less than that median depending on niche, utilization and how well they price, which is why the business setup matters as much as the expertise.</p>
 
@@ -247,7 +247,7 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       "How to start a bookkeeping business in 2026: skills, certification, legal setup, software, monthly package pricing, finding clients and invoicing, with numbers.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bookkeeping-rates",
       "bookkeeping-services-invoice-template",
@@ -293,9 +293,9 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a bookkeeping business, build solid double-entry and software skills, consider a recognized certification, register the business and get an EIN, buy professional liability insurance, choose your software stack, price clients with fixed monthly packages, win your first clients through local accountants and your network, and invoice monthly in advance.</p>
+<p>To start a bookkeeping business, build solid double-entry and software skills, consider a recognized certification, register the business and get an EIN, buy professional liability insurance, choose your software stack, price clients with fixed monthly packages, win your first clients through local accountants and your network, and invoice monthly in advance.</p>
 
-<p>This guide explains how to start a bookkeeping business step by step, from the skills you need to the package prices and invoices that keep it profitable. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> creates monthly bookkeeping invoices in minutes, and the <a href="/blog/bookkeeping-services-invoice-template">bookkeeping invoice template guide</a> shows example line items.</p>
+<p>The article below explains how to start a bookkeeping business step by step, from the skills you need to the package prices and invoices that keep it profitable. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> creates monthly bookkeeping invoices in minutes, and the <a href="/blog/bookkeeping-services-invoice-template">bookkeeping invoice template guide</a> shows example line items.</p>
 
 <p>The market has changed. The <a href="https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm" target="_blank" rel="noopener noreferrer">BLS profile for bookkeeping, accounting and auditing clerks</a> lists a median wage of $50,670 in May 2025 and projects employment to decline 6% from 2025 to 2035, with about 144,100 openings a year from people leaving the occupation. Much of that decline is automation replacing data entry. An independent bookkeeping business that sells accuracy, monthly close and clear reporting, rather than typing in receipts, is positioned for the work that remains.</p>
 
@@ -483,7 +483,7 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       "How to start an event planning business in 2026: choose a niche, register and insure, build a vendor network, price packages and invoice deposits.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-catering-business",
       "event-planner-invoice-template",
@@ -530,9 +530,9 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start an event planning business, pick a niche (weddings, corporate events or private parties), register the business and get insured, build a portfolio and a vendor network, set package prices that reflect the real hours involved, use a written contract with a retainer and payment schedule, and invoice every payment clearly so the balance is paid before event day.</p>
+<p>To start an event planning business, pick a niche (weddings, corporate events or private parties), register the business and get insured, build a portfolio and a vendor network, set package prices that reflect the real hours involved, use a written contract with a retainer and payment schedule, and invoice every payment clearly so the balance is paid before event day.</p>
 
-<p>This guide covers how to start an event planning business in 2026 step by step, with a package pricing example and a payment schedule you can copy. When a client books, our free <a href="/invoice-generator">invoice generator</a> turns your retainer and scheduled payments into professional invoices, and the <a href="/blog/event-planner-invoice-template">event planner invoice template guide</a> shows line items for retainers and vendor costs.</p>
+<p>The article below covers how to start an event planning business in 2026 step by step, with a package pricing example and a payment schedule you can copy. When a client books, our free <a href="/invoice-generator">invoice generator</a> turns your retainer and scheduled payments into professional invoices, and the <a href="/blog/event-planner-invoice-template">event planner invoice template guide</a> shows line items for retainers and vendor costs.</p>
 
 <p>Demand for planners is steady. The <a href="https://www.bls.gov/ooh/business-and-financial/meeting-convention-and-event-planners.htm" target="_blank" rel="noopener noreferrer">BLS profile for meeting, convention and event planners</a> lists a median wage of $61,160 in May 2025 and projects 6% employment growth from 2025 to 2035, faster than average. An independent business can earn more than that median, but only if it prices and collects well, because event work is seasonal and every booking represents months of effort.</p>
 
@@ -734,7 +734,7 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       "Types of business entities compared: sole proprietorship, partnership, LLC, S corp and C corp, with liability, taxes, paperwork and a worked 2026 tax example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "form-8832",
@@ -782,9 +782,9 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The main types of business entities in the US are the sole proprietorship, partnership (general, limited and LLP), limited liability company (LLC), C corporation and S corporation. They differ in owner liability, how profits are taxed, paperwork and ability to raise money. Most small businesses choose a sole proprietorship or LLC, then consider an S corporation election as profits grow.</p>
+<p>The main types of business entities in the US are the sole proprietorship, partnership (general, limited and LLP), limited liability company (LLC), C corporation and S corporation. They differ in owner liability, how profits are taxed, paperwork and ability to raise money. Most small businesses choose a sole proprietorship or LLC, then consider an S corporation election as profits grow.</p>
 
-<p>Choosing among the types of business entities is one of the first decisions a new owner makes, and it affects your taxes, your liability and even what goes on your invoices. This guide compares every common US business structure, explains how each is taxed, works through the numbers on a $100,000 profit and gives a simple decision process. If you are already trading, our free <a href="/invoice-generator">invoice generator</a> lets you put the correct business name and tax ID on every invoice from day one.</p>
+<p>Choosing among the types of business entities is one of the first decisions a new owner makes, and it affects your taxes, your liability and even what goes on your invoices. The article below compares every common US business structure, explains how each is taxed, works through the numbers on a $100,000 profit and gives a simple decision process. If you are already trading, our free <a href="/invoice-generator">invoice generator</a> lets you put the correct business name and tax ID on every invoice from day one.</p>
 
 <p><em>This article is general information, not legal or tax advice. State rules and fees vary, so confirm details with your Secretary of State and a qualified professional.</em></p>
 
@@ -940,7 +940,7 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       "Does an LLC get a 1099? It depends on how the LLC is taxed. See the 2026 rules, the $2,000 threshold, the S corp exception and attorney rules, with examples.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "1099-nec-threshold-2026",
@@ -987,9 +987,9 @@ export const START_BUSINESS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Does an LLC get a 1099? It depends on how the LLC is taxed. An LLC taxed as a sole proprietorship or partnership generally gets a Form 1099-NEC when you pay it $2,000 or more for services in 2026. An LLC taxed as an S corporation or C corporation generally does not, except for legal and medical or health care payments.</p>
+<p>Does an LLC get a 1099? It depends on how the LLC is taxed. An LLC taxed as a sole proprietorship or partnership generally gets a Form 1099-NEC when you pay it $2,000 or more for services in 2026. An LLC taxed as an S corporation or C corporation generally does not, except for legal and medical or health care payments.</p>
 
-<p>Because "LLC" describes a state-law entity, not a tax status, the name alone does not tell you whether to file a 1099 for an LLC. You need the vendor's Form W-9. This guide explains the rules for payers, the S corp exception and its limits, how to fill in a 1099 for a single-member LLC, and a worked example with five vendors. If you are the LLC on the other side, it also covers what to put on your <a href="/invoice-generator">invoices</a> so clients can process your payments without delay.</p>
+<p>Because "LLC" describes a state-law entity, not a tax status, the name alone does not tell you whether to file a 1099 for an LLC. You need the vendor's Form W-9. The article below explains the rules for payers, the S corp exception and its limits, how to fill in a 1099 for a single-member LLC, and a worked example with five vendors. If you are the LLC on the other side, it also covers what to put on your <a href="/invoice-generator">invoices</a> so clients can process your payments without delay.</p>
 
 <p><em>This article is general information, not tax advice. Check the current IRS instructions or a tax professional for your situation.</em></p>
 

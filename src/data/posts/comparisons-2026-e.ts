@@ -8,7 +8,7 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       "Income statement vs balance sheet: what each report shows, how they connect through equity, and a worked small-business example where every figure ties out.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "profit-and-loss-statement",
       "balance-sheet-small-business",
@@ -50,9 +50,9 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the income statement vs balance sheet comparison, the income statement shows revenue, expenses and net profit over a period of time, while the balance sheet shows assets, liabilities and equity on a single date. The two are linked: net profit from the income statement increases equity on the balance sheet, which is how both reports stay in agreement.</p>
+<p>In the income statement vs balance sheet comparison, the income statement shows revenue, expenses and net profit over a period of time, while the balance sheet shows assets, liabilities and equity on a single date. The two are linked: net profit from the income statement increases equity on the balance sheet, which is how both reports stay in agreement.</p>
 
-<p>If you run a small business or freelance, you will meet the income statement vs balance sheet question as soon as you apply for a loan, talk to an accountant or try to understand why you are profitable but short of cash. This guide explains what each statement contains, how they connect, which questions each one answers, and walks through a worked example where the numbers tie out to the dollar. Every figure on both reports starts with the invoices you send, so accurate billing from a tool like our <a href="/invoice-generator">free invoice generator</a> is the foundation of reliable financial statements.</p>
+<p>If you run a small business or freelance, you will meet the income statement vs balance sheet question as soon as you apply for a loan, talk to an accountant or try to understand why you are profitable but short of cash. This article explains what each statement contains, how they connect, which questions each one answers, and walks through a worked example where the numbers tie out to the dollar. Every figure on both reports starts with the invoices you send, so accurate billing from a tool like our <a href="/invoice-generator">free invoice generator</a> is the foundation of reliable financial statements.</p>
 
 <p>We have separate deep dives on building each report: see our <a href="/blog/profit-and-loss-statement">profit and loss statement template</a> and our <a href="/blog/balance-sheet-small-business">small business balance sheet example</a>. This article focuses on the comparison and the link between them.</p>
 
@@ -257,7 +257,7 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       "Owner's equity explained: the formula, what increases and reduces it, how owner's draws work, and a worked example with a statement of owner's equity.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cap-table-template",
       "debt-to-equity-ratio",
@@ -301,9 +301,9 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Owner's equity is the owner's claim on the business after all debts are paid. The owner's equity formula is total assets minus total liabilities. It increases with owner contributions and profit, and decreases with owner's draws and losses, so ending equity equals beginning equity plus contributions plus net income minus draws.</p>
+<p>Owner's equity is the owner's claim on the business after all debts are paid. The owner's equity formula is total assets minus total liabilities. It increases with owner contributions and profit, and decreases with owner's draws and losses, so ending equity equals beginning equity plus contributions plus net income minus draws.</p>
 
-<p>Owner's equity is one of the most useful numbers a small business owner can track, yet it is often ignored because it sits at the bottom of the balance sheet. This guide explains the owner's equity formula, what counts as a contribution or an owner's draw, how equity differs across business structures, and how to prepare a simple statement of owner's equity. If you invoice clients through our <a href="/invoice-generator">free invoice generator</a>, every paid invoice eventually shows up here as profit that builds your equity.</p>
+<p>Owner's equity is one of the most useful numbers a small business owner can track, yet it is often ignored because it sits at the bottom of the balance sheet. This page explains the owner's equity formula, what counts as a contribution or an owner's draw, how equity differs across business structures, and how to prepare a simple statement of owner's equity. If you invoice clients through our <a href="/invoice-generator">free invoice generator</a>, every paid invoice eventually shows up here as profit that builds your equity.</p>
 
 <h2>The Owner's Equity Formula</h2>
 
@@ -510,7 +510,7 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       "Invoice discounting vs factoring compared: who collects payments, confidentiality, fees, eligibility, and a worked cost example to help you choose.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-factoring",
       "invoice-financing-vs-line-of-credit",
@@ -556,9 +556,9 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In invoice discounting vs factoring, both release cash from unpaid B2B invoices, usually 80% to 90% upfront. The difference is control. With factoring, the provider runs your sales ledger and collects payments, so customers know. With invoice discounting, you collect payments yourself, often confidentially, and pay lower fees but need stronger credit control.</p>
+<p>In invoice discounting vs factoring, both release cash from unpaid B2B invoices, usually 80% to 90% upfront. The difference is control. With factoring, the provider runs your sales ledger and collects payments, so customers know. With invoice discounting, you collect payments yourself, often confidentially, and pay lower fees but need stronger credit control.</p>
 
-<p>If customers pay on 30, 60 or 90-day terms, your cash is tied up in unpaid invoices while your own bills keep arriving. Invoice discounting and factoring are the two main forms of invoice finance that turn those invoices into cash within days. This guide compares invoice discounting vs factoring on control, confidentiality, cost, eligibility and risk, with a worked cost example. Every facility starts with clean, accurate invoices, which you can create with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>If customers pay on 30, 60 or 90-day terms, your cash is tied up in unpaid invoices while your own bills keep arriving. Invoice discounting and factoring are the two main forms of invoice finance that turn those invoices into cash within days. This post compares invoice discounting vs factoring on control, confidentiality, cost, eligibility and risk, with a worked cost example. Every facility starts with clean, accurate invoices, which you can create with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p>For a deeper look at how factoring works on its own, including recourse terms and alternatives, read our full guide to <a href="/blog/invoice-factoring">invoice factoring</a>. This article focuses on the choice between the two.</p>
 
@@ -730,7 +730,7 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       "Tax invoice vs commercial invoice: what each is for, who requires it, the fields that differ, and when one export sale needs both, with a worked example.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "tax-invoice-guide",
       "commercial-invoice-template",
@@ -772,9 +772,9 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the tax invoice vs commercial invoice comparison, a tax invoice is a VAT or GST document that records tax charged and lets a registered buyer reclaim it, while a commercial invoice is a customs document used to value, classify and clear goods crossing a border. Domestic sales need only a tax invoice; exported goods usually need a commercial invoice too.</p>
+<p>In the tax invoice vs commercial invoice comparison, a tax invoice is a VAT or GST document that records tax charged and lets a registered buyer reclaim it, while a commercial invoice is a customs document used to value, classify and clear goods crossing a border. Domestic sales need only a tax invoice; exported goods usually need a commercial invoice too.</p>
 
-<p>The two documents look similar because both list a seller, a buyer, goods and prices, but they answer different authorities' questions. This guide explains the tax invoice vs commercial invoice difference, compares the required fields, shows when you need one or both, and walks through an export example with real numbers. You can produce either format with our <a href="/invoice-generator">free invoice generator</a> by adding the relevant fields.</p>
+<p>The two documents look similar because both list a seller, a buyer, goods and prices, but they answer different authorities' questions. This article explains the tax invoice vs commercial invoice difference, compares the required fields, shows when you need one or both, and walks through an export example with real numbers. You can produce either format with our <a href="/invoice-generator">free invoice generator</a> by adding the relevant fields.</p>
 
 <p>For the full field-by-field rules of each document on its own, see our <a href="/blog/tax-invoice-guide">tax invoice guide</a> and our <a href="/blog/commercial-invoice-template">commercial invoice template for export</a>. This page focuses on how they differ and how they work together.</p>
 
@@ -943,7 +943,7 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       "Can you ship on a proforma invoice? When customs accepts one, the US missing-invoice rule, bank and permit uses, and how to convert it to a commercial invoice.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "no-commercial-value-invoice",
       "proforma-invoice-guide",
@@ -986,9 +986,9 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A proforma invoice for customs is usually only accepted in limited cases: shipments with no sale (samples, repairs, gifts, temporary imports) or as a temporary substitute when the commercial invoice is not yet available. For a normal sale, customs values and clears goods on the final commercial invoice, so treat the proforma as a pre-shipment quote and convert it before the goods ship.</p>
+<p>A proforma invoice for customs is usually only accepted in limited cases: shipments with no sale (samples, repairs, gifts, temporary imports) or as a temporary substitute when the commercial invoice is not yet available. For a normal sale, customs values and clears goods on the final commercial invoice, so treat the proforma as a pre-shipment quote and convert it before the goods ship.</p>
 
-<p>Exporters often send both documents for the same order, which is why the question of using a proforma invoice for customs comes up so often at the shipping stage. If you want the general definitions first, read our <a href="/blog/proforma-invoice-guide">proforma invoice guide</a>. This guide focuses on the customs and shipping side: which document customs accepts, when a proforma is allowed at the border, how to convert one into the other, and a worked example where quantities change between quote and shipment. You can create either document with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Exporters often send both documents for the same order, which is why the question of using a proforma invoice for customs comes up so often at the shipping stage. If you want the general definitions first, read our <a href="/blog/proforma-invoice-guide">proforma invoice guide</a>. What follows focuses on the customs and shipping side: which document customs accepts, when a proforma is allowed at the border, how to convert one into the other, and a worked example where quantities change between quote and shipment. You can create either document with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p>If you want the basics of what a proforma is and how it differs from a quote, start with our <a href="/blog/proforma-invoice-guide">proforma invoice guide</a>. For a full export field checklist, see our <a href="/blog/commercial-invoice-template">commercial invoice template</a>.</p>
 
@@ -1166,7 +1166,7 @@ export const COMPARISONS_2026_E_POSTS: PostDraft[] = [
 
 <h2>Create Your Proforma or Commercial Invoice</h2>
 
-<p>The proforma invoice vs commercial invoice choice is really about timing: the proforma sets expectations before shipment, and the commercial invoice records what actually crossed the border. Keep both consistent, label them clearly and let the commercial invoice reflect the final facts. Build either one in minutes with our <a href="/invoice-generator">invoice generator</a>. This guide is general information, not customs or legal advice; check the destination country's requirements with your carrier or customs broker before shipping. Every invoice exports as a PDF, so it looks the same on your client's phone, laptop or printer.</p>
+<p>The proforma invoice vs commercial invoice choice is really about timing: the proforma sets expectations before shipment, and the commercial invoice records what actually crossed the border. Keep both consistent, label them clearly and let the commercial invoice reflect the final facts. Build either one in minutes with our <a href="/invoice-generator">invoice generator</a>. This article is general information, not customs or legal advice; check the destination country's requirements with your carrier or customs broker before shipping. Every invoice exports as a PDF, so it looks the same on your client's phone, laptop or printer.</p>
 `,
   },
 ];

@@ -8,7 +8,7 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "Limited company invoice requirements in the UK: full registered name, company number, registered office, VAT details and directors' names, with a worked example.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "sole-trader-invoice-uk",
@@ -51,9 +51,9 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> UK limited company invoice requirements are the standard invoice details (unique number, invoice and supply dates, customer details, description, amounts and total) plus the company's identity: its full registered name including Limited or Ltd, company number, registered office address and place of registration. Add a VAT number and VAT breakdown only if the company is VAT registered.</p>
+<p>UK limited company invoice requirements are the standard invoice details (unique number, invoice and supply dates, customer details, description, amounts and total) plus the company's identity: its full registered name including Limited or Ltd, company number, registered office address and place of registration. Add a VAT number and VAT breakdown only if the company is VAT registered.</p>
 
-<p>Incorporating changes how you invoice. As a sole trader you bill in your own name; as a limited company you bill as a separate legal person, and the law expects customers to be able to identify that person from your paperwork. This guide sets out the limited company invoice requirements that apply in 2026, explains what is compulsory and what is optional, and walks through a complete example you can copy into our <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
+<p>Incorporating changes how you invoice. As a sole trader you bill in your own name; as a limited company you bill as a separate legal person, and the law expects customers to be able to identify that person from your paperwork. This article sets out the limited company invoice requirements that apply in 2026, explains what is compulsory and what is optional, and walks through a complete example you can copy into our <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
 
 <p>If you have just moved from self-employment, our guide on <a href="/blog/sole-trader-invoice-uk">how to invoice as a sole trader in the UK</a> covers the basics; this article focuses on what changes once you have a company. If you are still setting the company up, start with <a href="/blog/how-to-set-up-a-limited-company">how to set up a limited company</a>.</p>
 
@@ -190,7 +190,7 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "Self Assessment late filing penalty explained for 2026: the £100 fine, £10 daily penalties, 5% charges, late payment interest and how to appeal with a reasonable excuse.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "self-assessment-tax-return-uk",
@@ -237,9 +237,9 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The Self Assessment late filing penalty starts at £100 the day after the deadline, even if no tax is owed. After 3 months HMRC adds £10 a day up to £900, then 5% of the tax due or £300 (whichever is greater) at 6 months and again at 12 months. Late payment brings separate 5% penalties plus interest.</p>
+<p>The Self Assessment late filing penalty starts at £100 the day after the deadline, even if no tax is owed. After 3 months HMRC adds £10 a day up to £900, then 5% of the tax due or £300 (whichever is greater) at 6 months and again at 12 months. Late payment brings separate 5% penalties plus interest.</p>
 
-<p>Missing the 31 January deadline is one of the most common and most expensive admin mistakes freelancers and sole traders make. The Self Assessment late filing penalty is automatic, it applies even when you owe nothing, and it escalates quickly if you leave the return unfiled. This guide explains every penalty as of 2026, how late payment penalties and interest stack on top, how to appeal with a reasonable excuse, and how to stop it happening again. For the filing process itself, see our step-by-step guide to the <a href="/blog/self-assessment-tax-return-uk">Self Assessment tax return</a>.</p>
+<p>Missing the 31 January deadline is one of the most common and most expensive admin mistakes freelancers and sole traders make. The Self Assessment late filing penalty is automatic, it applies even when you owe nothing, and it escalates quickly if you leave the return unfiled. This article explains every penalty as of 2026, how late payment penalties and interest stack on top, how to appeal with a reasonable excuse, and how to stop it happening again. For the filing process itself, see our step-by-step guide to the <a href="/blog/self-assessment-tax-return-uk">Self Assessment tax return</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not tax advice. Penalty rules depend on your circumstances, so check GOV.UK or speak to an accountant.</p>
 
@@ -387,7 +387,7 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "Class 4 National Insurance for 2026/27: 6% on profits from £12,570 to £50,270 and 2% above, how Class 2 works now, how to pay it and worked examples for sole traders.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "self-assessment-tax-return-uk",
@@ -430,9 +430,9 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Class 4 National Insurance is the self-employed NI charge on trading profits. For 2026/27 it is 0% on profits up to £12,570, 6% on profits between £12,570 and £50,270, and 2% on profits above £50,270. You pay it through Self Assessment alongside income tax. Class 2 is no longer compulsory.</p>
+<p>Class 4 National Insurance is the self-employed NI charge on trading profits. For 2026/27 it is 0% on profits up to £12,570, 6% on profits between £12,570 and £50,270, and 2% on profits above £50,270. You pay it through Self Assessment alongside income tax. Class 2 is no longer compulsory.</p>
 
-<p>If you are a sole trader or partner in the UK, Class 4 National Insurance is the second tax on your profits after income tax, and it is easy to forget when you are saving for the January bill. This guide explains the 2026/27 rates, how Class 4 and Class 2 work together now that Class 2 has been reformed, how self-employed NI 2026/27 is paid, and how to estimate yours with real examples. If you have not registered yet, start with <a href="/blog/how-to-register-as-self-employed-uk">how to register as self-employed in the UK</a>.</p>
+<p>If you are a sole trader or partner in the UK, Class 4 National Insurance is the second tax on your profits after income tax, and it is easy to forget when you are saving for the January bill. The article below explains the 2026/27 rates, how Class 4 and Class 2 work together now that Class 2 has been reformed, how self-employed NI 2026/27 is paid, and how to estimate yours with real examples. If you have not registered yet, start with <a href="/blog/how-to-register-as-self-employed-uk">how to register as self-employed in the UK</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not tax advice. Your own figures depend on your full tax position, so check GOV.UK or an accountant.</p>
 
@@ -569,7 +569,7 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "HMRC Time to Pay explained: who qualifies for a payment plan, how to apply online or by phone, the 7.75% interest cost and how to keep the arrangement on track in 2026.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "self-assessment-tax-return-uk",
@@ -612,9 +612,9 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> HMRC Time to Pay is a payment plan that lets you clear an overdue tax bill in monthly instalments by Direct Debit. You can often set it up online with your tax reference, bank details and a summary of income and spending; otherwise you call HMRC. Interest at 7.75% (as of 2026) runs on the balance until it is paid.</p>
+<p>HMRC Time to Pay is a payment plan that lets you clear an overdue tax bill in monthly instalments by Direct Debit. You can often set it up online with your tax reference, bank details and a summary of income and spending; otherwise you call HMRC. Interest at 7.75% (as of 2026) runs on the balance until it is paid.</p>
 
-<p>A tax bill you cannot pay in full is stressful, but it is a common and solvable problem. HMRC would rather collect tax over time than chase a business that has stopped trading, and an HMRC payment plan is the standard route. This guide explains how an HMRC Time to Pay arrangement works in 2026, who qualifies, what it costs, and how to keep it on track. It also shows how better invoicing can stop you needing one again. If the debt is your Self Assessment bill, our guide to the <a href="/blog/self-assessment-tax-return-uk">Self Assessment tax return</a> explains how the bill is built.</p>
+<p>A tax bill you cannot pay in full is stressful, but it is a common and solvable problem. HMRC would rather collect tax over time than chase a business that has stopped trading, and an HMRC payment plan is the standard route. The article below explains how an HMRC Time to Pay arrangement works in 2026, who qualifies, what it costs, and how to keep it on track. It also shows how better invoicing can stop you needing one again. If the debt is your Self Assessment bill, our guide to the <a href="/blog/self-assessment-tax-return-uk">Self Assessment tax return</a> explains how the bill is built.</p>
 
 <p><strong>Note:</strong> This is general information, not tax or debt advice. If you have several debts, free independent advice services can help.</p>
 
@@ -738,7 +738,7 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "How to close a UK limited company: DS01 strike-off for £13 online, members' voluntary liquidation, insolvency options, final tax steps and the £25,000 rule.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "corporation-tax-uk",
@@ -785,7 +785,7 @@ export const UK_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To close a solvent limited company, you either strike it off by filing form DS01 with Companies House (£13 online or £18 on paper as of 2026) or appoint a liquidator for a members' voluntary liquidation (MVL). Before a strike-off you must stop trading for 3 months, pay all debts and tax, file final accounts with HMRC, and distribute any remaining assets.</p>
+<p>To close a solvent limited company, you either strike it off by filing form DS01 with Companies House (£13 online or £18 on paper as of 2026) or appoint a liquidator for a members' voluntary liquidation (MVL). Before a strike-off you must stop trading for 3 months, pay all debts and tax, file final accounts with HMRC, and distribute any remaining assets.</p>
 
 <p>Whether you are retiring, going back to employment or returning to life as a sole trader, knowing how to close a limited company properly protects you from fines, tax surprises and the loss of money left in the business. This 2026 guide compares strike off and MVL, explains what to do if the company is insolvent, and walks through the final tax, invoicing and record-keeping steps. If you are weighing up the structures for your next venture, see <a href="/blog/sole-trader-vs-limited-company">sole trader vs limited company</a>.</p>
 

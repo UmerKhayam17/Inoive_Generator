@@ -8,7 +8,7 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       "QuickBooks Online vs Desktop in 2026: which versions Intuit still sells, current pricing, feature gaps, and a step-by-step plan for migrating your company file.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quickbooks-alternatives", "quickbooks-vs-excel", "xero-vs-quickbooks"],
     faqs: [
       {
@@ -49,9 +49,9 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> QuickBooks Online is Intuit's cloud subscription that runs in a browser, while QuickBooks Desktop is installed software on a Windows computer. As of October 2026, Intuit no longer sells new US subscriptions to Desktop Pro Plus, Premier Plus or Mac Plus, but still sells Desktop Enterprise. Most new small businesses therefore choose QuickBooks Online.</p>
+<p>QuickBooks Online is Intuit's cloud subscription that runs in a browser, while QuickBooks Desktop is installed software on a Windows computer. As of October 2026, Intuit no longer sells new US subscriptions to Desktop Pro Plus, Premier Plus or Mac Plus, but still sells Desktop Enterprise. Most new small businesses therefore choose QuickBooks Online.</p>
 
-<p>The QuickBooks Online vs Desktop question used to be about preference. Today it is mostly about timing: if you already run Desktop, you need to know how long your version is supported and when to move. If you are new, the decision is usually between QuickBooks Online plans, Desktop Enterprise, or a different tool entirely. This guide covers sales status, pricing as of October 2026, feature differences, a worked cost example and a migration checklist.</p>
+<p>The QuickBooks Online vs Desktop question used to be about preference. Today it is mostly about timing: if you already run Desktop, you need to know how long your version is supported and when to move. If you are new, the decision is usually between QuickBooks Online plans, Desktop Enterprise, or a different tool entirely. The article below covers sales status, pricing as of October 2026, feature differences, a worked cost example and a migration checklist.</p>
 
 <h2>What is the difference between QuickBooks Online and QuickBooks Desktop?</h2>
 <p>Both products are double-entry accounting systems from Intuit. They track invoices, bills, bank transactions, payroll and reports. The difference is where the software lives and how you pay for it.</p>
@@ -174,7 +174,7 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       "Square vs Clover compared for 2026: card processing fees, monthly software costs, hardware, contracts and who each POS suits, with a worked cost example.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["stripe-vs-square", "card-readers-for-small-business", "credit-card-processing-fees"],
     faqs: [
       {
@@ -211,9 +211,9 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Square is an all-in-one POS with no monthly fee on its Free plan, flat published card rates and no contract, which suits new and small businesses. Clover, owned by Fiserv, pairs sturdier hardware with monthly software plans and slightly lower in-person rates on some plans, but pricing and contracts can vary by reseller.</p>
+<p>Square is an all-in-one POS with no monthly fee on its Free plan, flat published card rates and no contract, which suits new and small businesses. Clover, owned by Fiserv, pairs sturdier hardware with monthly software plans and slightly lower in-person rates on some plans, but pricing and contracts can vary by reseller.</p>
 
-<p>Square vs Clover is one of the most common point-of-sale comparisons for cafes, shops, salons and food businesses. Both handle card payments, tips, inventory and reporting. The real differences are in how you pay: fixed monthly costs versus per-transaction fees, hardware prices, and whether a contract is involved. This guide compares fees as of October 2026, explains hardware and contracts, and walks through a monthly cost example.</p>
+<p>Square vs Clover is one of the most common point-of-sale comparisons for cafes, shops, salons and food businesses. Both handle card payments, tips, inventory and reporting. The real differences are in how you pay: fixed monthly costs versus per-transaction fees, hardware prices, and whether a contract is involved. This article compares fees as of October 2026, explains hardware and contracts, and walks through a monthly cost example.</p>
 
 <h2>What are Square and Clover?</h2>
 <p><strong>Square</strong> (owned by Block, Inc.) combines POS software, payment processing, invoicing, online store tools and hardware in one account. You sign up online, get approved quickly, and can take payments on a phone the same day.</p>
@@ -337,7 +337,7 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       "Zelle vs Venmo for business in 2026: fees, transfer speed, limits, buyer and seller protection, tax reporting and which app to use for client payments.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["venmo-business-fees", "zelle-business-limits", "venmo-zelle-cash-app-invoice"],
     faqs: [
       {
@@ -374,9 +374,9 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Zelle is a bank-to-bank transfer network built into banking apps: it is free and usually arrives in minutes, but offers little protection for authorized payments. Venmo is a PayPal-owned wallet app: business profiles pay about 1.9% + 10 cents per payment but get a public profile, purchase protection for buyers and 1099-K reporting.</p>
+<p>Zelle is a bank-to-bank transfer network built into banking apps: it is free and usually arrives in minutes, but offers little protection for authorized payments. Venmo is a PayPal-owned wallet app: business profiles pay about 1.9% + 10 cents per payment but get a public profile, purchase protection for buyers and 1099-K reporting.</p>
 
-<p>Many freelancers, contractors and local service businesses get paid through peer-to-peer apps because clients already use them. The Zelle vs Venmo choice affects your fees, how quickly you can use the money, what happens when there is a dispute, and how clean your records are at tax time. This guide compares both for business use as of October 2026.</p>
+<p>Many freelancers, contractors and local service businesses get paid through peer-to-peer apps because clients already use them. The Zelle vs Venmo choice affects your fees, how quickly you can use the money, what happens when there is a dispute, and how clean your records are at tax time. This article compares both for business use as of October 2026.</p>
 
 <h2>What is the difference between Zelle and Venmo?</h2>
 <p><strong>Zelle</strong> is owned by Early Warning Services, a company owned by several large US banks. It moves money directly between US bank accounts, usually within minutes when both people are enrolled. There is no wallet balance. Zelle closed its standalone app in 2025, so you now use it inside a participating bank's or credit union's app.</p>
@@ -490,7 +490,7 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       "LLC vs corporation explained: how each is taxed, liability protection, required formalities, costs, and a worked tax example to help you choose in 2026.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["delaware-franchise-tax", "s-corp-vs-llc", "llc-vs-sole-proprietorship", "llc-tax-rate"],
     faqs: [
@@ -532,9 +532,9 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An LLC (limited liability company) and a corporation both shield owners from business debts. An LLC is taxed as a pass-through by default and has few formalities. A corporation, usually a C corporation, pays its own 21% federal income tax, has shareholders and a board, and must follow stricter rules, but suits outside investment.</p>
+<p>An LLC (limited liability company) and a corporation both shield owners from business debts. An LLC is taxed as a pass-through by default and has few formalities. A corporation, usually a C corporation, pays its own 21% federal income tax, has shareholders and a board, and must follow stricter rules, but suits outside investment.</p>
 
-<p>The LLC vs corporation decision shapes how you pay tax, how you raise money, and how much paperwork you handle every year. Most freelancers and small service businesses choose an LLC, while startups seeking venture capital usually form a C corporation. This guide explains the difference, compares taxes with a worked example, and covers formalities, costs and common mistakes. It is general information, not legal or tax advice.</p>
+<p>The LLC vs corporation decision shapes how you pay tax, how you raise money, and how much paperwork you handle every year. Most freelancers and small service businesses choose an LLC, while startups seeking venture capital usually form a C corporation. This article explains the difference, compares taxes with a worked example, and covers formalities, costs and common mistakes. It is general information, not legal or tax advice.</p>
 
 <h2>What is the difference between an LLC and a corporation?</h2>
 <p>Both are legal entities created under state law by filing with the secretary of state. Both separate the business from its owners. The differences are in ownership structure, management and default tax treatment.</p>
@@ -660,7 +660,7 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       "Bookkeeper vs accountant: what each does, typical costs, credentials, and when a small business should hire one or both, with a worked budget example for 2026.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["bookkeeping-basics", "bookkeeping-rates", "ai-vs-accountant"],
     faqs: [
       {
@@ -697,9 +697,9 @@ export const COMPARISONS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A bookkeeper records and organizes daily financial transactions: sales, invoices, bills, payroll entries and bank reconciliations. An accountant uses those records to prepare financial statements, analyze performance, plan and file taxes, and advise on decisions. Bookkeepers usually cost less per hour; accountants, especially CPAs, charge more for higher-level judgment.</p>
+<p>A bookkeeper records and organizes daily financial transactions: sales, invoices, bills, payroll entries and bank reconciliations. An accountant uses those records to prepare financial statements, analyze performance, plan and file taxes, and advise on decisions. Bookkeepers usually cost less per hour; accountants, especially CPAs, charge more for higher-level judgment.</p>
 
-<p>Small business owners often use the words interchangeably, but the bookkeeper vs accountant distinction matters when you hire. Pay a CPA to categorize every coffee receipt and you overspend. Ask a bookkeeper to handle an S corporation election and you take on risk. This guide explains the roles, credentials, typical costs and the signs that it is time to hire each.</p>
+<p>Small business owners often use the words interchangeably, but the bookkeeper vs accountant distinction matters when you hire. Pay a CPA to categorize every coffee receipt and you overspend. Ask a bookkeeper to handle an S corporation election and you take on risk. This article explains the roles, credentials, typical costs and the signs that it is time to hire each.</p>
 
 <h2>What does a bookkeeper do?</h2>
 <p>Bookkeeping is the recording side of finance. A bookkeeper keeps the general ledger accurate and up to date, usually in software such as QuickBooks, Xero or Zoho Books. Typical tasks:</p>

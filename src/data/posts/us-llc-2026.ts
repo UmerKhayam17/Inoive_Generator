@@ -8,7 +8,7 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       "An LLC operating agreement explained: which states require one, key clauses, a single-member operating agreement template outline and a worked profit split.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "wyoming-vs-delaware-llc",
@@ -52,9 +52,9 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An LLC operating agreement is the internal contract that sets out who owns your LLC, how profits are split, who makes decisions and what happens if a member leaves. A few states, such as New York, require a written one; most do not, but the SBA recommends having one anyway, including for a single-member LLC.</p>
+<p>An LLC operating agreement is the internal contract that sets out who owns your LLC, how profits are split, who makes decisions and what happens if a member leaves. A few states, such as New York, require a written one; most do not, but the SBA recommends having one anyway, including for a single-member LLC.</p>
 
-<p>When you form a limited liability company, the state only sees a short public filing. Everything that really matters between the owners, from who gets paid first to who can sign a contract, lives in the LLC operating agreement. This guide explains when the law requires one, what to put in it, how a single-member operating agreement template differs from a multi-member one, and how the agreement connects to everyday tasks like opening a bank account and sending invoices from your <a href="/invoice-generator">free invoice generator</a>. If you have not formed the company yet, start with our walkthrough on <a href="/blog/how-to-start-an-llc">how to start an LLC</a>.</p>
+<p>When you form a limited liability company, the state only sees a short public filing. Everything that really matters between the owners, from who gets paid first to who can sign a contract, lives in the LLC operating agreement. This article explains when the law requires one, what to put in it, how a single-member operating agreement template differs from a multi-member one, and how the agreement connects to everyday tasks like opening a bank account and sending invoices from your <a href="/invoice-generator">free invoice generator</a>. If you have not formed the company yet, start with our walkthrough on <a href="/blog/how-to-start-an-llc">how to start an LLC</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not legal or tax advice. LLC law, fees and rules vary by state, so check your state's statute or speak with a business attorney before you sign.</p>
 
@@ -197,7 +197,7 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       "What a registered agent does for an LLC, state rules, whether to be your own registered agent, what agent services cost and how to change agents.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "california-statement-of-information",
@@ -241,9 +241,9 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A registered agent is the person or company your LLC names to receive lawsuits and official state mail. Every state requires one with a physical in-state address. You can usually be your own registered agent for free, or pay a commercial service an annual fee; costs and rules vary by state.</p>
+<p>A registered agent is the person or company your LLC names to receive lawsuits and official state mail. Every state requires one with a physical in-state address. You can usually be your own registered agent for free, or pay a commercial service an annual fee; costs and rules vary by state.</p>
 
-<p>When you form an LLC, one of the first boxes on the state form asks for a registered agent. It looks like a formality, but this is the channel through which courts and the state reach your business. This guide explains what a registered agent does, the legal requirements, the real cost of a service versus being your own registered agent, and how to switch. If you are still deciding on a structure, see <a href="/blog/llc-vs-sole-proprietorship">LLC vs sole proprietorship</a>, and when you are ready to bill clients, our <a href="/invoice-generator">invoice generator</a> creates professional invoices in your LLC's name.</p>
+<p>When you form an LLC, one of the first boxes on the state form asks for a registered agent. It looks like a formality, but this is the channel through which courts and the state reach your business. What follows explains what a registered agent does, the legal requirements, the real cost of a service versus being your own registered agent, and how to switch. If you are still deciding on a structure, see <a href="/blog/llc-vs-sole-proprietorship">LLC vs sole proprietorship</a>, and when you are ready to bill clients, our <a href="/invoice-generator">invoice generator</a> creates professional invoices in your LLC's name.</p>
 
 <p><strong>Note:</strong> This is general information, not legal advice. Registered agent rules and fees vary by state, so confirm the details with your secretary of state.</p>
 
@@ -381,7 +381,7 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       "LLC annual report guide: what the filing is, 2026 annual report fees and deadlines in key states, late penalties and how to file on time step by step.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "texas-franchise-tax",
@@ -429,9 +429,9 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An LLC annual report is a short state filing that confirms your company's address, registered agent and managers and keeps the LLC in good standing. Annual report fees and deadlines vary by state: as of 2026, California charges $20 every two years, New York $9 every two years, and Delaware LLCs pay a $400 annual tax instead.</p>
+<p>An LLC annual report is a short state filing that confirms your company's address, registered agent and managers and keeps the LLC in good standing. Annual report fees and deadlines vary by state: as of 2026, California charges $20 every two years, New York $9 every two years, and Delaware LLCs pay a $400 annual tax instead.</p>
 
-<p>Forming the LLC is a one-time job; keeping it alive is an annual one. Every state wants to know that your company still exists, who runs it and where to send legal papers, and the LLC annual report is how they find out. Miss it and you can lose good standing, pay penalties and eventually see the company dissolved. This guide covers what the filing is, annual report fees and deadlines by state for several popular states, and a filing routine that fits alongside the rest of your admin, including billing through our <a href="/invoice-generator">free invoice generator</a>. If you are new to running an LLC, our guide on <a href="/blog/how-to-start-an-llc">how to start an LLC</a> explains where this fits.</p>
+<p>Forming the LLC is a one-time job; keeping it alive is an annual one. Every state wants to know that your company still exists, who runs it and where to send legal papers, and the LLC annual report is how they find out. Miss it and you can lose good standing, pay penalties and eventually see the company dissolved. This post covers what the filing is, annual report fees and deadlines by state for several popular states, and a filing routine that fits alongside the rest of your admin, including billing through our <a href="/invoice-generator">free invoice generator</a>. If you are new to running an LLC, our guide on <a href="/blog/how-to-start-an-llc">how to start an LLC</a> explains where this fits.</p>
 
 <p><strong>Note:</strong> This is general information, not legal or tax advice. Fees, deadlines and penalties vary by state and change over time, so confirm current figures on your secretary of state and state revenue websites before you file.</p>
 
@@ -563,7 +563,7 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       "How to dissolve an LLC: vote, send final invoices, settle debts, file the final IRS return, cancel with the state and close your IRS business account.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "certificate-of-good-standing",
@@ -607,9 +607,9 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To dissolve an LLC, the members vote to close it under the operating agreement, wind up the business (send final invoices, collect receivables, pay debts, distribute what is left), file the final federal and state tax returns, file articles of dissolution or a certificate of cancellation with the state, and ask the IRS to close the business account. Fees and forms vary by state.</p>
+<p>To dissolve an LLC, the members vote to close it under the operating agreement, wind up the business (send final invoices, collect receivables, pay debts, distribute what is left), file the final federal and state tax returns, file articles of dissolution or a certificate of cancellation with the state, and ask the IRS to close the business account. Fees and forms vary by state.</p>
 
-<p>Closing a business is harder than opening one, mostly because so many accounts have to be shut in the right order. Skip a step and you can keep receiving franchise tax bills, penalties or IRS notices long after you stopped trading. This guide walks through how to dissolve an LLC from the members' vote to the final return, including how to close an LLC's billing cleanly with final invoices from our <a href="/invoice-generator">free invoice generator</a>. For background on how your LLC has been taxed until now, see <a href="/blog/how-to-file-taxes-as-an-llc">how to file taxes as an LLC</a>.</p>
+<p>Closing a business is harder than opening one, mostly because so many accounts have to be shut in the right order. Skip a step and you can keep receiving franchise tax bills, penalties or IRS notices long after you stopped trading. This post walks through how to dissolve an LLC from the members' vote to the final return, including how to close an LLC's billing cleanly with final invoices from our <a href="/invoice-generator">free invoice generator</a>. For background on how your LLC has been taxed until now, see <a href="/blog/how-to-file-taxes-as-an-llc">how to file taxes as an LLC</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not legal or tax advice. Dissolution procedures, forms and fees vary by state, and creditors' rights can be complex. Check your state's rules and consider professional help, especially if the LLC has debts, employees or several members.</p>
 
@@ -743,7 +743,7 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       "A seller's permit lets you collect sales tax. Learn who needs a sales tax permit, 2026 costs, how to get one step by step and how to show tax on invoices.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "sales-tax-on-services-by-state",
@@ -787,9 +787,9 @@ export const US_LLC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A seller's permit (also called a sales tax permit or certificate of authority) is a state registration that lets you sell taxable goods or services and collect sales tax. You usually need one before your first taxable sale. As of 2026 many states, including California, Texas and New York, list no fee to apply online, but rules and fees vary by state.</p>
+<p>A seller's permit (also called a sales tax permit or certificate of authority) is a state registration that lets you sell taxable goods or services and collect sales tax. You usually need one before your first taxable sale. As of 2026 many states, including California, Texas and New York, list no fee to apply online, but rules and fees vary by state.</p>
 
-<p>If you sell products, from handmade candles to car parts, the state expects you to collect sales tax from customers and pass it on. The seller's permit is how you register to do that. This guide explains who needs a seller's permit, how to get one, what it costs and how to show sales tax correctly on every invoice you create in our <a href="/invoice-generator">free invoice generator</a>. For the mechanics of charging tax once you are registered, see our guide to <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices in the US</a>.</p>
+<p>If you sell products, from handmade candles to car parts, the state expects you to collect sales tax from customers and pass it on. The seller's permit is how you register to do that. The article below explains who needs a seller's permit, how to get one, what it costs and how to show sales tax correctly on every invoice you create in our <a href="/invoice-generator">free invoice generator</a>. For the mechanics of charging tax once you are registered, see our guide to <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices in the US</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not tax advice. Sales tax rules, permit names and fees vary by state and sometimes by city. Check with your state's tax agency before you start selling.</p>
 

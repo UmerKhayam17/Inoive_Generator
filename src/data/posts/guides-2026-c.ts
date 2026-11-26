@@ -8,7 +8,7 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       "How to create an invoice in Xero step by step: customers, items, tax rates, branding, online payments, repeating invoices and the mistakes to avoid in 2026.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["xero-vs-quickbooks", "xero-vs-zoho-books", "how-to-create-invoice-in-quickbooks"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To create an invoice in Xero, open Invoices from the main menu (or use the + create button), click New invoice, choose or add the contact, set the issue and due dates, add line items with quantities, prices, accounts and tax rates, then approve and email it or save it as a draft. Customers can pay online if you connect a payment service.</p>
+<p>To create an invoice in Xero, open Invoices from the main menu (or use the + create button), click New invoice, choose or add the contact, set the issue and due dates, add line items with quantities, prices, accounts and tax rates, then approve and email it or save it as a draft. Customers can pay online if you connect a payment service.</p>
 
-<p>Xero is one of the most popular cloud accounting tools for small businesses in New Zealand, Australia, the UK and the US, and invoicing is the feature most people use first. This guide walks through how to create an invoice in Xero step by step, the settings to configure before your first invoice, repeating invoices, online payments and the mistakes that cause trouble later. Xero changes its interface from time to time and menus vary slightly by region, so if a label below does not match your screen exactly, look for the closest equivalent or check <a href="https://central.xero.com/" target="_blank" rel="noopener">Xero Central</a>, the official help center.</p>
+<p>Xero is one of the most popular cloud accounting tools for small businesses in New Zealand, Australia, the UK and the US, and invoicing is the feature most people use first. This article walks through how to create an invoice in Xero step by step, the settings to configure before your first invoice, repeating invoices, online payments and the mistakes that cause trouble later. Xero changes its interface from time to time and menus vary slightly by region, so if a label below does not match your screen exactly, look for the closest equivalent or check <a href="https://central.xero.com/" target="_blank" rel="noopener">Xero Central</a>, the official help center.</p>
 
 <h2>What do you need before creating an invoice in Xero?</h2>
 <p>Ten minutes of setup makes every invoice afterward faster and more accurate. Before your first invoice, check:</p>
@@ -175,7 +175,7 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       "How to create an invoice in Wave step by step, plus Wave's card and bank payment fees as of October 2026, recurring invoices, reminders and common mistakes.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["freshbooks-vs-wave", "wave-vs-quickbooks", "zoho-invoice-vs-wave"],
     faqs: [
       {
@@ -216,9 +216,9 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To create an invoice in Wave, go to Sales &amp; Payments, open Invoices and click Create an invoice. Choose or add a customer, add items with quantities, prices and taxes, set the due date, then save and send it by email or share a link. Invoicing is free on Wave's Starter plan; online payments carry per-transaction fees.</p>
+<p>To create an invoice in Wave, go to Sales &amp; Payments, open Invoices and click Create an invoice. Choose or add a customer, add items with quantities, prices and taxes, set the due date, then save and send it by email or share a link. Invoicing is free on Wave's Starter plan; online payments carry per-transaction fees.</p>
 
-<p>Wave is popular with freelancers and very small businesses in the US and Canada because its Starter plan includes unlimited invoices at no monthly cost. Wave makes money mainly when your customers pay through Wave Payments, from its paid Pro plan and from add-ons such as payroll. This guide covers how to create a Wave invoice step by step, the payment fees as of October 2026, recurring invoices, reminders and common mistakes. Wave updates its interface periodically, so if a label differs slightly on your screen, look for the nearest match or check the <a href="https://support.waveapps.com/" target="_blank" rel="noopener">Wave help center</a>.</p>
+<p>Wave is popular with freelancers and very small businesses in the US and Canada because its Starter plan includes unlimited invoices at no monthly cost. Wave makes money mainly when your customers pay through Wave Payments, from its paid Pro plan and from add-ons such as payroll. The article below covers how to create a Wave invoice step by step, the payment fees as of October 2026, recurring invoices, reminders and common mistakes. Wave updates its interface periodically, so if a label differs slightly on your screen, look for the nearest match or check the <a href="https://support.waveapps.com/" target="_blank" rel="noopener">Wave help center</a>.</p>
 
 <h2>How much does Wave cost for invoicing?</h2>
 <p>As of October 2026, based on Wave's published pricing and payments pages:</p>
@@ -334,7 +334,7 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       "How to create an invoice in Zoho Books step by step: customers, items, taxes, templates, payment gateways, recurring invoices and the mistakes to avoid.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["zoho-books-vs-quickbooks", "xero-vs-zoho-books", "zoho-invoice-vs-wave"],
     faqs: [
       {
@@ -371,9 +371,9 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To create an invoice in Zoho Books, go to Sales in the left sidebar, choose Invoices and click + New. Select the customer, confirm the invoice number, dates and payment terms, add items with quantities, rates and taxes, then save as draft or save and send by email. Customers can pay online if you connect a payment gateway.</p>
+<p>To create an invoice in Zoho Books, go to Sales in the left sidebar, choose Invoices and click + New. Select the customer, confirm the invoice number, dates and payment terms, add items with quantities, rates and taxes, then save as draft or save and send by email. Customers can pay online if you connect a payment gateway.</p>
 
-<p>Zoho Books is cloud accounting software used by small and mid-sized businesses around the world, with regional editions for the US, UK, India, Canada, Australia, the Gulf states and more. Its invoicing is flexible: custom templates, multiple currencies, recurring invoices, automated reminders and a client portal. This guide shows how to create an invoice in Zoho Books step by step, what to configure first, a worked example and the mistakes that cause problems at month end. Menus differ slightly by edition, so if a label does not match your screen, check the official <a href="https://www.zoho.com/books/help/invoice/" target="_blank" rel="noopener">Zoho Books invoice help docs</a>.</p>
+<p>Zoho Books is cloud accounting software used by small and mid-sized businesses around the world, with regional editions for the US, UK, India, Canada, Australia, the Gulf states and more. Its invoicing is flexible: custom templates, multiple currencies, recurring invoices, automated reminders and a client portal. The article below shows how to create an invoice in Zoho Books step by step, what to configure first, a worked example and the mistakes that cause problems at month end. Menus differ slightly by edition, so if a label does not match your screen, check the official <a href="https://www.zoho.com/books/help/invoice/" target="_blank" rel="noopener">Zoho Books invoice help docs</a>.</p>
 
 <h2>What to set up in Zoho Books before invoicing</h2>
 <ul>
@@ -493,7 +493,7 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       "How to create an invoice in FreshBooks step by step: clients, billable time and expenses, taxes, online payments, recurring invoices and mistakes to avoid.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["freshbooks-vs-quickbooks", "freshbooks-vs-wave", "how-to-invoice-for-hourly-work"],
     faqs: [
       {
@@ -530,9 +530,9 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To create an invoice in FreshBooks, open Invoices and click New Invoice (or use the Create New button on the dashboard). Choose the client, add line items or import unbilled time and expenses, set taxes, the due date and payment options, then preview and send it by email or save it as a draft.</p>
+<p>To create an invoice in FreshBooks, open Invoices and click New Invoice (or use the Create New button on the dashboard). Choose the client, add line items or import unbilled time and expenses, set taxes, the due date and payment options, then preview and send it by email or save it as a draft.</p>
 
-<p>FreshBooks is cloud accounting software designed around invoicing for freelancers and service businesses. Its strengths are a clean invoice editor, time tracking that flows straight into invoices, expense rebilling and automated reminders. This guide explains how to create an invoice in FreshBooks step by step, how to bill time and expenses, how online payments work and the mistakes that slow down payment. FreshBooks updates its design from time to time, so if a button label differs on your screen, look for the closest match or search the <a href="https://support.freshbooks.com/" target="_blank" rel="noopener">FreshBooks support center</a>.</p>
+<p>FreshBooks is cloud accounting software designed around invoicing for freelancers and service businesses. Its strengths are a clean invoice editor, time tracking that flows straight into invoices, expense rebilling and automated reminders. This article explains how to create an invoice in FreshBooks step by step, how to bill time and expenses, how online payments work and the mistakes that slow down payment. FreshBooks updates its design from time to time, so if a button label differs on your screen, look for the closest match or search the <a href="https://support.freshbooks.com/" target="_blank" rel="noopener">FreshBooks support center</a>.</p>
 
 <h2>What to set up in FreshBooks before your first invoice</h2>
 <ul>
@@ -652,7 +652,7 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       "How to invoice as a sole proprietor in the US: what to include, EIN vs SSN, using a DBA name, W-9s and 1099s, plus a sample invoice and common mistakes.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["ein-vs-ssn", "what-is-a-dba", "how-to-invoice-as-an-llc"],
     faqs: [
@@ -694,9 +694,9 @@ export const GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A sole proprietor invoice should show your legal name (and registered DBA, if you use one), contact details, the client's details, a unique invoice number, invoice and due dates, a description of the work, amounts, any sales tax, the total and payment instructions. You do not need to print your SSN or EIN; give your tax ID to clients on Form W-9 instead.</p>
+<p>A sole proprietor invoice should show your legal name (and registered DBA, if you use one), contact details, the client's details, a unique invoice number, invoice and due dates, a description of the work, amounts, any sales tax, the total and payment instructions. You do not need to print your SSN or EIN; give your tax ID to clients on Form W-9 instead.</p>
 
-<p>Most freelancers, consultants and tradespeople in the US start as sole proprietors, often without realizing it: if you work for yourself and have not formed an LLC or corporation, you are one by default. Invoicing as a sole proprietor is straightforward, but a few questions come up again and again: which name goes on the invoice, whether to use your Social Security number or an EIN, how a DBA fits in and what clients need for 1099 reporting. This guide answers each one, with a sample sole proprietor invoice and a checklist.</p>
+<p>Most freelancers, consultants and tradespeople in the US start as sole proprietors, often without realizing it: if you work for yourself and have not formed an LLC or corporation, you are one by default. Invoicing as a sole proprietor is straightforward, but a few questions come up again and again: which name goes on the invoice, whether to use your Social Security number or an EIN, how a DBA fits in and what clients need for 1099 reporting. This post answers each one, with a sample sole proprietor invoice and a checklist.</p>
 
 <h2>What is a sole proprietorship (and why it matters for invoicing)?</h2>
 <p>A sole proprietorship is an unincorporated business owned by one person. Legally, you and the business are the same: the business has no separate legal identity, you are personally responsible for its debts and its profit is reported on your personal tax return. The IRS explains the basics on its <a href="https://www.irs.gov/businesses/small-businesses-self-employed/sole-proprietorships" target="_blank" rel="noopener">sole proprietorships page</a>.</p>

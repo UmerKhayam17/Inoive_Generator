@@ -9,7 +9,7 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United States",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-an-online-store",
       "how-to-get-a-business-license",
@@ -52,8 +52,8 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Sales tax nexus is the connection with a state that obliges you to register, collect and file that state's sales tax. You get it through physical presence or through economic nexus, usually more than $100,000 in annual sales into the state. Some states also count transactions, and several have recently dropped that test.</p>
-<p>If you sell online to customers in more than one state, sooner or later you need to know where you must collect sales tax. The answer turns on nexus. This guide explains how physical and economic nexus work, shows the common thresholds in a table, walks through a worked example with real numbers, and ends with a checklist and the mistakes we see most often. Thresholds change frequently, so treat the figures below as a starting point and confirm the current rule with each state before you act.</p>
+<p>Sales tax nexus is the connection with a state that obliges you to register, collect and file that state's sales tax. You get it through physical presence or through economic nexus, usually more than $100,000 in annual sales into the state. Some states also count transactions, and several have recently dropped that test.</p>
+<p>If you sell online to customers in more than one state, sooner or later you need to know where you must collect sales tax. The answer turns on nexus. This page explains how physical and economic nexus work, shows the common thresholds in a table, walks through a worked example with real numbers, and ends with a checklist and the mistakes we see most often. Thresholds change frequently, so treat the figures below as a starting point and confirm the current rule with each state before you act.</p>
 
 <h2>What is sales tax nexus?</h2>
 <p>Nexus is a legal term for a sufficient connection between a business and a taxing state. Once you have it, the state can require you to register for a sales tax permit, charge tax on taxable sales to customers there, and file regular returns. Without it, you generally do not collect that state's tax, although the buyer may owe use tax on the purchase.</p>
@@ -138,7 +138,7 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
 </ol>
 <p>When you start charging tax, our free <a href="/invoice-generator/usa">US invoice generator</a> creates a PDF invoice with a separate tax line in your browser. It is honest to say what it does not do: it does not track your state totals, decide where you have nexus, register you or file returns.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Using an old threshold chart.</strong> Several states dropped the transaction count between 2023 and 2026. A chart from a few years ago can be wrong in either direction.</li>
 <li><strong>Counting only taxable sales when the state counts gross sales,</strong> or the reverse.</li>
@@ -175,7 +175,7 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United Kingdom",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "making-tax-digital-for-vat",
       "vat-penalties-uk",
@@ -223,8 +223,8 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Here is how to file a VAT return in the UK: record sales and purchases in Making Tax Digital compatible software, check the figures for the nine boxes, and submit the return to HMRC from the software. The deadline is normally one calendar month and 7 days after the period ends, and payment is due by the same date.</p>
-<p>Your first VAT return can feel intimidating, but the form itself is short: nine boxes, five for VAT and four for values. The work is in keeping clean records during the quarter. This guide covers how to file a VAT return step by step under Making Tax Digital (MTD), explains every box, works through a full example with numbers, and sets out the deadlines and penalties that apply in 2026. Figures here were checked against GOV.UK in October 2026.</p>
+<p>Here is how to file a VAT return in the UK: record sales and purchases in Making Tax Digital compatible software, check the figures for the nine boxes, and submit the return to HMRC from the software. The deadline is normally one calendar month and 7 days after the period ends, and payment is due by the same date.</p>
+<p>Your first VAT return can feel intimidating, but the form itself is short: nine boxes, five for VAT and four for values. The work is in keeping clean records during the quarter. This article covers how to file a VAT return step by step under Making Tax Digital (MTD), explains every box, works through a full example with numbers, and sets out the deadlines and penalties that apply in 2026. Figures here were checked against GOV.UK in October 2026.</p>
 
 <h2>Before you start: Making Tax Digital for VAT</h2>
 <p>Knowing how to file a VAT return starts with the software rule, because it decides which tools you can use.</p>
@@ -320,7 +320,7 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
 </ul>
 <p>These rates replaced the earlier 2% and 4% figures in 2025, and HMRC's manual ties the new rates to the period and due date, so older periods may use the old rates. A Time to Pay arrangement agreed with HMRC can reduce or stop late payment penalties. Late payment interest is set at the Bank of England base rate plus a margin; check GOV.UK for the current figure.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Reclaiming VAT without a valid invoice.</strong> A card receipt without the supplier's VAT number may not be enough.</li>
 <li><strong>Missing zero-rated and exempt sales in Box 6.</strong> Box 6 is total sales, not just standard-rated ones.</li>
@@ -367,7 +367,7 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "UAE",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["trn-number-uae", "uae-vat-invoice-requirements", "uae-corporate-tax-freelancers"],
     faqs: [
       {
@@ -404,8 +404,8 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> UAE VAT return filing is done online on the FTA's EmaraTax platform using form VAT 201. Returns and payment are due by the 28th day after each tax period ends, usually quarterly. You report sales by emirate, purchases and input VAT, then pay any balance by card or bank transfer to your GIBAN.</p>
-<p>Once you hold a TRN, filing returns becomes a regular part of running a business in the UAE. The form is logical once you understand it, but missing a deadline is costly. This guide walks through UAE VAT return filing step by step, explains each section of the VAT 201, shows a worked example with arithmetic, and summarizes the penalty changes that took effect in April 2026. Figures were checked in October 2026; always confirm against the Federal Tax Authority (FTA) before filing.</p>
+<p>UAE VAT return filing is done online on the FTA's EmaraTax platform using form VAT 201. Returns and payment are due by the 28th day after each tax period ends, usually quarterly. You report sales by emirate, purchases and input VAT, then pay any balance by card or bank transfer to your GIBAN.</p>
+<p>Once you hold a TRN, filing returns becomes a regular part of running a business in the UAE. The form is logical once you understand it, but missing a deadline is costly. The article below walks through UAE VAT return filing step by step, explains each section of the VAT 201, shows a worked example with arithmetic, and summarizes the penalty changes that took effect in April 2026. Figures were checked in October 2026; always confirm against the Federal Tax Authority (FTA) before filing.</p>
 
 <h2>Who must file a UAE VAT return</h2>
 <p>Every business registered for VAT must file a return for each tax period, including periods with no activity. Mandatory registration applies once taxable supplies and imports exceeded AED 375,000 in the previous 12 months, or are expected to exceed it in the next 30 days. Voluntary registration is possible from AED 187,500. Our guide to the <a href="/blog/trn-number-uae">TRN number in the UAE</a> covers registration on EmaraTax.</p>
@@ -494,7 +494,7 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
 </ul>
 <p>Summaries have not all agreed, so treat these as indicative and confirm the current schedule with the FTA or a registered tax agent.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Assuming calendar quarters.</strong> Many registrants have staggered periods.</li>
 <li><strong>Paying on the last day by international transfer.</strong> The payment may not be allocated until after the deadline.</li>
@@ -542,7 +542,7 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United States",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "digital-nomad-tax",
       "w9-and-1099-for-contractors",
@@ -584,8 +584,8 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The W-8BEN form is an IRS form that a non-US individual gives to a US client or platform to certify foreign status. For freelancers working entirely outside the US, it usually means no US tax is withheld. You complete Part I with your details and foreign TIN, normally skip Part II, sign, and return it to the payer.</p>
-<p>Sooner or later, a US client, Upwork, Fiverr or a payment provider will ask you for tax information. If you live and work outside the United States, the right document is almost always Form W-8BEN, not a W-9. This guide explains who needs it, how to fill it out line by line, how treaty claims really work for remote freelancers in countries such as Pakistan and India, and how long the form stays valid. It is based on the IRS instructions, which were last revised in October 2021 and reviewed by the IRS in 2026.</p>
+<p>The W-8BEN form is an IRS form that a non-US individual gives to a US client or platform to certify foreign status. For freelancers working entirely outside the US, it usually means no US tax is withheld. You complete Part I with your details and foreign TIN, normally skip Part II, sign, and return it to the payer.</p>
+<p>Sooner or later, a US client, Upwork, Fiverr or a payment provider will ask you for tax information. If you live and work outside the United States, the right document is almost always Form W-8BEN, not a W-9. This page explains who needs it, how to fill it out line by line, how treaty claims really work for remote freelancers in countries such as Pakistan and India, and how long the form stays valid. It is based on the IRS instructions, which were last revised in October 2021 and reviewed by the IRS in 2026.</p>
 
 <h2>What the W-8BEN form does</h2>
 <p>US businesses that pay foreigners must document whether the payee is a US person and whether any US withholding applies. The form, officially titled Certificate of Foreign Status of Beneficial Owner for United States Tax Withholding and Reporting (Individuals), lets you certify that:</p>
@@ -662,7 +662,7 @@ export const TAX_FILING_2026_POSTS: PostDraft[] = [
 <li><strong>Diary the renewal</strong> for the end of the third calendar year.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Filling out a W-9 by mistake,</strong> which tells the client you are a US person.</li>
 <li><strong>Using a PO box</strong> as the permanent residence address.</li>

@@ -8,7 +8,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
       "Job costing for contractors explained: track labor, materials, subs and overhead per job, apply burden rates, and compare estimate vs actual with an example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["overhead-costs", "construction-invoice-guide", "budget-vs-actual"],
     faqs: [
       {
@@ -39,7 +39,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
     content: `
 <p>Job costing means assigning every dollar of labor, materials, equipment, subcontractor work and overhead to the specific job that caused it, then comparing that total with what you billed. For a contractor, it is the only reliable way to know which jobs actually make money, which estimates are too low, and what to charge on the next bid. Done weekly, it also warns you about an overrun while you can still raise a change order.</p>
 
-<p>Many small contracting businesses look profitable at year end yet run short of cash in the middle of a busy season. The usual cause is that a few jobs quietly lost money and were subsidized by the good ones. This guide walks through a practical job costing method, the cost categories to track, how to calculate labor burden and overhead rates, and a full worked example of a bathroom remodel from estimate to final invoice.</p>
+<p>Many small contracting businesses look profitable at year end yet run short of cash in the middle of a busy season. The usual cause is that a few jobs quietly lost money and were subsidized by the good ones. This post walks through a practical job costing method, the cost categories to track, how to calculate labor burden and overhead rates, and a full worked example of a bathroom remodel from estimate to final invoice.</p>
 
 <h2>What is job costing and who needs it?</h2>
 <p>Job costing (also called job order costing) is a cost accounting method that collects costs by job rather than by period. Each job gets a number, and every timesheet, receipt and supplier bill is coded to that number. At the end, the job has its own small profit and loss statement.</p>
@@ -146,7 +146,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
       "Activity-based costing explained with a worked example: identify activities, pick cost drivers, calculate rates and see which products or clients profit.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["overhead-costs", "cost-plus-pricing", "contribution-margin"],
     faqs: [
       {
@@ -177,7 +177,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
     content: `
 <p>Activity-based costing (ABC) assigns overhead to products, services or clients according to the activities each one actually consumes, rather than spreading it evenly by labor hours or revenue. It answers a question a single overhead rate cannot: which customers and products are really profitable once the hidden work behind them is counted. For small businesses with a mix of simple and demanding work, the answer is often surprising.</p>
 
-<p>This guide explains how ABC works, how it differs from traditional costing, and how to run it in five steps. It ends with a worked example for a small packaging company and notes on applying the same approach to a service firm's client list.</p>
+<p>What follows explains how ABC works, how it differs from traditional costing, and how to run it in five steps. It ends with a worked example for a small packaging company and notes on applying the same approach to a service firm's client list.</p>
 
 <h2>Why traditional overhead allocation can mislead you</h2>
 <p>Traditional costing applies one plant-wide or company-wide overhead rate, usually per direct labor hour or per machine hour. That works when overhead rises with volume. It fails when overhead is driven by complexity: number of orders, setups, product variants, revisions or support requests.</p>
@@ -287,7 +287,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
       "Standard costing and variance analysis explained: set standard costs and calculate price, quantity, labor and overhead variances in a worked example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["budget-vs-actual", "cost-of-goods-sold", "how-to-price-a-product"],
     faqs: [
       {
@@ -318,7 +318,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
     content: `
 <p>Standard costing sets the expected cost of making one unit of a product, splits it into materials, labor and overhead, and then compares what you actually spent with what you should have spent for the output you produced. The differences, called variances, tell you whether a cost overrun came from paying more, using more, working slower or producing less than planned. It is one of the most practical tools a small manufacturer or maker has for protecting margins.</p>
 
-<p>This guide explains how to build a standard cost card, the eight variances most businesses use, and how to read them together. A worked example for a small candle maker runs through every formula with real-looking numbers.</p>
+<p>This article explains how to build a standard cost card, the eight variances most businesses use, and how to read them together. A worked example for a small candle maker runs through every formula with real-looking numbers.</p>
 
 <h2>What is a standard cost?</h2>
 <p>A standard cost is a carefully estimated cost for one unit under normal, efficient operating conditions. It has two parts for each input:</p>
@@ -427,7 +427,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
       "Absorption vs variable costing compared: how fixed overhead is treated, why profit differs when inventory changes, GAAP and IRS rules, and an example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["contribution-margin", "cost-of-goods-sold", "inventory-accounting"],
     faqs: [
       {
@@ -458,7 +458,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
     content: `
 <p>Absorption costing and variable costing differ in one thing only: where fixed manufacturing overhead goes. Absorption costing spreads it across every unit produced, so some of it waits in inventory until the goods are sold. Variable costing charges all of it as an expense in the period it is incurred. That single difference can make the same month look profitable under one method and loss-making under the other whenever inventory levels change.</p>
 
-<p>If you make or resell physical products, you need to understand both: absorption costing for your financial statements and tax return, and variable costing for pricing and day-to-day decisions. This guide compares the two, works through a two-year example, and covers the GAAP and IRS rules that decide which one you must use for reporting.</p>
+<p>If you make or resell physical products, you need to understand both: absorption costing for your financial statements and tax return, and variable costing for pricing and day-to-day decisions. What follows compares the two, works through a two-year example, and covers the GAAP and IRS rules that decide which one you must use for reporting.</p>
 
 <h2>Absorption costing vs variable costing at a glance</h2>
 <table><thead><tr><th>Cost</th><th>Absorption costing</th><th>Variable costing</th></tr></thead><tbody>
@@ -533,7 +533,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
 <li><strong>Reconcile the two:</strong> the profit difference should equal the change in inventory units times the fixed overhead rate. If it does not, a cost is misclassified.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Treating absorption unit cost as the minimum price.</strong> It includes fixed costs that do not change with one extra order.</li>
 <li><strong>Treating variable cost as the long-run price floor.</strong> Over time, prices must cover fixed costs too, or the business shrinks.</li>
@@ -566,7 +566,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
       "Rolling forecast vs annual budget: how a 12-month rolling forecast works, when it beats a static budget, step-by-step setup and a small business example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cash-flow-forecast", "small-business-budget", "budget-vs-actual"],
     faqs: [
       {
@@ -597,7 +597,7 @@ export const COST_ACCOUNTING_2026_POSTS: PostDraft[] = [
     content: `
 <p>A rolling forecast is a projection that always looks a fixed distance ahead, usually 12 months. Each time a month closes, you swap in the actual numbers, revise the months ahead with what you now know, and add a new month at the end. An annual budget, by contrast, is set once before the year starts and then stays fixed, which means by October it is describing a world that no longer exists. For most small businesses, the best setup is both: a budget as the target and a rolling forecast as the live outlook.</p>
 
-<p>This guide compares the two approaches, explains when a rolling forecast pays off, and walks through building one in a spreadsheet, with an example for a small design studio. It also shows how your invoices and payment terms feed the forecast, since revenue that has not been collected cannot pay this month's bills.</p>
+<p>This post compares the two approaches, explains when a rolling forecast pays off, and walks through building one in a spreadsheet, with an example for a small design studio. It also shows how your invoices and payment terms feed the forecast, since revenue that has not been collected cannot pay this month's bills.</p>
 
 <h2>Rolling forecast vs annual budget: key differences</h2>
 <table><thead><tr><th>Feature</th><th>Annual budget</th><th>Rolling forecast</th></tr></thead><tbody>

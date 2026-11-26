@@ -8,7 +8,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       "Learn how to accept ACH payments in the US: debit vs credit, setup options, processing fees from Stripe and PayPal, authorization rules and 2026 Nacha changes.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-long-does-ach-take",
@@ -56,7 +56,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `<p>To <strong>accept ACH payments</strong>, you either share your business bank's routing and account numbers so customers push an ACH credit to you, or you use a processor such as Stripe or PayPal to pull an authorized ACH debit from the customer's account. Credits are usually free to receive; processor debits typically cost around 1% with a fee cap.</p>
-<p>ACH (Automated Clearing House) is the US bank-to-bank network that carries payroll, bill payments and a large share of business-to-business invoices. It is governed by the Nacha Operating Rules and settled through the Federal Reserve and The Clearing House. For small businesses and freelancers, it is often the cheapest way to get paid on larger invoices. This guide covers the setup options, the real fees, the difference between debits and credits, and the rules you need to follow.</p>
+<p>ACH (Automated Clearing House) is the US bank-to-bank network that carries payroll, bill payments and a large share of business-to-business invoices. It is governed by the Nacha Operating Rules and settled through the Federal Reserve and The Clearing House. For small businesses and freelancers, it is often the cheapest way to get paid on larger invoices. The article below covers the setup options, the real fees, the difference between debits and credits, and the rules you need to follow.</p>
 
 <h2>ACH debit vs credit: which one are you accepting?</h2>
 <p>Before you pick a setup, understand the two directions an ACH payment can flow. Most confusion about how to accept ACH payments comes from mixing them up.</p>
@@ -165,7 +165,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       "Merchant account vs payment processor explained: how card payments flow, payment facilitators like Stripe and Square, and interchange-plus vs flat-rate pricing.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "card-readers-for-small-business",
       "credit-card-processing-fees",
@@ -208,7 +208,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `<p>In the <strong>merchant account vs payment processor</strong> question, the short answer is that they do different jobs. A merchant account is where card money lands with an acquiring bank; a payment processor moves the transaction data between your checkout, the card networks and the banks. Payment facilitators like Stripe and Square bundle both, so most small businesses never open their own merchant account.</p>
-<p>Understanding the difference helps you read pricing proposals, avoid long contracts you do not need, and know when it is worth switching. This guide explains how a card payment flows, what a payment facilitator is, and how interchange-plus vs flat rate pricing affects what you actually pay.</p>
+<p>Understanding the difference helps you read pricing proposals, avoid long contracts you do not need, and know when it is worth switching. This article explains how a card payment flows, what a payment facilitator is, and how interchange-plus vs flat rate pricing affects what you actually pay.</p>
 
 <h2>How a card payment actually flows</h2>
 <p>When a customer pays an invoice by card, several parties touch the transaction in a second or two:</p>
@@ -333,7 +333,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       "Cross-border payment fees explained: FX markups, SWIFT and intermediary charges, PayPal and Stripe international fees, plus a worked example to cut your costs.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-long-does-a-wire-transfer-take",
       "invoice-international-clients",
@@ -379,7 +379,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `<p><strong>Cross-border payment fees</strong> are the total cost of moving money between countries: the sending bank's fee, intermediary (SWIFT correspondent) charges, the receiving bank's fee, any processor surcharge for international cards, and the FX markup hidden in the exchange rate. Together they commonly cost a few percent of each payment, so compare total cost, not just the headline fee.</p>
-<p>For freelancers and small businesses with overseas clients, these costs come straight out of margin. A 4% leak on every invoice is the same as cutting your rates by 4%. This guide breaks down each fee type, compares common payment methods, and walks through a worked example so you can see where the money goes.</p>
+<p>For freelancers and small businesses with overseas clients, these costs come straight out of margin. A 4% leak on every invoice is the same as cutting your rates by 4%. The article below breaks down each fee type, compares common payment methods, and walks through a worked example so you can see where the money goes.</p>
 
 <h2>The five layers of cross-border payment fees</h2>
 <p>Most international payments include some or all of these layers:</p>
@@ -489,7 +489,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       "Escrow payments explained: how escrow protects buyers and freelancers, Upwork escrow and milestones, Escrow.com fees at the time of writing, and safer setups.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["milestone-payments", "fiverr-upwork-invoice", "deposit-invoice"],
     faqs: [
       {
@@ -526,7 +526,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `<p><strong>Escrow payments</strong> are funds a buyer deposits with a neutral third party, which releases them to the seller only when agreed conditions are met, such as delivery and approval. For freelancers, escrow guarantees the client has actually paid before work starts; for clients, it guarantees the money is not released until the work is delivered.</p>
-<p>You will meet escrow on freelance marketplaces, in high-value online sales, and in domain and vehicle purchases. This guide explains how escrow works, the costs involved, escrow for freelancers on and off platforms such as Upwork, and when a deposit or milestone invoice is a better and cheaper option.</p>
+<p>You will meet escrow on freelance marketplaces, in high-value online sales, and in domain and vehicle purchases. This article explains how escrow works, the costs involved, escrow for freelancers on and off platforms such as Upwork, and when a deposit or milestone invoice is a better and cheaper option.</p>
 
 <h2>How escrow payments work, step by step</h2>
 <ol>
@@ -653,7 +653,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       "PayPal fees for US businesses at the time of writing (October 2026): checkout, invoicing, cards, goods and services, international, conversion and payout costs.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "paypal-goods-and-services-vs-friends-and-family",
@@ -700,7 +700,7 @@ export const PAYMENTS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `<p><strong>PayPal fees</strong> for US businesses, at the time of writing (October 2026), are 3.49% plus $0.49 for PayPal Checkout payments, 2.99% plus $0.49 for standard card payments, and 2.99% for goods and services payments. Invoices paid by bank (ACH) cost 1% capped at $10, and international payments add 1.50%. Standard withdrawals are free.</p>
-<p>Those headline rates hide a lot of variation. The fee depends on how the customer pays, where they are, whether currency is converted, and how you withdraw. This guide pulls the main PayPal business fees for 2026 into one place, using PayPal's US merchant fee page (last updated October 1, 2026), and shows what they mean on real invoices. PayPal changes its fees from time to time, so confirm on its official fee page before quoting prices.</p>
+<p>Those headline rates hide a lot of variation. The fee depends on how the customer pays, where they are, whether currency is converted, and how you withdraw. This page pulls the main PayPal business fees for 2026 into one place, using PayPal's US merchant fee page (last updated October 1, 2026), and shows what they mean on real invoices. PayPal changes its fees from time to time, so confirm on its official fee page before quoting prices.</p>
 
 <h2>PayPal fees for business: the core rates</h2>
 <table>

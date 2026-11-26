@@ -8,7 +8,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Transport invoice template for goods carriage: required fields, LR and vehicle details, GTA GST options, a filled truck freight bill and common mistakes.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "logistics-invoice-template",
@@ -40,7 +40,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>A transport invoice template is the bill a truck owner, fleet operator or goods transport agency sends after carrying someone's goods. It should show who booked the load, the route, the vehicle, the consignment note (bilty or LR) number, the freight charge and any extras, then tax and the amount due. Get those fields right and most freight bills are paid without a single query.</p>
 
-<p>This guide covers the goods carriage bill format used by transporters in India and similar markets, with notes on GST for goods transport agencies (GTAs), a filled-in sample and the mistakes that delay payment. If you run long-haul loads in the US with rate confirmations and BOLs, our <a href="/blog/trucking-invoice-template">trucking invoice template guide</a> covers that workflow in more detail.</p>
+<p>This article covers the goods carriage bill format used by transporters in India and similar markets, with notes on GST for goods transport agencies (GTAs), a filled-in sample and the mistakes that delay payment. If you run long-haul loads in the US with rate confirmations and BOLs, our <a href="/blog/trucking-invoice-template">trucking invoice template guide</a> covers that workflow in more detail.</p>
 
 <h2>What a transport invoice is (and what it is not)</h2>
 
@@ -168,7 +168,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Logistics invoice template for freight forwarders and 3PLs: shipment references, accessorial and pass-through charges, a filled sample and line-by-line tips.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "transport-invoice-template",
@@ -204,7 +204,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>Picture a forwarder moving a 20-foot container from Shanghai to a warehouse in Rotterdam. Their invoice has to cover pickup, export clearance, ocean freight, port charges, customs duties paid for the client and final delivery, and each line has to tie back to a document. A logistics invoice template gives that bill a fixed shape: shipment references at the top, charges grouped by stage, pass-through costs separated from your own fees, then tax and a clear total.</p>
 
-<p>This guide is for freight forwarders, 3PL warehouses, customs brokers and small logistics firms. For a single truckload billed by a carrier, the simpler <a href="/blog/transport-invoice-template">transport invoice template</a> is usually enough.</p>
+<p>This article is for freight forwarders, 3PL warehouses, customs brokers and small logistics firms. For a single truckload billed by a carrier, the simpler <a href="/blog/transport-invoice-template">transport invoice template</a> is usually enough.</p>
 
 <h2>What makes a logistics invoice different</h2>
 
@@ -332,7 +332,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
 
 <p>If your invoice answers each of those points on the page, it rarely bounces back.</p>
 
-<h2>Common logistics invoice mistakes</h2>
+<h2>Logistics invoicing mistakes to avoid</h2>
 
 <ul>
 <li>Missing the customer's PO or job reference, which sends the bill to an approval queue.</li>
@@ -357,7 +357,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Manpower supply invoice format for labour contractors: wage and statutory cost lines, service charge, GST at 18%, TDS, a worked sample and an attendance sheet.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "staffing-agency-invoice-template",
@@ -389,7 +389,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>A manpower supply invoice format is how a labour contractor or staffing agency bills a client for workers deployed at the client's site. It lists the categories of workers, days or hours worked, the rate per worker, statutory costs such as PF and ESI, the agency's service charge, GST and the total. In India, manpower supply is generally taxed at 18% GST on the full invoice value, which is the single point that catches most new contractors out.</p>
 
-<p>This guide gives a field-by-field format, a worked sample with the math, and the documents clients expect with the bill. For white-collar temp staffing priced on bill rate versus pay rate, see our <a href="/blog/staffing-agency-invoice-template">staffing agency invoice template</a>.</p>
+<p>The article below gives a field-by-field format, a worked sample with the math, and the documents clients expect with the bill. For white-collar temp staffing priced on bill rate versus pay rate, see our <a href="/blog/staffing-agency-invoice-template">staffing agency invoice template</a>.</p>
 
 <h2>What goes into a manpower supply invoice</h2>
 
@@ -523,7 +523,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Hotel booking voucher format for travel agents: fields to include, prepaid vs pay-at-hotel wording, a filled sample voucher and how it differs from an invoice.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "booking-confirmation-template",
       "hotel-invoice-template",
@@ -707,7 +707,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Building materials invoice template for suppliers: units, HSN codes, delivery lines, GST rates for cement, steel and sand, and a worked sample bill.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "hardware-store-invoice-template",
@@ -739,7 +739,7 @@ export const INVOICE_FORMATS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>Every truck of cement, steel or sand that leaves a builders' merchant yard should end up on an invoice that the site engineer can tick off against what was unloaded. A building materials invoice template gives you that structure: customer and site details, one line per material with grade, unit and quantity, delivery and unloading charges on their own lines, the tax breakdown and the total. It is the bill format used by builders' merchants, hardware suppliers, ready-mix plants and aggregate dealers.</p>
 
-<p>This guide covers the fields, units and tax points to get right, with a worked sample. If you are a contractor billing a homeowner for both labour and materials, our <a href="/blog/labor-and-materials-invoice">labor and materials invoice guide</a> is the better starting point.</p>
+<p>This post covers the fields, units and tax points to get right, with a worked sample. If you are a contractor billing a homeowner for both labour and materials, our <a href="/blog/labor-and-materials-invoice">labor and materials invoice guide</a> is the better starting point.</p>
 
 <h2>Building materials invoice format: fields</h2>
 

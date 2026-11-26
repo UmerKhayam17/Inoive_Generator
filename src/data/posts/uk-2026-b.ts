@@ -8,7 +8,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
       "The UK e-invoicing mandate makes e-invoices compulsory for B2B and B2G VAT invoices from April 2029. See the timeline, the Peppol model and how to prepare.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: ["what-is-peppol", "e-invoicing-guide", "e-invoice-vs-pdf-invoice"],
     faqs: [
@@ -47,7 +47,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p>The <strong>UK e-invoicing mandate</strong> will require VAT-registered businesses to issue and receive structured electronic invoices for all business-to-business (B2B) and business-to-government (B2G) VAT invoices from April 2029. It was announced at Budget 2025, will run on a decentralised model with Peppol as the core network, and will not include real-time reporting to HMRC at launch.</p>
 
-<p>That is the short answer. The longer one matters because the UK e-invoicing mandate changes what counts as an invoice. A PDF emailed to a customer, which is how most small firms bill today, is not an e-invoice under the government's definition. This guide covers what has been announced, what is still open, and the practical steps worth taking over the next two years.</p>
+<p>That is the short answer. The longer one matters because the UK e-invoicing mandate changes what counts as an invoice. A PDF emailed to a customer, which is how most small firms bill today, is not an e-invoice under the government's definition. What follows covers what has been announced, what is still open, and the practical steps worth taking over the next two years.</p>
 
 <h2>What the UK e-invoicing mandate actually requires</h2>
 
@@ -206,7 +206,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
       "Companies House identity verification is mandatory for UK directors and PSCs. See who must verify, the deadlines tied to your confirmation statement and how.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "how-to-set-up-a-limited-company",
@@ -395,7 +395,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
       "Employer National Insurance for 2026/27: 15% above the £5,000 secondary threshold, a £10,500 Employment Allowance and worked examples for small employers.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "director-salary-vs-dividends",
@@ -439,7 +439,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p><strong>Employer National Insurance</strong> for 2026/27 is charged at 15% on each employee's earnings above the secondary threshold of £5,000 a year (£417 a month, £96 a week). Eligible employers can reduce their bill with the Employment Allowance of £10,500. On a £30,000 salary, the employer pays £3,750 a year before any allowance.</p>
 
-<p>Those rates have applied since 6 April 2025, when the rate rose from 13.8% to 15% and the threshold fell from £9,100 to £5,000. They are unchanged for the 2026/27 tax year. This guide explains how employer National Insurance works, who pays what, and how to work out the cost of a hire with clear numbers.</p>
+<p>Those rates have applied since 6 April 2025, when the rate rose from 13.8% to 15% and the threshold fell from £9,100 to £5,000. They are unchanged for the 2026/27 tax year. This page explains how employer National Insurance works, who pays what, and how to work out the cost of a hire with clear numbers.</p>
 
 <h2>Employer NIC rates and thresholds for 2026/27</h2>
 
@@ -616,7 +616,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
       "Dividend tax rates 2026/27 rose to 10.75% and 35.75% from April 2026, with a £500 allowance. See the Budget 2025 changes and worked examples for directors.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "payments-on-account-hmrc",
@@ -661,7 +661,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p>The <strong>dividend tax rates 2026</strong> changes took effect on 6 April 2026: the basic rate rose from 8.75% to 10.75%, the higher rate from 33.75% to 35.75%, and the additional rate stayed at 39.35%. The tax-free dividend allowance remains £500. For a typical director taking £40,000 in dividends, that is around £790 more tax a year.</p>
 
-<p>The increase was announced in the Budget on 26 November 2025. It matters most to owners of small limited companies who pay themselves a low salary and take the rest as dividends. This guide sets out the rates, explains how dividends are taxed alongside salary, and works through real numbers so you can estimate your own bill.</p>
+<p>The increase was announced in the Budget on 26 November 2025. It matters most to owners of small limited companies who pay themselves a low salary and take the rest as dividends. This page sets out the rates, explains how dividends are taxed alongside salary, and works through real numbers so you can estimate your own bill.</p>
 
 <h2>Dividend tax rates 2026/27 at a glance</h2>
 
@@ -813,7 +813,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
       "IR35 and the off-payroll working rules explained: who decides status, inside vs outside, the new small company thresholds, CEST and how to invoice correctly.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "independent-contractor-invoice",
@@ -860,7 +860,7 @@ export const UK_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p><strong>IR35</strong> is the name for the UK off-payroll working rules. They apply when you work for a client through your own limited company but would be an employee if hired directly. Inside the rules, your fees are taxed broadly like salary. For medium and large clients, the client decides your status; for small clients, your own company does.</p>
 
-<p>For contractors, the answer to "inside or outside" changes your take-home pay by thousands of pounds and changes how you invoice. This guide explains who decides status, the small company thresholds that changed from April 2025, how HMRC's CEST tool fits in, and what your invoices should look like in each case.</p>
+<p>For contractors, the answer to "inside or outside" changes your take-home pay by thousands of pounds and changes how you invoice. This article explains who decides status, the small company thresholds that changed from April 2025, how HMRC's CEST tool fits in, and what your invoices should look like in each case.</p>
 
 <h2>What IR35 means in practice</h2>
 

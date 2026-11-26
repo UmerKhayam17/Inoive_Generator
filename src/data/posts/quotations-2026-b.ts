@@ -8,7 +8,7 @@ export const QUOTATIONS_2026_B_POSTS: PostDraft[] = [
       "Catering quotation format with per-head pricing, staffing, equipment hire, deposit terms and a filled sample for a 120-guest wedding, with the math shown.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["catering-invoice-template", "event-management-quotation-format", "deposit-invoice"],
     faqs: [
       {
@@ -37,7 +37,7 @@ export const QUOTATIONS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A couple planning a 120-guest wedding usually asks three caterers for prices, and the quote that wins is often the one that is easiest to understand. A clear catering quotation format separates food, staff, equipment and delivery, shows the per-head price, and states the deposit and final-numbers deadline up front. This guide walks through each section and gives you a filled-in sample with the arithmetic shown.</p>
+<p>A couple planning a 120-guest wedding usually asks three caterers for prices, and the quote that wins is often the one that is easiest to understand. A clear catering quotation format separates food, staff, equipment and delivery, shows the per-head price, and states the deposit and final-numbers deadline up front. This article walks through each section and gives you a filled-in sample with the arithmetic shown.</p>
 
 <h2>What a catering quotation should cover</h2>
 <p>A catering quote is an offer to provide food, drink and service for a specific event at a stated price. Unlike a restaurant bill, it is written weeks or months before the event, when guest numbers and menus may still change. That is why the format matters: it has to be clear enough to compare against other quotes and flexible enough to update as details are confirmed.</p>
@@ -167,7 +167,7 @@ export const QUOTATIONS_2026_B_POSTS: PostDraft[] = [
       "Photography quotation template for weddings, events and commercial shoots: coverage, editing, usage licence, retainer and three filled samples with totals.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["photography-invoice-template", "photography-pricing-guide", "quotation-terms-and-conditions"],
     faqs: [
       {
@@ -196,7 +196,7 @@ export const QUOTATIONS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A photography quotation template does more than show a price. It defines how many hours you will shoot, how many edited images the client receives, when they arrive, what the client may do with them and what happens if the date moves. Getting those details down in writing before the shoot prevents the two classic disputes in photography: "I thought we would get all the photos" and "We want to use them in an advert now". This guide covers wedding, event and commercial shoots, with three filled samples.</p>
+<p>A photography quotation template does more than show a price. It defines how many hours you will shoot, how many edited images the client receives, when they arrive, what the client may do with them and what happens if the date moves. Getting those details down in writing before the shoot prevents the two classic disputes in photography: "I thought we would get all the photos" and "We want to use them in an advert now". This article covers wedding, event and commercial shoots, with three filled samples.</p>
 
 <h2>Sections in a photography quotation template</h2>
 <ol>
@@ -337,7 +337,7 @@ export const QUOTATIONS_2026_B_POSTS: PostDraft[] = [
       "Web design quotation template with a filled sample: discovery, design, development, content, SEO setup, milestones, revisions, hosting and maintenance.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["web-design-pricing", "software-development-quotation-template", "web-development-invoice-template"],
     faqs: [
       {
@@ -494,7 +494,7 @@ export const QUOTATIONS_2026_B_POSTS: PostDraft[] = [
       "Construction quotation format for contractors: required fields, an itemised bathroom refit sample with totals, payment stages, exclusions and variations.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["bill-of-quantities-format", "bid-proposal-template", "construction-invoice-guide"],
     faqs: [
@@ -658,7 +658,7 @@ export const QUOTATIONS_2026_B_POSTS: PostDraft[] = [
       "Interior design quotation format with design fee options, FF&E procurement, markups, installation, payment stages and a filled sample with every total shown.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["interior-design-fees", "interior-design-invoice-template", "construction-quotation-format"],
     faqs: [
       {
@@ -687,7 +687,7 @@ export const QUOTATIONS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>An interior design project has two very different kinds of cost: your design time and the furniture, fixtures and equipment (FF&E) you specify or buy. A clear interior design quotation format keeps them apart, shows exactly how each is calculated, and sets payment stages that protect you before you place a single order. This guide explains each section and includes a filled-in quote for a living and dining room project.</p>
+<p>An interior design project has two very different kinds of cost: your design time and the furniture, fixtures and equipment (FF&E) you specify or buy. A clear interior design quotation format keeps them apart, shows exactly how each is calculated, and sets payment stages that protect you before you place a single order. This article explains each section and includes a filled-in quote for a living and dining room project.</p>
 
 <h2>Why the format matters in interior design</h2>
 <p>Clients often find design pricing confusing because it can be hourly, flat, a percentage or a mix, and furniture may be sold at trade price plus a fee or at retail. When the quote leaves those questions open, clients start comparing your furniture prices against online retailers or question invoices months later. Spelling out the method on the quote avoids that. For an overview of typical fee levels and pricing models, see our guide to <a href="/blog/interior-design-fees">interior designer fees</a>.</p>

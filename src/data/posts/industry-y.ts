@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       "Asphalt paving invoice template with tonnage math, per square foot pricing, sealcoating, striping and mobilization lines, plus a worked driveway example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "concrete-invoice-template",
       "excavation-invoice-template",
@@ -49,15 +49,15 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An asphalt paving invoice bills a customer for paving, resurfacing or maintenance work. It lists the area in square feet or square yards, compacted thickness, tonnage of hot mix asphalt, base and excavation work, mobilization, extras such as sealcoating, crack filling and line striping, any deposit already paid and the balance due with payment terms.</p>
+<p>An asphalt paving invoice bills a customer for paving, resurfacing or maintenance work. It lists the area in square feet or square yards, compacted thickness, tonnage of hot mix asphalt, base and excavation work, mobilization, extras such as sealcoating, crack filling and line striping, any deposit already paid and the balance due with payment terms.</p>
 
-<p>Paving jobs move quickly, but invoices often lag behind, and vague ones invite disputes about square footage, thickness or extra base work. This guide explains how to build a clear asphalt paving invoice, how to calculate tonnage, which line items to include for driveways, parking lots and maintenance work, and how a complete invoice looks with real numbers. You can fill in every section with our <a href="/invoice-generator">free invoice generator</a> and download a PDF in a few minutes.</p>
+<p>Paving jobs move quickly, but invoices often lag behind, and vague ones invite disputes about square footage, thickness or extra base work. This article explains how to build a clear asphalt paving invoice, how to calculate tonnage, which line items to include for driveways, parking lots and maintenance work, and how a complete invoice looks with real numbers. You can fill in every section with our <a href="/invoice-generator">free invoice generator</a> and download a PDF in a few minutes.</p>
 
-<h2>What is an asphalt paving invoice?</h2>
+<h2>How an asphalt paving invoice works</h2>
 <p>An asphalt paving invoice is the bill a paving contractor sends after installing, overlaying or maintaining an asphalt surface. Typical customers are homeowners, homeowners associations, property managers, churches, retailers and municipalities. The invoice confirms what was done (for example, removal of an old driveway and installation of 3 inches of compacted hot mix asphalt over a 6 inch stone base), how it was measured and what the customer owes.</p>
 <p>Most paving work starts with an estimate. The invoice should mirror the approved estimate line by line, with any differences explained by a signed change order. If you are new to construction billing, the <a href="/blog/construction-invoice-guide">construction invoice guide</a> covers the general rules, and our <a href="/blog/contractor-invoice-template">contractor invoice template</a> shows the base layout this paving version builds on.</p>
 
-<h2>What should an asphalt paving invoice include?</h2>
+<h2>What to include on an asphalt paving invoice</h2>
 <table><thead><tr><th>Section</th><th>What to include</th></tr></thead><tbody>
 <tr><td>Header</td><td>Business name, address, phone, contractor license number where your state requires it, invoice number and date</td></tr>
 <tr><td>Customer and site</td><td>Customer name, billing address, job site address if different, PO or contract number</td></tr>
@@ -124,7 +124,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 <p>Notes: Keep vehicles off for 72 hours and avoid sharp turns while stationary for the first few weeks. One year workmanship warranty per contract section 9. First sealcoat recommended after the asphalt has cured, usually 6 to 12 months.</p>
 <p>The change order line references a signed document, the permit is shown at cost, and the deposit is subtracted clearly. For the mechanics of upfront payments, see our guide to the <a href="/blog/deposit-invoice">deposit invoice</a>.</p>
 
-<h2>How to create an asphalt paving invoice step by step</h2>
+<h2>Step by step: writing an asphalt paving invoice</h2>
 <ol>
 <li><strong>Start from the approved estimate.</strong> Copy the scope, quantities and rates so both documents match.</li>
 <li><strong>Measure the finished work.</strong> Confirm actual square footage and, on tonnage jobs, total the scale tickets.</li>
@@ -155,7 +155,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 <tr><td>Public agency</td><td>Per contract and pay estimates</td><td>Scale tickets, certified payroll where required</td></tr>
 </tbody></table>
 
-<h2>Common mistakes on paving invoices</h2>
+<h2>Paving invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No thickness stated.</strong> "Pave driveway" invites arguments. Always state compacted thickness and base depth.</li>
 <li><strong>Billing extras without approval.</strong> Soft spots and drainage fixes need a signed change order before work continues.</li>
@@ -179,7 +179,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       "Siding invoice template for installers: per square pricing, tear-off, house wrap, trim and materials lines, waste factor tips and a full worked example invoice.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "roofing-invoice-template",
       "remodeling-invoice-template",
@@ -220,15 +220,15 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A siding invoice template is a bill for installing or replacing exterior siding. It lists the area in squares (100 square feet each), the siding product and color, tear-off and disposal, house wrap, trim, soffit and fascia, corners and accessories, labor, approved change orders such as sheathing repair, the deposit paid and the balance due.</p>
+<p>A siding invoice template is a bill for installing or replacing exterior siding. It lists the area in squares (100 square feet each), the siding product and color, tear-off and disposal, house wrap, trim, soffit and fascia, corners and accessories, labor, approved change orders such as sheathing repair, the deposit paid and the balance due.</p>
 
-<p>Siding jobs combine large material orders with labor that can change once the old cladding comes off. A clear invoice protects your margin and helps homeowners match the bill to the estimate, file insurance claims and register product warranties. This guide covers the line items siding contractors use, how to measure and price by the square, rules that affect tear-off work, and a full worked example. You can build the invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Siding jobs combine large material orders with labor that can change once the old cladding comes off. A clear invoice protects your margin and helps homeowners match the bill to the estimate, file insurance claims and register product warranties. This article covers the line items siding contractors use, how to measure and price by the square, rules that affect tear-off work, and a full worked example. You can build the invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is a siding invoice?</h2>
+<h2>What a siding invoice covers</h2>
 <p>A siding invoice is the final or progress bill a siding contractor sends for exterior wall cladding work. It applies to vinyl siding, fiber cement lap and panel products, engineered wood, metal and wood siding, plus related exterior trim. Customers include homeowners, builders, property managers and insurance-funded storm repair jobs.</p>
 <p>The invoice confirms the scope delivered: how many squares were installed, whether old siding was removed, what was installed underneath (house wrap, foam board, flashing) and which trim pieces were replaced. It works alongside your estimate and contract. For general construction billing rules see our <a href="/blog/construction-invoice-guide">construction invoice guide</a>, and for exterior trade neighbors look at the <a href="/blog/roofing-invoice-template">roofing invoice template</a>, since many companies sell roofing and siding together.</p>
 
-<h2>What should a siding invoice include?</h2>
+<h2>What belongs on a siding invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Company name, address, phone, contractor or home improvement license number where required</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, invoice date, due date, contract or estimate number</td></tr>
@@ -273,7 +273,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 <p>On homes built before 1978, removing or cutting painted siding and trim can disturb lead-based paint. The <a href="https://www.epa.gov/lead/renovation-repair-and-painting-program">EPA Renovation, Repair and Painting (RRP) Program</a> generally requires certified firms, trained renovators and lead-safe practices for this work, plus giving the owner the Renovate Right pamphlet before starting. Some states run their own programs. If your crew follows RRP containment and cleaning, the added cost can be priced as its own line so the customer sees why the job costs more.</p>
 <p>Disposal costs depend on weight and local landfill fees. Asbestos cement siding, found on some older homes, needs licensed abatement in most places and should never be torn off by a standard crew; exclude it from your scope unless you hold the right licenses.</p>
 
-<h2>Example siding installation invoice</h2>
+<h2>A filled-in siding installation invoice</h2>
 <p>This illustrative example uses made-up prices for a two story vinyl replacement job.</p>
 <p><strong>Summit Exteriors Inc.</strong>, Invoice SID-2026-064, dated October 22, 2026. Customer: Marcus and Lena Ortiz, 15 Birch Court. Product: insulated vinyl lap siding, double 4.5 inch profile, color Pewter. Terms: balance due within 10 days.</p>
 <table><thead><tr><th>Description</th><th>Qty</th><th>Unit</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
@@ -327,7 +327,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 </tbody></table>
 <p>A typical replacement payment schedule is a deposit to order materials, a progress payment at material delivery or tear-off, and the balance at the final walkthrough. Put the schedule in the contract, then show each payment received on the final invoice so the balance is easy to verify. Keep a polite reminder email ready for balances that run late, and put a firm due date on every invoice.</p>
 
-<h2>Common siding invoice mistakes</h2>
+<h2>Siding invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No product details.</strong> Without brand, line and color, the homeowner cannot order matching pieces or register the warranty.</li>
 <li><strong>Charging waste as labor.</strong> Labor should follow installed squares, not ordered material.</li>
@@ -351,7 +351,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       "Insulation invoice template for blown-in, batt and spray foam jobs, with FTC R-value receipt rules, the 2026 status of the 25C credit and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "hvac-invoice-template",
       "contractor-invoice-template",
@@ -392,11 +392,11 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An insulation invoice bills a customer for installing or upgrading insulation. It should state the insulation type (blown-in, batt or spray foam), the area covered, the installed thickness and R-value, the number of bags for loose-fill, air sealing and removal work, labor and materials, payments received and the balance due. Under the FTC R-value Rule, installers must give customers this information in writing.</p>
+<p>An insulation invoice bills a customer for installing or upgrading insulation. It should state the insulation type (blown-in, batt or spray foam), the area covered, the installed thickness and R-value, the number of bags for loose-fill, air sealing and removal work, labor and materials, payments received and the balance due. Under the FTC R-value Rule, installers must give customers this information in writing.</p>
 
-<p>Insulation invoices carry more than a price. Homeowners use them to prove what was installed, apply for utility rebates and sell their homes, and federal rules require installers to put certain facts on paper. This guide explains what an insulation invoice needs, how to price blown-in, batt and spray foam work, where the federal 25C tax credit stands in 2026, and shows a full worked example you can copy into our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Insulation invoices carry more than a price. Homeowners use them to prove what was installed, apply for utility rebates and sell their homes, and federal rules require installers to put certain facts on paper. This article explains what an insulation invoice needs, how to price blown-in, batt and spray foam work, where the federal 25C tax credit stands in 2026, and shows a full worked example you can copy into our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is an insulation invoice?</h2>
+<h2>What an insulation invoice covers</h2>
 <p>An insulation invoice is the bill an insulation contractor, weatherization company, HVAC company or general contractor sends after installing thermal insulation in attics, walls, floors, crawl spaces or basements. It confirms the materials, quantities and performance (R-value) delivered and the amount due.</p>
 <p>Insulation is often sold alongside other energy work, so it may appear on a combined bill with air sealing, duct sealing or HVAC upgrades. If you also install heating and cooling equipment, our <a href="/blog/hvac-invoice-template">HVAC invoice template</a> covers equipment lines, and the <a href="/blog/contractor-invoice-template">contractor invoice template</a> provides the basic layout for any trade.</p>
 
@@ -447,7 +447,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 </ul>
 <p>Other incentives may still exist. Many utilities run insulation and weatherization rebates, and some states run home energy rebate programs funded by the federal government with their own contractor rules and invoice requirements. Funding and terms change, so confirm the current program before quoting a rebate amount. This section is general information, not tax advice; customers should check with a tax professional about their own situation.</p>
 
-<h2>Example insulation invoice</h2>
+<h2>Sample insulation invoice</h2>
 <p>An illustrative attic upgrade with air sealing, using example prices.</p>
 <p><strong>Warm Shield Insulation LLC</strong>, Invoice INS-2026-211, dated October 24, 2026. Customer: Priya Shah, 908 Cedar Ridge Drive. Terms: due on receipt.</p>
 <table><thead><tr><th>Description</th><th>Qty</th><th>Unit</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
@@ -492,7 +492,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 <tr><td>Rebate program</td><td>Per program rules</td><td>Before and after R-values, test results, program forms</td></tr>
 </tbody></table>
 
-<h2>Common mistakes on insulation invoices</h2>
+<h2>Where insulation invoices go wrong</h2>
 <ul>
 <li><strong>No R-value or bag count.</strong> This misses FTC requirements and weakens rebate claims.</li>
 <li><strong>Promising a 2026 federal tax credit.</strong> The 25C credit ended for property placed in service after 2025.</li>
@@ -515,7 +515,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       "EV charger installation invoice template for Level 2 installs: charger, circuit, panel upgrade and permit lines, the 30C credit's 2026 status and an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "electrician-invoice-template",
       "solar-installation-invoice-template",
@@ -556,15 +556,15 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An EV charger installation invoice bills a customer for installing electric vehicle charging equipment, usually a Level 2 charger on a 240 volt circuit. It lists the charger make and model, the dedicated circuit, wire and conduit, breaker size, any panel upgrade or load management device, permit and inspection fees, labor, payments received and the balance due, plus the date the charger was placed in service.</p>
+<p>An EV charger installation invoice bills a customer for installing electric vehicle charging equipment, usually a Level 2 charger on a 240 volt circuit. It lists the charger make and model, the dedicated circuit, wire and conduit, breaker size, any panel upgrade or load management device, permit and inspection fees, labor, payments received and the balance due, plus the date the charger was placed in service.</p>
 
-<p>EV charger installs look simple on paper but vary enormously in practice: a 10 foot run next to the panel is a short job, while a 90 foot run through a finished basement with a service upgrade is a different project. Clear invoices show customers what drove the price and give them the records utilities, landlords and tax preparers ask for. This guide covers every line item, explains where the federal 30C credit stands after June 30, 2026, and walks through a worked example you can build in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>EV charger installs look simple on paper but vary enormously in practice: a 10 foot run next to the panel is a short job, while a 90 foot run through a finished basement with a service upgrade is a different project. Clear invoices show customers what drove the price and give them the records utilities, landlords and tax preparers ask for. The article below covers every line item, explains where the federal 30C credit stands after June 30, 2026, and walks through a worked example you can build in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is an EV charger installation invoice?</h2>
 <p>An EV charger installation invoice is the bill an electrician or EV installation company issues after installing a home or commercial charging station. It documents the equipment, the electrical work, the permit and the date the charger was energized. Typical customers include homeowners, landlords and HOAs, small businesses adding workplace charging, and fleets.</p>
-<p>Because the work is electrical, it usually builds on a standard electrician's bill. Our <a href="/blog/electrician-invoice-template">electrician invoice template</a> covers the basics, while this guide adds the EV-specific details. Companies that also install panels can compare the <a href="/blog/solar-installation-invoice-template">solar installation invoice template</a>.</p>
+<p>Because the work is electrical, it usually builds on a standard electrician's bill. Our <a href="/blog/electrician-invoice-template">electrician invoice template</a> covers the basics, while this page adds the EV-specific details. Companies that also install panels can compare the <a href="/blog/solar-installation-invoice-template">solar installation invoice template</a>.</p>
 
-<h2>What should an EV charger installation invoice include?</h2>
+<h2>What to include on an EV charger installation invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Company name, electrical contractor license number, address, phone</td></tr>
 <tr><td>Customer and site</td><td>Customer name, installation address (main home or business location)</td></tr>
@@ -608,7 +608,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 </ul>
 <p>This is general information, not tax advice. Customers should confirm their eligibility with a tax professional.</p>
 
-<h2>Example EV charger installation invoice</h2>
+<h2>An filled-in EV charger installation invoice</h2>
 <p>An illustrative install in an attached garage with a panel upgrade. Prices are examples, not market rates.</p>
 <p><strong>BrightVolt Electric LLC</strong> (Electrical Contractor License on file), Invoice EV-2026-087, dated October 21, 2026. Customer: Jordan Kim, 77 Lakeview Terrace. Installed October 16, 2026; inspection passed and placed in service October 20, 2026. Terms: net 10.</p>
 <table><thead><tr><th>Description</th><th>Qty</th><th>Unit</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
@@ -626,7 +626,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 <p>Equipment: charger model and serial number recorded on the job sheet. Charger set to 48 A on 60 A breaker. Permit number and final inspection date listed on the attached permit card. Workmanship warranty one year; charger covered by manufacturer warranty per its terms.</p>
 <p>Because this install was placed in service after June 30, 2026, the invoice does not mention a federal credit. If a local utility rebate applies, attach the program form or show the rebate as a credit line if paid at point of sale. Check your state's sales tax rules before copying the tax line; you can estimate amounts with our <a href="/tools/sales-tax-calculator">sales tax calculator</a>.</p>
 
-<h2>How to create an EV charger invoice step by step</h2>
+<h2>Filling in an EV charger invoice, step by step</h2>
 <ol>
 <li><strong>Confirm who supplied the charger.</strong> Customer-supplied units mean no hardware line and no tax on hardware.</li>
 <li><strong>Record equipment details</strong>: make, model, serial, amperage setting.</li>
@@ -655,7 +655,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 <p>Commercial projects are billed more like construction jobs. Expect purchase orders, insurance certificates, schedules of values and <a href="/blog/progress-billing">progress billing</a> by milestone: design and permitting, trenching and conduit, equipment set, commissioning. Networked chargers often add recurring software or network fees, which are better billed on a separate recurring invoice than mixed into the installation bill. Owners may also hold <a href="/blog/retainage-invoice">retainage</a> until commissioning is complete.</p>
 <p>If you work as a subcontractor to a general contractor, use the <a href="/blog/construction-subcontractor-invoice-template">construction subcontractor invoice template</a> and expect to provide a <a href="/blog/lien-waiver">lien waiver</a> with each payment application.</p>
 
-<h2>Common mistakes on EV charger invoices</h2>
+<h2>EV charger invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Promising a federal credit for new installs.</strong> The 30C credit ended for property placed in service after June 30, 2026.</li>
 <li><strong>No placed in service date.</strong> Incentive programs and warranty claims depend on it.</li>
@@ -679,7 +679,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       "Irrigation invoice template for sprinkler installs per zone, spring startups, winterization blowouts, backflow tests and repairs, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "landscaping-invoice-template",
       "lawn-care-invoice-template",
@@ -720,15 +720,15 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An irrigation invoice bills a customer for sprinkler system work: new installations priced per zone, spring startups, fall winterization (blowouts), backflow testing and repairs. It lists the service date, zones worked, parts such as heads, valves and controllers, labor, trip or service charges, payments received and the balance due, plus notes on settings and next service.</p>
+<p>An irrigation invoice bills a customer for sprinkler system work: new installations priced per zone, spring startups, fall winterization (blowouts), backflow testing and repairs. It lists the service date, zones worked, parts such as heads, valves and controllers, labor, trip or service charges, payments received and the balance due, plus notes on settings and next service.</p>
 
-<p>Irrigation work is seasonal and high volume: a busy company may run dozens of startups or blowouts a day in spring and fall, then large installs in between. Clear invoices keep cash flowing through that rush and reduce calls from customers asking what was done. This guide covers what to include, how to price installs, startups, winterization and repairs, and a full worked example you can recreate in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Irrigation work is seasonal and high volume: a busy company may run dozens of startups or blowouts a day in spring and fall, then large installs in between. Clear invoices keep cash flowing through that rush and reduce calls from customers asking what was done. The article below covers what to include, how to price installs, startups, winterization and repairs, and a full worked example you can recreate in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is an irrigation invoice?</h2>
 <p>An irrigation invoice, also called a sprinkler invoice or sprinkler repair invoice, is the bill an irrigation contractor, landscaper or plumber sends after working on an automatic watering system. Customers include homeowners, HOAs, commercial property managers, sports fields and municipalities.</p>
 <p>Many irrigation companies also offer lawn and landscape services, so the invoice may appear alongside mowing or planting work. Our <a href="/blog/landscaping-invoice-template">landscaping invoice template</a> and <a href="/blog/lawn-care-invoice-template">lawn care invoice template</a> cover those services. For backflow and water supply connections that fall under plumbing rules, see the <a href="/blog/plumbing-invoice-template">plumbing invoice template</a>.</p>
 
-<h2>What should a sprinkler or irrigation invoice include?</h2>
+<h2>Fields every sprinkler or irrigation invoice needs</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Company name, phone, address, irrigator or contractor license and backflow tester certification where required</td></tr>
 <tr><td>Customer and site</td><td>Name, service address, gate code or access notes, HOA or property manager reference</td></tr>
@@ -825,7 +825,7 @@ export const INDUSTRY_POSTS_Y: PostDraft[] = [
 <p>Large properties bring bigger invoices and stricter approval processes. Expect to provide a certificate of insurance, a W-9, and invoices that reference the property name, a purchase order or work order number and the manager who approved the work. Inspection reports with zone maps, photos of broken parts and notes on water waste help managers approve repairs quickly.</p>
 <p>Set an approval threshold in your service agreement: repairs below a fixed dollar amount can be done on the spot, while anything above it needs written approval. This avoids return trips for small fixes and protects you from disputes on larger ones. Bill each property separately when one management company oversees several sites, because each site usually has its own budget.</p>
 
-<h2>Common irrigation invoice mistakes</h2>
+<h2>Where irrigation invoices go wrong</h2>
 <ul>
 <li><strong>No zone details.</strong> "Fixed sprinklers" tells the customer nothing. Name the zone and part.</li>
 <li><strong>Unapproved repairs during a startup.</strong> Get approval before replacing valves or controllers. A simple signed work order helps.</li>

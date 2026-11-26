@@ -8,7 +8,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
       "Use this cleaning quote template to price house, deep, move-out and office cleans: required fields, a filled-in sample with the math, add-ons and terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "quotation-terms-and-conditions",
       "cleaning-service-invoice-template",
@@ -43,7 +43,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>A client messages you on a Tuesday: three bedrooms, two bathrooms, a dog, and they are moving out on Friday. What they need back is a <strong>cleaning quote template</strong> filled in with a clear price, a list of what is included and a date it expires. A good cleaning quote answers all three in one page, so the client can say yes before a competitor replies.</p>
 
-<p>This guide covers the fields every cleaning quote needs, how to price residential and commercial jobs, a fully worked sample with the math shown, and the terms that stop "I thought that was included" conversations after the clean.</p>
+<p>This article covers the fields every cleaning quote needs, how to price residential and commercial jobs, a fully worked sample with the math shown, and the terms that stop "I thought that was included" conversations after the clean.</p>
 
 <h2>What a cleaning quote template is for</h2>
 <p>A cleaning quote is a written price offer for a defined cleaning job. It is sent before you start and becomes the agreed price once the client accepts it. Unlike a rough estimate, a quote is meant to be the number the client pays, provided the job matches the description. If you are unsure which document to send, our guide to <a href="/blog/quote-vs-estimate">the difference between a quote and an estimate</a> explains when each one fits.</p>
@@ -160,7 +160,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
       "A printing quotation format that captures size, paper GSM, colours, finishing and quantity breaks, with a filled sample, unit price math and proof terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "quotation-number-format",
       "printing-services-invoice-template",
@@ -191,7 +191,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>Two print shops quote the same 1,000 flyers. One says "$185". The other lists A5, 170gsm silk, 4/4 colour, trimmed, delivered in 3 working days, valid for 14 days, with a 2,500 price beside it. The second one usually wins, because a clear <strong>printing quotation format</strong> shows the client exactly what they are buying and lets them compare like for like.</p>
 
-<p>This guide sets out what a printing quote should contain, how to calculate unit prices and quantity breaks, a filled-in sample you can copy, and the terms on proofs, colour and delivery that save a print business from expensive reprints.</p>
+<p>The article below sets out what a printing quote should contain, how to calculate unit prices and quantity breaks, a filled-in sample you can copy, and the terms on proofs, colour and delivery that save a print business from expensive reprints.</p>
 
 <h2>What is a printing quotation?</h2>
 <p>A printing quotation is a priced offer for a specific print job, written before production begins. It turns a vague request ("can you do some brochures?") into a specification: size, paper, colour, finishing, quantity and timing. Once the client accepts, the quote becomes the job ticket for production and the basis for the invoice. If you are new to quotes in general, our <a href="/blog/quotation-format">standard quotation format</a> covers the layout that every industry shares; this article focuses on what is specific to print.</p>
@@ -316,7 +316,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
       "Tour package quotation format with itinerary, per-person pricing, hotel and transport lines, inclusions, exclusions, tax notes and a filled 5-night sample.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "hotel-booking-voucher-format",
       "travel-agency-invoice-template",
@@ -351,7 +351,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>Five nights, two adults and a child, mountains and a lake, mid-range hotels, and a budget of around $2,000. A traveller who sends that enquiry to three agents will book with the one whose <strong>tour package quotation format</strong> makes the trip easiest to picture and the price easiest to trust. That means a day-by-day itinerary, a clear price per person, and a plain list of what is and is not included.</p>
 
-<p>This guide shows how to structure a tour package quote, how to calculate per-person and group prices, a full sample for a 5-night trip, and the terms that protect you when hotel rates or availability change.</p>
+<p>What follows shows how to structure a tour package quote, how to calculate per-person and group prices, a full sample for a 5-night trip, and the terms that protect you when hotel rates or availability change.</p>
 
 <h2>What a tour package quotation contains</h2>
 <p>A tour package quotation is a written price offer for a bundled trip. It differs from a standard business quote in three ways: it is built around dates and an itinerary rather than items, prices are usually shown per person on a sharing basis, and the offer depends on third-party availability. A good format has these sections:</p>
@@ -452,7 +452,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
 <li><strong>Peak-season surcharges:</strong> list known surcharges, such as holiday gala dinners, rather than adding them later.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li>Showing only a per-person price without saying "twin sharing", so a solo traveller expects the same rate.</li>
 <li>Leaving out child ages, which determine child pricing.</li>
@@ -473,7 +473,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
       "A painting estimate template for interior and exterior jobs: measuring and paint math, labor pricing, prep lines, a filled sample and terms that stop disputes.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "quotation-terms-and-conditions",
@@ -509,7 +509,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>painting estimate template</strong> turns a walk-through of a home into a priced, itemised document the owner can approve. It should show what surfaces you will paint, how many coats, which product, how much prep is involved and what it all costs, with the measurements behind the numbers. Painters who show that math win more jobs and argue less at the end.</p>
 
-<p>This guide walks through measuring, calculating paint and labor, the fields your estimate needs, a filled-in sample for a two-room interior job, exterior variations and the terms that cover hidden damage and colour changes.</p>
+<p>The article below walks through measuring, calculating paint and labor, the fields your estimate needs, a filled-in sample for a two-room interior job, exterior variations and the terms that cover hidden damage and colour changes.</p>
 
 <h2>Estimate or quote for painting work?</h2>
 <p>Painters use both words. An estimate is your best calculation of the cost, which may change if conditions differ; a quote is a firm price for a defined scope. Many painters send a document titled "Estimate" but treat it as a fixed price for the listed work, with a clause for extras. Pick one approach and make it clear on the document. The broader <a href="/blog/estimate-template">estimate template guide</a> explains how this works across trades.</p>
@@ -637,7 +637,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
       "Roofing estimate template with roof squares and pitch math, tear-off, underlayment, flashing and disposal lines, a filled sample, insurance notes and key terms.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "bill-of-quantities-format",
@@ -767,7 +767,7 @@ export const QUOTATIONS_2026_C_POSTS: PostDraft[] = [
 <li><strong>Lien rights:</strong> some states require pre-lien notices on residential contracts; check local rules.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li>Quoting "replace roof, $10,500" with no quantities, which makes insurance supplements and disputes much harder.</li>
 <li>Forgetting the second layer, then finding it on tear-off day.</li>

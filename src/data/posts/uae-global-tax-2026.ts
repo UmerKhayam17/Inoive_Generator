@@ -8,7 +8,7 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       "UAE VAT registration for 2026: the AED 375,000 mandatory and AED 187,500 voluntary thresholds, EmaraTax steps, documents and invoicing once you get a TRN.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Arab Emirates",
     related: [
       "dubai-trade-license",
@@ -52,9 +52,9 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> UAE VAT registration is mandatory once your taxable supplies and imports pass AED 375,000 in the previous 12 months, or will pass it in the next 30 days. You can register voluntarily from AED 187,500. You apply free of charge on the Federal Tax Authority's EmaraTax portal using UAE Pass, and receive a 15-digit TRN when approved.</p>
+<p>UAE VAT registration is mandatory once your taxable supplies and imports pass AED 375,000 in the previous 12 months, or will pass it in the next 30 days. You can register voluntarily from AED 187,500. You apply free of charge on the Federal Tax Authority's EmaraTax portal using UAE Pass, and receive a 15-digit TRN when approved.</p>
 
-<p>Value added tax has applied in the UAE since 2018 at a standard rate of 5%, and every growing business eventually hits the point where VAT registration becomes a legal requirement. This guide explains the UAE VAT registration rules in plain English: how the thresholds are measured, when voluntary registration makes sense, the EmaraTax steps, the documents you need and what changes on your invoices once you hold a <a href="/blog/trn-number-uae">Tax Registration Number (TRN)</a>. If you only need to bill a client today, you can build a compliant invoice in our free <a href="/invoice-generator">invoice generator</a> and come back to the detail later.</p>
+<p>Value added tax has applied in the UAE since 2018 at a standard rate of 5%, and every growing business eventually hits the point where VAT registration becomes a legal requirement. The article below explains the UAE VAT registration rules in plain English: how the thresholds are measured, when voluntary registration makes sense, the EmaraTax steps, the documents you need and what changes on your invoices once you hold a <a href="/blog/trn-number-uae">Tax Registration Number (TRN)</a>. If you only need to bill a client today, you can build a compliant invoice in our free <a href="/invoice-generator">invoice generator</a> and come back to the detail later.</p>
 
 <p><strong>Note:</strong> This is general information, not tax or legal advice. Rules for designated zones, tax groups and non-resident businesses have extra conditions, so confirm your position with the FTA or a registered tax agent.</p>
 
@@ -187,7 +187,7 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       "UAE freelance permit guide for 2026: Dubai GoFreelance and other licences, realistic freelance visa costs in AED, Green Visa rules and how to invoice clients.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Arab Emirates",
     related: [
       "dubai-trade-license",
@@ -231,9 +231,9 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A UAE freelance permit lets you work for multiple clients without an employer sponsor. In Dubai the best known route is GoFreelance, with a licence that published 2026 guides price at about AED 7,500 a year. Add an establishment card and residence visa and a realistic first-year freelance visa budget is about AED 12,000 to 15,000.</p>
+<p>A UAE freelance permit lets you work for multiple clients without an employer sponsor. In Dubai the best known route is GoFreelance, with a licence that published 2026 guides price at about AED 7,500 a year. Add an establishment card and residence visa and a realistic first-year freelance visa budget is about AED 12,000 to 15,000.</p>
 
-<p>Thousands of designers, developers, writers, consultants and trainers base themselves in the UAE, attracted by zero personal income tax and direct access to Gulf clients. To do it legally, you need two things: a <strong>freelance permit</strong> (or licence) for your activity, and a <strong>residence visa</strong>. This guide explains the main options, what a freelance permit in Dubai costs in 2026, how the Green Visa fits in, and what to put on your invoices once you start working. If you have your first client lined up, you can already draft a bill in our free <a href="/invoice-generator">invoice generator</a>.</p>
+<p>Thousands of designers, developers, writers, consultants and trainers base themselves in the UAE, attracted by zero personal income tax and direct access to Gulf clients. To do it legally, you need two things: a <strong>freelance permit</strong> (or licence) for your activity, and a <strong>residence visa</strong>. This post explains the main options, what a freelance permit in Dubai costs in 2026, how the Green Visa fits in, and what to put on your invoices once you start working. If you have your first client lined up, you can already draft a bill in our free <a href="/invoice-generator">invoice generator</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not legal, immigration or tax advice. Fees and eligibility change frequently, so confirm everything with the issuing authority before you pay.</p>
 
@@ -348,7 +348,7 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
 </ul>
 <p>Remember that your licence renewal is a fixed annual cost. Setting aside about one twelfth of it every month, AED 1,177 in Omar's example, means renewal day is never a cash-flow shock.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Picking the cheapest licence without checking activities.</strong> A permit for "media" will not cover management consulting.</li>
 <li><strong>Working before the permit is issued.</strong> Wait for the document, not just the payment receipt.</li>
@@ -368,7 +368,7 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       "How to calculate VAT with simple formulas to add or remove VAT, the 1/6 and 1/21 fractions, UK 20%, UAE 5% and EU examples, rounding rules and a full invoice.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "reverse-sales-tax-calculation",
@@ -411,9 +411,9 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To calculate VAT, multiply the net price by the rate: at 20%, 100 x 0.20 = 20 VAT, so the total is 120. To remove VAT, divide the gross by 1 plus the rate: 120 / 1.20 = 100 net. At the UAE's 5% rate, multiply by 0.05 to add VAT and divide by 1.05 to remove it.</p>
+<p>To calculate VAT, multiply the net price by the rate: at 20%, 100 x 0.20 = 20 VAT, so the total is 120. To remove VAT, divide the gross by 1 plus the rate: 120 / 1.20 = 100 net. At the UAE's 5% rate, multiply by 0.05 to add VAT and divide by 1.05 to remove it.</p>
 
-<p>Knowing how to calculate VAT correctly is the difference between an invoice your client accepts and one that comes back for correction. The maths is simple once you have the right formula for the job: adding VAT to a net price, extracting VAT from a gross price, or totting up a mixed-rate invoice. This guide covers all three with real numbers for the UK, the UAE and the EU. If you would rather skip the arithmetic, our <a href="/invoice-generator">free invoice generator</a> calculates VAT on every line automatically.</p>
+<p>Knowing how to calculate VAT correctly is the difference between an invoice your client accepts and one that comes back for correction. The maths is simple once you have the right formula for the job: adding VAT to a net price, extracting VAT from a gross price, or totting up a mixed-rate invoice. The article below covers all three with real numbers for the UK, the UAE and the EU. If you would rather skip the arithmetic, our <a href="/invoice-generator">free invoice generator</a> calculates VAT on every line automatically.</p>
 
 <p><strong>Note:</strong> This is general information, not tax advice. Which rate applies to a supply, and how to round, depends on local law.</p>
 
@@ -555,7 +555,7 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       "Japan qualified invoice system (invoice seido) explained: T-number registration, required invoice items, 10% and 8% rates and the 70% credit from October 2026.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Japan",
     related: [
       "invoice-requirements-by-country",
@@ -598,9 +598,9 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Japan's qualified invoice system, or invoice seido, started on October 1, 2023. Buyers generally claim consumption tax credit only with a qualified invoice from a registered issuer, which must show a T-number (T plus 13 digits), amounts and tax split by the 10% and 8% rates, and the customer's name. From October 2026, purchases from unregistered suppliers get a 70% transitional credit.</p>
+<p>Japan's qualified invoice system, or invoice seido, started on October 1, 2023. Buyers generally claim consumption tax credit only with a qualified invoice from a registered issuer, which must show a T-number (T plus 13 digits), amounts and tax split by the 10% and 8% rates, and the customer's name. From October 2026, purchases from unregistered suppliers get a 70% transitional credit.</p>
 
-<p>If you sell to Japanese businesses, or freelance for Japanese clients, the Japan qualified invoice system decides whether your customers can recover the consumption tax on your bill. That makes it a commercial issue as much as a tax one: clients increasingly ask suppliers for a registration number before they pay. This guide explains who needs a T-number, exactly what a qualified invoice must contain, how the transitional measures changed in 2026, and how to calculate the tax correctly. For a quick overview of other countries, see our <a href="/blog/invoice-requirements-by-country">invoice requirements by country</a> guide, or start a draft in our <a href="/invoice-generator">invoice generator</a>.</p>
+<p>If you sell to Japanese businesses, or freelance for Japanese clients, the Japan qualified invoice system decides whether your customers can recover the consumption tax on your bill. That makes it a commercial issue as much as a tax one: clients increasingly ask suppliers for a registration number before they pay. This article explains who needs a T-number, exactly what a qualified invoice must contain, how the transitional measures changed in 2026, and how to calculate the tax correctly. For a quick overview of other countries, see our <a href="/blog/invoice-requirements-by-country">invoice requirements by country</a> guide, or start a draft in our <a href="/invoice-generator">invoice generator</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not tax advice. Japanese consumption tax has many special rules, so confirm your position with the National Tax Agency or a Japanese tax accountant (zeirishi).</p>
 
@@ -734,7 +734,7 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       "Israel invoice allocation number (mispar haktzaa) guide: the 2026 NIS 10,000 and NIS 5,000 thresholds, who needs one, how to get it and what buyers risk.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Israel",
     related: [
       "e-invoicing-guide",
@@ -777,9 +777,9 @@ export const UAE_GLOBAL_TAX_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An Israel invoice allocation number (mispar haktzaa) is a 9-digit code from the Israel Tax Authority that must appear on B2B tax invoices above a threshold, measured before VAT. The threshold fell to NIS 10,000 on January 1, 2026 and to NIS 5,000 on June 1, 2026. Without it, your customer cannot deduct the input VAT.</p>
+<p>An Israel invoice allocation number (mispar haktzaa) is a 9-digit code from the Israel Tax Authority that must appear on B2B tax invoices above a threshold, measured before VAT. The threshold fell to NIS 10,000 on January 1, 2026 and to NIS 5,000 on June 1, 2026. Without it, your customer cannot deduct the input VAT.</p>
 
-<p>Israel has moved quickly towards a clearance-style invoicing system under the Israel Invoices reform. The Israel allocation number is the core of it: before a VAT-registered business issues a large enough tax invoice to another business, it gets a unique number from the Tax Authority and prints it on the invoice. For suppliers, that means a new step in every big invoice. For buyers, it means checking incoming invoices before paying. This guide explains the 2026 thresholds, who is affected, how to get a number and how to avoid losing VAT. For context on similar regimes worldwide, see our <a href="/blog/e-invoicing-guide">e-invoicing guide</a>, or draft your invoice now in our <a href="/invoice-generator">invoice generator</a>.</p>
+<p>Israel has moved quickly towards a clearance-style invoicing system under the Israel Invoices reform. The Israel allocation number is the core of it: before a VAT-registered business issues a large enough tax invoice to another business, it gets a unique number from the Tax Authority and prints it on the invoice. For suppliers, that means a new step in every big invoice. For buyers, it means checking incoming invoices before paying. This article explains the 2026 thresholds, who is affected, how to get a number and how to avoid losing VAT. For context on similar regimes worldwide, see our <a href="/blog/e-invoicing-guide">e-invoicing guide</a>, or draft your invoice now in our <a href="/invoice-generator">invoice generator</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not tax or legal advice. The Israel Tax Authority updates its instructions often, so confirm current rules with your accountant (roeh heshbon) or the Tax Authority.</p>
 

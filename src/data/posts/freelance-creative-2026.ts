@@ -8,7 +8,7 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
       "Use this social media manager invoice template guide to bill monthly packages, extra posts, content creation and reports clearly, with a worked sample invoice.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "social-media-management-pricing",
       "marketing-agency-invoice-template",
@@ -50,11 +50,11 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A social media manager invoice should list the monthly package with the platforms and post counts it covers, then separate lines for extra content, ad management fees, reimbursed tools or ad spend, and any reports sold as add-ons. Show the service period, payment terms and balance due so the client can approve it quickly.</p>
+<p>A social media manager invoice should list the monthly package with the platforms and post counts it covers, then separate lines for extra content, ad management fees, reimbursed tools or ad spend, and any reports sold as add-ons. Show the service period, payment terms and balance due so the client can approve it quickly.</p>
 
 <p>Social media management is one of the most common retainer-based freelance services, and also one of the easiest to under-bill. The monthly package covers a set number of posts, but clients ask for one more Reel, a quick story for an event, a boosted post or a last-minute caption rewrite. If your social media manager invoice only shows "Social media services: October," none of that extra work is visible, and you end up doing it for free.</p>
 
-<p>This guide explains how to structure a social media manager invoice for monthly packages, per-post work, content creation and reporting, how to handle pass-through ad spend without carrying the client's costs, and a worked sample invoice with the arithmetic shown. You can build each invoice in our <a href="/invoice-generator">free invoice generator</a>, and the <a href="/invoice-templates/creative">creative invoice template</a> suits the visual, brand-forward style many social media clients expect.</p>
+<p>What follows explains how to structure a social media manager invoice for monthly packages, per-post work, content creation and reporting, how to handle pass-through ad spend without carrying the client's costs, and a worked sample invoice with the arithmetic shown. You can build each invoice in our <a href="/invoice-generator">free invoice generator</a>, and the <a href="/invoice-templates/creative">creative invoice template</a> suits the visual, brand-forward style many social media clients expect.</p>
 
 <h2>How social media managers usually charge</h2>
 <p>There is no single standard pricing model. Most social media managers combine a base package with a few add-ons. The model you choose should be written into your contract and then mirrored line by line on the invoice.</p>
@@ -65,7 +65,7 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
 <tr><td>Project fee</td><td>Fixed price for a defined deliverable</td><td>Account setup, content calendar for a launch, profile rebrand</td><td>"Launch campaign content calendar, fixed fee"</td></tr>
 <tr><td>Percentage of ad spend</td><td>Management fee as a percentage of paid social spend</td><td>Managing boosted posts and paid campaigns</td><td>"Paid social management, 10% of $3,000.00 spend"</td></tr>
 </tbody></table>
-<p>Numbers in this guide are illustrative, not market averages. Your rates depend on your experience, niche, the number of platforms and how much content you produce versus schedule. If you are still working out your numbers, our guide on <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a> walks through costing your time and pricing packages.</p>
+<p>Numbers in this page are illustrative, not market averages. Your rates depend on your experience, niche, the number of platforms and how much content you produce versus schedule. If you are still working out your numbers, our guide on <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a> walks through costing your time and pricing packages.</p>
 
 <h3>Packages versus per-post pricing</h3>
 <p>Packages give the client a predictable monthly cost and give you predictable income. Per-post pricing is simpler to explain but makes your income swing with the client's appetite for content. A common middle ground is a package with a defined allowance, for example 12 feed posts and 8 stories per platform per month, plus a published per-post rate for anything beyond it. That rate becomes the basis for extras on your invoice, so nobody has to negotiate every time.</p>
@@ -120,7 +120,7 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
 <li><strong>Pausing for late payment.</strong> Many managers state that scheduled posting pauses if an invoice is more than a set number of days overdue. Agree this in writing so it is not a surprise.</li>
 </ul>
 
-<h2>Social media manager invoice checklist</h2>
+<h2>Final checks for a social media manager invoice</h2>
 <ul>
 <li>Your business name, address, email and tax ID where required.</li>
 <li>Client legal name, billing contact and PO number if they use one.</li>
@@ -136,7 +136,7 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
 <li>Payment instructions and a short thank-you or note about next month.</li>
 </ul>
 
-<h2>Common mistakes on social media invoices</h2>
+<h2>Social media invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>One vague line for everything.</strong> "Social media services" hides the value of your work and makes extras invisible. Break out package, creation, extras and fees.</li>
 <li><strong>Doing extras without approval.</strong> A quick "yes, please" by email is enough, but get it before you create the content, then reference it on the invoice.</li>
@@ -159,7 +159,7 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
       "Copywriter invoice template guide covering per-word, project, hourly and retainer pricing, revisions, usage rights and kill fees, with a worked sample invoice.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "transcription-invoice-template",
       "editing-proofreading-invoice-template",
@@ -202,11 +202,11 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A copywriter invoice template should show each deliverable with its pricing basis: word count and per-word rate, a fixed project fee, or hours and an hourly rate. Add separate lines for extra revision rounds, usage rights fees or kill fees, then subtract any deposit and state the balance, due date and payment details.</p>
+<p>A copywriter invoice template should show each deliverable with its pricing basis: word count and per-word rate, a fixed project fee, or hours and an hourly rate. Add separate lines for extra revision rounds, usage rights fees or kill fees, then subtract any deposit and state the balance, due date and payment details.</p>
 
 <p>Copywriting is priced in more ways than almost any other freelance service. One client wants a per-word rate for blog posts, another wants a fixed price for a website, a third wants a monthly retainer for emails, and an agency asks for an hourly rate on edits. If every invoice looks different, you lose time building them and clients lose time approving them. A consistent copywriter invoice template solves that, as long as it is flexible enough to show each pricing model clearly.</p>
 
-<p>This guide covers the main copywriting pricing models, how to show revisions, usage rights and kill fees, a worked sample invoice with the math shown, a checklist and the mistakes that most often delay payment. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a>; the <a href="/invoice-templates/minimal">minimal invoice template</a> keeps the focus on the words, which suits most copywriters.</p>
+<p>The article below covers the main copywriting pricing models, how to show revisions, usage rights and kill fees, a worked sample invoice with the math shown, a checklist and the mistakes that most often delay payment. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a>; the <a href="/invoice-templates/minimal">minimal invoice template</a> keeps the focus on the words, which suits most copywriters.</p>
 
 <h2>Copywriting pricing models and how to invoice each</h2>
 <p>The model you use should be agreed in the brief or contract before you start writing. The invoice then simply repeats it. All figures below are illustrative examples, not typical or recommended rates.</p>
@@ -283,7 +283,7 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
 <li>Tax where applicable and payment instructions.</li>
 </ul>
 
-<h2>Common mistakes on copywriter invoices</h2>
+<h2>Where copywriter invoices go wrong</h2>
 <ul>
 <li><strong>"Copywriting services" as the only line.</strong> Name each deliverable. A specific line is easier to approve and harder to dispute.</li>
 <li><strong>Unclear word count basis.</strong> If the client expected to pay for 1,200 words and you billed 1,450, you have a dispute. Agree commissioned versus delivered length upfront.</li>
@@ -306,7 +306,7 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
       "Use this statement of work template guide to define deliverables, acceptance criteria and milestone payments, and learn how to reference the SOW on invoices.",
     category: "freelancing",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "service-agreement-template",
       "fixed-price-vs-time-and-materials",
@@ -353,11 +353,11 @@ export const FREELANCE_CREATIVE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A statement of work template defines a project's scope, deliverables, timeline, acceptance criteria and payment schedule. Each payment in the SOW becomes an invoice: reference the SOW number, the milestone, the acceptance date and any purchase order, and bill change orders as separate lines so the client can match every charge to signed paperwork.</p>
+<p>A statement of work template defines a project's scope, deliverables, timeline, acceptance criteria and payment schedule. Each payment in the SOW becomes an invoice: reference the SOW number, the milestone, the acceptance date and any purchase order, and bill change orders as separate lines so the client can match every charge to signed paperwork.</p>
 
 <p>Many freelancers first meet a statement of work when a larger client sends one over and says, "We need this signed before we can raise a PO." It can feel like extra bureaucracy, but a good SOW is the best tool you have for getting paid on project work. It fixes what you are delivering, how the client will judge it and exactly when each payment becomes due. When the invoice arrives, accounts payable can match it to the SOW and approve it without chasing anyone.</p>
 
-<p>This guide walks through the sections of a statement of work template, how a SOW differs from a contract and an MSA, how to build a milestone payment schedule and how to word invoices so they link cleanly back to the SOW. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> lets you add the SOW and PO references, and the <a href="/invoice-templates/corporate">corporate invoice template</a> fits the formal style enterprise clients expect.</p>
+<p>What follows walks through the sections of a statement of work template, how a SOW differs from a contract and an MSA, how to build a milestone payment schedule and how to word invoices so they link cleanly back to the SOW. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> lets you add the SOW and PO references, and the <a href="/invoice-templates/corporate">corporate invoice template</a> fits the formal style enterprise clients expect.</p>
 
 <h2>What a statement of work template should include</h2>
 <p>SOW formats vary by industry, but most cover the same ground. Use the sections below as a checklist when drafting your own statement of work template.</p>

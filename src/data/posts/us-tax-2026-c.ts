@@ -8,7 +8,7 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       "The estimated tax penalty explained: who owes it, the 90%, 100% and 110% safe harbors, the current 7% IRS rate, Form 2210 and how freelancers can avoid it.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "underpayment-penalty-form-2210",
@@ -56,9 +56,9 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The estimated tax penalty is an interest-style charge the IRS adds when you do not pay enough tax during the year through withholding or quarterly payments. You generally avoid it if you owe less than $1,000, or if you paid at least 90% of this year's tax or 100% of last year's (110% if last year's AGI was over $150,000).</p>
+<p>The estimated tax penalty is an interest-style charge the IRS adds when you do not pay enough tax during the year through withholding or quarterly payments. You generally avoid it if you owe less than $1,000, or if you paid at least 90% of this year's tax or 100% of last year's (110% if last year's AGI was over $150,000).</p>
 
-<p>If you freelance, run a side business or own rental property, nobody withholds tax from your income for you. The US tax system still expects that tax to arrive during the year, not in one lump in April. When it does not, the IRS adds an underpayment penalty, reported on Form 2210 for individuals. The good news is that it is one of the most predictable and avoidable charges the IRS makes. This guide explains how the estimated tax penalty is calculated, the safe harbors that protect you, the current rate and what to do if you already owe it.</p>
+<p>If you freelance, run a side business or own rental property, nobody withholds tax from your income for you. The US tax system still expects that tax to arrive during the year, not in one lump in April. When it does not, the IRS adds an underpayment penalty, reported on Form 2210 for individuals. The good news is that it is one of the most predictable and avoidable charges the IRS makes. The article below explains how the estimated tax penalty is calculated, the safe harbors that protect you, the current rate and what to do if you already owe it.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Rules differ for farmers, fishers, household employers and estates, and your state may charge its own penalty. Check with a qualified tax adviser about your situation.</p>
 
@@ -186,7 +186,7 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       "How the home office deduction works for self-employed people: regular and exclusive use, the $5 per sq ft simplified method, Form 8829 and worked examples.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "self-employed-tax-deductions",
@@ -232,9 +232,9 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The home office deduction lets self-employed people deduct part of their home costs if they use a space regularly and exclusively for business. You can use the simplified method ($5 per square foot, up to 300 square feet, maximum $1,500) or the regular method on Form 8829, which deducts the business share of actual expenses plus depreciation.</p>
+<p>The home office deduction lets self-employed people deduct part of their home costs if they use a space regularly and exclusively for business. You can use the simplified method ($5 per square foot, up to 300 square feet, maximum $1,500) or the regular method on Form 8829, which deducts the business share of actual expenses plus depreciation.</p>
 
-<p>If you freelance from a spare room, part of your rent or mortgage interest, utilities and insurance may be tax deductible. The home office deduction is one of the most valuable write-offs for small businesses run from home, and also one of the most misunderstood. This guide covers who qualifies, how both methods work, a side-by-side worked example and the records you need to keep.</p>
+<p>If you freelance from a spare room, part of your rent or mortgage interest, utilities and insurance may be tax deductible. The home office deduction is one of the most valuable write-offs for small businesses run from home, and also one of the most misunderstood. The article below covers who qualifies, how both methods work, a side-by-side worked example and the records you need to keep.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. The rules in IRS Publication 587 have many special cases, especially for daycare providers, people with more than one business and home sellers. Check with a qualified tax adviser before you claim.</p>
 
@@ -363,7 +363,7 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       "Hobby vs business for IRS purposes: the 9 factors, the 3-of-5-year profit rule, how hobby income is reported and why business status changes your tax bill.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-get-a-business-license",
@@ -410,9 +410,9 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the hobby vs business question, the IRS looks at whether you genuinely intend to make a profit. A business reports income and expenses on Schedule C and pays self-employment tax. A hobby reports income as other income on Schedule 1 and cannot deduct any expenses. The IRS weighs nine factors and presumes a profit motive if you made money in three of five years.</p>
+<p>In the hobby vs business question, the IRS looks at whether you genuinely intend to make a profit. A business reports income and expenses on Schedule C and pays self-employment tax. A hobby reports income as other income on Schedule 1 and cannot deduct any expenses. The IRS weighs nine factors and presumes a profit motive if you made money in three of five years.</p>
 
-<p>Plenty of businesses start as hobbies: candles sold at a craft fair, photography for friends, an Etsy shop, a bit of freelance coding. At some point the IRS cares which side of the line you are on, because it changes how much tax you pay. The hobby vs business distinction is covered by section 183 of the tax code, often called the hobby loss rules. This guide explains the factors, the presumption, how each is taxed and how to show that your activity is a real business.</p>
+<p>Plenty of businesses start as hobbies: candles sold at a craft fair, photography for friends, an Etsy shop, a bit of freelance coding. At some point the IRS cares which side of the line you are on, because it changes how much tax you pay. The hobby vs business distinction is covered by section 183 of the tax code, often called the hobby loss rules. This article explains the factors, the presumption, how each is taxed and how to show that your activity is a real business.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Hobby loss cases depend heavily on facts. If your activity has had several years of losses, talk to a qualified tax adviser.</p>
 
@@ -528,7 +528,7 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       "How a sales tax exemption certificate works: resale certificates, multistate forms, what to check before accepting one and how to invoice tax-exempt customers.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "farm-invoice-template",
@@ -576,9 +576,9 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A sales tax exemption certificate is a signed form a buyer gives a seller to prove a purchase is exempt from sales tax, for example because the goods are for resale or the buyer is a qualifying nonprofit. If you accept a complete, valid certificate in good faith, you can usually skip charging tax. Without one, you may be liable for the tax.</p>
+<p>A sales tax exemption certificate is a signed form a buyer gives a seller to prove a purchase is exempt from sales tax, for example because the goods are for resale or the buyer is a qualifying nonprofit. If you accept a complete, valid certificate in good faith, you can usually skip charging tax. Without one, you may be liable for the tax.</p>
 
-<p>Sales tax in the US is collected by the seller, which means sellers also carry the risk when tax is not collected. Every time you sell to a wholesaler, a retailer, a school or a nonprofit without charging tax, an auditor may later ask: where is the paperwork? A sales tax exemption certificate is that paperwork. This guide explains the main types, what a valid certificate must include, multistate options, and exactly how to invoice a tax-exempt customer.</p>
+<p>Sales tax in the US is collected by the seller, which means sellers also carry the risk when tax is not collected. Every time you sell to a wholesaler, a retailer, a school or a nonprofit without charging tax, an auditor may later ask: where is the paperwork? A sales tax exemption certificate is that paperwork. What follows explains the main types, what a valid certificate must include, multistate options, and exactly how to invoice a tax-exempt customer.</p>
 
 <p><strong>Important:</strong> Sales tax is set by states and local governments, not the IRS, and the rules differ widely. This is general information, not tax or legal advice. Check your state department of revenue's guidance or a qualified adviser before you rely on any exemption.</p>
 
@@ -700,7 +700,7 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       "IRS penalty abatement explained: first-time abatement, the new automatic exemption from 2026, reasonable cause, and how to request penalty relief step by step.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-pay-irs-online",
@@ -747,9 +747,9 @@ export const US_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> IRS penalty abatement is the removal of penalties for late filing, late payment or late deposits. If you have a clean three-year record, first-time abatement (now being replaced by the automatic exemption announced in July 2026) usually removes them. Otherwise you can request relief for reasonable cause by calling the number on your notice or filing Form 843.</p>
+<p>IRS penalty abatement is the removal of penalties for late filing, late payment or late deposits. If you have a clean three-year record, first-time abatement (now being replaced by the automatic exemption announced in July 2026) usually removes them. Otherwise you can request relief for reasonable cause by calling the number on your notice or filing Form 843.</p>
 
-<p>Getting a penalty notice from the IRS is stressful, especially when the penalty is larger than you expected. The good news is that the IRS removes many penalties every year, and some relief is now applied automatically. This guide explains IRS penalty abatement for small business owners and freelancers: which penalties qualify, how first-time abatement and the new Automatic Exemption from Penalty work, what counts as reasonable cause and how to request relief step by step.</p>
+<p>Getting a penalty notice from the IRS is stressful, especially when the penalty is larger than you expected. The good news is that the IRS removes many penalties every year, and some relief is now applied automatically. The article below explains IRS penalty abatement for small business owners and freelancers: which penalties qualify, how first-time abatement and the new Automatic Exemption from Penalty work, what counts as reasonable cause and how to request relief step by step.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Large penalties, business payroll penalties and appeals can be complex. A qualified tax adviser, enrolled agent or the Taxpayer Advocate Service can help if your case is not straightforward.</p>
 

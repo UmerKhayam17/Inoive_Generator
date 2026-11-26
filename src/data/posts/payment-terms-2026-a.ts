@@ -8,7 +8,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
       "Net 15 payment terms mean the full invoice is due 15 days after the invoice date. See how to count the days, sample wording, an example and when Net 15 fits.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["net-7-payment-terms", "net-30-payment-terms", "invoice-payment-terms"],
     faqs: [
       {
@@ -39,7 +39,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>Net 15 payment terms mean the buyer has 15 calendar days from the invoice date to pay the full amount shown on the invoice. An invoice dated 1 June with Net 15 terms is due on 16 June. It is a shorter, cash-friendlier alternative to the familiar Net 30 and is popular with freelancers, agencies and small suppliers who cannot wait a month for every payment.</p>
 
-<p>This guide explains what Net 15 means in practice, how to calculate the due date, the exact wording to put on an invoice, how it compares with other common terms and when it is (and is not) a sensible choice.</p>
+<p>The article below explains what Net 15 means in practice, how to calculate the due date, the exact wording to put on an invoice, how it compares with other common terms and when it is (and is not) a sensible choice.</p>
 
 <h2>What Net 15 payment terms mean</h2>
 <p>The word "net" in payment terms refers to the net amount due: the invoice total after any agreed discounts, credits or deposits already paid. The number after it is the number of days the buyer has to pay. So Net 15 literally reads as "the net amount is payable within 15 days".</p>
@@ -156,7 +156,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
       "Net 7 payment terms mean an invoice is due 7 days after its date. Learn when Net 7 makes sense, how to word it, worked due-date examples and how to get paid.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["net-15-payment-terms", "due-upon-receipt", "invoice-payment-terms"],
     faqs: [
       {
@@ -305,7 +305,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
       "14 days payment terms mean an invoice is due 14 days after its date. Get ready-to-use wording, a sample invoice, UK late payment rules and how to count days.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["net-15-payment-terms", "uk-late-payment-law-2026", "invoice-payment-terms"],
     faqs: [
       {
@@ -336,7 +336,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>"Payment due within 14 days" is one of the most common lines on a UK small-business invoice. 14 days payment terms mean the customer has two weeks from the invoice date to pay the full amount, so an invoice dated Tuesday 10 November is due on Tuesday 24 November. It is the same thing as "Net 14", and it gives a fast, predictable payment cycle without feeling unreasonable to most business customers.</p>
 
-<p>This guide covers exactly what the term means, copy-ready wording, a filled-in sample invoice, how UK late payment rules apply, and the mistakes that cause 14-day invoices to drift to 30 or 60 days.</p>
+<p>This article covers exactly what the term means, copy-ready wording, a filled-in sample invoice, how UK late payment rules apply, and the mistakes that cause 14-day invoices to drift to 30 or 60 days.</p>
 
 <h2>What 14 days payment terms mean</h2>
 <p>The phrase sets the length of credit you are giving your customer. Unless your contract states otherwise:</p>
@@ -409,7 +409,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
 <li><strong>Chase the day after.</strong> Then escalate after a week. Our <a href="/blog/past-due-invoice-letter">past due invoice letter template</a> gives firm but polite wording.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>"Strictly 14 days" with no due date.</strong> The word "strictly" adds tone, not clarity. A date adds clarity.</li>
 <li><strong>Terms that contradict the customer's purchase order.</strong> Large customers often send POs stating their own terms. Resolve the conflict before you start work.</li>
@@ -448,7 +448,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
       "Cash in advance (CIA) payment terms require payment before goods ship or work starts. Learn when to use CIA, how to word it, risks for buyers and an example.",
     category: "invoicing-basics",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["advance-payment-receipt", "deposit-invoice", "letter-of-credit-invoice"],
     faqs: [
       {
@@ -601,7 +601,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
       "Pay when paid vs pay if paid: one delays a subcontractor's payment, the other can cancel it. See example clauses, US and UK rules, and how to negotiate them.",
     category: "comparisons",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["construction-subcontractor-invoice-template", "retainage-invoice", "work-completion-certificate"],
     faqs: [
@@ -696,7 +696,7 @@ export const PAYMENT_TERMS_2026_A_POSTS: PostDraft[] = [
 <li><strong>Do not withhold for unrelated reasons.</strong> Using a pay when paid clause to hold payment for a sub's completed, approved work because of a dispute about someone else's work invites claims.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Assuming the clause means the same everywhere.</strong> It does not; local law decides.</li>
 <li><strong>Signing unconditional lien waivers early.</strong> These can give away your security before you are paid.</li>

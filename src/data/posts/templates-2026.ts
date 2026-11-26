@@ -8,7 +8,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       "Use this rent receipt template to record every rent payment: the fields to include, a filled sample with partial payment math, and when landlords must give one.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["security-deposit-receipt", "payment-receipt-template", "rent-invoice-template", "invoice-vs-receipt"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A rent receipt template is a reusable form that confirms a tenant paid rent. It should show a receipt number, the payment date, tenant name, property address, the rental period covered, the amount received, the payment method, any balance still owed, and the landlord's or agent's signature.</p>
+<p>A rent receipt template is a reusable form that confirms a tenant paid rent. It should show a receipt number, the payment date, tenant name, property address, the rental period covered, the amount received, the payment method, any balance still owed, and the landlord's or agent's signature.</p>
 
-<p>Rent is usually the largest bill a tenant pays, and disputes about it are some of the hardest to untangle months later. Was the March rent paid in full? Did the cash handed over on the 3rd cover the late fee too? A simple, consistent rent receipt template answers those questions in seconds. This guide explains what a rent receipt is, lists every field to include, gives a filled sample with partial-payment arithmetic, and covers the places where a receipt is required by law.</p>
+<p>Rent is usually the largest bill a tenant pays, and disputes about it are some of the hardest to untangle months later. Was the March rent paid in full? Did the cash handed over on the 3rd cover the late fee too? A simple, consistent rent receipt template answers those questions in seconds. This post explains what a rent receipt is, lists every field to include, gives a filled sample with partial-payment arithmetic, and covers the places where a receipt is required by law.</p>
 
 <h2>What is a rent receipt?</h2>
 <p>A rent receipt is a written record, issued by the landlord or property manager, confirming that a specific amount of rent was received for a specific period. It is proof of payment for the tenant and a bookkeeping record for the landlord. It does not replace the lease, which sets the rent, due date and other terms, and it is different from a request for payment.</p>
@@ -165,7 +165,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       "Build a donation receipt template that meets IRS rules: what a $250+ acknowledgment must say, the $75 quid pro quo disclosure, and filled sample wording.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "charitable-donations-business-deduction",
       "nonprofit-invoice-template",
@@ -208,9 +208,9 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A donation receipt template is a standard acknowledgment a charity sends donors. For US gifts of $250 or more, it must state the charity's name, the cash amount or a description of donated property, and whether the donor received goods or services in return, with a good faith estimate of their value if so.</p>
+<p>A donation receipt template is a standard acknowledgment a charity sends donors. For US gifts of $250 or more, it must state the charity's name, the cash amount or a description of donated property, and whether the donor received goods or services in return, with a good faith estimate of their value if so.</p>
 
-<p>Donors need receipts to claim tax deductions, and charities need consistent receipts to keep donors happy and avoid penalties. The good news is that the IRS does not require a special form. A clear, well-built donation receipt template, filled in correctly, satisfies the rules. This guide covers the US federal requirements for 501(c)(3) organizations and other qualified charities, the fields to include, sample wording you can adapt, and the mistakes that cause problems at tax time. It is general information, not tax advice.</p>
+<p>Donors need receipts to claim tax deductions, and charities need consistent receipts to keep donors happy and avoid penalties. The good news is that the IRS does not require a special form. A clear, well-built donation receipt template, filled in correctly, satisfies the rules. This post covers the US federal requirements for 501(c)(3) organizations and other qualified charities, the fields to include, sample wording you can adapt, and the mistakes that cause problems at tax time. It is general information, not tax advice.</p>
 
 <h2>What is a donation receipt?</h2>
 <p>A donation receipt, also called a charitable contribution acknowledgment or gift acknowledgment, is a written statement from a charity confirming that it received a gift. In the US, the IRS calls the document a "contemporaneous written acknowledgment". It does two jobs. First, it gives the donor the proof they need to deduct the gift. Second, when the donor received something in return, it tells them how much of the payment is actually deductible.</p>
@@ -318,7 +318,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       "A practical work order template: the fields every job ticket needs, a filled example with labor and parts math, and how to turn a finished job into an invoice.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "job-sheet-template",
       "locksmith-invoice-template",
@@ -361,9 +361,9 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A work order template is a standard form that authorizes and tracks a job. It should include a work order number, requester and site details, a clear description of the task, priority and due date, the assigned technician, labor hours, parts used, costs, and sign-off fields for completion and customer approval.</p>
+<p>A work order template is a standard form that authorizes and tracks a job. It should include a work order number, requester and site details, a clear description of the task, priority and due date, the assigned technician, labor hours, parts used, costs, and sign-off fields for completion and customer approval.</p>
 
-<p>Whether you run a maintenance team, a plumbing business or a print shop, jobs fall through the cracks when instructions live in phone calls and text messages. A work order puts everything about a job on one page: what to do, where, for whom, by when, and what it took to finish. This guide walks through the fields a work order template needs, shows a filled example with labor and parts arithmetic, and explains how a closed work order turns into an accurate invoice.</p>
+<p>Whether you run a maintenance team, a plumbing business or a print shop, jobs fall through the cracks when instructions live in phone calls and text messages. A work order puts everything about a job on one page: what to do, where, for whom, by when, and what it took to finish. The article below walks through the fields a work order template needs, shows a filled example with labor and parts arithmetic, and explains how a closed work order turns into an accurate invoice.</p>
 
 <h2>What is a work order?</h2>
 <p>A work order is a document that authorizes a specific piece of work and records its progress. You will also see it called a job order, job ticket, work ticket or service ticket. It usually starts as a request, such as a tenant reporting a leaking tap or a customer approving a repair, and moves through stages: open, assigned, in progress, completed and closed.</p>
@@ -513,7 +513,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       "Learn how to write an estimate clients accept: a free estimate template structure, pricing math with markup and contingency, validity terms and follow-up tips.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bid-proposal-template",
       "quote-vs-estimate",
@@ -553,13 +553,13 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       },
       {
         q: "Can I make an estimate with a free invoice generator?",
-        a: "Only if the tool lets you change the document title. Our generator's heading is fixed as Invoice, so it is not designed for estimates. Write the estimate in a word processor or spreadsheet using the structure in this guide, then use the invoice generator when the job is done or when you bill a deposit. That keeps estimates and invoices clearly distinct for your client.",
+        a: "Only if the tool lets you change the document title. Our generator's heading is fixed as Invoice, so it is not designed for estimates. Write the estimate in a word processor or spreadsheet using the structure in this article, then use the invoice generator when the job is done or when you bill a deposit. That keeps estimates and invoices clearly distinct for your client.",
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A good estimate template lists your details and the client's, a clear scope of work, itemized labor and materials, tax, an estimated total, exclusions and assumptions, how long the price is valid, deposit and payment terms, and a signature line for acceptance. Clients accept estimates that are clear, specific and easy to say yes to.</p>
+<p>A good estimate template lists your details and the client's, a clear scope of work, itemized labor and materials, tax, an estimated total, exclusions and assumptions, how long the price is valid, deposit and payment terms, and a signature line for acceptance. Clients accept estimates that are clear, specific and easy to say yes to.</p>
 
-<p>Most clients collect two or three estimates before choosing a contractor or freelancer, and the cheapest one does not always win. The estimate that wins is usually the one the client understands and trusts: it shows exactly what they get, what it costs, what could change, and how to go ahead. This guide shows you how to write an estimate step by step, gives an estimate template structure you can copy, and walks through a priced example with markup and contingency.</p>
+<p>Most clients collect two or three estimates before choosing a contractor or freelancer, and the cheapest one does not always win. The estimate that wins is usually the one the client understands and trusts: it shows exactly what they get, what it costs, what could change, and how to go ahead. This article shows you how to write an estimate step by step, gives an estimate template structure you can copy, and walks through a priced example with markup and contingency.</p>
 <p>If you are still deciding which document to send, start with <a href="/blog/invoice-vs-estimate">invoice vs estimate</a>, and if your client needs a fixed price, our <a href="/blog/quotation-format">quotation format guide</a> covers that document. This article focuses on writing the estimate itself.</p>
 
 <h2>What is a job estimate?</h2>
@@ -682,7 +682,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       "A plain-English bill of sale template: what it does, the fields to include for vehicles, equipment and goods, a filled example, and when notarization applies.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "car-sale-invoice-template",
       "how-to-sell-a-small-business",
@@ -726,9 +726,9 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A bill of sale template is a form that records the transfer of ownership of an item from seller to buyer. It should include both parties' names and addresses, the sale date, a detailed description of the item with any serial number or VIN, the price and payment method, condition or as-is terms, and both signatures.</p>
+<p>A bill of sale template is a form that records the transfer of ownership of an item from seller to buyer. It should include both parties' names and addresses, the sale date, a detailed description of the item with any serial number or VIN, the price and payment method, condition or as-is terms, and both signatures.</p>
 
-<p>Selling a car, a boat, a piece of machinery or even a horse privately? A bill of sale is the simplest way to prove the deal happened, at what price and on what terms. It protects the buyer, who needs proof of ownership, and the seller, who needs proof they no longer own the item. This guide explains what a bill of sale is, how it differs from a title, invoice and receipt, what to include in your bill of sale template, and where state rules such as notarization come in. It is general information, not legal advice.</p>
+<p>Selling a car, a boat, a piece of machinery or even a horse privately? A bill of sale is the simplest way to prove the deal happened, at what price and on what terms. It protects the buyer, who needs proof of ownership, and the seller, who needs proof they no longer own the item. This article explains what a bill of sale is, how it differs from a title, invoice and receipt, what to include in your bill of sale template, and where state rules such as notarization come in. It is general information, not legal advice.</p>
 
 <h2>What is a bill of sale?</h2>
 <p>A bill of sale is a written document that transfers, or evidences the transfer of, ownership of personal property from a seller to a buyer. It names the parties, describes the item precisely, states the price and the date, and carries the signatures of the people involved.</p>
@@ -873,7 +873,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       "A simple timesheet template for staff and freelancers: fields to track, how to work out decimal hours, a weekly example, and how to bill hours on an invoice.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "weekly-invoice-template",
       "pay-stub-template",
@@ -917,9 +917,9 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A timesheet template records the hours someone worked: the date, start and end times, breaks and daily totals, plus the client or project for billable work. Add up the decimal hours for the period, have them approved, then multiply by the hourly rate to run payroll or create an invoice.</p>
+<p>A timesheet template records the hours someone worked: the date, start and end times, breaks and daily totals, plus the client or project for billable work. Add up the decimal hours for the period, have them approved, then multiply by the hourly rate to run payroll or create an invoice.</p>
 
-<p>Hours that are not written down are hours that do not get paid, and hours written down badly cause disputes. Whether you are an employer tracking staff time for payroll or a freelancer billing clients by the hour, a consistent timesheet template turns scattered memories into accurate numbers. This guide covers the fields to include, how to calculate hours and convert minutes to decimals, a filled weekly example, the US recordkeeping basics for employers, and how to turn approved hours into an invoice.</p>
+<p>Hours that are not written down are hours that do not get paid, and hours written down badly cause disputes. Whether you are an employer tracking staff time for payroll or a freelancer billing clients by the hour, a consistent timesheet template turns scattered memories into accurate numbers. The article below covers the fields to include, how to calculate hours and convert minutes to decimals, a filled weekly example, the US recordkeeping basics for employers, and how to turn approved hours into an invoice.</p>
 
 <h2>What is a timesheet?</h2>
 <p>A timesheet is a record of time worked over a period, usually a day, week or month. Employers use timesheets to calculate wages and overtime. Freelancers, contractors and agencies use them to bill clients and to see where their time goes. Unlike a simple time card that only logs clock-in and clock-out times, a timesheet often records what the time was spent on, which is essential for billing by project.</p>
@@ -1043,7 +1043,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       "A clear salary slip format with each payslip component explained: gross pay, allowances, deductions and net pay, with examples for Pakistan, India and the US.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "gross-pay-vs-net-pay",
       "timesheet-template",
@@ -1081,13 +1081,13 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       },
       {
         q: "Can I make a salary slip with an invoice generator?",
-        a: "Not properly. An invoice generator, including ours, is built to bill customers: its heading is fixed as Invoice and it calculates totals by adding tax, not by subtracting payroll deductions. Use payroll software, your accountant's template or a spreadsheet laid out in the format shown in this guide, and keep each slip with your payroll records.",
+        a: "Not properly. An invoice generator, including ours, is built to bill customers: its heading is fixed as Invoice and it calculates totals by adding tax, not by subtracting payroll deductions. Use payroll software, your accountant's template or a spreadsheet laid out in the format shown in this page, and keep each slip with your payroll records.",
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A standard salary slip format has four parts: employer and employee details, the pay period, earnings (basic salary, allowances, overtime and bonuses, totaling gross pay) and deductions (income tax, social security or provident fund, and other withholdings). Gross pay minus total deductions equals net pay, the amount actually paid to the employee.</p>
+<p>A standard salary slip format has four parts: employer and employee details, the pay period, earnings (basic salary, allowances, overtime and bonuses, totaling gross pay) and deductions (income tax, social security or provident fund, and other withholdings). Gross pay minus total deductions equals net pay, the amount actually paid to the employee.</p>
 
-<p>A salary slip, or payslip, is often the only document an employee sees that explains how their pay was calculated. A clear format reduces payroll questions, helps employees apply for loans and leases, and gives the employer a tidy record for audits. This guide breaks down every payslip component, gives a salary slip format you can copy, and works through three examples with arithmetic: a Pakistan payslip, an Indian payslip and a US pay stub. Statutory rates change, so treat the figures as illustrations and check current rules before running payroll.</p>
+<p>A salary slip, or payslip, is often the only document an employee sees that explains how their pay was calculated. A clear format reduces payroll questions, helps employees apply for loans and leases, and gives the employer a tidy record for audits. This article breaks down every payslip component, gives a salary slip format you can copy, and works through three examples with arithmetic: a Pakistan payslip, an Indian payslip and a US pay stub. Statutory rates change, so treat the figures as illustrations and check current rules before running payroll.</p>
 
 <h2>What is a salary slip?</h2>
 <p>A salary slip is a statement an employer issues to an employee for each pay period, usually monthly in South Asia and the Middle East and weekly, biweekly or semi-monthly in the US. Names vary: salary slip and pay slip are common in Pakistan, India and the UK; pay stub, paystub or earnings statement in the US.</p>
@@ -1223,7 +1223,7 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       "The best fonts for invoices, chosen for readability on screen and paper: safe sans-serif and serif picks, sizes, number alignment, pairings and fonts to avoid.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-add-logo-to-invoice",
       "professional-invoice-design-tips",
@@ -1265,9 +1265,9 @@ export const TEMPLATES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The best fonts for invoices are plain, widely available typefaces with clear numbers: sans-serifs such as Helvetica, Arial, Calibri, Inter or Roboto, or a sturdy serif such as Georgia. Use 10 to 12 point body text, a larger total, at most two font families, and right-aligned amounts in a font with tabular figures.</p>
+<p>The best fonts for invoices are plain, widely available typefaces with clear numbers: sans-serifs such as Helvetica, Arial, Calibri, Inter or Roboto, or a sturdy serif such as Georgia. Use 10 to 12 point body text, a larger total, at most two font families, and right-aligned amounts in a font with tabular figures.</p>
 
-<p>An invoice is a working document, not a poster. The client needs to find the total, the due date and how to pay in a few seconds, and accounts payable needs to check quantities and amounts without squinting. The font you choose affects all of that. This guide compares the best fonts for invoices, explains the sizes and settings that matter, shows a sample type scale, and lists the fonts and habits to avoid.</p>
+<p>An invoice is a working document, not a poster. The client needs to find the total, the due date and how to pay in a few seconds, and accounts payable needs to check quantities and amounts without squinting. The font you choose affects all of that. This article compares the best fonts for invoices, explains the sizes and settings that matter, shows a sample type scale, and lists the fonts and habits to avoid.</p>
 
 <h2>What makes a good invoice font?</h2>
 <ul>

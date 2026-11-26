@@ -8,7 +8,7 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       "Input tax credit under GST explained: the section 16 conditions, GSTR-2B and IMS matching, blocked credits, the 180-day and 30 November limits, with an example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "gst-invoice-management-system",
@@ -55,9 +55,9 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Input tax credit under GST lets a registered business deduct the GST it paid on business purchases from the GST it collects on sales. You can claim it only if you hold a valid tax invoice, the invoice shows in your GSTR-2B, you received the goods or services, the supplier paid the tax, you pay the supplier within 180 days, and you claim it by 30 November after the financial year.</p>
+<p>Input tax credit under GST lets a registered business deduct the GST it paid on business purchases from the GST it collects on sales. You can claim it only if you hold a valid tax invoice, the invoice shows in your GSTR-2B, you received the goods or services, the supplier paid the tax, you pay the supplier within 180 days, and you claim it by 30 November after the financial year.</p>
 
-<p>Input tax credit, or ITC, is what makes GST a tax on value added rather than a tax on every step of the chain. For a trader or service business, it is often the difference between a healthy margin and a thin one. This guide covers the conditions in section 16 of the CGST Act, how GSTR-2B and the Invoice Management System decide what you can claim, blocked credits, the deadlines that catch people out, and a worked example. If you also issue invoices, the same rules explain why your buyers care so much about a correct <a href="/blog/gst-invoice-guide">GST invoice</a> from you. You can create one in minutes with our free <a href="/invoice-generator">invoice generator</a>.</p>
+<p>Input tax credit, or ITC, is what makes GST a tax on value added rather than a tax on every step of the chain. For a trader or service business, it is often the difference between a healthy margin and a thin one. What follows covers the conditions in section 16 of the CGST Act, how GSTR-2B and the Invoice Management System decide what you can claim, blocked credits, the deadlines that catch people out, and a worked example. If you also issue invoices, the same rules explain why your buyers care so much about a correct <a href="/blog/gst-invoice-guide">GST invoice</a> from you. You can create one in minutes with our free <a href="/invoice-generator">invoice generator</a>.</p>
 
 <p><em>This article is general information as of 2026, not tax or legal advice. Check the current law on the CBIC and GST portal sites or with a chartered accountant before you file.</em></p>
 
@@ -170,7 +170,7 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       "LUT in GST explained for exporters and freelancers: who needs Form RFD-11, how to file it on the GST portal, invoice wording, the one-year rule and refunds.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "receive-money-from-abroad-india",
@@ -218,9 +218,9 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An LUT in GST is a Letter of Undertaking filed on Form GST RFD-11 that lets a registered exporter, including a freelancer billing foreign clients, export services without paying IGST. You file it online on the GST portal once per financial year, before your first export invoice, and then issue zero-rated invoices marked as supplies under LUT.</p>
+<p>An LUT in GST is a Letter of Undertaking filed on Form GST RFD-11 that lets a registered exporter, including a freelancer billing foreign clients, export services without paying IGST. You file it online on the GST portal once per financial year, before your first export invoice, and then issue zero-rated invoices marked as supplies under LUT.</p>
 
-<p>If you are an Indian developer, designer, consultant or agency billing clients abroad, the LUT is one of the most useful forms in GST. Without it, you pay 18% IGST on every export invoice and wait for a refund. With it, you pay nothing on the export itself. This guide explains when an LUT applies, the conditions for an export of services, how to file it step by step, what your invoice must say, and a worked example. If you are new to billing overseas, our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a> covers the basics, and you can build the invoice itself with our free <a href="/invoice-generator">invoice generator</a>.</p>
+<p>If you are an Indian developer, designer, consultant or agency billing clients abroad, the LUT is one of the most useful forms in GST. Without it, you pay 18% IGST on every export invoice and wait for a refund. With it, you pay nothing on the export itself. This article explains when an LUT applies, the conditions for an export of services, how to file it step by step, what your invoice must say, and a worked example. If you are new to billing overseas, our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a> covers the basics, and you can build the invoice itself with our free <a href="/invoice-generator">invoice generator</a>.</p>
 
 <p><em>This article is general information as of 2026, not tax or legal advice. Confirm the rules on the GST portal or with a chartered accountant before you rely on them.</em></p>
 
@@ -332,7 +332,7 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       "Bill of supply under GST explained: who issues one, the rule 49 format, the composition dealer declaration, bill of supply vs tax invoice, and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "gst-composition-scheme",
@@ -375,9 +375,9 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A bill of supply under GST is the document a registered business issues instead of a tax invoice when it cannot charge GST: either because it is a composition dealer or because the goods or services are exempt. It follows the format in rule 49 of the CGST Rules, shows no tax, and gives the buyer no input tax credit.</p>
+<p>A bill of supply under GST is the document a registered business issues instead of a tax invoice when it cannot charge GST: either because it is a composition dealer or because the goods or services are exempt. It follows the format in rule 49 of the CGST Rules, shows no tax, and gives the buyer no input tax credit.</p>
 
-<p>Most GST guidance focuses on the tax invoice, but thousands of small shops, restaurants and service providers never issue one. If you are in the composition scheme, or you sell exempt items like fresh produce, the law requires a bill of supply instead. This guide covers who must issue one, the required particulars, the composition declaration, how it differs from a tax invoice, sample formats and a worked example. For the full tax invoice rules, see our <a href="/blog/gst-invoice-guide">GST invoice guide</a>. You can create either document with our free <a href="/invoice-generator">invoice generator</a> by leaving the tax lines out.</p>
+<p>Most GST guidance focuses on the tax invoice, but thousands of small shops, restaurants and service providers never issue one. If you are in the composition scheme, or you sell exempt items like fresh produce, the law requires a bill of supply instead. This article covers who must issue one, the required particulars, the composition declaration, how it differs from a tax invoice, sample formats and a worked example. For the full tax invoice rules, see our <a href="/blog/gst-invoice-guide">GST invoice guide</a>. You can create either document with our free <a href="/invoice-generator">invoice generator</a> by leaving the tax lines out.</p>
 
 <p><em>This article is general information as of 2026, not tax or legal advice. Check the current CGST Act and Rules or speak to a chartered accountant before you rely on it.</em></p>
 
@@ -501,7 +501,7 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       "GSTR-1 vs GSTR-3B compared: what each return reports, 2026 due dates for monthly and QRMP filers, the GSTR-3B lock, late fees, and how to reconcile the two.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "gst-return-filing-india",
@@ -544,7 +544,7 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> GSTR-1 vs GSTR-3B comes down to detail versus summary. GSTR-1 reports every sale, credit note and debit note invoice by invoice, and is due on the 11th (or the 13th after the quarter for QRMP filers). GSTR-3B summarises your output tax, claims input tax credit and pays the tax, and is due on the 20th (or the 22nd or 24th quarterly).</p>
+<p>GSTR-1 vs GSTR-3B comes down to detail versus summary. GSTR-1 reports every sale, credit note and debit note invoice by invoice, and is due on the 11th (or the 13th after the quarter for QRMP filers). GSTR-3B summarises your output tax, claims input tax credit and pays the tax, and is due on the 20th (or the 22nd or 24th quarterly).</p>
 
 <p>Every regular GST taxpayer in India files these two returns, and the most common compliance problems come from treating them as separate jobs. They are linked: your GSTR-1 now drives the liability in your GSTR-3B, and your suppliers' GSTR-1 decides how much credit you can claim. This comparison covers what each return contains, the due dates, the filing order, the 2025 locking and time-bar changes, late fees and a reconciliation routine with a worked example. For a full walkthrough of the filing screens, see our guide to <a href="/blog/gst-return-filing-india">GST return filing in India</a>. Every figure starts with your invoices, so make sure they are right in the first place with our free <a href="/invoice-generator">GST invoice generator</a>.</p>
 
@@ -668,7 +668,7 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       "Section 44AD presumptive taxation explained: the Rs 2 crore and Rs 3 crore limits, 6% and 8% rates, the five-year rule, section 58 from 2026, and 44AD vs 44ADA.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "advance-tax-due-dates-india",
@@ -716,9 +716,9 @@ export const INDIA_GST_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Section 44AD presumptive taxation lets a resident individual, HUF or partnership firm running a small business declare 8% of turnover as profit, or 6% of turnover received by banking or digital channels, with no detailed books or audit. The limit is Rs 2 crore, or Rs 3 crore if cash receipts are 5% or less. From April 2026 it continues under section 58 of the Income-tax Act, 2025.</p>
+<p>Section 44AD presumptive taxation lets a resident individual, HUF or partnership firm running a small business declare 8% of turnover as profit, or 6% of turnover received by banking or digital channels, with no detailed books or audit. The limit is Rs 2 crore, or Rs 3 crore if cash receipts are 5% or less. From April 2026 it continues under section 58 of the Income-tax Act, 2025.</p>
 
-<p>For shopkeepers, traders, small manufacturers and contractors, 44AD turns the hardest part of a tax return, working out profit, into a single percentage. This guide explains who qualifies, the limits and rates, the five-year rule, how 44AD maps to section 58 of the new Act, a direct comparison of 44AD vs 44ADA, and a worked example with real tax figures. Professionals such as developers and consultants should read our guide to <a href="/blog/section-44ada-freelancers">section 44ADA for professionals</a> as well. Whatever scheme you use, every receipt starts with an invoice, which you can create free with our <a href="/invoice-generator">invoice generator</a>.</p>
+<p>For shopkeepers, traders, small manufacturers and contractors, 44AD turns the hardest part of a tax return, working out profit, into a single percentage. This page explains who qualifies, the limits and rates, the five-year rule, how 44AD maps to section 58 of the new Act, a direct comparison of 44AD vs 44ADA, and a worked example with real tax figures. Professionals such as developers and consultants should read our guide to <a href="/blog/section-44ada-freelancers">section 44ADA for professionals</a> as well. Whatever scheme you use, every receipt starts with an invoice, which you can create free with our <a href="/invoice-generator">invoice generator</a>.</p>
 
 <p><em>This article is general information as of 2026, not tax or legal advice. Check the current law on incometaxindia.gov.in or with a chartered accountant before you file.</em></p>
 

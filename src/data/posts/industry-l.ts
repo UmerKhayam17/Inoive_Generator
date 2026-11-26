@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       "Use this veterinary invoice template to itemize exams, tests, medicines and procedures, turn a vet estimate into a clear bill and get paid faster.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "pet-grooming-invoice-template",
       "medical-invoice-template",
@@ -51,11 +51,11 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A veterinary invoice lists the practice and client details, the patient's name and species, a unique invoice number and date, each exam, test, medicine, procedure and supply as a separate line with quantity and price, any tax due, deposits already paid, the balance and how to pay. Reference the original vet estimate so owners can see what changed.</p>
+<p>A veterinary invoice lists the practice and client details, the patient's name and species, a unique invoice number and date, each exam, test, medicine, procedure and supply as a separate line with quantity and price, any tax due, deposits already paid, the balance and how to pay. Reference the original vet estimate so owners can see what changed.</p>
 
 <p>Vet bills are some of the most emotional invoices a small business sends. The client is often worried about their animal, may not have expected the cost and wants to understand every charge. A clear veterinary invoice turns that into a simple conversation, and you can build one in a couple of minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide covers what to put on a vet bill template, how estimates and final invoices fit together, typical pricing structures, tax on veterinary services and products, the new UK rules on itemised bills, a worked example with real arithmetic and the mistakes that cause disputes. It is written for small and mobile practices, relief vets, equine and farm vets, and veterinary specialists who invoice other clinics.</p>
+<p>This article covers what to put on a vet bill template, how estimates and final invoices fit together, typical pricing structures, tax on veterinary services and products, the new UK rules on itemised bills, a worked example with real arithmetic and the mistakes that cause disputes. It is written for small and mobile practices, relief vets, equine and farm vets, and veterinary specialists who invoice other clinics.</p>
 
 <h2>What a veterinary invoice should include</h2>
 <p>A veterinary invoice has two jobs: it asks for payment, and it is often the document the owner sends to their pet insurer. Build it to serve both. Include:</p>
@@ -124,7 +124,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 </tbody></table>
 <p>Check the sums: 95 + 210 + 180 + 120 + 120 + 55 = 780, and 780 - 325 = 455. Add the estimate number in the notes, for example "Estimate EST-0412, range $650 to $900", so the owner can see the bill stayed inside what they approved. Our guide to <a href="/blog/deposit-invoice">deposit invoices</a> explains how to record the upfront payment properly.</p>
 
-<h2>How to create a veterinary invoice step by step</h2>
+<h2>Filling in a veterinary invoice, step by step</h2>
 <ol>
 <li>Open the <a href="/invoice-generator">invoice generator</a> and pick the USA or UK preset, depending on where you practise. The UK preset sets pounds and VAT wording.</li>
 <li>Upload your practice logo and enter your name, address, phone and any tax or VAT number.</li>
@@ -153,7 +153,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 <li>Providing an itemised bill.</li>
 <li>Capping written prescription fees at 21 pounds for the first medicine and 12.50 pounds for each additional medicine, and telling owners they can ask for a written prescription.</li>
 </ul>
-<p>The CMA said its legally binding orders would be in place by 23 September 2026, with nearly all remedies taking effect within three to 12 months after that and smaller businesses getting three extra months for most of them. Check the CMA case page for the current timetable that applies to your practice. In practical terms, the habits in this guide, separate lines, an estimate reference and clear totals, are exactly what the new rules expect.</p>
+<p>The CMA said its legally binding orders would be in place by 23 September 2026, with nearly all remedies taking effect within three to 12 months after that and smaller businesses getting three extra months for most of them. Check the CMA case page for the current timetable that applies to your practice. In practical terms, the habits in this article, separate lines, an estimate reference and clear totals, are exactly what the new rules expect.</p>
 
 <h2>Payment terms, deposits and payment plans</h2>
 <p>Most pet owners pay at discharge, so many clinics print "Due on receipt" on every invoice. Our article on <a href="/blog/due-upon-receipt">due upon receipt</a> covers when that term works best. Other common arrangements:</p>
@@ -165,7 +165,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 </ul>
 <p>If a bill goes unpaid, a polite, factual reminder works better than silence. Our <a href="/blog/payment-reminder-emails">payment reminder email templates</a> give wording that keeps the relationship intact.</p>
 
-<h2>Common veterinary invoice mistakes</h2>
+<h2>Veterinary billing errors that delay payment</h2>
 <ul>
 <li><strong>One lump sum.</strong> "Dental procedure, $780" invites questions and insurance delays. Itemize.</li>
 <li><strong>Missing patient name.</strong> Owners with several animals, and their insurers, need to know which one was treated.</li>
@@ -175,7 +175,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 <li><strong>Reused invoice numbers.</strong> Keep one sequence for the whole practice so your accounts reconcile.</li>
 </ul>
 
-<h2>Create your veterinary invoice</h2>
+<h2>Start your veterinary invoice</h2>
 <p>A good veterinary invoice is specific, honest and easy to match against the estimate: patient name, dated lines for every exam, test, medicine and procedure, the right tax treatment, deposits subtracted and a clear balance. Build your next vet bill in the <a href="/invoice-generator">free invoice generator</a>, or compare layouts in our <a href="/invoice-templates">invoice templates gallery</a> before you start. Every invoice exports as a PDF, so it looks the same on your client's phone, laptop or printer.</p>
 `,
   },
@@ -183,10 +183,10 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
     slug: "music-lesson-invoice-template",
     title: "Music Lesson Invoice Template: Term Billing for Teachers",
     description:
-      "Use this music lesson invoice template to bill weekly, monthly or term lessons, handle missed lessons and sibling discounts, and get paid on time.",
+      "This music lesson invoice template helps you bill weekly, monthly or term lessons, handle missed lessons and sibling discounts, and get paid on time.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "dance-studio-invoice-template",
       "musician-invoice-template",
@@ -230,13 +230,13 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A music lesson invoice shows your studio details, the parent or student, the student's name and instrument, the billing period or term dates, the number and length of lessons with the rate, extras such as books or exam fees, any discount or credit, the total and the due date. Bill in advance per term or per month, with a written missed lesson policy.</p>
+<p>A music lesson invoice shows your studio details, the parent or student, the student's name and instrument, the billing period or term dates, the number and length of lessons with the rate, extras such as books or exam fees, any discount or credit, the total and the due date. Bill in advance per term or per month, with a written missed lesson policy.</p>
 
 <p>Music teaching is steady, relationship-based work, but billing can become messy fast: a lesson missed for a school trip, a sibling discount, a term with a bank holiday in it, a method book bought for a student. A clear music lesson invoice template handles all of that in a format parents understand at a glance, and our <a href="/invoice-generator">free invoice generator</a> turns it into a PDF in minutes.</p>
 
-<p>This guide covers what to include on a piano teacher invoice or any instrument teacher's bill, the three main billing models, how term billing works, missed lessons and make-ups, VAT and tax, a worked example with real arithmetic and the common mistakes that cause late payment.</p>
+<p>This article covers what to include on a piano teacher invoice or any instrument teacher's bill, the three main billing models, how term billing works, missed lessons and make-ups, VAT and tax, a worked example with real arithmetic and the common mistakes that cause late payment.</p>
 
-<h2>What to include on a music lesson invoice</h2>
+<h2>Fields every music lesson invoice needs</h2>
 <p>Parents read your invoice in a few seconds between other bills. Make every line obvious. Include:</p>
 <ul>
 <li><strong>Your details:</strong> your name or studio name, address or teaching area, phone, email and logo if you have one.</li>
@@ -327,7 +327,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 <p>Most self-employed music teachers report their lesson income as business income and can deduct related costs such as sheet music, instrument maintenance and travel. In the US, see our guide to <a href="/blog/self-employed-tax-deductions">self-employed tax deductions</a>. Sales tax is often not charged on lessons, but books or instruments you sell can be taxable goods, so check your state's rules.</p>
 <p>In the UK, private tuition can be exempt from VAT. HMRC's <a href="https://www.gov.uk/guidance/vat-on-education-and-vocational-training-notice-70130#private-tuition" target="_blank" rel="noopener noreferrer">VAT Notice 701/30 on private tuition</a> says the exemption covers a teacher acting in a personal capacity as a sole proprietor or member of a partnership, in a subject taught regularly in a number of schools or universities. If you engage other teachers, the tuition they deliver is standard-rated, and you may need to apportion your fees or treat them all as taxable. Books and materials not integral to the tuition can be standard-rated too. Our sibling guide on <a href="/blog/how-to-calculate-vat">how to calculate VAT</a> shows the arithmetic if VAT does apply. This is general information, not tax advice: confirm your position with HMRC guidance or an accountant.</p>
 
-<h2>Common music lesson invoice mistakes</h2>
+<h2>Music lesson billing errors that delay payment</h2>
 <ul>
 <li><strong>No dates.</strong> "Piano lessons, $350" does not say which term. Always show the period.</li>
 <li><strong>Billing in arrears for children's lessons.</strong> It encourages last-minute cancellations. Bill in advance.</li>
@@ -337,7 +337,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 <li><strong>Late invoices.</strong> Send term invoices at least a week before the term starts so parents can budget.</li>
 </ul>
 
-<h2>Create your music lesson invoice</h2>
+<h2>Build your music lesson invoice in minutes</h2>
 <p>A good music lesson invoice template is simple: the student and instrument, the period, the lesson count and rate, extras and discounts on their own lines, and a due date before the first lesson. Combine it with term or monthly billing in advance and a clear missed lesson policy, and payment becomes routine. Build your next music lesson invoice in the <a href="/invoice-generator">free invoice generator</a> and download a PDF ready to send to parents today.</p>
 `,
   },
@@ -348,7 +348,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       "Use this editing invoice template to bill proofreading, copyediting and developmental edits per word, page or hour, with 2026 EFA rate ranges and an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "translation-rates",
       "copywriter-invoice-template",
@@ -391,13 +391,13 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An editing invoice template lists your details and the client's, an invoice number and date, the manuscript title, the type of edit, the word count, pages or hours, your rate per word or hour, any rush fee or extra pass, deposits paid and the balance due. Per-word pricing is the clearest for clients, and 2026 EFA survey data gives a useful benchmark.</p>
+<p>An editing invoice template lists your details and the client's, an invoice number and date, the manuscript title, the type of edit, the word count, pages or hours, your rate per word or hour, any rush fee or extra pass, deposits paid and the balance due. Per-word pricing is the clearest for clients, and 2026 EFA survey data gives a useful benchmark.</p>
 
 <p>Freelance editors and proofreaders sell careful, invisible work. The client sees a cleaner manuscript, not the hours behind it, so the invoice has to explain the value in plain numbers: how many words, which level of edit, at what rate. A clear editing invoice template does that, and you can build one in a couple of minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide covers what to include on an editing or proofreading invoice, the main pricing methods, current proofreading rates per word from the Editorial Freelancers Association's 2026 chart, deposits and milestones, a worked example with real arithmetic and the billing mistakes that cost editors money.</p>
+<p>The article below covers what to include on an editing or proofreading invoice, the main pricing methods, current proofreading rates per word from the Editorial Freelancers Association's 2026 chart, deposits and milestones, a worked example with real arithmetic and the billing mistakes that cost editors money.</p>
 
-<h2>What to include on an editing invoice template</h2>
+<h2>Fields every editing invoice needs</h2>
 <p>Whether you edit novels, theses, reports or marketing copy, the core fields are the same:</p>
 <ul>
 <li><strong>Your details:</strong> name or business name, email, address and logo if you have one.</li>
@@ -455,7 +455,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 <h3>A quick hourly example</h3>
 <p>A business client sends a report that needs heavy fixes, so you bill hourly: 6.5 hours x $50 = $325.00. Put the hours as the quantity and the rate per hour, with a short description such as "Copyedit and tracked changes, Q3 board report".</p>
 
-<h2>How to create an editing invoice step by step</h2>
+<h2>Step by step: writing an editing invoice</h2>
 <ol>
 <li>Open the <a href="/invoice-generator">invoice generator</a> and choose your country preset.</li>
 <li>Add your name, business name, contact details and logo.</li>
@@ -505,7 +505,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 <li><strong>Rounding the rate.</strong> If you quoted 2.4 cents, invoice 2.4 cents, not a rounded total.</li>
 </ul>
 
-<h2>Create your editing invoice</h2>
+<h2>Make your editing invoice now</h2>
 <p>A strong editing invoice template is precise, like your editing: the service level, the word count, the rate, extras on their own lines and any deposit subtracted. Benchmark your rates against current EFA data, set scope in writing and print a real due date. Build your next proofreading or editing invoice in the <a href="/invoice-generator">free invoice generator</a> and send a polished PDF today.</p>
 `,
   },
@@ -516,7 +516,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       "Use this vacation rental invoice template for Airbnb-style and direct bookings: nightly rate, cleaning fee, occupancy tax and deposits, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "hotel-booking-voucher-format",
       "short-term-rental-tax-loophole",
@@ -561,11 +561,11 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A vacation rental invoice, sometimes called an Airbnb invoice, shows the host and guest details, the property, check-in and check-out dates, nights x nightly rate, cleaning and other fees, occupancy taxes, payments received and the balance due, with any refundable security deposit listed separately. Airbnb issues its own receipts, so host invoices are mainly for direct bookings and business guests.</p>
+<p>A vacation rental invoice, sometimes called an Airbnb invoice, shows the host and guest details, the property, check-in and check-out dates, nights x nightly rate, cleaning and other fees, occupancy taxes, payments received and the balance due, with any refundable security deposit listed separately. Airbnb issues its own receipts, so host invoices are mainly for direct bookings and business guests.</p>
 
 <p>Short-term rental hosts handle more paperwork than most people expect: platform payouts, direct bookings from repeat guests, corporate stays that need a company invoice, occupancy taxes and security deposits. A clear vacation rental invoice template keeps all of that tidy, and our <a href="/invoice-generator">free invoice generator</a> produces one in a few minutes.</p>
 
-<p>This guide explains when you need your own invoice versus the platform's receipt, what to include, how Airbnb's 2026 host fees affect your pricing, occupancy tax and cleaning fees, security deposits, a worked example with real arithmetic and the mistakes that lead to disputes or tax problems.</p>
+<p>This post explains when you need your own invoice versus the platform's receipt, what to include, how Airbnb's 2026 host fees affect your pricing, occupancy tax and cleaning fees, security deposits, a worked example with real arithmetic and the mistakes that lead to disputes or tax problems.</p>
 
 <h2>Airbnb receipt vs your own vacation rental invoice</h2>
 <p>When a guest books through Airbnb or a similar platform, the platform takes payment and gives the guest a receipt. In many countries the platform also issues an invoice for its own service fee. So when do you need your own short-term rental receipt or invoice?</p>
@@ -669,7 +669,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 <li><strong>Surprise fees.</strong> Every fee should match the quote the guest accepted.</li>
 </ul>
 
-<h2>Create your vacation rental invoice</h2>
+<h2>Start your vacation rental invoice</h2>
 <p>A good vacation rental invoice template is transparent: nights x rate, each fee on its own line, the right occupancy tax, payments received, a clear balance and the security deposit kept separate. Use the platform's receipts for platform bookings and your own invoice for direct and business stays. Build your next Airbnb-style invoice in the <a href="/invoice-generator">free invoice generator</a> and send it to your guest as a PDF today.</p>
 `,
   },
@@ -680,7 +680,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       "Use this equipment rental invoice template to bill daily, weekly and monthly rates, damage waivers, delivery, fuel and late returns, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "party-rental-invoice-template",
       "car-rental-invoice-template",
@@ -723,11 +723,11 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An equipment rental invoice lists the rental agreement number, each item with its model and serial or asset number, the out and return dates, the rate period such as day, week or four weeks, delivery and pickup, damage waiver, fuel and cleaning, any damage or late return charges, applicable tax, deposits received and the balance due. Each charge should match the signed rental agreement.</p>
+<p>An equipment rental invoice lists the rental agreement number, each item with its model and serial or asset number, the out and return dates, the rate period such as day, week or four weeks, delivery and pickup, damage waiver, fuel and cleaning, any damage or late return charges, applicable tax, deposits received and the balance due. Each charge should match the signed rental agreement.</p>
 
 <p>Equipment rental billing looks simple until a machine comes back a day late, low on fuel, caked in mud and with a cracked bucket tooth. Then every line on the invoice has to be justified against the rental agreement. A clear equipment rental invoice template does that work for you, and our <a href="/invoice-generator">free invoice generator</a> turns it into a professional PDF in a few minutes.</p>
 
-<p>This guide is for small rental yards, contractors renting out their own machines, tool hire shops and party, event and AV rental businesses. It covers what to include, rate periods, damage waivers, delivery and fuel charges, tax on rentals, deposits, a worked example with real arithmetic and the mistakes that lead to disputes.</p>
+<p>The article below is for small rental yards, contractors renting out their own machines, tool hire shops and party, event and AV rental businesses. It covers what to include, rate periods, damage waivers, delivery and fuel charges, tax on rentals, deposits, a worked example with real arithmetic and the mistakes that lead to disputes.</p>
 
 <h2>What an equipment rental invoice should include</h2>
 <p>Your invoice must tie back to the rental agreement the customer signed at pickup or delivery. Include:</p>
@@ -796,7 +796,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 </tbody></table>
 <p>Check the sums: 12% of 1,050 = 126; 2 x 75 = 150; 8 x 4.50 = 36; 1,050 + 126 + 150 + 36 = 1,362; 8% of 1,362 = 108.96; 1,362 + 108.96 = 1,470.96; and 1,470.96 - 500 = 970.96. Note that the weekly rate was used because the customer kept the machine for seven days, and the waiver is shown with its base so nobody has to guess how $126 was reached.</p>
 
-<h2>How to create an equipment rental invoice step by step</h2>
+<h2>Filling in an equipment rental invoice, step by step</h2>
 <ol>
 <li>Open the <a href="/invoice-generator">invoice generator</a> and choose your country preset, such as the <a href="/invoice-generator/usa">US invoice generator</a> or the UK preset for plant and tool hire.</li>
 <li>Add your company name, logo, address and tax details.</li>
@@ -816,7 +816,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 </ol>
 <p>For long-term rentals, invoice every four weeks in advance rather than waiting for the machine to come back. Construction customers may also expect your invoices to fit their own pay application process. Our <a href="/blog/construction-invoice-guide">construction invoice guide</a> explains how contractors bill upstream, which helps you understand when they can pay you. If payment stalls, our guide to an <a href="/blog/overdue-invoice">overdue invoice</a> sets out next steps.</p>
 
-<h2>Common equipment rental invoice mistakes</h2>
+<h2>Equipment rental invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No asset or serial number.</strong> Without it, damage claims are hard to prove.</li>
 <li><strong>Missing return time.</strong> Late charges need the agreed and actual times on paper.</li>
@@ -827,7 +827,7 @@ export const INDUSTRY_POSTS_L: PostDraft[] = [
 <li><strong>Waiting until the machine comes back.</strong> On long rentals, invoice each four-week period in advance so you are not financing the customer's project for months.</li>
 </ul>
 
-<h2>Create your equipment rental invoice</h2>
+<h2>Start your equipment rental invoice</h2>
 <p>A reliable equipment rental invoice template links every charge to the signed agreement: asset numbers, out and return times, the right rate period, a clearly explained damage waiver, delivery, fuel and any damage on their own lines, the correct tax and the deposit applied. Build your next rental invoice in the <a href="/invoice-generator">free invoice generator</a>, or browse the <a href="/invoice-templates">invoice templates</a> to match your brand first. No sign-up is needed, and your PDF invoice is ready to send in a few minutes.</p>
 `,
   },

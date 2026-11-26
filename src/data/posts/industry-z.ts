@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       "AV installation invoice template for home theater and smart home jobs: equipment, wiring, TV mounting, programming lines, deposits and a worked example invoice.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cctv-installation-quotation-format",
       "electrician-invoice-template",
@@ -50,11 +50,11 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An AV installation invoice bills a customer for audio-visual work such as home theaters, TV mounting, multi-room audio, projector installs and smart home control systems. It lists equipment with model numbers, mounts and cabling, labor for installation and wiring, programming and calibration, trip charges, deposits paid and the balance due, plus warranty terms.</p>
+<p>An AV installation invoice bills a customer for audio-visual work such as home theaters, TV mounting, multi-room audio, projector installs and smart home control systems. It lists equipment with model numbers, mounts and cabling, labor for installation and wiring, programming and calibration, trip charges, deposits paid and the balance due, plus warranty terms.</p>
 
-<p>AV jobs mix expensive hardware, skilled labor and software work, which makes them easy to underbill and easy for customers to question. An itemized invoice protects your margin on equipment, shows the value of programming time and gives the customer a record for warranty claims. This guide covers what to include on a home theater invoice, how integrators usually price their work, a full worked example and common mistakes. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a> and send it as a PDF.</p>
+<p>AV jobs mix expensive hardware, skilled labor and software work, which makes them easy to underbill and easy for customers to question. An itemized invoice protects your margin on equipment, shows the value of programming time and gives the customer a record for warranty claims. The article below covers what to include on a home theater invoice, how integrators usually price their work, a full worked example and common mistakes. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a> and send it as a PDF.</p>
 
-<h2>What is an AV installation invoice?</h2>
+<h2>What an AV installation invoice covers</h2>
 <p>An AV installation invoice, also called a home theater invoice or audio video integration invoice, is the bill an AV integrator, TV mounting company, custom installer or low voltage contractor sends after installing or servicing audio, video and control systems. Typical jobs include:</p>
 <ul>
 <li>TV wall mounting with concealed wiring</li>
@@ -66,7 +66,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 </ul>
 <p>Because AV work overlaps with electrical and IT services, compare the <a href="/blog/electrician-invoice-template">electrician invoice template</a> for line voltage work and the <a href="/blog/it-managed-services-invoice-template">IT managed services invoice template</a> for ongoing network support.</p>
 
-<h2>What should a home theater or AV invoice include?</h2>
+<h2>What to include on a home theater or AV invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Company name, address, phone, low voltage or contractor license number where required</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, date, due date, proposal or project number</td></tr>
@@ -81,7 +81,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>Serial numbers for major equipment help the customer register warranties and file insurance claims, and they help you identify units if a product is recalled or fails.</p>
 
 <h2>How do AV installers price their work?</h2>
-<p>There is no standard national price list for AV installation; rates depend on market, complexity and the systems you sell. Most companies use a mix of the methods below. Prices in this guide are illustrative, not survey data.</p>
+<p>There is no standard national price list for AV installation; rates depend on market, complexity and the systems you sell. Most companies use a mix of the methods below. Prices in this page are illustrative, not survey data.</p>
 <table><thead><tr><th>Work</th><th>Common pricing method</th><th>What to show on the invoice</th></tr></thead><tbody>
 <tr><td>TV mounting</td><td>Flat rate by TV size and wall type</td><td>Mount model, wall type (drywall, brick, over fireplace), wire concealment</td></tr>
 <tr><td>Speaker installation</td><td>Per speaker or per pair</td><td>In-wall or in-ceiling, cable runs, cut-ins</td></tr>
@@ -137,7 +137,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>Notes: One year workmanship warranty on installation and wiring. Equipment covered by manufacturer warranties; serial numbers listed on the attached equipment sheet. Customer trained on remote and app on completion.</p>
 <p>The tax line in this example applies only to equipment and materials; your state may tax labor too, or treat built-in systems differently. Use the <a href="/tools/sales-tax-calculator">sales tax calculator</a> once you know the rate and taxable base.</p>
 
-<h2>How to create an AV installation invoice step by step</h2>
+<h2>Filling in an AV installation invoice, step by step</h2>
 <ol>
 <li><strong>Start from the signed proposal.</strong> Copy equipment, quantities and labor lines.</li>
 <li><strong>Update equipment.</strong> Record any substitutions with customer approval, plus serial numbers.</li>
@@ -156,7 +156,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <h2>Recurring support plans</h2>
 <p>Smart home systems need ongoing attention: software updates, Wi-Fi changes, new devices and the inevitable "the remote stopped working" call. Many integrators sell monthly or annual support plans that include remote support, a set number of service visits and discounted labor. Bill support on a separate recurring invoice rather than mixing it into project invoices, list exactly what is included, and state the response time you commit to. If the control platform requires annual licensing or cloud subscription fees, pass them through as separate lines so customers see the vendor cost.</p>
 
-<h2>Common mistakes on AV invoices</h2>
+<h2>Where AV invoices go wrong</h2>
 <ul>
 <li><strong>No model or serial numbers.</strong> Customers need them for warranty, insurance and support.</li>
 <li><strong>Bundling everything into one price.</strong> Separating equipment and labor helps with tax and shows the value of your work.</li>
@@ -180,7 +180,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       "Mobile mechanic invoice template with parts, labor, call-out fee, warranty and state auto repair disclosure rules, plus a worked example invoice you can copy.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["tyre-shop-invoice-template", "auto-repair-invoice-template", "service-call-fee", "towing-invoice-template"],
     faqs: [
       {
@@ -217,15 +217,15 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A mobile mechanic invoice bills a customer for vehicle repairs or maintenance done at their home, workplace or roadside. It lists the vehicle (year, make, model, VIN and mileage), the customer's complaint and diagnosis, each part with part number and whether it is new, used or rebuilt, labor hours and rate, the call-out fee, shop supplies and disposal fees, tax, warranty terms and the amount due.</p>
+<p>A mobile mechanic invoice bills a customer for vehicle repairs or maintenance done at their home, workplace or roadside. It lists the vehicle (year, make, model, VIN and mileage), the customer's complaint and diagnosis, each part with part number and whether it is new, used or rebuilt, labor hours and rate, the call-out fee, shop supplies and disposal fees, tax, warranty terms and the amount due.</p>
 
-<p>Mobile mechanics have lower overhead than a shop, but they face the same consumer protection rules and the same customer questions about price. A clear invoice that follows your state's auto repair rules gets you paid on the spot, protects you in disputes and builds the trust that drives repeat business. This guide covers the required details, how to price call-outs and labor, a worked example and the mistakes that cause trouble. Build yours in our <a href="/invoice-generator">free invoice generator</a> right from your phone.</p>
+<p>Mobile mechanics have lower overhead than a shop, but they face the same consumer protection rules and the same customer questions about price. A clear invoice that follows your state's auto repair rules gets you paid on the spot, protects you in disputes and builds the trust that drives repeat business. The article below covers the required details, how to price call-outs and labor, a worked example and the mistakes that cause trouble. Build yours in our <a href="/invoice-generator">free invoice generator</a> right from your phone.</p>
 
 <h2>What is a mobile mechanic invoice?</h2>
 <p>A mobile mechanic invoice is the bill an on-site auto mechanic gives after repairing or servicing a vehicle away from a fixed shop. Common jobs include brake pads and rotors, batteries and alternators, starters, belts, oil changes, sensors, diagnostics, fleet maintenance and pre-purchase inspections.</p>
-<p>It works like a shop repair order, with a few extras: travel or call-out fees, on-site conditions and often immediate payment by card or app. Our <a href="/blog/auto-repair-invoice-template">auto repair invoice template</a> covers shop-based billing, and this guide adapts it to mobile work.</p>
+<p>It works like a shop repair order, with a few extras: travel or call-out fees, on-site conditions and often immediate payment by card or app. Our <a href="/blog/auto-repair-invoice-template">auto repair invoice template</a> covers shop-based billing, and this page adapts it to mobile work.</p>
 
-<h2>What should a mobile mechanic invoice include?</h2>
+<h2>What belongs on a mobile mechanic invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Business name, phone, address, state repair dealer registration number where required</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, date, estimate number, technician name</td></tr>
@@ -249,7 +249,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>Check your own state's rules before you start taking jobs. The safest default everywhere: written estimate, written authorization for extra work, itemized invoice, parts clearly labeled as new, used or rebuilt, and old parts offered back to the customer.</p>
 
 <h2>How do mobile mechanics price call-outs, labor and parts?</h2>
-<p>Rates vary by location, vehicle type and job. The table shows common methods; any numbers in this guide are illustrative, not survey data.</p>
+<p>Rates vary by location, vehicle type and job. The table shows common methods; any numbers in this article are illustrative, not survey data.</p>
 <table><thead><tr><th>Charge</th><th>Common method</th><th>Invoice tip</th></tr></thead><tbody>
 <tr><td>Call-out or travel fee</td><td>Flat fee within a radius, per mile beyond</td><td>State whether it is credited toward repairs</td></tr>
 <tr><td>Diagnostic fee</td><td>Flat fee or first hour</td><td>Attach the written diagnosis or scan results</td></tr>
@@ -262,7 +262,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 </tbody></table>
 <p>For more on presenting travel costs, see our guides to the <a href="/blog/service-call-fee">service call fee</a> and <a href="/blog/how-to-bill-for-travel-time">billing for travel time</a>. If you sell parts, the <a href="/blog/materials-markup">materials markup</a> guide explains how other trades set and show margin.</p>
 
-<h2>Example mobile mechanic invoice</h2>
+<h2>A filled-in mobile mechanic invoice</h2>
 <p>An illustrative driveway brake and battery job.</p>
 <p><strong>RoadReady Mobile Auto Repair</strong> (state repair dealer registration on file), Invoice MM-2026-0347, dated October 19, 2026. Customer: Alicia Grant, service at 18 Pine Street. Vehicle: 2019 midsize sedan, VIN on file, odometer 68,412. Complaint: grinding noise when braking; slow crank in the morning. Estimate E-0347 approved by text at 9:12 a.m.; additional battery work approved at 10:05 a.m.</p>
 <table><thead><tr><th>Description</th><th>Qty</th><th>Unit</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
@@ -282,7 +282,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>Notes: Old brake parts offered to customer and declined; disposed of. Labor warranted 12 months or 12,000 miles; parts covered by manufacturer warranties. Rear brakes measured at 6 mm, recommend inspection at next service.</p>
 <p>The invoice identifies parts as new aftermarket, shows book hours, records both approvals and explains the core charge and credit. Taxable lines vary by state; the example taxes only parts and supplies.</p>
 
-<h2>How to create a mobile mechanic invoice step by step</h2>
+<h2>Step by step: writing a mobile mechanic invoice</h2>
 <ol>
 <li><strong>Write the estimate first</strong> with the complaint, diagnosis and price, and get approval in writing or by text. Our <a href="/blog/estimate-template">estimate template</a> shows the format.</li>
 <li><strong>Record the vehicle</strong>: VIN, mileage and plate.</li>
@@ -327,7 +327,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 </ul>
 <p>Write your payment policy on the estimate: "Payment due on completion" is clear and common. If a customer cannot pay on the day, a short written payment plan is better than an open balance with no due date.</p>
 
-<h2>Common mistakes on mobile mechanic invoices</h2>
+<h2>Common mobile mechanic invoice mistakes</h2>
 <ul>
 <li><strong>Starting work without written approval.</strong> In regulated states this can make the charge unenforceable.</li>
 <li><strong>Not labeling used or rebuilt parts.</strong> Several states require it, and customers expect it.</li>
@@ -351,7 +351,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       "Phone repair invoice template for screen, battery and charging port jobs: parts grades, IMEI, warranty and data disclaimer wording, plus a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "computer-repair-invoice-template",
       "appliance-repair-invoice-template",
@@ -392,15 +392,15 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A phone repair invoice bills a customer for fixing a smartphone or tablet. It lists the device model, IMEI or serial number, the fault reported, the repair done (for example screen, battery or charging port replacement), the part grade used, labor, any diagnostic fee, the warranty period, a data loss disclaimer, payment received and the balance due.</p>
+<p>A phone repair invoice bills a customer for fixing a smartphone or tablet. It lists the device model, IMEI or serial number, the fault reported, the repair done (for example screen, battery or charging port replacement), the part grade used, labor, any diagnostic fee, the warranty period, a data loss disclaimer, payment received and the balance due.</p>
 
-<p>Phone repair is fast, high volume work, and many shops still hand out handwritten tickets. That works until a warranty claim, a dispute about a scratched frame or a question about which parts were used. A clear invoice records the device, the part grade and your terms, and it doubles as a warranty card. This guide explains what to include, how to word disclaimers, how shops typically price repairs and how a complete invoice looks. You can build it in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Phone repair is fast, high volume work, and many shops still hand out handwritten tickets. That works until a warranty claim, a dispute about a scratched frame or a question about which parts were used. A clear invoice records the device, the part grade and your terms, and it doubles as a warranty card. The article below explains what to include, how to word disclaimers, how shops typically price repairs and how a complete invoice looks. You can build it in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is a phone repair invoice?</h2>
+<h2>How a phone repair invoice works</h2>
 <p>A phone repair invoice is the bill a cell phone repair shop, mall kiosk, mobile repair technician or electronics store issues after repairing a phone, tablet or smartwatch. It records what was fixed and what the customer paid, and it often carries the shop's warranty and liability terms.</p>
 <p>Most shops use a two step process: an intake ticket or work order when the device is dropped off, and an invoice at pickup. The intake ticket captures condition, passcode consent and the quoted price; the invoice confirms the final work. If you also repair laptops, see our <a href="/blog/computer-repair-invoice-template">computer repair invoice template</a>, and for general repair billing, the <a href="/blog/appliance-repair-invoice-template">appliance repair invoice template</a> uses a similar structure.</p>
 
-<h2>What should a phone repair invoice include?</h2>
+<h2>What to include on a phone repair invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Shop details</td><td>Business name, address, phone, website</td></tr>
 <tr><td>Ticket and invoice</td><td>Invoice number, intake ticket number, intake date, pickup date</td></tr>
@@ -450,7 +450,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 </ul>
 <p>Written warranties on consumer products are subject to federal rules; the FTC's <a href="https://www.ftc.gov/business-guidance/resources/businesspersons-guide-federal-warranty-law">guide to federal warranty law</a> explains disclosure requirements. Our guide to <a href="/blog/invoice-terms-and-conditions">invoice terms and conditions</a> covers how to present terms clearly. The example periods above are illustrative; choose terms that fit your parts and supplier warranties.</p>
 
-<h2>Example phone repair invoice</h2>
+<h2>A filled-in phone repair invoice</h2>
 <p>An illustrative walk-in repair with example prices.</p>
 <p><strong>FixPoint Phone Repair</strong>, Invoice FP-2026-1893, intake ticket T-5521. Intake October 25, 2026, 11:20 a.m.; picked up 1:05 p.m. Customer: Sam Rivera. Device: smartphone, 128 GB, black, IMEI on file. Condition at intake: shattered display, touch partially working, small dent on lower left corner, liquid indicator not triggered. Passcode not provided; customer tested at pickup.</p>
 <table><thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
@@ -466,7 +466,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>Warranty: 180 days parts and labor from pickup, excluding new physical or liquid damage. Data disclaimer accepted at intake. Dent noted at intake is pre-existing. Device may show a notice that a non-genuine display is installed.</p>
 <p>The intake condition, IMEI, part grades and terms all appear on one page. Labor taxability varies by state; this example taxes only parts and accessories.</p>
 
-<h2>How to create a phone repair invoice step by step</h2>
+<h2>Filling in a phone repair invoice, step by step</h2>
 <ol>
 <li><strong>Complete an intake ticket</strong> with device details, IMEI, condition and quoted price. A simple <a href="/blog/work-order-template">work order template</a> works.</li>
 <li><strong>Get the customer's acceptance</strong> of your data, warranty and passcode terms.</li>
@@ -505,7 +505,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 </ul>
 <p>Some states and cities require secondhand dealers or electronics buyers to keep records and check devices against stolen property databases. These rules usually apply to buying and selling used devices rather than repairing them, but check local requirements if you also buy phones for refurbishment. Digital invoices are far easier to search than paper tickets when you need to find one repair among thousands.</p>
 
-<h2>Common mistakes on phone repair invoices</h2>
+<h2>Common phone repair invoice mistakes</h2>
 <ul>
 <li><strong>No IMEI or serial number.</strong> Without it you cannot prove which device you repaired.</li>
 <li><strong>Not recording intake condition.</strong> Pre-existing dents and cracks become your problem if not noted.</li>
@@ -528,7 +528,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       "Computer repair invoice template with diagnostic fees, hourly vs flat rates, parts, data recovery and on-site lines, plus a worked laptop repair example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "electronics-shop-bill-format",
       "it-managed-services-invoice-template",
@@ -570,15 +570,15 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A computer repair invoice bills a customer for diagnosing and fixing a laptop, desktop or related hardware. It lists the device make, model and serial number, the problem reported, the diagnostic fee, labor billed hourly or at flat rates, parts with prices, software or data recovery work, on-site or trip charges, warranty terms, payment received and the balance due.</p>
+<p>A computer repair invoice bills a customer for diagnosing and fixing a laptop, desktop or related hardware. It lists the device make, model and serial number, the problem reported, the diagnostic fee, labor billed hourly or at flat rates, parts with prices, software or data recovery work, on-site or trip charges, warranty terms, payment received and the balance due.</p>
 
-<p>Computer repair covers everything from a five minute RAM upgrade to a week long data recovery job, so pricing and invoices need to be flexible. A clear invoice explains what you did, why it took the time it did and what the customer's data rights are. This guide covers the line items computer repair technicians use, how to choose between hourly and flat rate pricing, data handling disclosures, a worked example and common mistakes. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Computer repair covers everything from a five minute RAM upgrade to a week long data recovery job, so pricing and invoices need to be flexible. A clear invoice explains what you did, why it took the time it did and what the customer's data rights are. This page covers the line items computer repair technicians use, how to choose between hourly and flat rate pricing, data handling disclosures, a worked example and common mistakes. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is a computer repair invoice?</h2>
 <p>A computer repair invoice is the bill a computer repair shop, freelance technician or IT support company sends after fixing hardware or software problems. Customers range from home users with a slow laptop to small businesses with failed servers. The invoice records the device, the work done, parts used and the charges.</p>
 <p>Computer repair overlaps with other tech services. For ongoing business support with monthly retainers, see the <a href="/blog/it-managed-services-invoice-template">IT managed services invoice template</a>. For security-focused work, the <a href="/blog/cybersecurity-consultant-invoice-template">cybersecurity consultant invoice template</a> fits better. Shops that also fix phones can use the new <a href="/blog/phone-repair-invoice-template">phone repair invoice template</a>.</p>
 
-<h2>What should a computer repair invoice include?</h2>
+<h2>Fields every computer repair invoice needs</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Company name, address, phone, email</td></tr>
 <tr><td>Ticket and invoice</td><td>Invoice number, ticket number, intake and completion dates</td></tr>
@@ -608,7 +608,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>Keeping a published rate sheet with these services makes quoting fast and invoices consistent between technicians. Review it when part costs change, especially for SSDs and memory, which move in price more than labor does.</p>
 
 <h2>Hourly vs flat rate computer repair pricing</h2>
-<p>Most repair businesses blend the two. The comparison below helps you choose for each service. Figures in this guide are illustrative, not survey data.</p>
+<p>Most repair businesses blend the two. The comparison below helps you choose for each service. Figures in this page are illustrative, not survey data.</p>
 <table><thead><tr><th>Factor</th><th>Flat rate</th><th>Hourly</th></tr></thead><tbody>
 <tr><td>Best for</td><td>Common, repeatable jobs: screen, battery, SSD upgrade, OS reinstall, virus removal</td><td>Troubleshooting, networking, data migration, business support</td></tr>
 <tr><td>Customer view</td><td>Predictable and easy to compare</td><td>Fair for unknown problems, but harder to budget</td></tr>
@@ -657,7 +657,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>Notes: 90 day labor warranty; parts covered by manufacturer warranties. Recovered folders: Documents, Desktop, Pictures, Projects. Two files in Projects were unreadable and are listed on the attached report. Customer confirmed data on pickup.</p>
 <p>The invoice shows the diagnostic credit, separates parts from labor, explains data work and documents what happened to the old drive. Whether labor is taxable depends on your state.</p>
 
-<h2>How to create a computer repair invoice step by step</h2>
+<h2>Step by step: writing a computer repair invoice</h2>
 <ol>
 <li><strong>Complete intake</strong>: device, serial, accessories, problem description, data and password terms. A <a href="/blog/work-order-template">work order template</a> can serve as your intake ticket.</li>
 <li><strong>Diagnose and quote</strong>, then get approval before parts are ordered.</li>
@@ -685,7 +685,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>For walk-in customers, most shops take payment at pickup and release the device once paid. For expensive parts such as replacement motherboards, laptop screens or custom build components, a parts deposit protects you if the customer changes their mind after you order. State on the intake form that special order parts are non-refundable once ordered.</p>
 <p>Business clients usually receive invoices on net 15 or net 30 terms. Put the due date, accepted payment methods and late fee policy on every invoice, and send reminders before the due date rather than after. If a home customer never collects a repaired machine, follow the storage and notice policy in your intake terms, keep records of each contact, and sanitize any storage media before disposal. A clear policy, applied consistently, avoids both lost revenue and data protection problems.</p>
 
-<h2>Common mistakes on computer repair invoices</h2>
+<h2>Common computer repair invoice mistakes</h2>
 <ul>
 <li><strong>No serial number or accessories list.</strong> Leads to "that is not my laptop" or "where is my charger" disputes.</li>
 <li><strong>Billing diagnostics without disclosure.</strong> Always tell customers about the fee before you start.</li>
@@ -708,7 +708,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       "Limo invoice template for chauffeur services: hourly minimums, gratuity, fuel surcharge, tolls, wait time and cancellation fees, with a worked example invoice.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "car-rental-invoice-template",
       "event-planner-invoice-template",
@@ -749,15 +749,15 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A limo invoice, or chauffeur invoice, bills a customer for chauffeured transportation. It lists the reservation details (date, pickup and drop-off, passengers and vehicle type), the base rate by the hour or by transfer, any hourly minimum, overtime, wait time, extra stops, gratuity or service charge, fuel surcharge, tolls, parking, airport fees, taxes, deposits and the balance due.</p>
+<p>A limo invoice, or chauffeur invoice, bills a customer for chauffeured transportation. It lists the reservation details (date, pickup and drop-off, passengers and vehicle type), the base rate by the hour or by transfer, any hourly minimum, overtime, wait time, extra stops, gratuity or service charge, fuel surcharge, tolls, parking, airport fees, taxes, deposits and the balance due.</p>
 
-<p>Limousine and black car companies serve weddings, proms, airport transfers, corporate roadshows and nights out, and each booking can collect a handful of add-ons along the way. A transparent invoice prevents disputes over minimums, overtime and gratuity, and helps corporate clients reconcile charges with their expense policies. This guide covers what to include, how to structure rates, how gratuity and service charges are treated, a full worked example and common mistakes. Create yours in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Limousine and black car companies serve weddings, proms, airport transfers, corporate roadshows and nights out, and each booking can collect a handful of add-ons along the way. A transparent invoice prevents disputes over minimums, overtime and gratuity, and helps corporate clients reconcile charges with their expense policies. This article covers what to include, how to structure rates, how gratuity and service charges are treated, a full worked example and common mistakes. Create yours in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is a limo or chauffeur invoice?</h2>
+<h2>What a limo or chauffeur invoice covers</h2>
 <p>A limo invoice is the bill a limousine company, chauffeur service, black car operator or party bus company sends for transportation services. It may be sent after the trip for corporate accounts, or used as a final receipt for prepaid retail bookings like weddings and proms.</p>
 <p>The invoice usually follows a reservation confirmation that sets the vehicle, times, rates and terms. Event-related bookings often come through planners, so our <a href="/blog/event-planner-invoice-template">event planner invoice template</a> and the new <a href="/blog/wedding-planner-invoice-template">wedding planner invoice template</a> show how planners bill transportation through to their clients. For self-drive vehicles, see the <a href="/blog/car-rental-invoice-template">car rental invoice template</a>.</p>
 
-<h2>What should a limo invoice include?</h2>
+<h2>What belongs on a limo invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Company details</td><td>Business name, address, phone, permit or operating authority numbers where required</td></tr>
 <tr><td>Invoice and reservation</td><td>Invoice number, reservation or confirmation number, trip date</td></tr>
@@ -772,7 +772,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 </tbody></table>
 
 <h2>How do limo companies charge? Rates, minimums and surcharges</h2>
-<p>Rates depend on vehicle type, market, season and demand, so this guide does not quote market prices; numbers shown are illustrative. The structures, however, are fairly standard.</p>
+<p>Rates depend on vehicle type, market, season and demand, so this article does not quote market prices; numbers shown are illustrative. The structures, however, are fairly standard.</p>
 <table><thead><tr><th>Charge</th><th>How it works</th><th>Invoice tip</th></tr></thead><tbody>
 <tr><td>Hourly rate</td><td>Per hour by vehicle type</td><td>Show booked hours, actual hours and the minimum</td></tr>
 <tr><td>Hourly minimum</td><td>Minimum hours per booking, often higher on peak days</td><td>State it even if not reached</td></tr>
@@ -796,7 +796,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 </ul>
 <p>Label the line clearly: "Service charge (20%), retained by company" or "Gratuity (20%), paid to chauffeur" tells the customer what it is. Some states also tax mandatory service charges as part of the sale. Transportation tax rules vary widely, so check your state and local rules and list any taxes separately. If you add a card surcharge, follow the rules in our <a href="/blog/credit-card-surcharge-rules">credit card surcharge rules</a> guide. This section is general information, not tax advice.</p>
 
-<h2>Example limo service invoice</h2>
+<h2>A filled-in limo service invoice</h2>
 <p>An illustrative wedding booking with example prices.</p>
 <p><strong>Silverline Chauffeured Transportation LLC</strong> (state charter permit and USDOT number on file), Invoice SL-2026-0938, reservation R-77213. Customer: Olivia Chen and Daniel Reyes. Trip date: October 17, 2026. Vehicle: 10 passenger stretch limousine, unit 12, chauffeur M. Torres. Pickup 2:00 p.m. at 410 Elm Street; stops at St. Anne's Church and the Riverside Garden photo site; drop-off at The Grand Hall. Booked 5 hours (5 hour Saturday minimum); actual 2:00 p.m. to 7:45 p.m.</p>
 <table><thead><tr><th>Description</th><th>Qty</th><th>Unit</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
@@ -826,7 +826,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>For airport pickups, record the flight number and actual landing time on the invoice. A common policy is a free grace period after landing for domestic flights and a longer one for international arrivals, with wait time billed after that. When the invoice shows the landing time, the grace period and the time the passenger was picked up, wait charges rarely get disputed.</p>
 <p>A short illustrative transfer invoice might read: sedan transfer, downtown hotel to airport, flat rate $95; airport fee at cost $5; gratuity 20% of base $19; total $119. Simple, but each element is visible.</p>
 
-<h2>How to create a limo invoice step by step</h2>
+<h2>Step by step: writing a limo invoice</h2>
 <ol>
 <li><strong>Start from the reservation</strong>: vehicle, booked hours or transfer, rates and terms.</li>
 <li><strong>Use the chauffeur's trip log</strong> for actual start, stop and end times.</li>
@@ -846,7 +846,7 @@ export const INDUSTRY_POSTS_Z: PostDraft[] = [
 <p>Good trip records protect you in disputes, chargebacks and regulatory checks. For each booking, keep the reservation confirmation the customer accepted, the chauffeur's trip log with times and mileage, receipts for tolls, parking and airport fees, photos of any cleaning or damage issues, and the final invoice with payment details. Card disputes over overtime or damage fees are much easier to win when you can show the signed terms, the trip log and the photos together.</p>
 <p>Many operators use dispatch software that records times automatically. Even so, review the times before invoicing; a chauffeur who forgot to close a trip in the app can create overtime the customer never used. Correct the record first, then invoice, and keep a note of the correction.</p>
 
-<h2>Common mistakes on limo invoices</h2>
+<h2>Where limo invoices go wrong</h2>
 <ul>
 <li><strong>Not showing actual times.</strong> Overtime without start and end times looks arbitrary.</li>
 <li><strong>Ambiguous gratuity.</strong> Customers double tip or dispute charges when the line is unclear.</li>

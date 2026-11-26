@@ -8,7 +8,7 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       "How to receive money from abroad in India as a freelancer or exporter: bank wires vs platforms, purpose codes, FIRC and e-FIRA, GST LUT and a fee example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["lut-under-gst", "swift-code-vs-iban", "wise-vs-payoneer"],
     faqs: [
       {
@@ -49,9 +49,9 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To receive money from abroad in India, give your foreign client either your bank's SWIFT details or a payment platform account, make sure each payment carries the right RBI purpose code (such as P0802 for software work), and collect a FIRC or e-FIRA as proof. Exporters of services can then treat the sale as zero-rated for GST, usually under an LUT.</p>
+<p>To receive money from abroad in India, give your foreign client either your bank's SWIFT details or a payment platform account, make sure each payment carries the right RBI purpose code (such as P0802 for software work), and collect a FIRC or e-FIRA as proof. Exporters of services can then treat the sale as zero-rated for GST, usually under an LUT.</p>
 
-<p>Indian freelancers, agencies and consultants now earn a large share of income from clients in the US, UK, Europe and the Gulf. The money side is not hard, but it has more paperwork than a domestic UPI transfer. This guide explains every route to receive money from abroad in India, what purpose codes and inward remittance certificates are, how GST and income tax treat export income, and how to keep fees low. It is general information for India as of October 2026, not tax or legal advice.</p>
+<p>Indian freelancers, agencies and consultants now earn a large share of income from clients in the US, UK, Europe and the Gulf. The money side is not hard, but it has more paperwork than a domestic UPI transfer. The article below explains every route to receive money from abroad in India, what purpose codes and inward remittance certificates are, how GST and income tax treat export income, and how to keep fees low. It is general information for India as of October 2026, not tax or legal advice.</p>
 
 <h2>What does it mean to receive money from abroad in India?</h2>
 <p>Any payment that comes from outside India in foreign currency is an inward remittance under the Foreign Exchange Management Act (FEMA). Your bank, an Authorised Dealer (AD) bank licensed by the Reserve Bank of India, converts it to rupees and credits your account. Because it is a cross-border transaction, the bank needs to know <em>why</em> the money arrived. That reason is recorded as a purpose code, and the bank's confirmation becomes your proof of export.</p>
@@ -158,7 +158,7 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       "Wire transfer fees in 2026: typical domestic and international costs at US banks, hidden FX and intermediary fees, who pays what, and how to cut costs.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "ach-vs-wire-transfer",
       "how-long-does-a-wire-transfer-take",
@@ -199,9 +199,9 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Wire transfer fees at large US banks typically run about $25 to $35 for an outgoing domestic wire sent online (more in a branch), around $15 or less for an incoming wire, and roughly $0 to $50 for an outgoing international wire depending on currency, plus exchange rate margins and intermediary bank deductions.</p>
+<p>Wire transfer fees at large US banks typically run about $25 to $35 for an outgoing domestic wire sent online (more in a branch), around $15 or less for an incoming wire, and roughly $0 to $50 for an outgoing international wire depending on currency, plus exchange rate margins and intermediary bank deductions.</p>
 
-<p>Wires are the standard way to move large sums quickly and with finality, which is why closings, equipment purchases and overseas clients use them. But wire transfer fees add up, and on international payments the visible fee is often the smallest part of the cost. This guide explains every fee involved, who pays it, a worked example of a short-paid invoice, and practical ways to cut costs. Figures are typical ranges as of October 2026; always confirm your own bank's current fee schedule.</p>
+<p>Wires are the standard way to move large sums quickly and with finality, which is why closings, equipment purchases and overseas clients use them. But wire transfer fees add up, and on international payments the visible fee is often the smallest part of the cost. This article explains every fee involved, who pays it, a worked example of a short-paid invoice, and practical ways to cut costs. Figures are typical ranges as of October 2026; always confirm your own bank's current fee schedule.</p>
 
 <h2>What is a wire transfer fee?</h2>
 <p>A wire transfer fee is a charge a bank applies for sending or receiving an electronic funds transfer through a wire network. Domestic US wires run on the Federal Reserve's Fedwire Funds Service (or the private CHIPS network). International wires use the SWIFT messaging network and correspondent banks. Because each wire is processed individually and settles with finality, banks price them far higher than ACH transfers. Our <a href="/blog/ach-vs-wire-transfer">ACH vs wire transfer comparison</a> covers that trade-off in depth.</p>
@@ -306,7 +306,7 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       "ACH debit vs ACH credit explained: who starts the payment, authorization rules, return windows, fraud risks and which to use for invoices, payroll and bills.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-accept-ach-payments", "ach-return-codes", "nacha-2026-rules"],
     faqs: [
       {
@@ -343,7 +343,7 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In an ACH credit, the payer pushes money from their account to yours (direct deposit, a client paying your invoice from its bank). In an ACH debit, the payee pulls money from the payer's account with authorization (autopay, subscriptions). Credits are lower risk for the recipient; debits are more convenient but can be returned.</p>
+<p>In an ACH credit, the payer pushes money from their account to yours (direct deposit, a client paying your invoice from its bank). In an ACH debit, the payee pulls money from the payer's account with authorization (autopay, subscriptions). Credits are lower risk for the recipient; debits are more convenient but can be returned.</p>
 
 <p>Both ride on the same Automated Clearing House network run under Nacha rules, settle in the same timeframes and cost far less than wires or cards. The difference is who starts the payment, and that one fact decides the authorization you need, how long a payment can be returned and who carries the fraud risk. This comparison of ACH debit vs ACH credit shows how each works, when to use each for invoices, payroll and recurring billing, and the mistakes that cause returns.</p>
 
@@ -445,7 +445,7 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       "How to set up direct deposit for employees: options, forms to collect, a step-by-step setup, payroll timing, Nacha 2026 PAYROLL rules and mistakes to avoid.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-do-payroll-yourself", "employer-payroll-taxes", "hiring-your-first-employee"],
     faqs: [
       {
@@ -482,9 +482,9 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To set up direct deposit for employees, choose a payroll provider or your bank's ACH origination service, verify your business bank account, collect each employee's signed direct deposit authorization with routing and account numbers, test the accounts, and submit payroll before your provider's cutoff (often two business days before payday).</p>
+<p>To set up direct deposit for employees, choose a payroll provider or your bank's ACH origination service, verify your business bank account, collect each employee's signed direct deposit authorization with routing and account numbers, test the accounts, and submit payroll before your provider's cutoff (often two business days before payday).</p>
 
-<p>Direct deposit is how most US employees expect to be paid. It is faster than checks, cheaper over time and leaves a clean audit trail. Setting it up is mostly paperwork plus one decision: use a payroll service, or send payroll ACH files from your own bank. This guide covers both options, the forms to collect, timing, the 2026 Nacha rule on payroll descriptions, a worked example and the common mistakes. It is general information, not legal advice.</p>
+<p>Direct deposit is how most US employees expect to be paid. It is faster than checks, cheaper over time and leaves a clean audit trail. Setting it up is mostly paperwork plus one decision: use a payroll service, or send payroll ACH files from your own bank. The article below covers both options, the forms to collect, timing, the 2026 Nacha rule on payroll descriptions, a worked example and the common mistakes. It is general information, not legal advice.</p>
 
 <h2>What is direct deposit?</h2>
 <p>Direct deposit is an ACH credit from the employer's bank account into the employee's account. The employer, or a payroll provider acting for it, sends a file of payments through the ACH network with a set effective date. On that date the money lands in each employee's account, usually available at the start of the business day. Because it is a push payment, nothing is pulled from employees. For the mechanics, see our <a href="/blog/ach-debit-vs-ach-credit">ACH debit vs ACH credit</a> comparison.</p>
@@ -599,7 +599,7 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       "Card readers for small business compared: Square, Stripe, SumUp, Clover and tap to pay on phones, with 2026 hardware prices, fees and a cost example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["tap-to-pay-on-iphone", "square-vs-clover", "credit-card-processing-fees"],
     faqs: [
       {
@@ -636,9 +636,9 @@ export const PAYMENTS_2026_L_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The best card readers for small business in 2026 are low-cost mobile readers from Square ($59, 2.6% + 15 cents per in-person payment) and Stripe (Reader M2 $59, 2.7% + 5 cents), plus free tap to pay on a phone. Choose by processing rate on your volume, the software you need and whether you need chip, tap or both.</p>
+<p>The best card readers for small business in 2026 are low-cost mobile readers from Square ($59, 2.6% + 15 cents per in-person payment) and Stripe (Reader M2 $59, 2.7% + 5 cents), plus free tap to pay on a phone. Choose by processing rate on your volume, the software you need and whether you need chip, tap or both.</p>
 
-<p>A card reader lets you take in-person payments at a counter, a market stall or a customer's home. The hardware is cheap now; the ongoing fees and software matter more. This guide compares the main options, explains every fee involved, shows a cost example at different monthly volumes and lists mistakes to avoid. Prices and rates are as of October 2026 from each provider's US pricing page; check the current page before buying.</p>
+<p>A card reader lets you take in-person payments at a counter, a market stall or a customer's home. The hardware is cheap now; the ongoing fees and software matter more. The article below compares the main options, explains every fee involved, shows a cost example at different monthly volumes and lists mistakes to avoid. Prices and rates are as of October 2026 from each provider's US pricing page; check the current page before buying.</p>
 
 <h2>What is a card reader and how does it work?</h2>
 <p>A card reader is a device that accepts chip (EMV), contactless (NFC) and sometimes swiped card payments, plus Apple Pay and Google Pay. Mobile readers connect by Bluetooth to a phone or tablet running the provider's app. Countertop terminals and handheld smart terminals run their own software and connect by Wi-Fi, Ethernet or cellular. The reader encrypts card data and sends it to the processor, which authorizes the payment with the card network and issuing bank, then pays out to your bank account, usually within one or two business days.</p>

@@ -8,7 +8,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
       "Year end tax planning for small business in 2026: timing income and expenses, Section 179, 100% bonus depreciation, retirement plans, SALT and estimated taxes.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "year-end-invoicing-checklist",
@@ -150,7 +150,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
       "Charitable deduction 2026 rules for businesses: the new 1% corporate floor, 0.5% itemizer floor, $1,000 non-itemizer deduction, receipts and donating inventory.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "donation-receipt-template",
@@ -184,7 +184,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The charitable deduction rules for 2026 changed in ways that matter to business owners: C corporations now lose the deduction on gifts up to 1% of taxable income, individuals who itemize face a 0.5% of AGI floor, and people who take the standard deduction get a new deduction of up to $1,000 ($2,000 joint). How much your business donations actually save depends on whether you run a sole proprietorship, a pass-through entity or a C corporation. This guide covers each case, the receipts you need and a worked example.</p>
+<p>The charitable deduction rules for 2026 changed in ways that matter to business owners: C corporations now lose the deduction on gifts up to 1% of taxable income, individuals who itemize face a 0.5% of AGI floor, and people who take the standard deduction get a new deduction of up to $1,000 ($2,000 joint). How much your business donations actually save depends on whether you run a sole proprietorship, a pass-through entity or a C corporation. This article covers each case, the receipts you need and a worked example.</p>
 
 <p>This is general information, not tax advice; check your own situation with a tax professional.</p>
 
@@ -265,7 +265,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
 <h2>State tax considerations</h2>
 <p>States do not all follow the federal rules. Some states have their own charitable credits, for example for gifts to specific scholarship or rural hospital programs, and some do not follow the new federal floors for corporations. Business owners in high-tax states should also coordinate giving with any pass-through entity tax election, because entity-level state tax payments and charitable deductions interact differently with the federal SALT cap. If you give significant amounts, ask your preparer to model both federal and state results before December 31.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li>Deducting donations on Schedule C, which the IRS disallows.</li>
 <li>Claiming the value of free services, pro bono hours or discounts.</li>
@@ -287,7 +287,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
       "Black Friday small business ideas for service providers: 12 promotions that protect margins, 2026 dates, pricing math, gift cards, and how to invoice deals.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "early-payment-discount",
       "discount-on-invoice",
@@ -320,7 +320,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The best Black Friday promotions for a service business do not discount your hourly rate; they sell prepaid packages, bundles, gift cards and add-ons that bring cash in during November and fill quiet weeks in January. Black Friday 2026 falls on November 27, with Small Business Saturday on November 28 and Cyber Monday on November 30, so the planning window is now. This guide gives 12 promotion ideas, the math to check each one, and how to invoice the deals cleanly.</p>
+<p>The best Black Friday promotions for a service business do not discount your hourly rate; they sell prepaid packages, bundles, gift cards and add-ons that bring cash in during November and fill quiet weeks in January. Black Friday 2026 falls on November 27, with Small Business Saturday on November 28 and Cyber Monday on November 30, so the planning window is now. The article below gives 12 promotion ideas, the math to check each one, and how to invoice the deals cleanly.</p>
 
 <h2>Black Friday small business calendar for 2026</h2>
 <table><thead><tr><th>Date</th><th>Event</th><th>What to do</th></tr></thead><tbody>
@@ -427,7 +427,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
 <p>Your invoices make this review quick if each promotional sale used the same discount line label, because you can filter by it. Compare the result with the same weeks last year. If most buyers were existing clients who would have booked anyway, next year try a value-add offer instead of a discount. If many buyers were new, follow up personally in January: a new client who has a good first session is the real prize of a Black Friday promotion, and their lifetime value usually dwarfs the discount.</p>
 <p>Finally, record what you learned while it is fresh: which channel drove sales (email, social, in-person), which offer sold, and whether capacity was strained. That one-page note is the starting point for next November's plan, and it helps you decide whether a promotion belongs in your <a href="/blog/cash-flow-forecast">cash flow forecast</a> for the slow months.</p>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li>Discounting fully booked dates instead of slow ones.</li>
 <li>No quantity limit, so 60 people buy a bundle you can deliver to only 20.</li>
@@ -446,7 +446,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
       "Thank you letter to clients templates for the holidays and year-end: 10 examples for new, long-term and paying clients, plus what to include and when to send.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "thank-you-for-your-payment-message",
       "payment-confirmation-email",
@@ -611,7 +611,7 @@ export const YEAR_END_2026_POSTS: PostDraft[] = [
       "Business holiday card messages for clients and customers: 60+ examples for formal, warm, inclusive and New Year cards, plus etiquette, timing and gift rules.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "thank-you-for-your-payment-message",
       "invoice-email-subject-lines",

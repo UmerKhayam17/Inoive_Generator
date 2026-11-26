@@ -8,7 +8,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
       "AI fraud detection in payments explained: how card risk scoring, fake invoice checks and deepfake defenses work, plus the human controls small firms need.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-scams", "duplicate-invoice-payments", "how-to-handle-chargebacks"],
     faqs: [
       {
@@ -49,9 +49,9 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI fraud detection in payments uses machine learning to score each transaction, invoice or payment request for risk in real time, based on signals such as amount, device, location, history and behavior. It blocks or challenges the riskiest items. It catches far more than fixed rules, but fake invoices and deepfake calls still need human verification.</p>
+<p>AI fraud detection in payments uses machine learning to score each transaction, invoice or payment request for risk in real time, based on signals such as amount, device, location, history and behavior. It blocks or challenges the riskiest items. It catches far more than fixed rules, but fake invoices and deepfake calls still need human verification.</p>
 
-<p>Fraud against small businesses comes from two directions. On the incoming side, criminals use stolen cards to buy from you and leave you with a chargeback. On the outgoing side, they send fake invoices, hijack supplier email threads or impersonate the boss to trick your team into paying them. Machine learning now sits behind most card checkouts and many email and accounts payable tools, but it works very differently in each case. This guide explains how the technology works, where it fails, and the simple controls that protect a small business whatever software it uses.</p>
+<p>Fraud against small businesses comes from two directions. On the incoming side, criminals use stolen cards to buy from you and leave you with a chargeback. On the outgoing side, they send fake invoices, hijack supplier email threads or impersonate the boss to trick your team into paying them. Machine learning now sits behind most card checkouts and many email and accounts payable tools, but it works very differently in each case. This article explains how the technology works, where it fails, and the simple controls that protect a small business whatever software it uses.</p>
 
 <p>We describe categories of tools rather than ranking vendors, because features change often. No statistics in this article are drawn from our own research; example figures are illustrative.</p>
 
@@ -124,7 +124,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
 <p>Fraudsters also impersonate small businesses to their clients. You can make that harder by being consistent. Use the same layout, numbering format and sender address every time, and state on every invoice that your bank details will not change without written and phone confirmation. Our guide to <a href="/blog/bank-details-on-invoice">putting bank details on an invoice</a> includes wording you can copy.</p>
 <p>The <a href="/invoice-generator">free invoice generator</a> helps with consistency: it builds a clean PDF in your browser with your logo, sequential invoice number and payment details in the same place each time. To be clear about its scope, it does not process payments, scan emails or detect fraud. It simply makes your genuine invoices predictable, which makes fakes easier to spot.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Assuming the processor catches everything.</strong> Fraud screening reduces risk; it does not transfer all liability to the provider. Read who pays for chargebacks on fraudulent orders.</li>
 <li><strong>Setting rules once and forgetting them.</strong> Fraud patterns and your customer base change. Review declines and chargebacks at least quarterly.</li>
@@ -159,7 +159,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
       "AI payment reminder emails made safe: stage-by-stage prompts, tone control, a review checklist and when to automate, so overdue invoices get paid without harm.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["payment-reminder-emails", "overdue-invoice", "invoice-collections"],
     faqs: [
       {
@@ -196,15 +196,15 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
       },
       {
         q: "Does the invoice generator send reminder emails?",
-        a: "No. The invoice generator creates PDF invoices in your browser; it does not send emails, track payment status or chase clients. You email the PDF yourself and can draft reminders with any AI chatbot using the prompts in this guide. Attaching the original invoice again, with the same number and amount, makes each reminder easy for the client to act on.",
+        a: "No. The invoice generator creates PDF invoices in your browser; it does not send emails, track payment status or chase clients. You email the PDF yourself and can draft reminders with any AI chatbot using the prompts in this page. Attaching the original invoice again, with the same number and amount, makes each reminder easy for the client to act on.",
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI payment reminder emails are follow-ups for unpaid invoices drafted by a chatbot or AI feature from your invoice facts. AI is good at adjusting tone by stage and personalizing wording. It is not reliable for amounts, legal claims or disputes, so use clear prompts, placeholders for sensitive data and a human review before anything is sent.</p>
+<p>AI payment reminder emails are follow-ups for unpaid invoices drafted by a chatbot or AI feature from your invoice facts. AI is good at adjusting tone by stage and personalizing wording. It is not reliable for amounts, legal claims or disputes, so use clear prompts, placeholders for sensitive data and a human review before anything is sent.</p>
 
 <p>Chasing late payments is one of the least favorite jobs in any small business, which makes it an obvious candidate for an AI email writer. A chatbot can turn "INV-1042, $1,850, 12 days late, second reminder, client is usually reliable" into a polite, firm email in seconds. The risk is that the same chatbot can also invent a late fee, get the amount wrong, or send a cheerful nudge to a client who has formally disputed the bill.</p>
 
-<p>This guide gives you prompts for each stage of the reminder cycle, shows how to control tone, and sets out what to automate and what to keep under human review. If you want ready-made wording instead of prompts, our <a href="/blog/payment-reminder-emails">payment reminder email templates</a> cover every stage, and this article deliberately does not repeat them.</p>
+<p>The article below gives you prompts for each stage of the reminder cycle, shows how to control tone, and sets out what to automate and what to keep under human review. If you want ready-made wording instead of prompts, our <a href="/blog/payment-reminder-emails">payment reminder email templates</a> cover every stage, and this article deliberately does not repeat them.</p>
 
 <h2>What AI does well (and badly) in payment reminders</h2>
 <table><thead><tr><th>Task</th><th>AI performance</th><th>Why</th></tr></thead><tbody>
@@ -292,7 +292,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
 <li><strong>Avoid harassment and false threats.</strong> Collection rules for consumer debts are stricter. In the US, the FTC explains consumer rights in its <a href="https://consumer.ftc.gov/articles/debt-collection-faqs" target="_blank" rel="noopener noreferrer">debt collection FAQs</a>; even when federal collection rules do not apply to you directly, misleading threats can still create legal problems.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Sending without reading.</strong> The most common and most damaging mistake. Read every AI payment reminder before it leaves your outbox.</li>
 <li><strong>Letting AI invent consequences.</strong> A model may add "we will refer this to our solicitors" because it sounds firm. Never send a threat you will not carry out.</li>
@@ -327,7 +327,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "General",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "self-employed-tax-deductions",
       "quarterly-estimated-taxes-freelancers",
@@ -376,7 +376,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI tax preparation means using AI tools to gather documents, categorize income and expenses, explain rules and pre-fill tax forms. It can save hours of data entry, but it does not take responsibility for your return. Tax authorities hold you accountable, so verify AI output, protect your data and get human advice on complex situations.</p>
+<p>AI tax preparation means using AI tools to gather documents, categorize income and expenses, explain rules and pre-fill tax forms. It can save hours of data entry, but it does not take responsibility for your return. Tax authorities hold you accountable, so verify AI output, protect your data and get human advice on complex situations.</p>
 
 <p>Tax software has used automation for decades, and AI features are now built into most consumer tax products, bookkeeping apps and professional tools. Alongside them, millions of people ask general chatbots tax questions every filing season. The obvious question is whether AI can simply do your taxes. The honest answer is that it can do a lot of the groundwork, and that the legal and financial consequences of mistakes still land on you.</p>
 
@@ -465,7 +465,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
 <li><strong>Ghost preparers</strong> who use software to prepare a return but refuse to sign it or include their preparer number. You stay legally responsible for what is filed.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Treating a chatbot answer as advice.</strong> It is a starting point to verify, not a professional opinion.</li>
 <li><strong>Not stating the country and year,</strong> which invites answers for the wrong system.</li>
@@ -501,7 +501,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "European Union",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "ai-data-privacy-financial-data",
       "chatgpt-for-small-business",
@@ -546,15 +546,15 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
       },
       {
         q: "Does the invoice generator use AI?",
-        a: "No. The invoice generator builds PDF invoices in your browser using the details you type in. It has no AI features, does not make automated decisions about people and does not send data to an AI model, so it does not add AI Act obligations to your invoicing. You may still use AI tools elsewhere in your business, which is what this guide covers.",
+        a: "No. The invoice generator builds PDF invoices in your browser using the details you type in. It has no AI features, does not make automated decisions about people and does not send data to an AI model, so it does not add AI Act obligations to your invoicing. You may still use AI tools elsewhere in your business, which is what this article covers.",
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The EU AI Act regulates AI by risk. For most small businesses that simply use AI tools, the duties are modest: AI literacy for staff (since 2 February 2025), avoiding banned practices, and transparency for chatbots and deepfakes (from 2 August 2026). High-risk rules, such as AI in hiring or credit decisions, now apply from 2 December 2027.</p>
+<p>The EU AI Act regulates AI by risk. For most small businesses that simply use AI tools, the duties are modest: AI literacy for staff (since 2 February 2025), avoiding banned practices, and transparency for chatbots and deepfakes (from 2 August 2026). High-risk rules, such as AI in hiring or credit decisions, now apply from 2 December 2027.</p>
 
 <p>The AI Act is the first comprehensive AI law in a major economy, and it reaches far beyond big tech. If your business uses a chatbot on its website, an AI writing tool for marketing or software that filters job applicants, some part of the regulation probably applies to you. The good news is that the heaviest obligations fall on companies that build high-risk AI systems, not on the café that uses a chatbot to answer opening-hours questions.</p>
 
-<p>This guide explains the risk tiers, which dates have passed and which have moved, what a typical small business actually needs to do, and the support measures for SMEs. Dates were checked against the European Commission's AI Act pages in October 2026, after the AI Omnibus amendments entered into force.</p>
+<p>This post explains the risk tiers, which dates have passed and which have moved, what a typical small business actually needs to do, and the support measures for SMEs. Dates were checked against the European Commission's AI Act pages in October 2026, after the AI Omnibus amendments entered into force.</p>
 
 <p><em>General information, not legal advice. The AI Act is detailed and is supplemented by guidelines, codes of practice and national rules; check the official texts or a qualified adviser for your situation.</em></p>
 
@@ -635,7 +635,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
 </ul>
 <p>The full legal text is on <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener noreferrer">EUR-Lex (Regulation 2024/1689)</a>. Look for the consolidated version that includes the Omnibus amendments.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Assuming the AI Act only affects AI companies.</strong> Deployers have duties too, starting with AI literacy.</li>
 <li><strong>Reading old articles.</strong> Many guides still give 2 August 2026 for all high-risk obligations; the EU AI Act timeline changed in 2026.</li>
@@ -670,7 +670,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
       "AI pricing tools explained for small businesses: how dynamic pricing works, the margin math to check, legal limits on personalized pricing, and a safe setup.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-price-a-product", "markup-vs-margin", "break-even-point"],
     faqs: [
       {
@@ -711,11 +711,11 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI pricing tools use data such as demand, stock levels, competitor prices and timing to recommend or set prices automatically, a practice called dynamic pricing. They can lift margins for sellers with many products and changing demand, but they need cost-based guardrails, clear price display and care around personalized pricing and competition law.</p>
+<p>AI pricing tools use data such as demand, stock levels, competitor prices and timing to recommend or set prices automatically, a practice called dynamic pricing. They can lift margins for sellers with many products and changing demand, but they need cost-based guardrails, clear price display and care around personalized pricing and competition law.</p>
 
 <p>Pricing used to be a once-a-year decision for most small businesses: work out costs, add a markup, print the price list. Today online sellers can change prices many times a day, and software offers to do it for them. That raises practical questions. Will automated price changes actually make more money once you account for lost margin? When does dynamic pricing turn into something regulators care about? And is any of it worth it for a business with ten products or five clients?</p>
 
-<p>This guide explains how the tools work, walks through the margin arithmetic you should check before trusting any recommendation, and sets out the legal limits that are getting the most attention. Product names change quickly, so we describe categories of tools rather than recommending specific vendors.</p>
+<p>The article below explains how the tools work, walks through the margin arithmetic you should check before trusting any recommendation, and sets out the legal limits that are getting the most attention. Product names change quickly, so we describe categories of tools rather than recommending specific vendors.</p>
 
 <h2>How AI pricing tools work</h2>
 <p>There are three broad approaches, often combined in one product:</p>
@@ -800,7 +800,7 @@ export const AI_PAYMENTS_TAX_2026_POSTS: PostDraft[] = [
 <h2>Keep invoices in line with the agreed price</h2>
 <p>Whatever price a customer agreed, the invoice must match it, with any discount shown clearly. Our guide to <a href="/blog/discount-on-invoice">showing a discount on an invoice</a> covers the options. The <a href="/invoice-generator">free invoice generator</a> lets you enter the agreed unit price, discount and tax per line, calculates the totals and creates a PDF in your browser. It does not set or change prices. To check tax on a changed price, the <a href="/tools/sales-tax-calculator">sales tax calculator</a> works out tax-inclusive and tax-exclusive amounts.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Optimizing for revenue instead of profit.</strong> A tool that maximizes sales can quietly erode margin.</li>
 <li><strong>No price floor.</strong> Without one, a repricer racing a competitor can sell below cost.</li>

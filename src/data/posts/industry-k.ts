@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
       "Use this locksmith invoice template to bill lockouts, rekeys, lock changes and emergency call-out fees clearly, with 2026 rate ranges and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "handyman-invoice-template",
       "work-order-template",
@@ -50,13 +50,13 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A locksmith invoice template lists your business and licence details, the customer and job address, the date and time of the call, a service call or trip fee, any after-hours surcharge, labour for each task such as a lockout, rekey or lock change, every lock, cylinder and key supplied, tax where due, and the total paid or owed.</p>
+<p>A locksmith invoice template lists your business and licence details, the customer and job address, the date and time of the call, a service call or trip fee, any after-hours surcharge, labour for each task such as a lockout, rekey or lock change, every lock, cylinder and key supplied, tax where due, and the total paid or owed.</p>
 
 <p>Locksmith work is fast, often urgent, and usually paid on the spot. That is exactly why the invoice matters. A customer locked out at midnight will agree to almost anything on the phone, then question the bill the next morning. A clear locksmith invoice, built from a <a href="/invoice-generator">free invoice generator</a> in a couple of minutes, shows what was quoted, what was done and why the total is what it is.</p>
 
-<p>This guide covers what to put on a locksmith invoice, typical 2026 rate ranges for call-out fees and emergency work, how to bill rekeys and hardware, record keeping for lockouts, payment terms for commercial clients, and a worked example with real numbers.</p>
+<p>This post covers what to put on a locksmith invoice, typical 2026 rate ranges for call-out fees and emergency work, how to bill rekeys and hardware, record keeping for lockouts, payment terms for commercial clients, and a worked example with real numbers.</p>
 
-<h2>What a locksmith invoice template should include</h2>
+<h2>Fields every locksmith invoice needs</h2>
 <p>A good locksmith invoice answers three questions at a glance: who did the work, what exactly was done, and what each part cost. Include:</p>
 <ul>
 <li><strong>Business details:</strong> trading name, phone number, email, address and logo. Customers often search for a locksmith in a hurry, so a clear business identity reassures them you are a real local company.</li>
@@ -150,7 +150,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 </ul>
 <p>Agree the terms in writing before the first job. If an account starts paying late, a polite reminder usually works, and our late payment fees guide explains how to set a fee within local rules.</p>
 
-<h2>Common locksmith invoice mistakes</h2>
+<h2>Locksmith invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>One-line totals.</strong> "Lockout service, $323" invites a dispute. Break it into call-out, surcharge, labour and parts.</li>
 <li><strong>No time of call.</strong> Without it, an after-hours surcharge looks arbitrary.</li>
@@ -160,7 +160,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 <li><strong>Changing the price on site without a new quote.</strong> Even if the extra work is justified, explain it and get agreement first.</li>
 </ul>
 
-<h2>Create your locksmith invoice</h2>
+<h2>Start your locksmith invoice</h2>
 <p>A locksmith invoice should be quick to produce and impossible to misread: call-out fee, surcharge, labour, hardware and payment status, each on its own line. Build your next one in the <a href="/invoice-generator">free invoice generator</a>, download the PDF and send it before you leave the job. For more ideas on layout, browse our <a href="/invoice-templates">invoice templates</a>.</p>
 `,
   },
@@ -168,10 +168,10 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
     slug: "window-cleaning-invoice-template",
     title: "Window Cleaning Invoice Template: Pane Rates and Sample Bill",
     description:
-      "Use this window cleaning invoice template to bill per window, per pane or per visit, with 2026 window cleaning prices, add-ons, a sample invoice and tips.",
+      "With this window cleaning invoice template you can bill per window, per pane or per visit, with 2026 window cleaning prices, add-ons, a sample invoice and tips.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "gutter-cleaning-invoice-template",
       "cleaning-service-invoice-template",
@@ -214,13 +214,13 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A window cleaning invoice template shows your business details, the client and property address, a unique invoice number, the date of the clean, the number of windows or panes, whether you cleaned inside, outside or both, your rate per window, pane or visit, extras such as screens, tracks or stain removal, tax if it applies and the total due.</p>
+<p>A window cleaning invoice template shows your business details, the client and property address, a unique invoice number, the date of the clean, the number of windows or panes, whether you cleaned inside, outside or both, your rate per window, pane or visit, extras such as screens, tracks or stain removal, tax if it applies and the total due.</p>
 
 <p>Window cleaning is a volume business. You might clean ten houses in a day and the same streets every month. That makes speed and consistency the real goals of a window cleaning invoice: the client should see the window count, the rate and the extras in seconds, and you should be able to produce the next bill in a minute. Our <a href="/invoice-generator">free invoice generator</a> is built for exactly that.</p>
 
-<p>This guide covers what to include on a window cleaning invoice, how to price per window, per pane or per visit with 2026 price ranges, how to bill screens, tracks and upper floors, a worked example, and payment terms for both homeowners and commercial clients.</p>
+<p>This article covers what to include on a window cleaning invoice, how to price per window, per pane or per visit with 2026 price ranges, how to bill screens, tracks and upper floors, a worked example, and payment terms for both homeowners and commercial clients.</p>
 
-<h2>What a window cleaning invoice template should include</h2>
+<h2>What to include on a window cleaning invoice</h2>
 <p>A window cleaning invoice template should mirror your quote. If you quoted 22 windows inside and out, the invoice should say exactly that. Include:</p>
 <ul>
 <li><strong>Business details:</strong> name, phone, email and logo. Window cleaning rounds rely on repeat trust, so a consistent branded invoice helps.</li>
@@ -309,7 +309,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 <h2>Tax on window cleaning services</h2>
 <p>Some US states treat cleaning services, including window cleaning, as taxable, while many do not. Check your state revenue department, read our overview of <a href="/blog/sales-tax-on-invoices-us">sales tax on US invoices</a>, and use the <a href="/tools/sales-tax-calculator">sales tax calculator</a> if tax applies. In the UK, VAT applies once your taxable turnover passes the registration threshold or you register voluntarily. This is general information, not tax advice, so confirm with a qualified accountant.</p>
 
-<h2>Common window cleaning invoice mistakes</h2>
+<h2>Window cleaning billing errors that delay payment</h2>
 <ul>
 <li><strong>No window count.</strong> "Window cleaning, $312" does not let the client check the job. Always show quantity and rate.</li>
 <li><strong>Unclear scope.</strong> Say inside, outside or both on every line.</li>
@@ -320,7 +320,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 </ul>
 <p>If you are building a wider cleaning business, our <a href="/blog/cleaning-service-invoice-template">cleaning service invoice template</a> and the sibling guide on <a href="/blog/how-to-start-a-cleaning-business">how to start a cleaning business</a> cover pricing, insurance and billing for general cleaning work.</p>
 
-<h2>Create your window cleaning invoice</h2>
+<h2>Make your window cleaning invoice now</h2>
 <p>A window cleaning invoice works best when it matches the quote line for line: window or pane count, inside or out, the rate, the extras and the date of the clean. Keep the same layout for every client on your round and you can bill a full day's work in minutes. Build your next one in the <a href="/invoice-generator">free invoice generator</a> and browse our <a href="/invoice-templates">invoice templates</a> to find a design that fits your brand. It is free, needs no account, and exports a print-ready PDF invoice.</p>
 `,
   },
@@ -328,10 +328,10 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
     slug: "florist-invoice-template",
     title: "Florist Invoice Template: Wedding Flowers, Deposits and Delivery",
     description:
-      "Use this florist invoice template to bill wedding flowers, event arrangements, deposits, delivery and setup clearly, with a worked wedding invoice example.",
+      "This florist invoice template helps you bill wedding flowers, event arrangements, deposits, delivery and setup clearly, with a worked wedding invoice example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "event-planner-invoice-template",
       "deposit-invoice",
@@ -373,13 +373,13 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A florist invoice lists your shop details, the client, the event or delivery date and venue, each bouquet or arrangement with quantity and price, delivery, setup and teardown fees, rentals such as vases and arches, tax where due, any deposit paid and the balance due. For weddings, show the deposit and final payment date clearly.</p>
+<p>A florist invoice lists your shop details, the client, the event or delivery date and venue, each bouquet or arrangement with quantity and price, delivery, setup and teardown fees, rentals such as vases and arches, tax where due, any deposit paid and the balance due. For weddings, show the deposit and final payment date clearly.</p>
 
 <p>Florists bill two very different kinds of work. Everyday orders are small, quick and paid on the spot. Weddings and events are large, booked months ahead and paid in stages, with dozens of line items and a hard deadline nobody can move. A clear florist invoice handles both, and you can create one in a couple of minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide focuses on the harder case: wedding flowers and events. It covers what to include, how to structure deposits and final payments, delivery and setup fees, rentals, sales tax on flowers and delivery, a worked wedding flowers invoice with real numbers, and common mistakes.</p>
+<p>This article focuses on the harder case: wedding flowers and events. It covers what to include, how to structure deposits and final payments, delivery and setup fees, rentals, sales tax on flowers and delivery, a worked wedding flowers invoice with real numbers, and common mistakes.</p>
 
-<h2>What a florist invoice template should include</h2>
+<h2>Fields every florist invoice needs</h2>
 <p>A florist invoice template should let a couple or event planner see every item they booked and how much is left to pay. Include:</p>
 <ul>
 <li><strong>Your business details:</strong> shop name, address, phone, email, website and logo, plus any sales tax permit or VAT number.</li>
@@ -475,7 +475,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 <li>Check our guide to <a href="/blog/invoice-payment-terms">invoice payment terms</a> before agreeing to longer terms.</li>
 </ul>
 
-<h2>Common florist invoice mistakes</h2>
+<h2>Where florist invoices go wrong</h2>
 <ul>
 <li><strong>No balance due date.</strong> Without one, couples pay late and you buy flowers on credit.</li>
 <li><strong>Hiding labour inside arrangements.</strong> Setup and teardown should be separate lines.</li>
@@ -486,7 +486,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 </ul>
 <p>If a corporate client or a couple stops paying altogether, our sibling guide to a <a href="/blog/demand-letter-for-payment">demand letter for payment</a> explains the formal next step.</p>
 
-<h2>Create your florist invoice</h2>
+<h2>Start your florist invoice</h2>
 <p>A florist invoice, especially for wedding flowers, should show every arrangement, every service, the tax, the deposit and the balance due date. Get those right and the money arrives before the flowers do. Build your next proposal or final invoice in the <a href="/invoice-generator">free invoice generator</a>, and browse our <a href="/invoice-templates">invoice templates</a> for a design that matches your brand. Download the result as a PDF invoice you can email, print or upload to a client portal.</p>
 `,
   },
@@ -494,10 +494,10 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
     slug: "life-coach-invoice-template",
     title: "Coaching Invoice Template: Bill Sessions and Packages Clearly",
     description:
-      "Use this coaching invoice template to bill life coaching sessions, packages and payment plans clearly, with 2026 rate ranges and a worked package example.",
+      "This coaching invoice template helps you bill life coaching sessions, packages and payment plans clearly, with 2026 rate ranges and a worked package example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "resume-writer-invoice-template",
       "yoga-instructor-invoice-template",
@@ -541,13 +541,13 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A coaching invoice template shows your business details, the client, a unique invoice number and date, the coaching package or session type, the number of sessions and the period covered, the price, any discount, extras such as assessments, tax if you are registered, payments received, the balance due and your payment terms.</p>
+<p>A coaching invoice template shows your business details, the client, a unique invoice number and date, the coaching package or session type, the number of sessions and the period covered, the price, any discount, extras such as assessments, tax if you are registered, payments received, the balance due and your payment terms.</p>
 
 <p>Life coaching is sold on trust and commitment, and the invoice is part of that experience. A clear, professional coaching invoice tells the client exactly what they bought, how many sessions remain and when the next payment is due. A vague one leads to awkward conversations about missed sessions and refunds. You can build a polished one in minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide explains what to include on a life coach invoice, per-session versus package pricing with 2026 rate ranges, payment plans, cancellation policies, tax, and a worked package example with real arithmetic.</p>
+<p>This article explains what to include on a life coach invoice, per-session versus package pricing with 2026 rate ranges, payment plans, cancellation policies, tax, and a worked package example with real arithmetic.</p>
 
-<h2>What a coaching invoice template should include</h2>
+<h2>Fields every coaching invoice needs</h2>
 <p>Whether you coach individuals, couples or professionals, the essentials are the same:</p>
 <ul>
 <li><strong>Your details:</strong> name or business name, website, email and logo. Add any credential you want to highlight in the footer, but keep it short.</li>
@@ -639,7 +639,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 <p>In most US states, personal coaching is not subject to sales tax, though rules differ and some states tax a broader range of services. If you are self-employed in the US, you may also need to make estimated tax payments; see our guide to quarterly estimated taxes for freelancers. In the UK, VAT applies once your taxable turnover passes the registration threshold. Once packages are paid, decide how much to draw from the business; our sibling guide on <a href="/blog/how-to-pay-yourself-as-a-business-owner">how to pay yourself as a business owner</a> compares owner's draw and salary. Clients paying through an employer may ask for a W-9 or similar; our W-9 and 1099 guide explains the US forms. This is general information, not tax advice.</p>
 <p>The same billing principles apply to other one-to-one services. Our <a href="/blog/consulting-invoice-template">consulting invoice template</a> covers project-based advisory work, and the personal trainer invoice template shows how trainers bill session packs.</p>
 
-<h2>Common coaching invoice mistakes</h2>
+<h2>Where coaching invoices go wrong</h2>
 <ul>
 <li><strong>No session count or period.</strong> "Coaching, $1,680" does not tell the client what they bought.</li>
 <li><strong>Starting before payment.</strong> Invoice and collect the first payment before session one.</li>
@@ -649,7 +649,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 <li><strong>Underpricing to win clients.</strong> Our guide on <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a> walks through pricing from your costs and target income.</li>
 </ul>
 
-<h2>Create your coaching invoice</h2>
+<h2>Make your coaching invoice now</h2>
 <p>A good coaching invoice template makes the package, the sessions, the discount and the payment schedule obvious, so your client can focus on the work rather than the paperwork. Build your next life coach invoice in the <a href="/invoice-generator">free invoice generator</a>, add your instalment schedule in the notes and download a PDF ready to send. For more layouts, browse our <a href="/invoice-templates">invoice templates</a>.</p>
 `,
   },
@@ -660,7 +660,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
       "Use this home inspection invoice template to bill base inspection fees, radon, termite and other add-ons clearly, with 2026 US price ranges and a sample.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "appraisal-invoice-template",
@@ -704,13 +704,13 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A home inspection invoice lists your company and licence details, the client and property address, the inspection date, the base inspection fee with home size or type, each add-on such as radon testing, termite or sewer scope, any surcharges for size, age or travel, tax if it applies, payments received and the balance due. Most inspectors collect payment before releasing the report.</p>
+<p>A home inspection invoice lists your company and licence details, the client and property address, the inspection date, the base inspection fee with home size or type, each add-on such as radon testing, termite or sewer scope, any surcharges for size, age or travel, tax if it applies, payments received and the balance due. Most inspectors collect payment before releasing the report.</p>
 
 <p>Home inspections are booked under deadline pressure. The buyer has an inspection contingency to meet, the agent wants the report quickly, and everyone needs to know what the inspection will cost before the day. A clear home inspection invoice, created in a couple of minutes with our <a href="/invoice-generator">free invoice generator</a>, sets out the base fee and every add-on so there are no surprises at the door.</p>
 
-<p>This guide covers what to include on a home inspection invoice, typical 2026 US inspection fees and add-on prices, how to structure surcharges, payment timing, radon and termite add-ons, re-inspections, and a worked example with real numbers. It is written for US inspectors.</p>
+<p>What follows covers what to include on a home inspection invoice, typical 2026 US inspection fees and add-on prices, how to structure surcharges, payment timing, radon and termite add-ons, re-inspections, and a worked example with real numbers. It is written for US inspectors.</p>
 
-<h2>What a home inspection invoice template should include</h2>
+<h2>Fields every home inspection invoice needs</h2>
 <p>Your invoice should match your inspection agreement line for line. Include:</p>
 <ul>
 <li><strong>Company details:</strong> business name, address, phone, email, website and logo.</li>
@@ -799,7 +799,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 <h2>Sales tax and records for home inspectors</h2>
 <p>Most US states do not tax home inspection services, but a few tax a broader range of services, and radon kits or lab fees you resell may be treated as goods. Check your state revenue department, read our overview of <a href="/blog/sales-tax-on-invoices-us">sales tax on US invoices</a>, and use the <a href="/tools/sales-tax-calculator">sales tax calculator</a> if tax applies. Self-employed inspectors should also plan for income tax; the sibling guide on <a href="/blog/how-to-file-taxes-as-an-llc">how to file taxes for an LLC</a> covers single-member LLC filing. This is general information, not tax or legal advice.</p>
 
-<h2>Common home inspection invoice mistakes</h2>
+<h2>Where home inspection invoices go wrong</h2>
 <ul>
 <li><strong>One lump fee.</strong> Show the base fee and each add-on separately.</li>
 <li><strong>Billing the agent instead of the client.</strong> Address the invoice to the person who signed the agreement.</li>
@@ -809,7 +809,7 @@ export const INDUSTRY_POSTS_K: PostDraft[] = [
 <li><strong>Unpriced surcharges.</strong> Publish your size, age and travel fees so clients see them before booking.</li>
 </ul>
 
-<h2>Create your home inspection invoice</h2>
+<h2>Build your home inspection invoice in minutes</h2>
 <p>A home inspection invoice should show the base fee, every add-on and surcharge, payment status and the report reference, all matching your signed agreement. Build your next one in the <a href="/invoice-generator">free invoice generator</a>, download the PDF and send it with your report. For a different look, browse our <a href="/invoice-templates">invoice templates</a>.</p>
 `,
   },

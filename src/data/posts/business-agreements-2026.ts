@@ -8,7 +8,7 @@ export const BUSINESS_AGREEMENTS_2026_POSTS: PostDraft[] = [
       "Memorandum of understanding explained: when an MOU is binding, what to include, a fill-in MOU template, real examples and how to move from MOU to contract.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "service-agreement-template",
       "freelance-contract-template",
@@ -43,7 +43,7 @@ export const BUSINESS_AGREEMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>A memorandum of understanding (MOU) is a written document in which two or more parties set out what they plan to do together, who does what, and how they will reach a final agreement. Most MOUs are deliberately non-binding on the commercial terms, while a few clauses, such as confidentiality, are written to be binding. Used well, an MOU lines everyone up before lawyers draft the contract; used carelessly, it can either bind you to more than you meant or leave you with nothing enforceable when the work is already done.</p>
 
-<p>This guide covers when to use an MOU, how courts decide whether one is binding, a fill-in memorandum of understanding template, three short examples, and how to turn an MOU into a contract and an invoice you can actually collect on. It is general information, not legal advice; have a lawyer review any MOU that involves significant money or risk.</p>
+<p>This article covers when to use an MOU, how courts decide whether one is binding, a fill-in memorandum of understanding template, three short examples, and how to turn an MOU into a contract and an invoice you can actually collect on. It is general information, not legal advice; have a lawyer review any MOU that involves significant money or risk.</p>
 
 <h2>What is a memorandum of understanding?</h2>
 <p>An MOU is a preliminary agreement. It records the shared purpose of a relationship, each party's planned contributions and the next steps, usually before the details are final. In US usage, an MOU is very close to a <a href="/blog/letter-of-intent-template">letter of intent</a>: both are typically non-binding documents that point toward a later binding contract. The difference is mostly tone and setting. LOIs are common in deals (buying a company, leasing a building), while MOUs are common in partnerships, joint marketing, research collaborations, and agreements involving nonprofits and government agencies.</p>
@@ -153,7 +153,7 @@ export const BUSINESS_AGREEMENTS_2026_POSTS: PostDraft[] = [
       "Letter of intent template for buying a business, leasing or partnering: binding vs non-binding terms, exclusivity, a filled-in LOI example and key mistakes.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-value-a-small-business",
       "bill-of-sale-template",
@@ -299,7 +299,7 @@ export const BUSINESS_AGREEMENTS_2026_POSTS: PostDraft[] = [
       "Free IOU template for a simple loan between two parties: what to include, IOU vs promissory note, IRS rules for family loans and a worked repayment example.",
     category: "payments",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "promissory-note-template",
@@ -335,7 +335,7 @@ export const BUSINESS_AGREEMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>An IOU is a short written acknowledgment that one person owes money to another. The name comes from "I owe you." A good IOU template records who lent what to whom, when it will be repaid and both signatures, which turns a handshake loan into evidence you can rely on if repayment stalls. For anything beyond a small amount, you will want to upgrade it to a promissory note with interest and default terms.</p>
 
-<p>This guide gives you a free IOU template, explains the difference between an IOU and a promissory note, covers the US tax rules for interest-free loans to family and friends, and walks through a worked repayment example. It is general information, not legal or tax advice.</p>
+<p>This post gives you a free IOU template, explains the difference between an IOU and a promissory note, covers the US tax rules for interest-free loans to family and friends, and walks through a worked repayment example. It is general information, not legal or tax advice.</p>
 
 <h2>What is an IOU?</h2>
 <p>An IOU is an informal debt document. At its most basic, it says "I owe [name] $[amount]" and is signed by the borrower. That is enough to show a debt was acknowledged, but it leaves out the details a court or a nervous lender would want: when the money is due, whether interest applies, and what happens if payments stop. Adding those elements moves the document toward a formal <a href="/blog/promissory-note-template">promissory note</a>.</p>
@@ -453,7 +453,7 @@ Signatures: Borrower [signature, date]; Lender [signature, date]; Witness (optio
       "Cap table template for early-stage startups: what columns to track, how SAFEs and option pools dilute founders, a worked seed round example and common errors.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "owners-equity",
       "how-to-value-a-small-business",
@@ -488,7 +488,7 @@ Signatures: Borrower [signature, date]; Lender [signature, date]; Witness (optio
     content: `
 <p>A cap table template is a spreadsheet that lists every owner of your startup and every security that could become ownership: founder shares, employee options, the unallocated option pool, SAFEs, convertible notes and preferred stock. Each row shows how many shares someone holds and what percentage that represents, both today and on a fully diluted basis. Keeping it accurate from day one saves painful clean-up when investors run due diligence.</p>
 
-<p>This guide explains what a startup cap table should contain, gives you a column-by-column template, models a pre-seed to seed round with real-looking numbers, and lists the errors that most often delay closings.</p>
+<p>What follows explains what a startup cap table should contain, gives you a column-by-column template, models a pre-seed to seed round with real-looking numbers, and lists the errors that most often delay closings.</p>
 
 <h2>What goes in a cap table template?</h2>
 <p>At minimum, a cap table has one row per holder and columns for each class of security. A practical early-stage template includes:</p>
@@ -608,7 +608,7 @@ Signatures: Borrower [signature, date]; Lender [signature, date]; Witness (optio
       "409A valuation explained: when startups need one, safe harbor rules, cost, how often to update it, penalties for underpriced options and a worked example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-value-a-small-business",
@@ -644,7 +644,7 @@ Signatures: Borrower [signature, date]; Lender [signature, date]; Witness (optio
     content: `
 <p>A 409A valuation is an independent appraisal of what one share of your startup's common stock is worth. US companies use it to set the strike price of employee stock options, because options granted below fair market value can be treated as deferred compensation that fails Section 409A of the Internal Revenue Code, and that failure hits your employees with extra taxes. If you plan to grant options, you need a defensible 409A valuation before the board approves the first grant.</p>
 
-<p>This guide covers when founders need a 409A valuation, how the safe harbor works, what the appraiser looks at, cost and timing, a worked example, and the penalties for getting it wrong. It is general information, not tax advice; involve your startup lawyer and tax adviser in equity decisions.</p>
+<p>This post covers when founders need a 409A valuation, how the safe harbor works, what the appraiser looks at, cost and timing, a worked example, and the penalties for getting it wrong. It is general information, not tax advice; involve your startup lawyer and tax adviser in equity decisions.</p>
 
 <h2>What is a 409A valuation and why does it matter?</h2>
 <p>Section 409A governs nonqualified deferred compensation. A stock option with an exercise price at or above the fair market value of the underlying stock on the grant date is generally outside 409A. An option priced below fair market value is a discounted option, and discounted options can be treated as deferred compensation that fails 409A.</p>

@@ -8,7 +8,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
       "Greece e-invoicing explained: who must issue B2B e-invoices through myDATA, the March and November 2026 start dates, providers, AADE's free apps and penalties.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Greece",
     related: ["e-invoicing-mandates-2027", "peppol-vs-clearance-model", "e-invoice-vs-pdf-invoice"],
     faqs: [
@@ -48,7 +48,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
     content: `
 <p><strong>Greece e-invoicing is now mandatory for domestic B2B sales.</strong> Large businesses (gross revenue above 1 million euros in 2023) had to start issuing e-invoices through an approved channel on 2 March 2026. Every other in-scope business starts on 2 November 2026, with a transition period until 31 January 2027. Invoices must go through a licensed provider or AADE's free apps and be reported to myDATA.</p>
 
-<p>That is the short answer. The details matter, because the dates have moved several times, the scope is narrower than many people assume, and the penalty for getting it wrong is tied to the VAT on each invoice. This guide covers the timeline, who is in scope, the three ways to issue a compliant invoice, the declaration you may need to file, and a practical checklist. It is written for small business owners and freelancers in Greece, and for anyone abroad who invoices Greek clients.</p>
+<p>That is the short answer. The details matter, because the dates have moved several times, the scope is narrower than many people assume, and the penalty for getting it wrong is tied to the VAT on each invoice. This article covers the timeline, who is in scope, the three ways to issue a compliant invoice, the declaration you may need to file, and a practical checklist. It is written for small business owners and freelancers in Greece, and for anyone abroad who invoices Greek clients.</p>
 
 <h2>What Greece e-invoicing means in practice</h2>
 <p>Greece has had digital tax reporting for several years through myDATA, the platform run by AADE (the Independent Authority for Public Revenue). Businesses already send summary invoice data to myDATA, and each document gets a unique registration number called a <strong>MARK</strong>. What changes with the B2B mandate is how the invoice itself is created and transmitted.</p>
@@ -142,7 +142,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
 <p>A browser-based PDF tool like our free <a href="/invoice-generator">invoice generator</a> does not produce Greek e-invoices, does not connect to myDATA and cannot obtain a MARK. For transactions inside the mandate you need a licensed provider or AADE's apps. A PDF invoice is still useful for documents outside the mandate, such as invoices from a non-Greek business to Greek clients, quotes and pro forma invoices, and as a readable copy for your records. Our explainer on <a href="/blog/e-invoice-vs-pdf-invoice">e-invoices versus PDF invoices</a> covers the difference in detail.</p>
 
 <h2>Conclusion</h2>
-<p>Greece e-invoicing is live for large businesses and starts for everyone else on 2 November 2026. Confirm your wave, pick a channel, file the declaration if you need one, and test before the transition ends on 31 January 2027. This guide is general information, not tax advice. Check the latest AADE decisions and speak to a qualified Greek accountant about your own situation. For invoices outside the mandate, you can still create a clean PDF in minutes with our <a href="/invoice-generator">free invoice generator</a> and browse more guides in our <a href="/blog/category/tax-compliance">tax compliance section</a>.</p>
+<p>Greece e-invoicing is live for large businesses and starts for everyone else on 2 November 2026. Confirm your wave, pick a channel, file the declaration if you need one, and test before the transition ends on 31 January 2027. The article below is general information, not tax advice. Check the latest AADE decisions and speak to a qualified Greek accountant about your own situation. For invoices outside the mandate, you can still create a clean PDF in minutes with our <a href="/invoice-generator">free invoice generator</a> and browse more guides in our <a href="/blog/category/tax-compliance">tax compliance section</a>.</p>
 `,
   },
   {
@@ -152,7 +152,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
       "UAE VAT changes 2026 explained: no more reverse charge self-invoices, a five-year limit on refunds with a 31 December 2026 deadline, and new input tax checks.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Arab Emirates",
     related: ["uae-vat-invoice-requirements", "uae-e-invoicing-2027", "uae-vat-return-filing"],
     faqs: [
@@ -192,7 +192,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
     content: `
 <p><strong>The UAE VAT changes 2026 came into force on 1 January 2026</strong> through Federal Decree-Law No. 16 of 2025, with matching changes to the Tax Procedures Law. Businesses no longer issue self-invoices for reverse charge supplies, excess VAT credits must be reclaimed within five years, and the FTA can deny input tax linked to evasion. The 5 percent rate is unchanged.</p>
 
-<p>Most of these changes simplify paperwork, but one of them has a hard deadline that is only weeks away at the time of writing: businesses with old VAT credit balances have until the end of 2026 to claim them under the transitional rule. This guide walks through each amendment, shows the effect with worked examples, and gives a short action list for small businesses, freelancers and finance teams in the UAE.</p>
+<p>Most of these changes simplify paperwork, but one of them has a hard deadline that is only weeks away at the time of writing: businesses with old VAT credit balances have until the end of 2026 to claim them under the transitional rule. This page walks through each amendment, shows the effect with worked examples, and gives a short action list for small businesses, freelancers and finance teams in the UAE.</p>
 
 <h2>The two laws behind the UAE VAT changes 2026</h2>
 <p>The UAE Ministry of Finance published two federal decree-laws in November 2025, both effective 1 January 2026:</p>
@@ -301,7 +301,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
       "The Income Tax Act 2025 replaced the 1961 Act on 1 April 2026. See the new tax year, renumbered sections like 44ADA and 194J, and what freelancers must update.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "section-44ad",
@@ -350,7 +350,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
     content: `
 <p><strong>The Income Tax Act 2025 replaced India's Income-tax Act, 1961 on 1 April 2026.</strong> It keeps most tax rules but rewrites them in simpler language, cuts the number of sections to 536, and introduces a single "tax year" in place of previous year and assessment year. Familiar sections are renumbered: 44ADA moves to section 58 and 194J to section 393.</p>
 
-<p>For small businesses and freelancers the rewrite is less dramatic than the headlines suggested. Your income is still taxed in much the same way. What changes is the vocabulary: section numbers, form names and the way the year is described. If your contracts, invoices, software and habits still talk in 1961 Act language, now is the time to update them. This guide explains what the Income Tax Act 2025 is, how the tax year works, which sections you are most likely to meet under new numbers, and a checklist for the first full year.</p>
+<p>For small businesses and freelancers the rewrite is less dramatic than the headlines suggested. Your income is still taxed in much the same way. What changes is the vocabulary: section numbers, form names and the way the year is described. If your contracts, invoices, software and habits still talk in 1961 Act language, now is the time to update them. This post explains what the Income Tax Act 2025 is, how the tax year works, which sections you are most likely to meet under new numbers, and a checklist for the first full year.</p>
 
 <h2>What is the Income Tax Act 2025?</h2>
 <p>The Income-tax Act, 2025 (the official spelling uses a hyphen and comma) is a complete rewrite of India's income tax law. Key facts:</p>
@@ -452,7 +452,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
       "Section 44ADA explained for freelancers: who qualifies, the 50 and 75 lakh limits, the 50% rule, the move to section 58 from April 2026, and a worked example.",
     category: "freelancing",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "section-44ad",
@@ -501,7 +501,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
     content: `
 <p><strong>Section 44ADA lets resident professionals in India declare 50 percent of their gross receipts as taxable income, without detailed books or a tax audit.</strong> The limit is 50 lakh rupees of receipts, or 75 lakh rupees if cash receipts are no more than 5 percent. From 1 April 2026 the scheme continues under section 58 of the Income-tax Act, 2025.</p>
 
-<p>For freelancers, this scheme is one of the most useful provisions in Indian tax law. It turns a complicated profit calculation into one line, cuts compliance costs and, for most people with modest expenses, lowers the tax bill. This guide explains who qualifies, the limits, how the scheme moved into the new Act, a worked example with numbers, and the situations where you should not use it.</p>
+<p>For freelancers, this scheme is one of the most useful provisions in Indian tax law. It turns a complicated profit calculation into one line, cuts compliance costs and, for most people with modest expenses, lowers the tax bill. This post explains who qualifies, the limits, how the scheme moved into the new Act, a worked example with numbers, and the situations where you should not use it.</p>
 
 <h2>What is section 44ADA?</h2>
 <p>Section 44ADA of the Income-tax Act, 1961 is a presumptive taxation scheme for professionals. "Presumptive" means the law presumes your profit is a fixed share of your receipts. Under this scheme that share is 50 percent. You can declare a higher figure if your actual profit is higher, but not a lower one unless you leave the scheme.</p>
@@ -623,7 +623,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
       "TDS on professional fees in India: 10% and 2% rates, the 50,000 rupee threshold, the move from section 194J to 393, and how freelancers show TDS on invoices.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "tds-rate-chart",
@@ -673,7 +673,7 @@ export const TAX_GLOBAL_2026_B_POSTS: PostDraft[] = [
     content: `
 <p><strong>TDS on professional fees is 10 percent of the fee when a client pays a professional more than 50,000 rupees in a financial year.</strong> Technical services are at 2 percent. Until 31 March 2026 this was section 194J; from 1 April 2026 it is section 393 of the Income-tax Act, 2025. TDS is calculated on the fee before GST, and the client deposits it as credit against your tax.</p>
 
-<p>If you are a freelancer or consultant in India, TDS on professional fees affects almost every invoice you send to a business client. Get it right and the deducted amount comes back to you as a tax credit or refund. Get it wrong and you chase clients for missing amounts and certificates. This guide covers rates, thresholds, the move from 194J to section 393, how to show TDS on your invoice, and how to check the credit in your tax statement.</p>
+<p>If you are a freelancer or consultant in India, TDS on professional fees affects almost every invoice you send to a business client. Get it right and the deducted amount comes back to you as a tax credit or refund. Get it wrong and you chase clients for missing amounts and certificates. The article below covers rates, thresholds, the move from 194J to section 393, how to show TDS on your invoice, and how to check the credit in your tax statement.</p>
 
 <h2>What is TDS on professional fees?</h2>
 <p>TDS stands for tax deducted at source. When a business pays you for professional services, the law requires it to withhold part of the payment and deposit it with the government against your PAN. You receive the balance. The deducted amount is not lost; it is an advance payment of your income tax, credited when you file your return.</p>

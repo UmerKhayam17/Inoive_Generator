@@ -8,7 +8,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       "Build a letterhead template that looks professional and meets the rules: what to include, UK company disclosures, US norms, layout sizes and a filled example.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-cover-letter",
       "what-to-put-on-a-business-card",
@@ -52,9 +52,9 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A letterhead template is a reusable page design that puts your business identity at the top of every letter. Include the business name, logo, address, phone, email and website. UK limited companies must also show their registered number, place of registration and registered office address.</p>
+<p>A letterhead template is a reusable page design that puts your business identity at the top of every letter. Include the business name, logo, address, phone, email and website. UK limited companies must also show their registered number, place of registration and registered office address.</p>
 
-<p>Letterhead is the first thing a reader sees on a business letter, a reference, a quote cover letter or a formal notice. Done well, it tells them who you are and how to reach you before they read a word of the content. Done badly, it crowds the page, misses details a client or regulator expects, or looks different every time you send something. This guide covers what to include on business letterhead, which details are legally required in the UK, what is customary in the US, how to set up the layout, and how to keep your letters and invoices visually consistent.</p>
+<p>Letterhead is the first thing a reader sees on a business letter, a reference, a quote cover letter or a formal notice. Done well, it tells them who you are and how to reach you before they read a word of the content. Done badly, it crowds the page, misses details a client or regulator expects, or looks different every time you send something. This article covers what to include on business letterhead, which details are legally required in the UK, what is customary in the US, how to set up the layout, and how to keep your letters and invoices visually consistent.</p>
 
 <h2>What is a letterhead template?</h2>
 <p>A letterhead is the printed or digital heading at the top of business stationery, usually with a matching footer. A letterhead template is the master file you reuse for every letter so the logo, contact details and legal disclosures stay identical. It might be a Word template, a Google Doc you copy, a design file in a layout tool, or pre-printed paper stock.</p>
@@ -155,7 +155,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
 <li>Matching invoice template using the same logo, colors and fonts.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Using a trading name only.</strong> A UK company that shows "Harbor Lane" but not "Harbor Lane Studio Ltd", its number and its registered office is missing required disclosures.</li>
 <li><strong>Listing some directors.</strong> Naming the managing director in the letterhead without naming the rest breaches the UK rule that requires all or none.</li>
@@ -178,7 +178,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       "Use this expense report template guide to fill out and submit claims right: the fields, a worked example with advances, and US accountable plan rules.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "taxi-receipt-template",
       "accountable-plan",
@@ -227,9 +227,9 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An expense report template is a standard form for claiming back business costs you paid yourself. List each expense with its date, merchant, category, business purpose and amount, attach receipts, subtract any advance, sign it and submit it to your approver within your company's deadline.</p>
+<p>An expense report template is a standard form for claiming back business costs you paid yourself. List each expense with its date, merchant, category, business purpose and amount, attach receipts, subtract any advance, sign it and submit it to your approver within your company's deadline.</p>
 
-<p>Expense reports are one of those tasks nobody enjoys and everybody has to get right. A missing receipt delays reimbursement, a vague business purpose gets the claim rejected, and in the US a sloppy process can turn tax-free reimbursements into taxable wages. This guide walks through what an expense report is, which fields to include, how to fill one out step by step with a worked example, the US accountable plan rules employers rely on, and the mistakes that most often get claims sent back.</p>
+<p>Expense reports are one of those tasks nobody enjoys and everybody has to get right. A missing receipt delays reimbursement, a vague business purpose gets the claim rejected, and in the US a sloppy process can turn tax-free reimbursements into taxable wages. The article below walks through what an expense report is, which fields to include, how to fill one out step by step with a worked example, the US accountable plan rules employers rely on, and the mistakes that most often get claims sent back.</p>
 
 <h2>What is an expense report?</h2>
 <p>An expense report is an internal document an employee submits to claim reimbursement for business costs paid with personal money or to account for costs charged to a company card or paid from an advance. It is the bridge between "I paid for this hotel" and "the company has recorded the cost, checked it against policy and paid me back."</p>
@@ -348,7 +348,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
 <li>Submitted before the policy deadline, with a copy kept.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Vague purposes.</strong> "Travel" or "lunch" does not explain the business reason. Name the client, project or meeting.</li>
 <li><strong>Claiming company card charges as reimbursable.</strong> They are already paid by the company. List them only if your policy asks you to account for them.</li>
@@ -372,7 +372,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       "Set up a mileage log template that meets IRS rules: what to record per trip, the 2026 standard mileage rates, UK HMRC mileage rates and a worked example.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "fuel-bill-format",
       "how-to-start-a-lawn-care-business",
@@ -415,9 +415,9 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A mileage log template is a record of every business trip you drive. For IRS purposes, log the date, destination, business purpose and miles for each trip, plus total miles for the year. For 2026, the IRS business rate is 72.5 cents per mile through June 30 and 76 cents from July 1.</p>
+<p>A mileage log template is a record of every business trip you drive. For IRS purposes, log the date, destination, business purpose and miles for each trip, plus total miles for the year. For 2026, the IRS business rate is 72.5 cents per mile through June 30 and 76 cents from July 1.</p>
 
-<p>Vehicle costs are one of the most common deductions for freelancers and small business owners, and one of the most commonly challenged. The reason is simple: without a log, there is no proof of which miles were business and which were personal. A good log takes a minute per trip and can support a deduction or reimbursement worth thousands. This guide explains what the IRS expects you to record, the 2026 rates, how UK mileage allowance works, a worked example with the arithmetic, and the mistakes that make logs fail.</p>
+<p>Vehicle costs are one of the most common deductions for freelancers and small business owners, and one of the most commonly challenged. The reason is simple: without a log, there is no proof of which miles were business and which were personal. A good log takes a minute per trip and can support a deduction or reimbursement worth thousands. This article explains what the IRS expects you to record, the 2026 rates, how UK mileage allowance works, a worked example with the arithmetic, and the mistakes that make logs fail.</p>
 
 <h2>What is a mileage log?</h2>
 <p>A mileage log is a running record of business use of a vehicle. Each entry shows when you drove, where you went, why, and how far. At year end, the log gives you total business miles and total miles, which you need either to claim the standard mileage rate or to work out the business percentage of actual car expenses.</p>
@@ -521,7 +521,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
 <li>Annual totals calculated and stored with your tax records.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Logging at year end.</strong> A reconstructed log of round numbers is easy to challenge. Log weekly at least.</li>
 <li><strong>Vague purposes.</strong> "Business" or "meeting" is not enough. Name the client or task.</li>
@@ -543,7 +543,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       "Learn the payment voucher format accountants use: required fields, cash vs bank vouchers, a filled example with withholding tax math and the journal entry.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["receipt-voucher-format", "journal-entries", "petty-cash-log", "withholding-tax-on-invoices"],
     faqs: [
       {
@@ -580,9 +580,9 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A payment voucher format is the standard layout for recording money a business pays out. It includes a voucher number, date, payee, amount in figures and words, the account debited and credited, payment method and reference, a narration, supporting document numbers, and signatures for preparation, checking and approval.</p>
+<p>A payment voucher format is the standard layout for recording money a business pays out. It includes a voucher number, date, payee, amount in figures and words, the account debited and credited, payment method and reference, a narration, supporting document numbers, and signatures for preparation, checking and approval.</p>
 
-<p>Every payment a business makes should be traceable: who approved it, what it was for, and which account it hit. In many companies, especially in India, Pakistan, the Gulf and in public sector bodies, that trail starts with a payment voucher. This guide explains what a payment voucher is, the fields a good format includes, the different types, a filled example with withholding tax arithmetic and the matching journal entry, and the mistakes that cause audit queries.</p>
+<p>Every payment a business makes should be traceable: who approved it, what it was for, and which account it hit. In many companies, especially in India, Pakistan, the Gulf and in public sector bodies, that trail starts with a payment voucher. This post explains what a payment voucher is, the fields a good format includes, the different types, a filled example with withholding tax arithmetic and the matching journal entry, and the mistakes that cause audit queries.</p>
 
 <h2>What is a payment voucher?</h2>
 <p>A payment voucher is an internal document that authorizes and records a payment. It is prepared by the business that is paying, not by the supplier, and it sits between the supplier's invoice and the actual money leaving the bank or cash box. The voucher gives the accountant a single place to show the approval, the account coding and the evidence.</p>
@@ -705,7 +705,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
 <li>Prepared, checked and approved by different people; payee signature for cash.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Paying without a supporting document.</strong> A voucher with nothing attached is the first thing an auditor questions.</li>
 <li><strong>One person doing everything.</strong> If the same person prepares, approves and pays, there is no control.</li>
@@ -727,7 +727,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       "See the cash memo format shops use for cash sales: required fields, a filled sample with totals, cash memo vs invoice vs receipt, and GST and FBR points.",
     category: "design-templates",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cash-sale-vs-credit-sale-invoice", "bill-format", "invoice-vs-receipt", "tax-invoice-vs-retail-invoice"],
     faqs: [
       {
@@ -764,9 +764,9 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A cash memo format is the layout a seller uses to record a sale paid for in full at the time of purchase. It includes the seller's name and address, a serial number, date, item descriptions with quantity, rate and amount, the total in figures and words, and a signature or stamp. Registered sellers add tax details.</p>
+<p>A cash memo format is the layout a seller uses to record a sale paid for in full at the time of purchase. It includes the seller's name and address, a serial number, date, item descriptions with quantity, rate and amount, the total in figures and words, and a signature or stamp. Registered sellers add tax details.</p>
 
-<p>Walk into a hardware store, pharmacy or wholesale market in India or Pakistan and pay cash, and you will often get a small printed slip with the shop's name across the top and a carbon copy torn from a book. That slip is a cash memo. It is simple, but it does real work: it proves the purchase for warranty or returns, it gives the shop a sales record, and in some cases it is the only evidence of a business expense. This guide covers what a cash memo is, the standard fields, a filled sample with the arithmetic, how it differs from an invoice and a receipt, and the tax rules registered sellers need to watch.</p>
+<p>Walk into a hardware store, pharmacy or wholesale market in India or Pakistan and pay cash, and you will often get a small printed slip with the shop's name across the top and a carbon copy torn from a book. That slip is a cash memo. It is simple, but it does real work: it proves the purchase for warranty or returns, it gives the shop a sales record, and in some cases it is the only evidence of a business expense. This post covers what a cash memo is, the standard fields, a filled sample with the arithmetic, how it differs from an invoice and a receipt, and the tax rules registered sellers need to watch.</p>
 
 <h2>What is a cash memo?</h2>
 <p>A cash memo, sometimes called a cash bill or cash memorandum, is a document issued by a seller when goods or services are paid for at the time of sale. Unlike an invoice for a credit sale, it does not ask for payment later. It records a transaction that is already complete.</p>
@@ -875,7 +875,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
 <li>Carbon or digital copy retained for the books.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Using a cash memo where a tax invoice is required.</strong> Registered sellers usually need a compliant tax invoice or POS receipt.</li>
 <li><strong>Vague descriptions.</strong> "Goods" or "items" is useless for warranty claims and audits. Name the product and model.</li>
@@ -896,7 +896,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       "Billing address vs shipping address explained: what each means, when they differ, how they affect card checks and sales tax, and how to show both on invoices.",
     category: "invoicing-basics",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sales-tax-on-shipping",
       "packing-slip-vs-invoice",
@@ -942,9 +942,9 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the billing address vs shipping address question, the billing address belongs to whoever pays (for cards, the address the issuer has on file), while the shipping address is where the goods are delivered. They can differ. The billing address affects payment checks; the shipping address often decides sales tax.</p>
+<p>In the billing address vs shipping address question, the billing address belongs to whoever pays (for cards, the address the issuer has on file), while the shipping address is where the goods are delivered. They can differ. The billing address affects payment checks; the shipping address often decides sales tax.</p>
 
-<p>Every checkout form and many invoices ask for two addresses, and most people fill in the same one twice. That works until it doesn't: a card is declined because the billing address is out of date, a parcel goes to a head office instead of a warehouse, or sales tax is charged at the wrong rate. This guide explains what each address means, when they should differ, how each affects card payments and tax, and how to show both correctly on an invoice.</p>
+<p>Every checkout form and many invoices ask for two addresses, and most people fill in the same one twice. That works until it doesn't: a card is declined because the billing address is out of date, a parcel goes to a head office instead of a warehouse, or sales tax is charged at the wrong rate. This article explains what each address means, when they should differ, how each affects card payments and tax, and how to show both correctly on an invoice.</p>
 
 <h2>Billing address vs shipping address: the short version</h2>
 <table>
@@ -1045,7 +1045,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
 <li>Delivery restrictions (no PO boxes, receiving hours) checked with the carrier.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Using the billing address for sales tax on shipped goods.</strong> In destination-based states this can under- or over-charge tax.</li>
 <li><strong>Sending invoices to the delivery site.</strong> Site staff often cannot approve payment; the invoice should go to the billing contact.</li>
@@ -1064,7 +1064,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       "Copy-ready invoice terms and conditions for payment, late fees, disputes, ownership and IP, plus what is enforceable, a worked example and mistakes to avoid.",
     category: "invoicing-basics",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "quotation-terms-and-conditions",
       "cancellation-fee-invoice",
@@ -1107,9 +1107,9 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Invoice terms and conditions are the short rules at the bottom of an invoice: the due date, how to pay, late fees or interest, early payment discounts, how to dispute a charge, and who pays bank fees. To be enforceable, they should match terms the client agreed before the work began.</p>
+<p>Invoice terms and conditions are the short rules at the bottom of an invoice: the due date, how to pay, late fees or interest, early payment discounts, how to dispute a charge, and who pays bank fees. To be enforceable, they should match terms the client agreed before the work began.</p>
 
-<p>Most invoices end with a few lines of small print. Written well, those lines get you paid sooner and save arguments later. Written badly, or invented for the first time on the invoice, they are ignored or unenforceable. This guide explains what to include, which terms actually hold up, and gives copy-ready wording for each type of clause. It focuses on the terms block as a whole; for help with the due date itself see our guide to <a href="/blog/invoice-payment-terms">invoice payment terms</a>, and for friendly messages and thank-you lines see these <a href="/blog/invoice-notes-examples">invoice notes examples</a>.</p>
+<p>Most invoices end with a few lines of small print. Written well, those lines get you paid sooner and save arguments later. Written badly, or invented for the first time on the invoice, they are ignored or unenforceable. This post explains what to include, which terms actually hold up, and gives copy-ready wording for each type of clause. It focuses on the terms block as a whole; for help with the due date itself see our guide to <a href="/blog/invoice-payment-terms">invoice payment terms</a>, and for friendly messages and thank-you lines see these <a href="/blog/invoice-notes-examples">invoice notes examples</a>.</p>
 
 <h2>What are invoice terms and conditions?</h2>
 <p>Invoice terms and conditions are the conditions under which you expect the invoice to be paid and the rules that apply if it is not. They are usually a short block of text near the total or at the foot of the page, sometimes with a link to fuller terms.</p>
@@ -1231,7 +1231,7 @@ export const TEMPLATES_BASICS_2026_B_POSTS: PostDraft[] = [
 <li>Terms block short enough to read at a glance.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Introducing new terms on the invoice.</strong> A late fee the client never agreed to is hard to collect. Agree it first.</li>
 <li><strong>Vague due dates.</strong> "Payment due soon" or "upon completion" invites delay. Use a date.</li>

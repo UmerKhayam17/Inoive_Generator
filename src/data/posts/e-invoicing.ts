@@ -8,7 +8,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "ZATCA e-invoicing explained: Fatoora Phase 1 and 2, integration waves, QR codes, XML/UBL, clearance vs reporting, and standard vs simplified tax invoices.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Saudi Arabia",
     related: [
       "egypt-e-invoicing",
@@ -60,9 +60,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> ZATCA e-invoicing (the Fatoora program) requires VAT-registered businesses in Saudi Arabia to issue tax invoices from a compliant electronic system. Phase 1, live since 4 December 2021, bans handwritten and editable invoices and requires QR codes on simplified invoices. Phase 2 adds integration with ZATCA's platform in waves: standard B2B invoices are cleared in real time, and simplified B2C invoices are reported within 24 hours.</p>
+<p>ZATCA e-invoicing (the Fatoora program) requires VAT-registered businesses in Saudi Arabia to issue tax invoices from a compliant electronic system. Phase 1, live since 4 December 2021, bans handwritten and editable invoices and requires QR codes on simplified invoices. Phase 2 adds integration with ZATCA's platform in waves: standard B2B invoices are cleared in real time, and simplified B2C invoices are reported within 24 hours.</p>
 
-<p>If you sell in Saudi Arabia, ZATCA e-invoicing changes what an invoice actually is: a structured data file, signed and checked by the authority, rather than a nicely laid out page. This guide explains both phases, how the waves work, what goes on standard and simplified tax invoices, and where a PDF from our <a href="/invoice-generator">free invoice generator</a> still fits (mostly for quotes, proformas and sales that fall outside the mandate).</p>
+<p>If you sell in Saudi Arabia, ZATCA e-invoicing changes what an invoice actually is: a structured data file, signed and checked by the authority, rather than a nicely laid out page. This article explains both phases, how the waves work, what goes on standard and simplified tax invoices, and where a PDF from our <a href="/invoice-generator">free invoice generator</a> still fits (mostly for quotes, proformas and sales that fall outside the mandate).</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. ZATCA updates its rules, technical specifications and wave announcements regularly. Check the official <a href="https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx" target="_blank" rel="noopener noreferrer">ZATCA e-invoicing pages</a> or ask a Saudi tax adviser before relying on any date in this article.</p>
 
@@ -167,7 +167,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "UAE e-invoicing explained: the 2026-2027 mandate timeline, Accredited Service Provider deadlines, PINT AE and the Peppol 5-corner model, and who is in scope.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Arab Emirates",
     related: [
       "oman-e-invoicing",
@@ -219,9 +219,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> UAE e-invoicing becomes mandatory in phases: businesses with annual revenue of AED 50 million or more must go live on 1 January 2027 (after appointing an Accredited Service Provider by 30 October 2026), other businesses on 1 July 2027 (ASP by 31 March 2027) and government entities on 1 October 2027. Invoices are exchanged as PINT AE XML over a Peppol-based five-corner network.</p>
+<p>UAE e-invoicing becomes mandatory in phases: businesses with annual revenue of AED 50 million or more must go live on 1 January 2027 (after appointing an Accredited Service Provider by 30 October 2026), other businesses on 1 July 2027 (ASP by 31 March 2027) and government entities on 1 October 2027. Invoices are exchanged as PINT AE XML over a Peppol-based five-corner network.</p>
 
-<p>UAE e-invoicing is the biggest change to how businesses in the Emirates bill each other since VAT arrived in 2018. Instead of emailing a PDF tax invoice, in-scope businesses will send structured data through an Accredited Service Provider, which also reports the tax data to the Federal Tax Authority. This guide explains the timeline, the five-corner model, who is in scope and what to do now. For current tax invoice fields (TRN, VAT amount and so on), read our <a href="/blog/uae-vat-invoice-requirements">UAE VAT invoice requirements</a> first; those still apply.</p>
+<p>UAE e-invoicing is the biggest change to how businesses in the Emirates bill each other since VAT arrived in 2018. Instead of emailing a PDF tax invoice, in-scope businesses will send structured data through an Accredited Service Provider, which also reports the tax data to the Federal Tax Authority. The article below explains the timeline, the five-corner model, who is in scope and what to do now. For current tax invoice fields (TRN, VAT amount and so on), read our <a href="/blog/uae-vat-invoice-requirements">UAE VAT invoice requirements</a> first; those still apply.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. The Ministry of Finance amended the timeline in May 2026, and further changes are possible. Always confirm dates on the <a href="https://mof.gov.ae/einvoicing/" target="_blank" rel="noopener noreferrer">UAE Ministry of Finance e-invoicing page</a> or with a UAE tax adviser.</p>
 
@@ -318,7 +318,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "FBR e-invoicing explained: digital invoicing for sales tax registered persons, licensed integrators and PRAL, Tier-1 retailer POS integration, and 2026 rules.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "srb-sales-tax-on-services",
@@ -369,9 +369,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> FBR e-invoicing (digital invoicing) requires sales tax registered persons in Pakistan to issue invoices from software integrated with FBR's system, through a licensed integrator or PRAL, so each invoice reaches FBR in real time. S.R.O. 709(I)/2025 set the original deadlines in 2025. Separately, Tier-1 retailers must integrate their point-of-sale systems and print FBR-verified invoices with a QR code.</p>
+<p>FBR e-invoicing (digital invoicing) requires sales tax registered persons in Pakistan to issue invoices from software integrated with FBR's system, through a licensed integrator or PRAL, so each invoice reaches FBR in real time. S.R.O. 709(I)/2025 set the original deadlines in 2025. Separately, Tier-1 retailers must integrate their point-of-sale systems and print FBR-verified invoices with a QR code.</p>
 
-<p>FBR e-invoicing has moved quickly from a retail-only scheme to a requirement for every sales tax registered business. If you are registered for sales tax and still producing invoices in Excel or a document template, this guide explains what applies to you in 2026, how integration works, and where a PDF from our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a> still fits. For the fields a sales tax invoice must show (NTN, STRN, HS code and so on), see our <a href="/blog/sales-tax-invoice-pakistan">sales tax invoice guide for Pakistan</a>.</p>
+<p>FBR e-invoicing has moved quickly from a retail-only scheme to a requirement for every sales tax registered business. If you are registered for sales tax and still producing invoices in Excel or a document template, this page explains what applies to you in 2026, how integration works, and where a PDF from our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a> still fits. For the fields a sales tax invoice must show (NTN, STRN, HS code and so on), see our <a href="/blog/sales-tax-invoice-pakistan">sales tax invoice guide for Pakistan</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. FBR has issued several notifications and general orders on digital invoicing since 2025, and deadlines have been revised more than once. Confirm your position on the <a href="https://fbr.gov.pk/faqs/173967/173969" target="_blank" rel="noopener noreferrer">FBR digital invoicing FAQs</a> or with a tax practitioner before acting.</p>
 
@@ -462,7 +462,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "The GST e-invoice limit explained: the Rs 5 crore turnover threshold, IRN and IRP, signed QR codes, the 30-day reporting rule and which businesses are exempt.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "gstr-1-vs-gstr-3b",
@@ -514,9 +514,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The GST e-invoice limit is aggregate annual turnover of more than Rs 5 crore in any financial year since 2017-18. Above that, every B2B invoice, export invoice, credit note and debit note must be reported to an Invoice Registration Portal (IRP) to get an Invoice Reference Number (IRN) and signed QR code. Taxpayers with turnover of Rs 10 crore or more must report within 30 days.</p>
+<p>The GST e-invoice limit is aggregate annual turnover of more than Rs 5 crore in any financial year since 2017-18. Above that, every B2B invoice, export invoice, credit note and debit note must be reported to an Invoice Registration Portal (IRP) to get an Invoice Reference Number (IRN) and signed QR code. Taxpayers with turnover of Rs 10 crore or more must report within 30 days.</p>
 
-<p>The e-invoice limit is the first thing most growing Indian businesses search for, usually after their accountant warns them they are close to it. This guide explains how the threshold works, what the IRN and IRP do, the 30-day reporting rule, exemptions, and what changes on the invoice itself. For the GST invoice fields that still apply below and above the limit (GSTIN, HSN or SAC, place of supply), read our <a href="/blog/gst-invoice-guide">GST invoice guide</a>.</p>
+<p>The e-invoice limit is the first thing most growing Indian businesses search for, usually after their accountant warns them they are close to it. This article explains how the threshold works, what the IRN and IRP do, the 30-day reporting rule, exemptions, and what changes on the invoice itself. For the GST invoice fields that still apply below and above the limit (GSTIN, HSN or SAC, place of supply), read our <a href="/blog/gst-invoice-guide">GST invoice guide</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. CBIC and the GST Network change thresholds and portal rules by notification and advisory, sometimes with short notice. Check the official <a href="https://einvoice1.gst.gov.in/" target="_blank" rel="noopener noreferrer">e-invoice portal</a> and the latest CBIC notifications, or ask a chartered accountant, before relying on any figure here.</p>
 
@@ -612,7 +612,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "LHDN e-invoice explained: MyInvois phases by turnover, the RM3 million exemption, the relaxation period to 2027, consolidated e-invoices and what to do next.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Malaysia",
     related: [
       "nigeria-e-invoicing",
@@ -664,9 +664,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> LHDN e-invoicing requires in-scope Malaysian businesses to submit invoices to the MyInvois system for validation, receiving a unique ID and QR code for each one. It was phased in by turnover from August 2024 to January 2026. Since LHDN's guideline update of 30 August 2026, businesses with annual revenue under RM3 million are exempt, and the relaxation period runs to 31 December 2027.</p>
+<p>LHDN e-invoicing requires in-scope Malaysian businesses to submit invoices to the MyInvois system for validation, receiving a unique ID and QR code for each one. It was phased in by turnover from August 2024 to January 2026. Since LHDN's guideline update of 30 August 2026, businesses with annual revenue under RM3 million are exempt, and the relaxation period runs to 31 December 2027.</p>
 
-<p>The LHDN e-invoice rules have changed more often than almost any other mandate, with the exemption threshold raised from RM150,000 to RM500,000, then RM1 million, then RM3 million in under two years. If you run a Malaysian business, this guide sets out where things stand in October 2026, how MyInvois works, what a consolidated e-invoice is, and what exempt businesses can keep doing with an ordinary invoice from our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The LHDN e-invoice rules have changed more often than almost any other mandate, with the exemption threshold raised from RM150,000 to RM500,000, then RM1 million, then RM3 million in under two years. If you run a Malaysian business, this page sets out where things stand in October 2026, how MyInvois works, what a consolidated e-invoice is, and what exempt businesses can keep doing with an ordinary invoice from our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. LHDN (Inland Revenue Board of Malaysia, IRBM) updates its General and Specific e-Invoice Guidelines frequently. Check the latest version on the <a href="https://www.hasil.gov.my/en/e-invoice/reference-for-the-implementation-of-e-invoice/guidelines/" target="_blank" rel="noopener noreferrer">LHDN e-invoice pages</a> or ask a Malaysian tax agent before relying on any threshold or date here.</p>
 
@@ -756,7 +756,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "France e-invoicing 2026 explained: the September 2026 and 2027 phases, approved platforms (PDP), e-reporting, Factur-X and the new invoice mentions to add.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "France",
     related: [
       "french-invoice-requirements",
@@ -807,9 +807,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> France e-invoicing became mandatory on 1 September 2026. Since then every VAT-registered business established in France must be able to receive e-invoices through an approved platform (plateforme agréée), and large companies and ETIs must also issue them and e-report. Small businesses and micro-enterprises must issue e-invoices and e-report from 1 September 2027. Accepted base formats are UBL, CII and Factur-X.</p>
+<p>France e-invoicing became mandatory on 1 September 2026. Since then every VAT-registered business established in France must be able to receive e-invoices through an approved platform (plateforme agréée), and large companies and ETIs must also issue them and e-report. Small businesses and micro-enterprises must issue e-invoices and e-report from 1 September 2027. Accepted base formats are UBL, CII and Factur-X.</p>
 
-<p>The France e-invoicing 2026 reform has been postponed before (it was first planned for 2024), and many articles online still quote old dates or describe a free public platform that was later dropped. This guide uses the timetable confirmed by the French administration as of October 2026. It explains who must do what and when, what an approved platform does, how e-reporting works, and what changes on the invoice. If you sell to French customers from abroad, it also covers how the reform affects you. Where no mandate applies, a clear PDF from our <a href="/invoice-generator">free invoice generator</a> is still fine.</p>
+<p>The France e-invoicing 2026 reform has been postponed before (it was first planned for 2024), and many articles online still quote old dates or describe a free public platform that was later dropped. The article below uses the timetable confirmed by the French administration as of October 2026. It explains who must do what and when, what an approved platform does, how e-reporting works, and what changes on the invoice. If you sell to French customers from abroad, it also covers how the reform affects you. Where no mandate applies, a clear PDF from our <a href="/invoice-generator">free invoice generator</a> is still fine.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Dates and technical rules for this reform have changed several times, and secondary sources often conflict. Check the official guidance on <a href="https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique" target="_blank" rel="noopener noreferrer">impots.gouv.fr</a> or ask a French expert-comptable before planning around any date.</p>
 
@@ -903,7 +903,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "XRechnung and ZUGFeRD explained: Germany's e-invoice receiving duty since 2025, the 2027 and 2028 issuing deadlines, EN 16931 and which format to use.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Germany",
     related: [
       "kleinunternehmerregelung",
@@ -954,9 +954,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> XRechnung is Germany's XML e-invoice format based on EN 16931; ZUGFeRD is a hybrid PDF with embedded XML that also counts as an e-invoice if it uses a compliant profile. Since 1 January 2025 every German business must be able to receive e-invoices. Issuing becomes mandatory from 1 January 2027 for businesses with prior-year turnover above €800,000, and for all businesses from 1 January 2028.</p>
+<p>XRechnung is Germany's XML e-invoice format based on EN 16931; ZUGFeRD is a hybrid PDF with embedded XML that also counts as an e-invoice if it uses a compliant profile. Since 1 January 2025 every German business must be able to receive e-invoices. Issuing becomes mandatory from 1 January 2027 for businesses with prior-year turnover above €800,000, and for all businesses from 1 January 2028.</p>
 
-<p>If a German customer has asked you for an XRechnung, or your accountant has warned you about the "E-Rechnungspflicht", this guide is for you. It explains the timeline, the difference between XRechnung and ZUGFeRD, which invoices are exempt, and what small businesses and foreign suppliers need to do. Until the mandate catches up with you, a PDF from our <a href="/invoice-generator">free invoice generator</a> still works; after that, you will need software that outputs a compliant format.</p>
+<p>If a German customer has asked you for an XRechnung, or your accountant has warned you about the "E-Rechnungspflicht", this article is for you. It explains the timeline, the difference between XRechnung and ZUGFeRD, which invoices are exempt, and what small businesses and foreign suppliers need to do. Until the mandate catches up with you, a PDF from our <a href="/invoice-generator">free invoice generator</a> still works; after that, you will need software that outputs a compliant format.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. The rules come from the Growth Opportunities Act (Wachstumschancengesetz) and guidance letters from the Federal Ministry of Finance (BMF), which are updated from time to time. Check the latest <a href="https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html" target="_blank" rel="noopener noreferrer">BMF e-invoice FAQ</a> or ask a Steuerberater before relying on any detail here.</p>
 
@@ -1055,7 +1055,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "What is Peppol? A plain-English guide to the four-corner model, Peppol IDs, access points, BIS Billing 3.0, PINT and which countries use Peppol for e-invoicing.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "uk-e-invoicing-mandate-2029",
@@ -1106,9 +1106,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Peppol is an international network and set of standards for exchanging e-invoices and other business documents as structured data. It uses a four-corner model: you send an invoice through your access point, which delivers it to your buyer's access point, which passes it to the buyer. Every participant has a Peppol ID, and invoices follow standards such as Peppol BIS Billing 3.0.</p>
+<p>Peppol is an international network and set of standards for exchanging e-invoices and other business documents as structured data. It uses a four-corner model: you send an invoice through your access point, which delivers it to your buyer's access point, which passes it to the buyer. Every participant has a Peppol ID, and invoices follow standards such as Peppol BIS Billing 3.0.</p>
 
-<p>If a customer, a government agency or a new e-invoicing law has told you to "send it via Peppol", you are not alone. Peppol has become the backbone for e-invoicing in a growing list of countries. This guide explains what Peppol is, how the four-corner model works, what a Peppol ID and access point are, which formats are used, and where Peppol is used today. If you just need a clear PDF for a client outside any mandate, our <a href="/invoice-generator">free invoice generator</a> still does that job.</p>
+<p>If a customer, a government agency or a new e-invoicing law has told you to "send it via Peppol", you are not alone. Peppol has become the backbone for e-invoicing in a growing list of countries. The article below explains what Peppol is, how the four-corner model works, what a Peppol ID and access point are, which formats are used, and where Peppol is used today. If you just need a clear PDF for a client outside any mandate, our <a href="/invoice-generator">free invoice generator</a> still does that job.</p>
 
 <p><strong>Note:</strong> This is general information, not tax or legal advice. How Peppol is used, and whether it is required, depends on each country's rules, which change. Check with your tax authority or national Peppol authority. The <a href="https://peppol.org/about/" target="_blank" rel="noopener noreferrer">OpenPeppol website</a> is the official source for the network and its specifications.</p>
 
@@ -1209,7 +1209,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "KSeF in Poland and Belgium e-invoicing compared: 2026 go-live dates, who is in scope, Peppol vs a national platform, grace periods, penalties and what to do.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Belgium & Poland",
     related: ["what-is-peppol", "e-invoicing-guide", "france-e-invoicing-reform"],
     faqs: [
@@ -1255,9 +1255,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Belgium made structured B2B e-invoicing mandatory on 1 January 2026, using the Peppol network, with a tolerance period to 31 March 2026 and fines from €1,500. Poland's KSeF became mandatory for issuing invoices on 1 February 2026 for taxpayers with 2024 sales above PLN 200 million and on 1 April 2026 for everyone else, with penalties deferred to 1 January 2027.</p>
+<p>Belgium made structured B2B e-invoicing mandatory on 1 January 2026, using the Peppol network, with a tolerance period to 31 March 2026 and fines from €1,500. Poland's KSeF became mandatory for issuing invoices on 1 February 2026 for taxpayers with 2024 sales above PLN 200 million and on 1 April 2026 for everyone else, with penalties deferred to 1 January 2027.</p>
 
-<p>KSeF and Belgium e-invoicing are the two big European mandates of 2026, and they show the two main ways countries do it. Belgium uses Peppol, an open network where invoices go directly from supplier to buyer. Poland uses KSeF, a central government platform that every invoice passes through. This guide explains both, side by side, for business owners and for foreign suppliers billing Belgian or Polish customers. Where neither mandate applies, you can still send a clear PDF from our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>KSeF and Belgium e-invoicing are the two big European mandates of 2026, and they show the two main ways countries do it. Belgium uses Peppol, an open network where invoices go directly from supplier to buyer. Poland uses KSeF, a central government platform that every invoice passes through. The article below explains both, side by side, for business owners and for foreign suppliers billing Belgian or Polish customers. Where neither mandate applies, you can still send a clear PDF from our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Both countries adjusted their rules during 2025 and 2026, and further changes (including Belgian e-reporting from 2028) are still being legislated. Check the official sources, the <a href="https://einvoice.belgium.be/en" target="_blank" rel="noopener noreferrer">Belgian e-invoicing portal</a> and the <a href="https://ksef.podatki.gov.pl/" target="_blank" rel="noopener noreferrer">Polish KSeF portal</a>, or ask a local adviser.</p>
 
@@ -1349,7 +1349,7 @@ export const EINVOICING_POSTS: PostDraft[] = [
       "Tax invoice requirements in Australia explained: the ATO's seven details, ABN, the $1,000 buyer rule, GST-registered vs not, RCTIs, and Peppol e-invoicing.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Australia",
     related: [
       "how-to-get-an-abn",
@@ -1401,9 +1401,9 @@ export const EINVOICING_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Tax invoice requirements in Australia are set by the ATO. A valid tax invoice must show that it is a tax invoice, the seller's identity and ABN, the issue date, a description with quantity and price, the GST amount, and which items are taxable. For sales of $1,000 or more it must also show the buyer's identity or ABN. Only GST-registered businesses can issue one.</p>
+<p>Tax invoice requirements in Australia are set by the ATO. A valid tax invoice must show that it is a tax invoice, the seller's identity and ABN, the issue date, a description with quantity and price, the GST amount, and which items are taxable. For sales of $1,000 or more it must also show the buyer's identity or ABN. Only GST-registered businesses can issue one.</p>
 
-<p>If you are registered for GST in Australia, the tax invoice is what lets your business customers claim GST credits. Get it wrong and their claim can be denied, which usually means a phone call to you. This guide covers the ATO's tax invoice requirements in plain English, what changes at $1,000, what to do if you are not registered for GST, how recipient-created tax invoices work, and where Peppol e-invoicing fits. You can build a compliant tax invoice in a couple of minutes with our <a href="/invoice-generator">free invoice generator</a>; for the general concept across countries, see our <a href="/blog/tax-invoice-guide">tax invoice guide</a>.</p>
+<p>If you are registered for GST in Australia, the tax invoice is what lets your business customers claim GST credits. Get it wrong and their claim can be denied, which usually means a phone call to you. This page covers the ATO's tax invoice requirements in plain English, what changes at $1,000, what to do if you are not registered for GST, how recipient-created tax invoices work, and where Peppol e-invoicing fits. You can build a compliant tax invoice in a couple of minutes with our <a href="/invoice-generator">free invoice generator</a>; for the general concept across countries, see our <a href="/blog/tax-invoice-guide">tax invoice guide</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Check the ATO's <a href="https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/tax-invoices" target="_blank" rel="noopener noreferrer">tax invoices guidance</a> or ask a registered tax agent for your situation, as rules and thresholds can change.</p>
 

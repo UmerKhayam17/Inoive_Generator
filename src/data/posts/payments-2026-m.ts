@@ -8,7 +8,7 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       "How to accept crypto payments as a business in 2026: processors vs wallets, stablecoins, volatility, IRS rules, Form 1099-DA and how to invoice in crypto.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "stablecoin-invoice-payments",
       "cross-border-payment-fees",
@@ -49,9 +49,9 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To accept crypto payments, a business either uses a crypto payment processor that converts payments to dollars and deposits them in your bank, or accepts coins directly into its own wallet. Most small businesses use a processor and stablecoins to avoid price swings. For US taxes, crypto received is income at its dollar value on the day you receive it.</p>
+<p>To accept crypto payments, a business either uses a crypto payment processor that converts payments to dollars and deposits them in your bank, or accepts coins directly into its own wallet. Most small businesses use a processor and stablecoins to avoid price swings. For US taxes, crypto received is income at its dollar value on the day you receive it.</p>
 
-<p>Customers sometimes ask to pay in Bitcoin or USDC, especially international clients and tech-savvy buyers. Accepting crypto payments can lower fees on cross-border invoices and remove chargebacks, but it adds price risk, security work and tax recordkeeping. This guide explains the options, compares processors with self-custody wallets, walks through a worked example with real numbers, and covers the 2026 IRS rules, including Form 1099-DA.</p>
+<p>Customers sometimes ask to pay in Bitcoin or USDC, especially international clients and tech-savvy buyers. Accepting crypto payments can lower fees on cross-border invoices and remove chargebacks, but it adds price risk, security work and tax recordkeeping. This article explains the options, compares processors with self-custody wallets, walks through a worked example with real numbers, and covers the 2026 IRS rules, including Form 1099-DA.</p>
 
 <h2>What does it mean to accept crypto payments?</h2>
 <p>Accepting crypto means a customer sends a digital asset, such as Bitcoin (BTC), Ether (ETH) or a dollar-backed stablecoin like USDC, from their wallet to an address you control or that a processor controls for you. The payment settles on a blockchain, usually within minutes, and cannot be reversed by the network.</p>
@@ -188,7 +188,7 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       "What a virtual terminal is, how card-not-present payments work, typical fees (Square 3.5% + 15¢), PCI rules, fraud checks and how to pick a provider in 2026.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-accept-credit-card-payments",
       "credit-card-processing-fees",
@@ -229,9 +229,9 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A virtual terminal is a secure web page from a payment provider that lets you accept card payments by typing the customer's card details into a browser, with no card reader. It is used for phone, mail and email orders. Because the card is not present, fees are higher than tapped or inserted payments, for example 3.5% + 15¢ per transaction at Square.</p>
+<p>A virtual terminal is a secure web page from a payment provider that lets you accept card payments by typing the customer's card details into a browser, with no card reader. It is used for phone, mail and email orders. Because the card is not present, fees are higher than tapped or inserted payments, for example 3.5% + 15¢ per transaction at Square.</p>
 
-<p>If customers call to pay, mail in order forms or ask you to charge a card on file, a virtual terminal turns any computer into a card machine. It is simple to set up, but card-not-present payments cost more, carry more fraud risk and come with security rules. This guide explains how a virtual terminal works, what it costs with a worked example, which providers offer one, and how to use it safely.</p>
+<p>If customers call to pay, mail in order forms or ask you to charge a card on file, a virtual terminal turns any computer into a card machine. It is simple to set up, but card-not-present payments cost more, carry more fraud risk and come with security rules. This article explains how a virtual terminal works, what it costs with a worked example, which providers offer one, and how to use it safely.</p>
 
 <h2>What is a virtual terminal?</h2>
 <p>A virtual terminal is a browser-based interface, provided by a payment processor or gateway, where an authorized user enters card details to charge a customer. Behind the scenes it sends the transaction through the same networks as any card payment: from the gateway to the processor, through the card network (Visa, Mastercard, American Express, Discover), to the cardholder's issuing bank for approval.</p>
@@ -370,7 +370,7 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       "What an eCheck is, how electronic check payments work through ACH, fees vs cards, clearing times, check conversion, returns and Nacha rules for businesses.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-accept-ach-payments", "ach-return-codes", "how-long-does-ach-take"],
     faqs: [
       {
@@ -407,9 +407,9 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An eCheck (electronic check) is a payment where the customer authorizes you to debit their bank account using the routing and account numbers from a check, and the money moves over the ACH network instead of on paper. eChecks usually cost far less than card payments, settle in one to a few business days, and can be returned if the account lacks funds.</p>
+<p>An eCheck (electronic check) is a payment where the customer authorizes you to debit their bank account using the routing and account numbers from a check, and the money moves over the ACH network instead of on paper. eChecks usually cost far less than card payments, settle in one to a few business days, and can be returned if the account lacks funds.</p>
 
-<p>Many customers who would never type a card number into a form will happily pay by eCheck, especially businesses paying larger invoices. For the seller, an electronic check costs a fraction of a card payment and avoids trips to the bank. But eChecks have their own rules: authorization, returns, clearing times and fraud checks. This guide explains how electronic check payments work, how they compare with ACH, cards and paper checks, what they cost with a worked example, and how to start accepting them.</p>
+<p>Many customers who would never type a card number into a form will happily pay by eCheck, especially businesses paying larger invoices. For the seller, an electronic check costs a fraction of a card payment and avoids trips to the bank. But eChecks have their own rules: authorization, returns, clearing times and fraud checks. The article below explains how electronic check payments work, how they compare with ACH, cards and paper checks, what they cost with a worked example, and how to start accepting them.</p>
 
 <h2>What is an eCheck?</h2>
 <p>An eCheck is a digital version of a paper check. Instead of writing and mailing a check, the payer gives their bank routing number and account number, plus authorization, through an online form, phone call or signed agreement. The payee's processor sends an ACH debit entry to the payer's bank, which takes the funds and sends them to the payee's bank.</p>
@@ -521,7 +521,7 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       "Bank lockbox services explained: wholesale vs retail lockbox, how check processing works, cost components, an ROI example and how lockbox fits AR automation.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cash-application", "positive-pay-check-fraud", "accounts-receivable-guide"],
     faqs: [
       {
@@ -558,9 +558,9 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A lockbox service is a bank service where customers mail payments to a dedicated address controlled by your bank. The bank collects, opens and images the mail, deposits the checks into your account, and sends you payment data to update your receivables. It speeds up deposits, cuts manual work and separates check handling from your staff.</p>
+<p>A lockbox service is a bank service where customers mail payments to a dedicated address controlled by your bank. The bank collects, opens and images the mail, deposits the checks into your account, and sends you payment data to update your receivables. It speeds up deposits, cuts manual work and separates check handling from your staff.</p>
 
-<p>If your business still receives a stack of checks every day, someone is opening envelopes, matching checks to invoices, filling out deposit slips and driving to the bank. A bank lockbox takes that work off your desk. This guide explains how lockbox services work, the difference between wholesale and retail lockbox, typical cost components and a worked ROI example, and how lockbox fits with modern accounts receivable automation.</p>
+<p>If your business still receives a stack of checks every day, someone is opening envelopes, matching checks to invoices, filling out deposit slips and driving to the bank. A bank lockbox takes that work off your desk. The article below explains how lockbox services work, the difference between wholesale and retail lockbox, typical cost components and a worked ROI example, and how lockbox fits with modern accounts receivable automation.</p>
 
 <h2>What is a lockbox service?</h2>
 <p>A lockbox (also called bank lockbox or remittance processing) is a treasury management service offered by commercial banks and specialist processors. You print a lockbox address on your invoices as the "remit to" address. Payments mailed there go straight to the bank's processing center, not to your office.</p>
@@ -701,7 +701,7 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       "What a customer payment portal is, must-have features (invoice history, ACH, cards, autopay), how self-service AR cuts DSO, setup steps and a worked example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["recurring-payments-small-business", "days-sales-outstanding", "dunning-process"],
     faqs: [
       {
@@ -738,9 +738,9 @@ export const PAYMENTS_2026_M_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A customer payment portal is a secure online page or account where customers can view their invoices and statements, pay by card or bank transfer, save payment methods, set up autopay and download receipts on their own. It turns accounts receivable into a self-service process, which usually means faster payments and fewer "can you resend that invoice?" emails.</p>
+<p>A customer payment portal is a secure online page or account where customers can view their invoices and statements, pay by card or bank transfer, save payment methods, set up autopay and download receipts on their own. It turns accounts receivable into a self-service process, which usually means faster payments and fewer "can you resend that invoice?" emails.</p>
 
-<p>Every invoice that a customer cannot find, cannot pay easily or forgets about adds days to your cash cycle. A customer payment portal solves those problems by giving customers one place to see what they owe and pay it. This guide covers the features that matter, how a self-service AR portal reduces days sales outstanding with a worked example, how to set one up, and the mistakes that keep customers away.</p>
+<p>Every invoice that a customer cannot find, cannot pay easily or forgets about adds days to your cash cycle. A customer payment portal solves those problems by giving customers one place to see what they owe and pay it. The article below covers the features that matter, how a self-service AR portal reduces days sales outstanding with a worked example, how to set one up, and the mistakes that keep customers away.</p>
 
 <h2>What is a customer payment portal?</h2>
 <p>A customer payment portal (also called a customer billing portal, AR portal or self-service payment portal) is a website, usually provided by your invoicing, accounting or payment software, where customers can manage their billing relationship with you. The portal connects to your accounting records, so when a customer pays, the invoice is marked paid and the payment is applied without manual work.</p>

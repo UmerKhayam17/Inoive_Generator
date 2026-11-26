@@ -8,7 +8,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       "Learn how to build a profit and loss statement for a small business, with a free template layout, a worked example and the mistakes that distort profit.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "self-employed-mortgage",
       "income-statement-vs-balance-sheet",
@@ -55,9 +55,9 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A profit and loss statement (P&amp;L, or income statement) shows a business's revenue, costs and resulting profit or loss over a set period. The basic layout is revenue, minus cost of goods sold, equals gross profit; minus operating expenses equals operating profit; then interest and tax lead to net profit.</p>
+<p>A profit and loss statement (P&amp;L, or income statement) shows a business's revenue, costs and resulting profit or loss over a set period. The basic layout is revenue, minus cost of goods sold, equals gross profit; minus operating expenses equals operating profit; then interest and tax lead to net profit.</p>
 
-<p>If a lender, investor or tax preparer has asked for your P&amp;L, or you simply want to know whether the business is actually making money, this guide gives you a template layout you can copy, a fully worked small business example with the arithmetic shown, and a checklist for producing one every month. We also cover how the profit and loss statement connects to your balance sheet and cash flow, and the mistakes that most often make profit look better or worse than it really is.</p>
+<p>If a lender, investor or tax preparer has asked for your P&amp;L, or you simply want to know whether the business is actually making money, this page gives you a template layout you can copy, a fully worked small business example with the arithmetic shown, and a checklist for producing one every month. We also cover how the profit and loss statement connects to your balance sheet and cash flow, and the mistakes that most often make profit look better or worse than it really is.</p>
 
 <p>One note on scope: the <a href="/invoice-generator">free invoice generator</a> on this site creates professional PDF invoices in your browser. It does not keep books or produce financial reports, so you will build your P&amp;L in a spreadsheet or bookkeeping software. The invoices you issue, however, are the raw material for the revenue line, so clean invoicing makes the whole statement easier.</p>
 
@@ -196,7 +196,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       "See a balance sheet example for a small business, copy a free template layout, and learn how assets, liabilities and equity balance, with ratios to check.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "accounting-equation",
       "retained-earnings",
@@ -244,9 +244,9 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A balance sheet lists what a business owns (assets), what it owes (liabilities) and the owners' stake (equity) on a single date, and assets always equal liabilities plus equity. The balance sheet example below shows a small business layout you can copy, with every total calculated so you can follow the arithmetic.</p>
+<p>A balance sheet lists what a business owns (assets), what it owes (liabilities) and the owners' stake (equity) on a single date, and assets always equal liabilities plus equity. The balance sheet example below shows a small business layout you can copy, with every total calculated so you can follow the arithmetic.</p>
 
-<p>Lenders ask for it, accountants build year-end accounts from it, and it is the one report that shows whether your business is financially solid or quietly stacking up debt. Yet many small business owners only look at profit. This guide explains each section in plain language, gives you a template, walks through a complete balance sheet example for a small business, and shows the three or four ratios worth checking every month.</p>
+<p>Lenders ask for it, accountants build year-end accounts from it, and it is the one report that shows whether your business is financially solid or quietly stacking up debt. Yet many small business owners only look at profit. The article below explains each section in plain language, gives you a template, walks through a complete balance sheet example for a small business, and shows the three or four ratios worth checking every month.</p>
 
 <p>A quick note on tools: our <a href="/invoice-generator">invoice generator</a> creates PDF invoices in your browser; it does not keep accounts or produce financial statements. Your balance sheet comes from bookkeeping software or a spreadsheet. But the invoices you issue become accounts receivable, one of the most important lines on it, so accurate invoicing directly affects the numbers here.</p>
 
@@ -399,7 +399,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       "Use the break-even point formula to find the sales you need to cover costs, in units and dollars, with worked examples for product and service businesses.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "contribution-margin",
       "unit-economics",
@@ -447,9 +447,9 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The break-even point formula is fixed costs ÷ (price per unit − variable cost per unit). The result is the number of units you must sell to cover all costs with zero profit. To get the answer in sales dollars, divide fixed costs by the contribution margin ratio instead.</p>
+<p>The break-even point formula is fixed costs ÷ (price per unit − variable cost per unit). The result is the number of units you must sell to cover all costs with zero profit. To get the answer in sales dollars, divide fixed costs by the contribution margin ratio instead.</p>
 
-<p>Break-even analysis answers one of the most practical questions in business: how much do I need to sell before I stop losing money? It helps you set prices, decide whether to sign a new lease or hire someone, and judge whether a new product is worth launching. This guide explains both versions of the break-even point formula, shows the calculator steps you can do in a spreadsheet, and works through examples for a product business and a service business, with every calculation shown.</p>
+<p>Break-even analysis answers one of the most practical questions in business: how much do I need to sell before I stop losing money? It helps you set prices, decide whether to sign a new lease or hire someone, and judge whether a new product is worth launching. The article below explains both versions of the break-even point formula, shows the calculator steps you can do in a spreadsheet, and works through examples for a product business and a service business, with every calculation shown.</p>
 
 <p>Before you start, gather a recent <a href="/blog/profit-and-loss-statement">profit and loss statement</a>. Nearly every number you need is already on it; you just need to sort the costs into fixed and variable.</p>
 
@@ -576,7 +576,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       "Gross profit vs net profit explained: the formula for each, how operating profit fits between them, margin calculations and a worked small business example.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-calculate-profit-margin",
       "ebitda",
@@ -624,7 +624,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Gross profit vs net profit comes down to which costs you subtract. Gross profit = revenue − cost of goods sold, showing how profitable your products or services are. Net profit = revenue − all expenses, including overhead, interest and taxes, showing what the whole business actually earned. Operating profit sits between them.</p>
+<p>Gross profit vs net profit comes down to which costs you subtract. Gross profit = revenue − cost of goods sold, showing how profitable your products or services are. Net profit = revenue − all expenses, including overhead, interest and taxes, showing what the whole business actually earned. Operating profit sits between them.</p>
 
 <p>The terms appear on every profit and loss statement and in every conversation with a lender or accountant, yet they are easy to mix up. Confusing them leads to real mistakes: pricing that looks fine on gross margin but loses money overall, or cutting a product that actually carries the business. This comparison gives you the formulas, a side-by-side table, a worked example with all the arithmetic, and the ratios worth tracking.</p>
 
@@ -731,7 +731,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
 <tr><td>Is the business sustainable?</td><td>Net margin over several periods</td></tr>
 </tbody></table>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Using gross profit as "what I made".</strong> Overhead still has to be paid from it.</li>
 <li><strong>Including sales tax in revenue.</strong> Tax collected is not income and inflates both profits.</li>
@@ -764,7 +764,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       "Learn the cost of goods sold formula with worked examples, what counts as COGS for product and service businesses, inventory methods and how COGS affects tax.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "inventory-accounting",
       "inventory-management-spreadsheet",
@@ -811,9 +811,9 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The cost of goods sold formula is beginning inventory + purchases − ending inventory = COGS. It measures the direct cost of the products you sold during a period: inventory, materials, direct labor and freight-in. Subtract COGS from revenue to get gross profit. Overhead such as rent and marketing is not included.</p>
+<p>The cost of goods sold formula is beginning inventory + purchases − ending inventory = COGS. It measures the direct cost of the products you sold during a period: inventory, materials, direct labor and freight-in. Subtract COGS from revenue to get gross profit. Overhead such as rent and marketing is not included.</p>
 
-<p>If you sell physical products, cost of goods sold is usually your single biggest expense, and it decides whether your prices actually make money. It also affects your tax bill, because it reduces gross income. This guide explains the cost of goods sold formula, works through examples for a retailer, a maker and a service business, compares inventory methods, and covers the mistakes that most often throw COGS off.</p>
+<p>If you sell physical products, cost of goods sold is usually your single biggest expense, and it decides whether your prices actually make money. It also affects your tax bill, because it reduces gross income. This post explains the cost of goods sold formula, works through examples for a retailer, a maker and a service business, compares inventory methods, and covers the mistakes that most often throw COGS off.</p>
 
 <h2>What is cost of goods sold (COGS)?</h2>
 <p>Cost of goods sold, sometimes called cost of sales or cost of revenue, is the direct cost of the goods a business sold in a period. It appears on the <a href="/blog/profit-and-loss-statement">profit and loss statement</a> directly below revenue, and revenue minus COGS equals gross profit.</p>
@@ -932,7 +932,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       "Create a small business budget in seven steps, with a free template layout, a worked monthly example, budget-vs-actual tracking and the mistakes to avoid.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "budget-vs-actual",
       "zero-based-budgeting",
@@ -981,9 +981,9 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A small business budget is a month-by-month plan of expected revenue, costs and profit for the year ahead. To create one, start from last year's actual figures, forecast sales conservatively, list fixed and variable costs, include owner pay, taxes and a reserve, then compare actual results with the budget every month.</p>
+<p>A small business budget is a month-by-month plan of expected revenue, costs and profit for the year ahead. To create one, start from last year's actual figures, forecast sales conservatively, list fixed and variable costs, include owner pay, taxes and a reserve, then compare actual results with the budget every month.</p>
 
-<p>A budget turns vague goals ("grow this year", "cut costs") into numbers you can check. It tells you how much you can spend on marketing, whether you can afford a hire, and when cash will be tight. Without one, decisions are made on the bank balance, which reflects the past rather than the plan. This guide walks you through seven steps, gives you a template layout to copy into a spreadsheet, and works through a complete example with the arithmetic shown.</p>
+<p>A budget turns vague goals ("grow this year", "cut costs") into numbers you can check. It tells you how much you can spend on marketing, whether you can afford a hire, and when cash will be tight. Without one, decisions are made on the bank balance, which reflects the past rather than the plan. This article walks you through seven steps, gives you a template layout to copy into a spreadsheet, and works through a complete example with the arithmetic shown.</p>
 
 <p>A note on tools: the <a href="/invoice-generator">free invoice generator</a> on this site creates PDF invoices in your browser. It does not do budgeting or bookkeeping, so build your budget in a spreadsheet or your accounting software. Your invoice history, however, is one of the best sources for forecasting revenue.</p>
 
@@ -1114,7 +1114,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       "Set up a petty cash log with a free template layout, clear rules and vouchers, then reconcile and replenish the fund step by step with a worked example.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cash-book-format",
       "payment-voucher-format",
@@ -1161,9 +1161,9 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A petty cash log is a running record of every payment from and top-up to a small on-site cash fund. Record each transaction with a voucher number, date, payee, purpose, category and amount, keep the receipt, and reconcile by checking that cash on hand plus receipts equals the fund's fixed amount before replenishing it.</p>
+<p>A petty cash log is a running record of every payment from and top-up to a small on-site cash fund. Record each transaction with a voucher number, date, payee, purpose, category and amount, keep the receipt, and reconcile by checking that cash on hand plus receipts equals the fund's fixed amount before replenishing it.</p>
 
-<p>Cards and digital payments have shrunk the role of cash, but many offices, shops, restaurants and job sites still keep a small cash box for parking, postage, supplies and other minor costs. Because the amounts are small, petty cash is easy to neglect, and that is exactly how it ends up as a drawer full of unlabelled receipts and a balance nobody can explain. This guide shows you how to set up a fund, keep a clean log, reconcile it, replenish it and record it in your books.</p>
+<p>Cards and digital payments have shrunk the role of cash, but many offices, shops, restaurants and job sites still keep a small cash box for parking, postage, supplies and other minor costs. Because the amounts are small, petty cash is easy to neglect, and that is exactly how it ends up as a drawer full of unlabelled receipts and a balance nobody can explain. The article below shows you how to set up a fund, keep a clean log, reconcile it, replenish it and record it in your books.</p>
 
 <h2>What is petty cash?</h2>
 <p>Petty cash is a small amount of physical money a business keeps on hand to pay for minor expenses where using a card, check or supplier invoice is impractical. It is managed by one person, the custodian, and controlled by a written policy, a log and receipts.</p>
@@ -1286,7 +1286,7 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       "Learn how to track business expenses with a simple weekly system: separate accounts, receipt capture, tax-ready categories and a monthly review routine.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "receipt-scanning-apps",
       "business-expense-categories",
@@ -1334,9 +1334,9 @@ export const SMALL_BUSINESS_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To track business expenses, use a separate business bank account and card, capture every receipt digitally as you go, categorize transactions weekly using categories that match your tax return, and reconcile and review spending monthly. A spreadsheet works for low volumes; bookkeeping software with bank feeds suits growing businesses.</p>
+<p>To track business expenses, use a separate business bank account and card, capture every receipt digitally as you go, categorize transactions weekly using categories that match your tax return, and reconcile and review spending monthly. A spreadsheet works for low volumes; bookkeeping software with bank feeds suits growing businesses.</p>
 
-<p>Every untracked expense is a deduction you may lose and a cost you cannot manage. Yet most small business owners do not fail at expense tracking because it is hard; they fail because they have no routine, so receipts pile up until tax season. This guide gives you a simple system you can set up in an afternoon and keep running in about half an hour a week, with a template, a worked example and a checklist.</p>
+<p>Every untracked expense is a deduction you may lose and a cost you cannot manage. Yet most small business owners do not fail at expense tracking because it is hard; they fail because they have no routine, so receipts pile up until tax season. This article gives you a simple system you can set up in an afternoon and keep running in about half an hour a week, with a template, a worked example and a checklist.</p>
 
 <p>For clarity about our own tool: the <a href="/invoice-generator">free invoice generator</a> creates invoices as PDFs in your browser. It does not track expenses, connect to your bank or store receipts. You will use a spreadsheet or bookkeeping app for the system below, and the invoice generator for billing clients, including billing back reimbursable costs.</p>
 

@@ -8,7 +8,7 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       "Invoice processing explained: the 7 accounts payable steps from receipt to payment, typical cost per invoice, approval rules, automation and a checklist.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["sop-template", "accounts-payable-process", "three-way-match", "invoice-approval-workflow"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Invoice processing is the accounts payable workflow a business uses to handle a supplier's invoice from the moment it arrives until it is paid and recorded. The usual steps are receive, capture, verify and match, code, approve, pay and record. Done well, it gets suppliers paid on time, catches errors and fraud, and costs a few dollars per invoice rather than more than ten.</p>
+<p>Invoice processing is the accounts payable workflow a business uses to handle a supplier's invoice from the moment it arrives until it is paid and recorded. The usual steps are receive, capture, verify and match, code, approve, pay and record. Done well, it gets suppliers paid on time, catches errors and fraud, and costs a few dollars per invoice rather than more than ten.</p>
 
-<p>If you buy from suppliers, every bill you receive goes through some version of this process, even if it is just you opening an email and paying from your bank app. This guide walks through each step of invoice processing on the AP side, what it typically costs, common controls like the three-way match, how to speed it up with or without software, and what vendors can do to get their own invoices through faster.</p>
+<p>If you buy from suppliers, every bill you receive goes through some version of this process, even if it is just you opening an email and paying from your bank app. This post walks through each step of invoice processing on the AP side, what it typically costs, common controls like the three-way match, how to speed it up with or without software, and what vendors can do to get their own invoices through faster.</p>
 
 <h2>What is invoice processing?</h2>
 <p>Invoice processing (also called accounts payable invoice processing or bill processing) covers everything that happens to a vendor invoice after it is received: checking that it is genuine and accurate, getting it approved, paying it on the right date and recording it in the books. It sits inside the wider <a href="/blog/accounts-payable-process">accounts payable process</a>, which also includes vendor onboarding, payment runs and reporting.</p>
@@ -193,7 +193,7 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       "How to charge a cancellation fee: set a fair policy, typical fee structures, wording to copy, how to invoice late cancellations and no-shows, with examples.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-terms-and-conditions", "deposit-invoice", "late-payment-fees"],
     faqs: [
       {
@@ -230,9 +230,9 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A cancellation fee is a charge a business bills when a customer cancels a booking, appointment or order after a set deadline, to cover lost time and nonrefundable costs. To charge one fairly, publish the policy before booking, get the customer's agreement, keep the fee proportionate to your loss, and invoice it as a clearly labeled line referencing the policy and the cancelled booking.</p>
+<p>A cancellation fee is a charge a business bills when a customer cancels a booking, appointment or order after a set deadline, to cover lost time and nonrefundable costs. To charge one fairly, publish the policy before booking, get the customer's agreement, keep the fee proportionate to your loss, and invoice it as a clearly labeled line referencing the policy and the cancelled booking.</p>
 
-<p>Late cancellations and no-shows cost service businesses real money: a stylist cannot resell a 2 p.m. slot at 1:45, and a photographer who turned down another wedding cannot get that date back. This guide covers how to set a cancellation policy, typical fee structures by industry, wording you can copy, how to invoice cancellations and no-shows, and the mistakes that make fees hard to collect.</p>
+<p>Late cancellations and no-shows cost service businesses real money: a stylist cannot resell a 2 p.m. slot at 1:45, and a photographer who turned down another wedding cannot get that date back. The article below covers how to set a cancellation policy, typical fee structures by industry, wording you can copy, how to invoice cancellations and no-shows, and the mistakes that make fees hard to collect.</p>
 
 <h2>What is a cancellation fee?</h2>
 <p>A cancellation fee is a pre-agreed charge payable when a customer cancels outside the allowed window. It compensates you for:</p>
@@ -368,7 +368,7 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       "How much is a rush fee? Common pricing methods (percentage, flat, tiered), sample policies, invoice line wording and a worked example for freelancers and shops.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-terms-and-conditions", "how-to-invoice-for-overtime", "itemized-invoice"],
     faqs: [
       {
@@ -405,9 +405,9 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A rush fee is an extra charge for delivering work faster than your standard turnaround. Common structures are a percentage of the job (often 25% to 100% depending on how fast), a flat fee, or tiered rates by turnaround time. Quote it before you start, get written approval and show it on the invoice as its own line, such as "Rush fee: 48-hour turnaround (50%)."</p>
+<p>A rush fee is an extra charge for delivering work faster than your standard turnaround. Common structures are a percentage of the job (often 25% to 100% depending on how fast), a flat fee, or tiered rates by turnaround time. Quote it before you start, get written approval and show it on the invoice as its own line, such as "Rush fee: 48-hour turnaround (50%)."</p>
 
-<p>Rush work disrupts your schedule, pushes other clients back and often means evenings, weekends or paying more for materials and shipping. Charging for it is fair and normal across printing, design, writing, translation, repairs, manufacturing and many trades. This guide covers how to price a rush fee, how to write a rush fee policy, the exact invoice line wording to use and a worked example.</p>
+<p>Rush work disrupts your schedule, pushes other clients back and often means evenings, weekends or paying more for materials and shipping. Charging for it is fair and normal across printing, design, writing, translation, repairs, manufacturing and many trades. What follows covers how to price a rush fee, how to write a rush fee policy, the exact invoice line wording to use and a worked example.</p>
 
 <h2>What is a rush fee?</h2>
 <p>A rush fee (also called an expedite fee, express fee or priority surcharge) is a premium added to the normal price when a customer needs the work sooner than your standard turnaround. It covers the real costs of speed:</p>
@@ -550,7 +550,7 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       "What is a service call fee or trip charge? Typical structures, whether it counts toward repairs, disclosure wording and how to show it on an invoice.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "mobile-mechanic-invoice-template",
       "how-to-bill-for-travel-time",
@@ -592,9 +592,9 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A service call fee, also called a trip charge, dispatch fee or callout fee, is a flat charge for sending a technician to a customer's location, usually covering travel, vehicle costs and the first part of the visit. It is common in HVAC, plumbing, electrical, appliance repair and pest control. Disclose it before booking, say whether it is credited toward the repair, and show it as its own line on the invoice.</p>
+<p>A service call fee, also called a trip charge, dispatch fee or callout fee, is a flat charge for sending a technician to a customer's location, usually covering travel, vehicle costs and the first part of the visit. It is common in HVAC, plumbing, electrical, appliance repair and pest control. Disclose it before booking, say whether it is credited toward the repair, and show it as its own line on the invoice.</p>
 
-<p>For home and field service businesses, every visit costs money before a single tool comes out: fuel, vehicle wear, insurance and paid drive time. A service call fee recovers that cost and filters out calls that would never turn into paid work. This guide explains the common structures, how to set your fee, how to disclose it so customers accept it and how to show it on an invoice, with examples.</p>
+<p>For home and field service businesses, every visit costs money before a single tool comes out: fuel, vehicle wear, insurance and paid drive time. A service call fee recovers that cost and filters out calls that would never turn into paid work. This article explains the common structures, how to set your fee, how to disclose it so customers accept it and how to show it on an invoice, with examples.</p>
 
 <h2>What is a service call fee?</h2>
 <p>A service call fee is a fixed charge for coming out to a job. Depending on the business, it may cover:</p>
@@ -732,7 +732,7 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       "How to bill for travel time: portal-to-portal vs one-way, full vs half rate, mileage vs time, travel minimums, contract wording and invoice examples to copy.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["service-call-fee", "mileage-invoice", "reimbursable-expenses-invoice"],
     faqs: [
       {
@@ -769,9 +769,9 @@ export const INVOICING_BASICS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To bill for travel time, agree the method in writing before the job, then invoice it as a separate line. Common methods are hourly travel at full or half rate, portal-to-portal time (from leaving your base to returning), a flat trip or zone fee, and mileage for vehicle costs. Show the dates, hours or miles and the rate, such as "Travel time: 2.5 hrs at $45/hr (50% rate)."</p>
+<p>To bill for travel time, agree the method in writing before the job, then invoice it as a separate line. Common methods are hourly travel at full or half rate, portal-to-portal time (from leaving your base to returning), a flat trip or zone fee, and mileage for vehicle costs. Show the dates, hours or miles and the rate, such as "Travel time: 2.5 hrs at $45/hr (50% rate)."</p>
 
-<p>Travel is time you cannot spend on paid work, plus real vehicle and transport costs. Whether you are a plumber driving across town, a consultant flying to a client or a photographer heading to a venue, you need a consistent, fair way to bill for it. This guide compares the methods, explains how to choose rates, shows how to combine time and mileage, gives contract and invoice wording, and walks through worked examples.</p>
+<p>Travel is time you cannot spend on paid work, plus real vehicle and transport costs. Whether you are a plumber driving across town, a consultant flying to a client or a photographer heading to a venue, you need a consistent, fair way to bill for it. The article below compares the methods, explains how to choose rates, shows how to combine time and mileage, gives contract and invoice wording, and walks through worked examples.</p>
 
 <h2>What does billing for travel time mean?</h2>
 <p>Billing for travel time means charging a client for the hours you spend traveling to, from or between their work locations, either at your normal rate, a reduced rate or as a flat fee. It is distinct from:</p>

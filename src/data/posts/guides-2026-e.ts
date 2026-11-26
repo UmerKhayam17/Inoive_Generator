@@ -8,7 +8,7 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
       "How to send an invoice by text message: PDF vs payment link, iPhone and Android steps, message wording, TCPA consent basics and mistakes that delay payment.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-get-google-reviews",
       "how-to-send-an-invoice",
@@ -50,9 +50,9 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To send an invoice by text message, create the invoice as a PDF or online invoice, then text the customer a short message with your business name, the invoice number, amount, due date and either the PDF attached or a secure payment link. Only text customers who gave you their number for billing, and keep a copy of every invoice you send.</p>
+<p>To send an invoice by text message, create the invoice as a PDF or online invoice, then text the customer a short message with your business name, the invoice number, amount, due date and either the PDF attached or a secure payment link. Only text customers who gave you their number for billing, and keep a copy of every invoice you send.</p>
 
-<p>Customers who book by text often prefer to pay by text too. A text gets read within minutes, while an email can sit unopened for days. This guide shows how to send an invoice by text message step by step on iPhone and Android, when to attach a PDF and when to send a link, what to write, the consent rules that apply to business texts in the US, and the mistakes that stop invoices from being delivered or paid.</p>
+<p>Customers who book by text often prefer to pay by text too. A text gets read within minutes, while an email can sit unopened for days. This article shows how to send an invoice by text message step by step on iPhone and Android, when to attach a PDF and when to send a link, what to write, the consent rules that apply to business texts in the US, and the mistakes that stop invoices from being delivered or paid.</p>
 
 <h2>Can you send an invoice by text message?</h2>
 
@@ -221,7 +221,7 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
       "How to send an invoice on WhatsApp: share a PDF, use WhatsApp Business tools, add payment links by country, message templates and privacy tips for small firms.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "digital-khata-vs-invoice-app",
       "how-to-send-an-invoice-by-text",
@@ -263,9 +263,9 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To send an invoice on WhatsApp, create the invoice as a PDF, open the customer's chat, tap the attachment icon, choose Document and select the PDF. Add a short message with the invoice number, amount, due date and a payment link or bank details. The free WhatsApp Business app adds labels, quick replies and a business profile.</p>
+<p>To send an invoice on WhatsApp, create the invoice as a PDF, open the customer's chat, tap the attachment icon, choose Document and select the PDF. Add a short message with the invoice number, amount, due date and a payment link or bank details. The free WhatsApp Business app adds labels, quick replies and a business profile.</p>
 
-<p>In much of the world, WhatsApp is how customers talk to small businesses, from tailors in Lagos and tutors in Karachi to builders in Madrid and freelancers working with clients abroad. Sending invoices where the conversation already happens gets them opened and paid faster. This guide covers how to send an invoice on WhatsApp step by step, what WhatsApp Business adds, how payment links work in different countries, message templates, privacy, and common mistakes.</p>
+<p>In much of the world, WhatsApp is how customers talk to small businesses, from tailors in Lagos and tutors in Karachi to builders in Madrid and freelancers working with clients abroad. Sending invoices where the conversation already happens gets them opened and paid faster. This page covers how to send an invoice on WhatsApp step by step, what WhatsApp Business adds, how payment links work in different countries, message templates, privacy, and common mistakes.</p>
 
 <h2>Can you send an invoice through WhatsApp?</h2>
 
@@ -439,7 +439,7 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
       "How to invoice the federal government in 2026: SAM.gov registration, IPP and PIEE/WAWF steps, proper invoice rules, Prompt Payment Act interest and an example.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["duns-number", "prompt-payment-act", "three-way-match", "e-invoicing-guide"],
     faqs: [
@@ -477,9 +477,9 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To invoice the federal government, register your business in SAM.gov to get a Unique Entity ID and set up electronic payment, then submit a proper invoice through the system named in your contract, usually Treasury's Invoice Processing Platform (IPP) for civilian agencies or PIEE/WAWF for the Department of Defense. Payment is generally due 30 days after a proper invoice is received.</p>
+<p>To invoice the federal government, register your business in SAM.gov to get a Unique Entity ID and set up electronic payment, then submit a proper invoice through the system named in your contract, usually Treasury's Invoice Processing Platform (IPP) for civilian agencies or PIEE/WAWF for the Department of Defense. Payment is generally due 30 days after a proper invoice is received.</p>
 
-<p>Winning a government contract is the hard part. Getting paid should be routine, but first-time contractors often lose weeks to rejected invoices, expired registrations or the wrong portal. This guide explains how to invoice the federal government in 2026: registration, which invoicing system to use, what makes a proper invoice under the Federal Acquisition Regulation (FAR), how Prompt Payment Act interest works, a worked example and the mistakes that delay payment. This is general information, not legal advice; your contract's terms control.</p>
+<p>Winning a government contract is the hard part. Getting paid should be routine, but first-time contractors often lose weeks to rejected invoices, expired registrations or the wrong portal. This article explains how to invoice the federal government in 2026: registration, which invoicing system to use, what makes a proper invoice under the Federal Acquisition Regulation (FAR), how Prompt Payment Act interest works, a worked example and the mistakes that delay payment. This is general information, not legal advice; your contract's terms control.</p>
 
 <h2>What do you need before invoicing the federal government?</h2>
 
@@ -628,7 +628,7 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
       "How contractors bill an insurance company for repairs: scope of loss, ACV vs RCV, supplements, direction to pay, deductibles and a worked roof claim example.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "roofing-invoice-template",
       "water-damage-restoration-invoice-template",
@@ -669,9 +669,9 @@ export const GUIDES_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To bill an insurance company for repairs, base your invoice on the adjuster's scope of loss, invoice the property owner (or the insurer if the owner signs a valid direction to pay), show the replacement cost, the deductible the owner pays and insurance payments received, submit supplements for missed items with photos, and send a final invoice to release recoverable depreciation.</p>
+<p>To bill an insurance company for repairs, base your invoice on the adjuster's scope of loss, invoice the property owner (or the insurer if the owner signs a valid direction to pay), show the replacement cost, the deductible the owner pays and insurance payments received, submit supplements for missed items with photos, and send a final invoice to release recoverable depreciation.</p>
 
-<p>Insurance work can keep a roofing, restoration or general contracting business busy for months after a storm. It also brings paperwork most contractors never see on private jobs: adjuster estimates, depreciation holdbacks, mortgage company endorsements and supplements. This guide explains how insurance repair billing works, who pays what, how to structure the invoice, a worked roof example with real numbers and the mistakes that leave contractors unpaid or in legal trouble. It is general information, not legal or insurance advice; rules vary by state and policy.</p>
+<p>Insurance work can keep a roofing, restoration or general contracting business busy for months after a storm. It also brings paperwork most contractors never see on private jobs: adjuster estimates, depreciation holdbacks, mortgage company endorsements and supplements. The article below explains how insurance repair billing works, who pays what, how to structure the invoice, a worked roof example with real numbers and the mistakes that leave contractors unpaid or in legal trouble. It is general information, not legal or insurance advice; rules vary by state and policy.</p>
 
 <h2>Who pays the contractor on an insurance claim?</h2>
 

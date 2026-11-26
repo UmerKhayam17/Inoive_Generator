@@ -8,7 +8,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "Free commercial invoice template guide for exports: every field customs expects, HS codes, Incoterms, a worked example and mistakes that delay shipments.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customs-invoice",
       "eori-number",
@@ -63,9 +63,9 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A commercial invoice template is a pre-built layout for the export document that customs uses to identify, value and tax your goods. It must show the exporter and importer, a full description of each item with its HS code, country of origin, quantity, unit value and currency, the Incoterms of sale, package weights, and a signed declaration that the information is true. Fill it in for every international shipment and send it with the goods and to the buyer.</p>
+<p>A commercial invoice template is a pre-built layout for the export document that customs uses to identify, value and tax your goods. It must show the exporter and importer, a full description of each item with its HS code, country of origin, quantity, unit value and currency, the Incoterms of sale, package weights, and a signed declaration that the information is true. Fill it in for every international shipment and send it with the goods and to the buyer.</p>
 
-<p>This guide walks through every field a commercial invoice template needs, explains HS codes and Incoterms in plain English, and shows a fully worked example. You can build the document in our <a href="/invoice-generator">free invoice generator</a> by adding the customs details to your line descriptions and notes, then downloading a PDF to print and sign.</p>
+<p>What follows walks through every field a commercial invoice template needs, explains HS codes and Incoterms in plain English, and shows a fully worked example. You can build the document in our <a href="/invoice-generator">free invoice generator</a> by adding the customs details to your line descriptions and notes, then downloading a PDF to print and sign.</p>
 
 <h2>What is a commercial invoice?</h2>
 <p>A commercial invoice is the bill of sale for goods crossing a border. It does two jobs at once: it tells the buyer how much they owe, and it tells customs at the destination what is in the box, what it is worth, where it was made and who is responsible for it. Customs officers use those details to classify the goods, calculate duties and import taxes, and decide whether any restrictions apply.</p>
@@ -131,7 +131,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <li><strong>Sign, export to PDF and distribute.</strong> Print and sign the declaration, attach copies to the shipment as your carrier requires, and email a copy to the buyer with your <a href="/blog/bank-details-on-invoice">bank details for international payment</a>.</li>
 </ol>
 
-<h2>Common commercial invoice mistakes</h2>
+<h2>Commercial billing errors that delay payment</h2>
 <ul>
 <li><strong>Vague descriptions</strong> such as "parts", "gifts" or "merchandise" that cannot be classified.</li>
 <li><strong>Undervaluing goods</strong> to reduce duties. Customs can reassess the value, apply penalties and seize goods; declare the real transaction value.</li>
@@ -148,7 +148,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 
 <p>A commercial invoice usually travels with a packing list. Our guide to <a href="/blog/packing-slip-vs-invoice">packing slips vs invoices</a> shows how the two documents differ.</p>
 
-<h2>Create your commercial invoice now</h2>
+<h2>Create your commercial invoice</h2>
 <p>Open the <a href="/invoice-generator">invoice generator</a>, choose the Corporate or Classic layout, add your exporter, importer and customs details, and download a clean PDF commercial invoice ready to sign and ship.</p>
 `,
   },
@@ -159,7 +159,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "What is a sales invoice? Learn what it includes, how it differs from a purchase invoice, bill or receipt, and see a worked example you can copy in 2026.",
     category: "invoicing-basics",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "retail-invoice-format",
       "purchase-invoice-vs-sales-invoice",
@@ -211,7 +211,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A sales invoice is the document a seller issues to a buyer to request payment for goods or services that have been supplied. It lists what was sold, the quantity and price, any tax, the total due, the payment terms and the due date. For the seller it records revenue and money owed; for the buyer, the same document is recorded as a purchase invoice.</p>
+<p>A sales invoice is the document a seller issues to a buyer to request payment for goods or services that have been supplied. It lists what was sold, the quantity and price, any tax, the total due, the payment terms and the due date. For the seller it records revenue and money owed; for the buyer, the same document is recorded as a purchase invoice.</p>
 
 <p>This article explains what a sales invoice must include, how it differs from similar documents, how it is recorded in your books, and walks through a worked example. When you are ready, you can create a sales invoice in minutes with our <a href="/invoice-generator">free invoice generator</a> and download it as a PDF.</p>
 
@@ -322,7 +322,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "Debit note vs credit note explained: who issues each, how they change the amount owed and tax, accounting entries, and worked examples for buyers and sellers.",
     category: "comparisons",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["goods-return-note-format", "credit-note-guide", "how-to-correct-an-invoice", "invoice-dispute"],
     faqs: [
       {
@@ -367,7 +367,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In a debit note vs credit note comparison, the key difference is direction: a credit note reduces the amount owed on an invoice, while a debit note increases it (when issued by the seller) or requests a reduction (when issued by the buyer). A seller issues a credit note for returns, overcharges or discounts, and a debit note for undercharges or extra costs. Both reference the original invoice rather than editing it.</p>
+<p>In a debit note vs credit note comparison, the key difference is direction: a credit note reduces the amount owed on an invoice, while a debit note increases it (when issued by the seller) or requests a reduction (when issued by the buyer). A seller issues a credit note for returns, overcharges or discounts, and a debit note for undercharges or extra costs. Both reference the original invoice rather than editing it.</p>
 
 <p>This comparison covers who issues each document, how each affects the balance and tax, the accounting entries and worked examples. If you only need the basics of credits, our dedicated <a href="/blog/credit-note-guide">credit note guide</a> goes deeper. To issue a replacement or follow-up invoice, use our <a href="/invoice-generator">free invoice generator</a>.</p>
 
@@ -462,7 +462,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "How to set an invoice due date, calculate Net 15, Net 30 and EOM terms, and understand invoice date vs due date, with examples and default legal rules.",
     category: "invoicing-basics",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-date-vs-due-date",
       "invoice-payment-terms",
@@ -512,7 +512,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice due date is the specific calendar date by which your customer must pay. It is calculated from the invoice date using your agreed payment terms: an invoice dated 22 October 2026 on Net 30 terms is due on 21 November 2026. Always print the actual date on the invoice, not just "Net 30", so there is no room for interpretation.</p>
+<p>An invoice due date is the specific calendar date by which your customer must pay. It is calculated from the invoice date using your agreed payment terms: an invoice dated 22 October 2026 on Net 30 terms is due on 21 November 2026. Always print the actual date on the invoice, not just "Net 30", so there is no room for interpretation.</p>
 
 <p>Below you will find how invoice date and due date differ, how to calculate due dates for the most common terms, what happens when no date is agreed, and how to choose a due date that gets you paid on time. Our <a href="/invoice-generator">free invoice generator</a> lets you set both dates and shows them clearly at the top of every invoice.</p>
 
@@ -608,7 +608,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "How to create a deposit invoice for an advance payment: what to include, how much to ask for, tax timing, and how to deduct the deposit on the final invoice.",
     category: "invoicing-basics",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cash-in-advance-payment-terms",
       "artist-commission-invoice-template",
@@ -660,9 +660,9 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A deposit invoice is an invoice for part of the agreed price, issued before work starts or goods are delivered, to secure the booking and cover early costs. It should reference the quote or contract, show the full project value, the deposit percentage and amount, and the due date. When the job is done, the final invoice lists the full value and subtracts the deposit already paid.</p>
+<p>A deposit invoice is an invoice for part of the agreed price, issued before work starts or goods are delivered, to secure the booking and cover early costs. It should reference the quote or contract, show the full project value, the deposit percentage and amount, and the due date. When the job is done, the final invoice lists the full value and subtracts the deposit already paid.</p>
 
-<p>This guide covers when to ask for a deposit, what to put on a deposit invoice (also called an advance payment invoice), how tax usually works, and a worked example from deposit to final bill. You can produce both documents with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The article below covers when to ask for a deposit, what to put on a deposit invoice (also called an advance payment invoice), how tax usually works, and a worked example from deposit to final bill. You can produce both documents with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>When to use a deposit invoice</h2>
 <p>A deposit protects you from cancellations and funds costs you incur before the customer pays in full. It is common when:</p>
@@ -776,7 +776,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "Learn what an itemized invoice is, what each line item should show, how detailed to be, and see a worked itemized invoice example with labor, parts and tax.",
     category: "invoicing-basics",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "hospital-bill-format",
       "rush-fee",
@@ -829,9 +829,9 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An itemized invoice is an invoice that breaks the total into separate line items, each showing a description, quantity, unit price and line amount, with taxes and fees listed individually. It lets the customer see exactly what they are paying for and approve the bill quickly. Use an itemized invoice whenever a job involves more than one product, service, or labor charge.</p>
+<p>An itemized invoice is an invoice that breaks the total into separate line items, each showing a description, quantity, unit price and line amount, with taxes and fees listed individually. It lets the customer see exactly what they are paying for and approve the bill quickly. Use an itemized invoice whenever a job involves more than one product, service, or labor charge.</p>
 
-<p>This guide explains what belongs on each line, how itemized and summary invoices compare, how detailed to be, and includes a worked example with labor, parts and tax. Our <a href="/invoice-generator">free invoice generator</a> calculates every line total and the grand total automatically, so itemizing takes seconds rather than adding risk.</p>
+<p>This article explains what belongs on each line, how itemized and summary invoices compare, how detailed to be, and includes a worked example with labor, parts and tax. Our <a href="/invoice-generator">free invoice generator</a> calculates every line total and the grand total automatically, so itemizing takes seconds rather than adding risk.</p>
 
 <h2>What is an itemized invoice?</h2>
 <p>Every invoice has line items, but an itemized invoice uses them properly: one line per distinct thing you charge for. A plumber's invoice that says "Repair work: $448.70" is a lump-sum invoice. One that lists labor hours, the faucet, the supply lines and the consumables separately, with tax applied correctly, is itemized.</p>
@@ -934,7 +934,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "What a statement of account is, how it differs from an invoice, what to include, and a worked example with payments, credits and an aging summary.",
     category: "invoicing-basics",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "account-statement-email-template",
       "invoice-vs-statement",
@@ -987,9 +987,9 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A statement of account is a summary document that lists every invoice, payment and credit for one customer over a period, with a running balance and the total currently owed. Unlike an invoice, it doesn't bill for new work; it reconciles what has already been billed and paid. Businesses usually send one monthly to customers who buy on credit.</p>
+<p>A statement of account is a summary document that lists every invoice, payment and credit for one customer over a period, with a running balance and the total currently owed. Unlike an invoice, it doesn't bill for new work; it reconciles what has already been billed and paid. Businesses usually send one monthly to customers who buy on credit.</p>
 
-<p>This guide compares a statement of account with an invoice, lists what to include, shows a worked example with an aging summary, and explains when and how to send one. The invoices themselves can be created in our <a href="/invoice-generator">free invoice generator</a>; the statement then pulls those invoices together.</p>
+<p>The article below compares a statement of account with an invoice, lists what to include, shows a worked example with an aging summary, and explains when and how to send one. The invoices themselves can be created in our <a href="/invoice-generator">free invoice generator</a>; the statement then pulls those invoices together.</p>
 
 <h2>Statement of account vs invoice</h2>
 <table><thead><tr><th></th><th>Invoice</th><th>Statement of account</th></tr></thead><tbody>
@@ -1101,7 +1101,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "Get a free blank invoice template you can print or fill in online. See the fields to include, how to complete it by hand, and print tips for clean results.",
     category: "design-templates",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-maker-vs-template",
       "how-to-fill-out-an-invoice",
@@ -1151,7 +1151,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A blank invoice template is an empty, pre-formatted invoice with labeled spaces for your business details, client details, invoice number, dates, line items, totals and payment terms. You can print it and fill it in by hand, or fill it in on screen and download a PDF. A good printable template keeps the layout simple, leaves enough room for line items and works in black and white.</p>
+<p>A blank invoice template is an empty, pre-formatted invoice with labeled spaces for your business details, client details, invoice number, dates, line items, totals and payment terms. You can print it and fill it in by hand, or fill it in on screen and download a PDF. A good printable template keeps the layout simple, leaves enough room for line items and works in black and white.</p>
 
 <p>Below you will find the fields every blank invoice should have, a layout you can copy, how to fill it in by hand without mistakes, and tips for printing. If you would rather fill in the blanks on screen and have the maths done for you, our <a href="/invoice-generator">free invoice generator</a> works like a fillable blank invoice that exports to PDF.</p>
 
@@ -1263,7 +1263,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       "How to correct an invoice mistake the right way: when to void, credit or reissue, how to fix overcharges and undercharges, with an example and client email.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "apology-email-wrong-invoice",
       "backdating-invoices",
@@ -1314,9 +1314,9 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To correct an invoice, don't edit or delete the original once it has been sent. If you overcharged or billed the wrong client, issue a credit note that references the original invoice and, if needed, a new corrected invoice with its own number. If you undercharged, issue a supplementary invoice or debit note for the difference. Then email the client with a short explanation and the updated amount due.</p>
+<p>To correct an invoice, don't edit or delete the original once it has been sent. If you overcharged or billed the wrong client, issue a credit note that references the original invoice and, if needed, a new corrected invoice with its own number. If you undercharged, issue a supplementary invoice or debit note for the difference. Then email the client with a short explanation and the updated amount due.</p>
 
-<p>This guide shows how to correct an invoice for each type of mistake, with a decision table, step-by-step process, worked example and an email you can adapt. Corrected and replacement invoices can be created in our <a href="/invoice-generator">free invoice generator</a> in a few minutes.</p>
+<p>This article shows how to correct an invoice for each type of mistake, with a decision table, step-by-step process, worked example and an email you can adapt. Corrected and replacement invoices can be created in our <a href="/invoice-generator">free invoice generator</a> in a few minutes.</p>
 
 <h2>Why you shouldn't just edit the original invoice</h2>
 <p>An invoice is a financial record. Once your client has received it, they may have entered it into their accounts payable system, scheduled payment or reclaimed tax on it. If you quietly change the amount and resend it with the same number, the two sets of records no longer match, and tax authorities and auditors expect to see a clear trail of what was issued and how it was adjusted.</p>

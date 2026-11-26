@@ -8,7 +8,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "How to send an invoice on PayPal step by step, what PayPal invoice fees cost in the US, worked fee examples, and when to attach your own PDF invoice.",
     category: "payments",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "paypal-goods-and-services-vs-friends-and-family",
       "paypal-fees",
@@ -59,9 +59,9 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To send a PayPal invoice, log in to a PayPal business account, open the invoicing section, add your client's email, enter line items, tax and a due date, then click send. PayPal emails the client a link to pay by PayPal, card or bank. Sending is free; you pay a fee only when the invoice is paid, and US rates currently start at 1% for bank payments.</p>
+<p>To send a PayPal invoice, log in to a PayPal business account, open the invoicing section, add your client's email, enter line items, tax and a due date, then click send. PayPal emails the client a link to pay by PayPal, card or bank. Sending is free; you pay a fee only when the invoice is paid, and US rates currently start at 1% for bank payments.</p>
 
-<p>A PayPal invoice is convenient when your client already uses PayPal or wants to pay by card. It is less convenient when their accounts team wants a formal invoice with your tax ID, PO number and detailed terms. This guide covers how to send an invoice on PayPal, what the fees look like on a real job, and when to pair it with your own PDF built in our <a href="/invoice-generator?template=modern">free invoice generator</a>.</p>
+<p>A PayPal invoice is convenient when your client already uses PayPal or wants to pay by card. It is less convenient when their accounts team wants a formal invoice with your tax ID, PO number and detailed terms. This page covers how to send an invoice on PayPal, what the fees look like on a real job, and when to pair it with your own PDF built in our <a href="/invoice-generator?template=modern">free invoice generator</a>.</p>
 
 <h2>How to send an invoice on PayPal, step by step</h2>
 <p>PayPal moves its menus around from time to time, so the labels below may differ slightly in your account. The steps themselves have stayed the same for years.</p>
@@ -145,7 +145,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "How Stripe invoices work, what Stripe Invoicing costs on top of card fees, how the hosted invoice page works, and when a free invoice plus a payment link is enough.",
     category: "payments",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "stripe-fees",
       "stripe-vs-paypal",
@@ -197,9 +197,9 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A Stripe invoice is a bill you create in the Stripe Dashboard or API that the customer pays on a Stripe-hosted page by card, bank debit or other methods. Stripe Invoicing adds a fee per paid invoice (0.4% on Starter, 0.5% on Plus at the time of writing) on top of standard payment fees, such as 2.9% + 30¢ for US cards.</p>
+<p>A Stripe invoice is a bill you create in the Stripe Dashboard or API that the customer pays on a Stripe-hosted page by card, bank debit or other methods. Stripe Invoicing adds a fee per paid invoice (0.4% on Starter, 0.5% on Plus at the time of writing) on top of standard payment fees, such as 2.9% + 30¢ for US cards.</p>
 
-<p>Stripe is one of the most capable payment platforms around, and its invoicing product is strong for businesses that bill at volume or need automation. For a freelancer sending a few invoices a month, though, you may get the same result by making a <strong>Stripe invoice</strong> alternative yourself: a PDF from our <a href="/invoice-generator?template=startup">free invoice generator</a> with a Stripe Payment Link on it. This guide explains both routes and what each costs.</p>
+<p>Stripe is one of the most capable payment platforms around, and its invoicing product is strong for businesses that bill at volume or need automation. For a freelancer sending a few invoices a month, though, you may get the same result by making a <strong>Stripe invoice</strong> alternative yourself: a PDF from our <a href="/invoice-generator?template=startup">free invoice generator</a> with a Stripe Payment Link on it. This page explains both routes and what each costs.</p>
 
 <h2>What is a Stripe invoice?</h2>
 <p>Stripe Invoicing lets you create invoices from the Stripe Dashboard, from the mobile app, or through the API. Each invoice has a customer, line items, tax, a due date and a unique number. When you finalize it, Stripe can email it to the customer, and every invoice gets a <strong>hosted invoice page</strong>: a secure web page with the invoice details, a downloadable PDF and a pay button.</p>
@@ -296,7 +296,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "Can you send a Venmo invoice, Zelle invoice or Cash App invoice? What each app really offers businesses, current fees, buyer protection and 1099-K tax rules.",
     category: "payments",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "zelle-business-limits",
       "venmo-business-fees",
@@ -347,9 +347,9 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Zelle has no invoicing feature, so you send your own invoice and list your Zelle details on it. Venmo has no full invoice tool either, but a Venmo business profile lets you request and accept payments for 1.9% + $0.10. Cash App business accounts also take a fee per payment. In every case, a proper invoice with a payment link or handle works best.</p>
+<p>Zelle has no invoicing feature, so you send your own invoice and list your Zelle details on it. Venmo has no full invoice tool either, but a Venmo business profile lets you request and accept payments for 1.9% + $0.10. Cash App business accounts also take a fee per payment. In every case, a proper invoice with a payment link or handle works best.</p>
 
-<p>Clients love paying with apps they already use, and many small businesses get asked "can I just Venmo you?" every week. The catch is that these apps were built for paying friends, not for billing. This guide explains what a <strong>Venmo invoice</strong>, <strong>Zelle invoice</strong> or <strong>Cash App invoice</strong> really looks like in practice, what each costs you, and how to keep tidy records. You can create the invoice itself in our <a href="/invoice-generator?template=minimal">free invoice generator</a> and add your app details to the payment section.</p>
+<p>Clients love paying with apps they already use, and many small businesses get asked "can I just Venmo you?" every week. The catch is that these apps were built for paying friends, not for billing. The article below explains what a <strong>Venmo invoice</strong>, <strong>Zelle invoice</strong> or <strong>Cash App invoice</strong> really looks like in practice, what each costs you, and how to keep tidy records. You can create the invoice itself in our <a href="/invoice-generator?template=minimal">free invoice generator</a> and add your app details to the payment section.</p>
 
 <h2>Can you invoice through Venmo, Zelle or Cash App?</h2>
 <table><thead><tr><th></th><th>Venmo</th><th>Zelle</th><th>Cash App</th></tr></thead><tbody>
@@ -445,7 +445,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "Current Square invoice fees in the US for cards, card on file, ACH and Afterpay on Square Free and Plus, with worked examples and tips to pay less per invoice.",
     category: "payments",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "venmo-business-fees",
       "stripe-invoicing-guide",
@@ -495,9 +495,9 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Square invoice fees in the US are 3.3% + 30¢ for card payments on Square Free and 2.9% + 30¢ on Square Plus. Card on file is 3.5% + 15¢, ACH bank transfer is 1% with a $1 minimum (capped at $10 on Plus), and Afterpay is 6% + 30¢. Sending invoices is free; you pay when the customer pays.</p>
+<p>Square invoice fees in the US are 3.3% + 30¢ for card payments on Square Free and 2.9% + 30¢ on Square Plus. Card on file is 3.5% + 15¢, ACH bank transfer is 1% with a $1 minimum (capped at $10 on Plus), and Afterpay is 6% + 30¢. Sending invoices is free; you pay when the customer pays.</p>
 
-<p>Square Invoices is popular with local service businesses because it ties invoicing to the same account as a card reader and point of sale. Before you rely on it, it's worth knowing exactly what each payment method costs. This guide breaks down current <strong>Square invoice fees</strong>, shows the maths on a real invoice, and explains when it makes sense to send your own invoice from our <a href="/invoice-generator?template=classic">free invoice generator</a> with Square as just one payment option.</p>
+<p>Square Invoices is popular with local service businesses because it ties invoicing to the same account as a card reader and point of sale. Before you rely on it, it's worth knowing exactly what each payment method costs. The article below breaks down current <strong>Square invoice fees</strong>, shows the maths on a real invoice, and explains when it makes sense to send your own invoice from our <a href="/invoice-generator?template=classic">free invoice generator</a> with Square as just one payment option.</p>
 
 <h2>Square invoice fees in the US (October 2026)</h2>
 <p>These rates come from <a href="https://squareup.com/help/us/en/article/5068" target="_blank" rel="noopener noreferrer">Square's US help center article on processing fees</a>, checked on 23 October 2026.</p>
@@ -592,7 +592,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "Wise vs Payoneer for freelancers: how each charges to receive and convert money, receiving accounts, marketplace support, and availability in Pakistan and India.",
     category: "payments",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "payoneer-fees",
       "revolut-business-vs-wise",
@@ -644,7 +644,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the Wise vs Payoneer choice, Wise usually wins on exchange rates because it converts at the mid-market rate and charges a visible fee, while Payoneer wins on marketplace integration, especially with Fiverr, Upwork and Amazon. Availability matters most: Payoneer works for freelancers in Pakistan and India, while Wise is limited for Pakistan residents.</p>
+<p>In the Wise vs Payoneer choice, Wise usually wins on exchange rates because it converts at the mid-market rate and charges a visible fee, while Payoneer wins on marketplace integration, especially with Fiverr, Upwork and Amazon. Availability matters most: Payoneer works for freelancers in Pakistan and India, while Wise is limited for Pakistan residents.</p>
 
 <p>Both services let freelancers and small businesses receive money from foreign clients through local account details instead of costly international wires. They charge in different ways, and they serve different countries better. This comparison covers fees, receiving accounts and availability, and how to set up invoices for either. You can create an invoice with your Wise or Payoneer details in our <a href="/invoice-generator?template=corporate">free invoice generator</a>.</p>
 
@@ -736,7 +736,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "How to receive payment from abroad in Pakistan as a freelancer: bank remittances, PRC, Payoneer, Wise limits, PayPal status, foreign currency retention and tax.",
     category: "payments",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "pseb-registration-freelancers",
@@ -789,9 +789,9 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To receive payment from abroad in Pakistan, most freelancers use a bank wire into their own Pakistani bank account, Payoneer for marketplace and client payments, or a remittance service the client uses to send PKR. PayPal is not available to Pakistan residents. Routing income through banking channels and keeping each PRC matters for the reduced tax rate on IT export income.</p>
+<p>To receive payment from abroad in Pakistan, most freelancers use a bank wire into their own Pakistani bank account, Payoneer for marketplace and client payments, or a remittance service the client uses to send PKR. PayPal is not available to Pakistan residents. Routing income through banking channels and keeping each PRC matters for the reduced tax rate on IT export income.</p>
 
-<p>Getting paid by a client in the US, UK or Gulf is easy once you have the right set-up, and expensive or risky when you don't. This guide explains each way to <strong>receive payment from abroad in Pakistan</strong>, what documentation your bank provides, how foreign currency retention works, and how export income is taxed. It also covers the invoice your client will expect: you can make one in PKR or USD with our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>.</p>
+<p>Getting paid by a client in the US, UK or Gulf is easy once you have the right set-up, and expensive or risky when you don't. The article below explains each way to <strong>receive payment from abroad in Pakistan</strong>, what documentation your bank provides, how foreign currency retention works, and how export income is taxed. It also covers the invoice your client will expect: you can make one in PKR or USD with our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>.</p>
 
 <h2>Your options at a glance</h2>
 <table><thead><tr><th>Method</th><th>Best for</th><th>Speed</th><th>Main costs</th><th>Documentation</th></tr></thead><tbody>
@@ -873,7 +873,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "How to download a Fiverr invoice or Upwork invoice, what each platform gives freelancers, when clients need your own invoice, and which tax records to keep.",
     category: "freelancing",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "upwork-fees",
       "upwork-vs-fiverr",
@@ -924,9 +924,9 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> On Fiverr, buyers get invoices from Fiverr, but sellers don't get invoices for completed orders; you download earnings statements and tax documents from the Earnings page instead. On Upwork, go to Reports and then Transaction History to view and download invoices and receipts. If a client needs an invoice with your details, you can create one that matches the platform payment.</p>
+<p>On Fiverr, buyers get invoices from Fiverr, but sellers don't get invoices for completed orders; you download earnings statements and tax documents from the Earnings page instead. On Upwork, go to Reports and then Transaction History to view and download invoices and receipts. If a client needs an invoice with your details, you can create one that matches the platform payment.</p>
 
-<p>Marketplace freelancers often get the same request from a client's accounts team: "Can you send us an invoice?" The answer depends on the platform, because a <strong>Fiverr invoice</strong> and an <strong>Upwork invoice</strong> work quite differently. This guide shows what each platform generates, where to download it, when your own invoice makes sense, and which records to keep for tax. You can build a matching invoice in our <a href="/invoice-generator?template=minimal">free invoice generator</a> when a client asks for one.</p>
+<p>Marketplace freelancers often get the same request from a client's accounts team: "Can you send us an invoice?" The answer depends on the platform, because a <strong>Fiverr invoice</strong> and an <strong>Upwork invoice</strong> work quite differently. The article below shows what each platform generates, where to download it, when your own invoice makes sense, and which records to keep for tax. You can build a matching invoice in our <a href="/invoice-generator?template=minimal">free invoice generator</a> when a client asks for one.</p>
 
 <h2>How Fiverr invoices work</h2>
 <p>Fiverr acts as the intermediary. The buyer pays Fiverr, and Fiverr issues the buyer an invoice for the order. According to <a href="https://help.fiverr.com/hc/en-us/articles/37554374533649-Invoices" target="_blank" rel="noopener noreferrer">Fiverr's help center article on invoices</a>, freelancers don't receive invoices for completed orders; they receive invoices only for Fiverr services they pay for, such as Seller Plus or Fiverr Ads. Fiverr's commission is withheld from your earnings before release, and Fiverr doesn't issue an invoice for that deduction.</p>
@@ -1025,7 +1025,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "A fair comparison of free invoicing software: Wave, Zoho Invoice, Invoice Ninja, PayPal, Square and a free invoice generator, with limits, fees and who each suits.",
     category: "comparisons",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "quickbooks-alternatives",
       "invoice-generator-vs-accounting-software",
@@ -1075,7 +1075,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The best free invoicing software depends on your volume. Wave is a strong pick for free invoicing plus bookkeeping, Zoho Invoice for a full-featured free invoicing app, Invoice Ninja for up to five clients or self-hosting, PayPal or Square if you want card payments built in, and a browser invoice generator for quick invoices with no account. Most charge for card payments.</p>
+<p>The best free invoicing software depends on your volume. Wave is a strong pick for free invoicing plus bookkeeping, Zoho Invoice for a full-featured free invoicing app, Invoice Ninja for up to five clients or self-hosting, PayPal or Square if you want card payments built in, and a browser invoice generator for quick invoices with no account. Most charge for card payments.</p>
 
 <p>"Free" means different things across invoicing tools. Some are free because they earn from payment processing, others limit clients or invoices, and some carry their brand on your invoices. This comparison of <strong>free invoicing software</strong> lays out what each option does well, where it falls short, and who it suits. It's based on each provider's published plans and pricing pages, checked in October 2026, not on hands-on testing, and prices change, so follow the links to confirm. We include our own <a href="/invoice-generator">free invoice generator</a> and are upfront about what it doesn't do.</p>
 
@@ -1183,7 +1183,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "Looking for an Invoice Simple alternative? Compare free and paid options, including Wave, Zoho Invoice, Invoice Ninja, Square and a no-signup invoice generator.",
     category: "comparisons",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "best-free-invoicing-software",
       "invoice2go-alternatives",
@@ -1208,7 +1208,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
       {
         q: "Is Invoice2go the same as Invoice Simple?",
-        a: "No. They are separate apps from different companies, although both are mobile-first invoicing tools aimed at tradespeople and small businesses. Invoice2go is owned by the payments company BILL. Both use paid subscription plans with different feature sets and limits. If you're comparing the two, check each one's current pricing page and invoice limits before deciding, or consider the free options in this guide.",
+        a: "No. They are separate apps from different companies, although both are mobile-first invoicing tools aimed at tradespeople and small businesses. Invoice2go is owned by the payments company BILL. Both use paid subscription plans with different feature sets and limits. If you're comparing the two, check each one's current pricing page and invoice limits before deciding, or consider the free options in this article.",
       },
       {
         q: "Which Invoice Simple alternatives can create estimates?",
@@ -1232,9 +1232,9 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The best Invoice Simple alternative depends on why you're switching. For a free app with reminders, try Zoho Invoice. For free invoicing plus bookkeeping, try Wave. For a handful of clients, Invoice Ninja's free plan. For card payments built in, Square or PayPal. For a quick PDF with no account, use a free browser invoice generator. Larger businesses may prefer FreshBooks or QuickBooks.</p>
+<p>The best Invoice Simple alternative depends on why you're switching. For a free app with reminders, try Zoho Invoice. For free invoicing plus bookkeeping, try Wave. For a handful of clients, Invoice Ninja's free plan. For card payments built in, Square or PayPal. For a quick PDF with no account, use a free browser invoice generator. Larger businesses may prefer FreshBooks or QuickBooks.</p>
 
-<p>Invoice Simple is a popular mobile-first invoicing app for tradespeople and freelancers, and it does the job it was built for: quick, good-looking invoices and estimates from your phone. People look for an <strong>Invoice Simple alternative</strong> mostly because of invoice limits on lower plans, subscription cost, or a need for bookkeeping. This guide compares seven options using each provider's published plans as of October 2026, not hands-on testing. Pricing changes often, so check the official pages. If you just need an invoice now, our <a href="/invoice-generator?template=classic">free invoice generator</a> needs no sign-up.</p>
+<p>Invoice Simple is a popular mobile-first invoicing app for tradespeople and freelancers, and it does the job it was built for: quick, good-looking invoices and estimates from your phone. People look for an <strong>Invoice Simple alternative</strong> mostly because of invoice limits on lower plans, subscription cost, or a need for bookkeeping. What follows compares seven options using each provider's published plans as of October 2026, not hands-on testing. Pricing changes often, so check the official pages. If you just need an invoice now, our <a href="/invoice-generator?template=classic">free invoice generator</a> needs no sign-up.</p>
 
 <h2>What Invoice Simple offers</h2>
 <p>Invoice Simple offers paid plans with a free trial. According to <a href="https://www.invoicesimple.com/pricing" target="_blank" rel="noopener noreferrer">Invoice Simple's pricing page</a>, its tiers have been named Essentials, Plus and Premium, with lower tiers capping invoices per month (Essentials at 3 and Plus at 10 per month in its published plan details) and Premium allowing unlimited invoices. Published prices have changed several times, so we don't quote them here.</p>
@@ -1332,7 +1332,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       "FreshBooks vs QuickBooks compared: 2026 US plan prices, client and user limits, invoicing and accounting features, and which one suits freelancers or growing firms.",
     category: "comparisons",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-create-invoice-in-freshbooks",
       "quickbooks-payments-fees",
@@ -1384,7 +1384,7 @@ export const PLATFORM_SOFTWARE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In FreshBooks vs QuickBooks, FreshBooks suits service freelancers and small agencies who want easy invoicing, time tracking and projects, with plans from $23 a month (US). QuickBooks Online suits businesses that need deeper accounting, inventory, more users or an accountant-friendly ledger, with plans from $38 a month plus a limited free plan. For low invoice volume, a free generator may be enough.</p>
+<p>In FreshBooks vs QuickBooks, FreshBooks suits service freelancers and small agencies who want easy invoicing, time tracking and projects, with plans from $23 a month (US). QuickBooks Online suits businesses that need deeper accounting, inventory, more users or an accountant-friendly ledger, with plans from $38 a month plus a limited free plan. For low invoice volume, a free generator may be enough.</p>
 
 <p>FreshBooks and QuickBooks are two of the most common names in small-business software, and they overlap more than they used to. FreshBooks started as invoicing software and grew into accounting; QuickBooks started as accounting and added invoicing. This comparison covers US pricing, features and who each suits, based on the official pricing pages in October 2026, not hands-on testing. If you only need to send an invoice today, our <a href="/invoice-generator?template=corporate">free invoice generator</a> does that without a subscription.</p>
 

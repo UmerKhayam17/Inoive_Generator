@@ -8,7 +8,7 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       "What does net 30 mean? Net 30 payment terms explained: how to count the 30 days, net 15/45/60 variants, when to offer them and invoice wording you can copy.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "net-15-payment-terms",
       "end-of-month-payment-terms",
@@ -51,9 +51,9 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Net 30 means the full invoice amount is due 30 calendar days after the invoice date. "Net" refers to the total after any agreed discounts or credits. If you issue an invoice dated October 29, 2026 on net 30 payment terms, payment is due by November 28, 2026. Variants such as net 15, net 45 and net 60 work the same way with a different number of days.</p>
+<p>Net 30 means the full invoice amount is due 30 calendar days after the invoice date. "Net" refers to the total after any agreed discounts or credits. If you issue an invoice dated October 29, 2026 on net 30 payment terms, payment is due by November 28, 2026. Variants such as net 15, net 45 and net 60 work the same way with a different number of days.</p>
 
-<p>Net 30 is the most common payment term in business-to-business invoicing in the US, and many buyers default to it whether or not you ask. This guide explains exactly what net 30 means, how to count the days, how it compares with net 15, net 45 and due on receipt, when it makes sense to offer it and how to word it on an invoice so customers pay on time.</p>
+<p>Net 30 is the most common payment term in business-to-business invoicing in the US, and many buyers default to it whether or not you ask. The article below explains exactly what net 30 means, how to count the days, how it compares with net 15, net 45 and due on receipt, when it makes sense to offer it and how to word it on an invoice so customers pay on time.</p>
 
 <h2>What does net 30 mean on an invoice?</h2>
 <p>On an invoice, "Net 30" is shorthand for "the net amount is payable within 30 days." It is a type of trade credit: you deliver the goods or services first and let the customer pay later. The word "net" matters. It means the amount after any discounts, credits or deposits already applied, which is normally the "Balance due" figure at the bottom of the invoice.</p>
@@ -191,7 +191,7 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       "2/10 net 30 explained: what it means, how to calculate the discount, the effective annual rate (about 37%) with a worked example, and invoice wording to copy.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["early-payment-discount", "net-30-payment-terms", "dynamic-discounting"],
     faqs: [
       {
@@ -228,9 +228,9 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> 2/10 net 30 is an early payment discount term. The buyer may deduct 2% from the invoice if they pay within 10 days of the invoice date; otherwise the full amount is due within 30 days. On a $10,000 invoice that means paying $9,800 by day 10 or $10,000 by day 30. For the buyer, that 2% is worth roughly 37% a year.</p>
+<p>2/10 net 30 is an early payment discount term. The buyer may deduct 2% from the invoice if they pay within 10 days of the invoice date; otherwise the full amount is due within 30 days. On a $10,000 invoice that means paying $9,800 by day 10 or $10,000 by day 30. For the buyer, that 2% is worth roughly 37% a year.</p>
 
-<p>The term looks cryptic, but it is one of the oldest and most widely used trade credit terms. Sellers use it to speed up cash flow; buyers use it to cut costs. This guide explains how to read 2/10 net 30, how to calculate the discount and its effective annual rate, when it makes sense to offer it, and exactly how to word it on an invoice.</p>
+<p>The term looks cryptic, but it is one of the oldest and most widely used trade credit terms. Sellers use it to speed up cash flow; buyers use it to cut costs. This post explains how to read 2/10 net 30, how to calculate the discount and its effective annual rate, when it makes sense to offer it, and exactly how to word it on an invoice.</p>
 
 <h2>What does 2/10 net 30 mean?</h2>
 <p>Read it left to right:</p>
@@ -391,7 +391,7 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       "Progress billing explained: how percent-complete and milestone billing work, schedule of values, retainage and change orders, with a worked invoice example.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sign-company-invoice-template",
       "construction-invoice-guide",
@@ -433,9 +433,9 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Progress billing is a way of invoicing a long project in stages instead of in one bill at the end. You either bill for the percentage of work completed in each period (percent-complete billing) or bill a set amount when a defined milestone is reached (milestone billing). Each progress invoice shows the contract value, work billed to date, any retainage and the amount due now.</p>
+<p>Progress billing is a way of invoicing a long project in stages instead of in one bill at the end. You either bill for the percentage of work completed in each period (percent-complete billing) or bill a set amount when a defined milestone is reached (milestone billing). Each progress invoice shows the contract value, work billed to date, any retainage and the amount due now.</p>
 
-<p>Progress billing is standard in construction, engineering and manufacturing, and increasingly common for agencies, developers and consultants working on large fixed-fee projects. It keeps cash flowing during the job and gives the customer clear checkpoints. This guide explains both methods, the documents involved (schedule of values, pay applications, change orders, retainage), a full worked example and the mistakes that delay progress payments.</p>
+<p>Progress billing is standard in construction, engineering and manufacturing, and increasingly common for agencies, developers and consultants working on large fixed-fee projects. It keeps cash flowing during the job and gives the customer clear checkpoints. This article explains both methods, the documents involved (schedule of values, pay applications, change orders, retainage), a full worked example and the mistakes that delay progress payments.</p>
 
 <h2>What is progress billing?</h2>
 <p>Progress billing (also called progress invoicing or interim billing) splits the total contract price into a series of invoices tied to work performed. Instead of carrying all costs until completion, the contractor or service provider gets paid as value is delivered. The customer, in turn, only pays for work they can see.</p>
@@ -584,7 +584,7 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       "Retainage explained: typical 5-10% rates, federal and state limits, how to show retainage on a progress invoice, and how to bill for its release, with examples.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "work-completion-certificate",
       "asphalt-paving-invoice-template",
@@ -627,9 +627,9 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Retainage (also called retention) is a percentage of each progress payment, usually 5% to 10%, that the project owner or general contractor holds back until the work is substantially or fully complete. It gives the payer leverage to make sure the job is finished properly. The contractor shows it as a deduction on each progress invoice and then bills for its release at the end.</p>
+<p>Retainage (also called retention) is a percentage of each progress payment, usually 5% to 10%, that the project owner or general contractor holds back until the work is substantially or fully complete. It gives the payer leverage to make sure the job is finished properly. The contractor shows it as a deduction on each progress invoice and then bills for its release at the end.</p>
 
-<p>For contractors and subcontractors, retainage can be a large part of profit sitting in someone else's bank account for months. Getting it right on every invoice, and knowing when and how to ask for it back, matters. This guide explains how retainage works, typical rates and legal limits, how to show it on a progress invoice and how to invoice for retainage release.</p>
+<p>For contractors and subcontractors, retainage can be a large part of profit sitting in someone else's bank account for months. Getting it right on every invoice, and knowing when and how to ask for it back, matters. This page explains how retainage works, typical rates and legal limits, how to show it on a progress invoice and how to invoice for retainage release.</p>
 
 <h2>What is retainage in construction?</h2>
 <p>Retainage is a contractual holdback. On each <a href="/blog/progress-billing">progress billing</a>, the customer pays the value of work completed minus a set percentage. The amounts held accumulate until a defined event, typically substantial completion, final completion or acceptance, when the balance is released.</p>
@@ -766,7 +766,7 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       "What is a billing cycle? Learn how billing cycles work, monthly vs weekly vs milestone cycles, anniversary vs calendar billing and how to set one for clients.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["recurring-invoices-guide", "prorated-invoice", "net-30-payment-terms"],
     faqs: [
       {
@@ -803,9 +803,9 @@ export const INVOICING_BASICS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A billing cycle is the regular interval at which a business invoices a customer, such as weekly, monthly, quarterly or annually. Each cycle has a billing period (the dates the invoice covers) and a billing date (the day the invoice is issued). Payment terms like net 30 then set how long the customer has to pay each invoice.</p>
+<p>A billing cycle is the regular interval at which a business invoices a customer, such as weekly, monthly, quarterly or annually. Each cycle has a billing period (the dates the invoice covers) and a billing date (the day the invoice is issued). Payment terms like net 30 then set how long the customer has to pay each invoice.</p>
 
-<p>If you have repeat clients, subscriptions or ongoing contracts, your billing cycle shapes your cash flow, your admin workload and how easy it is for clients to pay you. This guide explains what a billing cycle is, the main types, how it differs from payment terms, how to choose one for your clients and how to handle mid-cycle starts and changes.</p>
+<p>If you have repeat clients, subscriptions or ongoing contracts, your billing cycle shapes your cash flow, your admin workload and how easy it is for clients to pay you. This post explains what a billing cycle is, the main types, how it differs from payment terms, how to choose one for your clients and how to handle mid-cycle starts and changes.</p>
 
 <h2>What is a billing cycle?</h2>
 <p>A billing cycle is the repeating schedule of invoices for an ongoing relationship. It answers three questions:</p>

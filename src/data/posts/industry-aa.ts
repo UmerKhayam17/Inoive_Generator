@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       "Party rental invoice template for tents, tables, chairs and bounce houses: delivery fees, damage deposits, setup charges and a worked example with real totals.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "venue-hire-invoice-template",
       "equipment-rental-invoice-template",
@@ -50,9 +50,9 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A party rental invoice template is a bill for renting event equipment such as tents, tables, chairs, linens and bounce houses. It lists each item with quantity, rental period and price, then adds delivery, setup, teardown, any damage deposit, sales tax and the balance due after the booking deposit, with clear payment and return terms.</p>
+<p>A party rental invoice template is a bill for renting event equipment such as tents, tables, chairs, linens and bounce houses. It lists each item with quantity, rental period and price, then adds delivery, setup, teardown, any damage deposit, sales tax and the balance due after the booking deposit, with clear payment and return terms.</p>
 
-<p>Party rental companies bill differently from most service businesses. You hand valuable equipment to a customer for a day or a weekend, you drive it to the site, you may set it up, and you take it back afterward to check for stains, tears and missing pieces. A good party rental invoice reflects all of that: what was rented, for how long, where it went, what the customer has already paid, and what happens to the deposit. This guide covers what to include, how to price the common lines, a full worked example and the mistakes that cost rental companies money.</p>
+<p>Party rental companies bill differently from most service businesses. You hand valuable equipment to a customer for a day or a weekend, you drive it to the site, you may set it up, and you take it back afterward to check for stains, tears and missing pieces. A good party rental invoice reflects all of that: what was rented, for how long, where it went, what the customer has already paid, and what happens to the deposit. What follows covers what to include, how to price the common lines, a full worked example and the mistakes that cost rental companies money.</p>
 
 <h2>What is a party rental invoice?</h2>
 <p>A party rental invoice is a commercial document that requests payment for event equipment rented for a set period, plus related services such as delivery and installation. It works alongside two other documents:</p>
@@ -63,7 +63,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ul>
 <p>Many small rental businesses send one invoice at booking (for the deposit) and a final invoice before delivery. Others send a single invoice and record the deposit as a payment against it. Either works if the numbers are consistent. If you mostly rent tools or construction gear rather than event items, our <a href="/blog/equipment-rental-invoice-template">equipment rental invoice template</a> covers longer hire periods and meter-based billing.</p>
 
-<h2>What to include on a party rental invoice template</h2>
+<h2>Fields every party rental invoice needs</h2>
 <table><thead><tr><th>Section</th><th>What to show</th><th>Why it matters</th></tr></thead><tbody>
 <tr><td>Header</td><td>Business name, logo, phone, email, website, tax ID if required</td><td>Professional identity and contact for event-day issues</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, issue date, due date, quote or order reference</td><td>Tracking and matching payments</td></tr>
@@ -133,7 +133,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ul>
 <p>Rules change and differ by state and sometimes by city, so confirm with your state revenue department (for example, California's <a href="https://www.cdtfa.ca.gov/">Department of Tax and Fee Administration</a>). Local rates can add to the state rate, so use the rate for the event address, not your warehouse. This is general information, not tax advice. You can run the numbers with the <a href="/tools/sales-tax-calculator">sales tax calculator</a>.</p>
 
-<h2>How to create a party rental invoice step by step</h2>
+<h2>Filling in a party rental invoice, step by step</h2>
 <ol>
 <li><strong>Start from the accepted quote.</strong> Copy items, quantities and prices so the invoice matches what the customer agreed.</li>
 <li><strong>Add event details.</strong> Event address, date, delivery and pickup windows, on-site contact and any access notes (gate codes, stairs, surface type for staking).</li>
@@ -146,7 +146,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ol>
 <p>If you also plan events or work alongside planners, our <a href="/blog/event-planner-invoice-template">event planner invoice template</a> and <a href="/blog/wedding-planner-invoice-template">wedding planner invoice guide</a> show how they bill coordination fees separately from vendor rentals.</p>
 
-<h2>Common party rental invoicing mistakes</h2>
+<h2>Party rental invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Mixing the damage deposit into the rental total.</strong> It inflates the taxable amount and confuses refunds.</li>
 <li><strong>No rental window on the invoice.</strong> Without delivery and pickup times you cannot justify a late return or extra-day charge.</li>
@@ -157,7 +157,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 <li><strong>Forgetting inspection photos.</strong> Without photos taken at pickup, damage deductions are easy to dispute.</li>
 </ul>
 
-<h2>Party rental invoice checklist</h2>
+<h2>Before you send: party rental invoice checks</h2>
 <ul>
 <li>Invoice number, issue date and due date</li>
 <li>Customer, billing address and event address</li>
@@ -182,7 +182,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       "Photo booth invoice template for event rentals: bill packages, extra hours, unlimited prints, props, travel and deposits, with a worked example and checklist.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-photo-booth-business",
       "party-rental-invoice-template",
@@ -223,11 +223,11 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A photo booth invoice template bills an event client for a booth package, usually priced by operating hours, plus options such as unlimited prints, a digital gallery, props, a custom backdrop, an attendant, extra or idle hours, and travel. It records the retainer already paid, sales tax where it applies, and the balance due before or after the event.</p>
+<p>A photo booth invoice template bills an event client for a booth package, usually priced by operating hours, plus options such as unlimited prints, a digital gallery, props, a custom backdrop, an attendant, extra or idle hours, and travel. It records the retainer already paid, sales tax where it applies, and the balance due before or after the event.</p>
 
-<p>Photo booth businesses sell an experience, but the invoice still needs to be precise. Clients book months ahead, pay a retainer, add hours on the night and sometimes ask for prints for their guests that cost you paper and ink. A clear photo booth invoice lists the package, what it includes, every add-on and every payment so you get paid quickly and avoid disputes. This guide shows what to include, common pricing models, a worked example and the mistakes to avoid.</p>
+<p>Photo booth businesses sell an experience, but the invoice still needs to be precise. Clients book months ahead, pay a retainer, add hours on the night and sometimes ask for prints for their guests that cost you paper and ink. A clear photo booth invoice lists the package, what it includes, every add-on and every payment so you get paid quickly and avoid disputes. The article below shows what to include, common pricing models, a worked example and the mistakes to avoid.</p>
 
-<h2>What is a photo booth invoice?</h2>
+<h2>What a photo booth invoice covers</h2>
 <p>A photo booth invoice is a bill from a photo booth rental company or operator to an event host, planner or venue. It covers the booth hire for a defined period and the related services and products. Most bookings use a three-step document trail:</p>
 <ol>
 <li><strong>Quote or proposal</strong> with package options.</li>
@@ -236,7 +236,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ol>
 <p>If you are still building the business, our guide on <a href="/blog/how-to-start-a-photo-booth-business">how to start a photo booth business</a> covers equipment, packages and startup costs.</p>
 
-<h2>What should a photo booth invoice include?</h2>
+<h2>What to include on a photo booth invoice</h2>
 <table><thead><tr><th>Field</th><th>Example</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Name, logo, phone, email, website</td></tr>
 <tr><td>Invoice number and dates</td><td>PB-1027, issued Aug 1, due Sep 5</td></tr>
@@ -310,7 +310,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ul>
 <p>Itemize prints, digital products and services so you can apply tax line by line, and check your state revenue department's guidance. Our overview of <a href="/blog/sales-tax-on-services-by-state">sales tax on services by state</a> is a starting point, and you can calculate totals with the <a href="/tools/sales-tax-calculator">sales tax calculator</a>. This is general information, not tax advice.</p>
 
-<h2>How to create a photo booth invoice step by step</h2>
+<h2>Filling in a photo booth invoice, step by step</h2>
 <ol>
 <li><strong>Confirm the booking details.</strong> Event date, venue, operating hours, setup arrival time and on-site contact.</li>
 <li><strong>Write the package line in full.</strong> Booth type, hours, print size and quantity, gallery, props and attendant.</li>
@@ -322,7 +322,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 <li><strong>Send the PDF and set a reminder.</strong> Our <a href="/blog/payment-reminder-emails">payment reminder email templates</a> help if the balance is late.</li>
 </ol>
 
-<h2>Common mistakes on photo booth invoices</h2>
+<h2>Photo booth billing errors that delay payment</h2>
 <ul>
 <li><strong>Using package names without inclusions.</strong> "Gold Package, $995" invites disputes. List what is inside.</li>
 <li><strong>Not defining operating hours.</strong> If setup counts as event time, say so. If it does not, say that too.</li>
@@ -356,7 +356,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       "Screen printing invoice template: price per shirt by colors and quantity, screen setup fees, garments, 2XL upcharges and deposits, with a full worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-screen-printing-business",
       "embroidery-invoice-template",
@@ -401,11 +401,11 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A screen printing invoice template bills a customer for printed garments or items. It lists the blank garments by style, color and size, a per-print charge for each print location based on ink colors and quantity, one-time screen and art fees, extras such as 2XL+ upcharges or rush fees, sales tax, the deposit received and the balance due.</p>
+<p>A screen printing invoice template bills a customer for printed garments or items. It lists the blank garments by style, color and size, a per-print charge for each print location based on ink colors and quantity, one-time screen and art fees, extras such as 2XL+ upcharges or rush fees, sales tax, the deposit received and the balance due.</p>
 
-<p>Screen printing is a volume business with high setup costs. Every new design needs artwork prepared, a screen burned for each color and a press registered before the first shirt is printed. A good screen printing invoice makes those costs visible so the price per shirt makes sense, and it records the details that matter for reorders: the design, the ink colors and the screen numbers. This guide explains how to structure the invoice, how per-shirt pricing works, a worked example with real numbers, and the mistakes that eat into print shop margins.</p>
+<p>Screen printing is a volume business with high setup costs. Every new design needs artwork prepared, a screen burned for each color and a press registered before the first shirt is printed. A good screen printing invoice makes those costs visible so the price per shirt makes sense, and it records the details that matter for reorders: the design, the ink colors and the screen numbers. This page explains how to structure the invoice, how per-shirt pricing works, a worked example with real numbers, and the mistakes that eat into print shop margins.</p>
 
-<h2>What is a screen printing invoice?</h2>
+<h2>Screen printing invoices explained</h2>
 <p>A screen printing invoice is a bill from a print shop or independent printer to a customer for custom printed apparel or other items, such as tote bags, hoodies or posters. Unlike a simple product invoice, it combines three kinds of charges:</p>
 <ul>
 <li><strong>Goods</strong>: the blank garments, priced by style, color and size.</li>
@@ -414,7 +414,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ul>
 <p>Most shops send a quote first, then a deposit invoice once the customer approves the proof, then a final invoice at pickup or shipping. If you also run digital or offset printing, our <a href="/blog/printing-services-invoice-template">printing services invoice template</a> covers flyers, cards and large-format work. If you are setting up a shop, see our guide on <a href="/blog/how-to-start-a-screen-printing-business">how to start a screen printing business</a>.</p>
 
-<h2>What should a screen printing invoice include?</h2>
+<h2>Fields every screen printing invoice needs</h2>
 <table><thead><tr><th>Section</th><th>Details to include</th></tr></thead><tbody>
 <tr><td>Shop details</td><td>Business name, address, phone, email, sales tax permit number if your state requires it</td></tr>
 <tr><td>Invoice data</td><td>Invoice number, order or job number, issue date, due date, PO number</td></tr>
@@ -489,7 +489,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ul>
 <p>Shipping charges may be taxable or not depending on the state. The <a href="https://www.streamlinedsalestax.org/">Streamlined Sales Tax Governing Board</a> publishes resources for member states, and your state revenue department has the final word. This is general information, not tax advice. The <a href="/tools/sales-tax-calculator">sales tax calculator</a> helps you check totals.</p>
 
-<h2>How to create a screen printing invoice step by step</h2>
+<h2>Filling in a screen printing invoice, step by step</h2>
 <ol>
 <li><strong>Confirm the approved proof.</strong> Note the proof version, ink colors, print sizes and locations on the invoice.</li>
 <li><strong>Enter garments by size.</strong> One line per price group (S to XL, 2XL, 3XL), with brand, style and color.</li>
@@ -502,7 +502,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ol>
 <p>Use the same job number on the quote, proof, deposit invoice and final invoice. A consistent <a href="/blog/invoice-numbering-system">invoice numbering system</a> makes reorders and disputes far easier to handle.</p>
 
-<h2>Common screen printing invoicing mistakes</h2>
+<h2>Screen printing invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Not charging for the underbase.</strong> On dark garments it is an extra screen and pass. Count it.</li>
 <li><strong>Single price for all sizes.</strong> 2XL and larger blanks cost more; build in an upcharge.</li>
@@ -537,7 +537,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       "Embroidery invoice template with stitch count pricing, digitizing fees, garments, caps, names and 3D puff, plus a worked example and a checklist for shops.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "screen-printing-invoice-template",
       "alterations-tailoring-invoice-template",
@@ -578,11 +578,11 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An embroidery invoice template bills a customer for embroidered garments or items. It lists the blank items by style and size, an embroidery charge per piece based on stitch count and location, one-time digitizing fees, extras such as 3D puff, names or a small-order fee, sales tax, any deposit paid and the balance due.</p>
+<p>An embroidery invoice template bills a customer for embroidered garments or items. It lists the blank items by style and size, an embroidery charge per piece based on stitch count and location, one-time digitizing fees, extras such as 3D puff, names or a small-order fee, sales tax, any deposit paid and the balance due.</p>
 
-<p>Embroidery shops sell durable, premium decoration: logos on polos, caps, jackets and bags. Pricing is driven by stitch count rather than ink colors, and every new design needs digitizing before it can sew. Customers who are used to screen printing quotes often do not understand that. A clear embroidery invoice explains the price, records the design file and thread colors for reorders, and protects you when an expensive customer-supplied jacket is involved. This guide shows how to build one, with a worked example and a checklist.</p>
+<p>Embroidery shops sell durable, premium decoration: logos on polos, caps, jackets and bags. Pricing is driven by stitch count rather than ink colors, and every new design needs digitizing before it can sew. Customers who are used to screen printing quotes often do not understand that. A clear embroidery invoice explains the price, records the design file and thread colors for reorders, and protects you when an expensive customer-supplied jacket is involved. This article shows how to build one, with a worked example and a checklist.</p>
 
-<h2>What is an embroidery invoice?</h2>
+<h2>Embroidery invoices explained</h2>
 <p>An embroidery invoice is a bill from an embroidery business or decorator to a customer for embroidered products or embroidery services. It typically covers three types of charge:</p>
 <ul>
 <li><strong>Items</strong>: polos, caps, jackets, bags or towels supplied by the shop.</li>
@@ -591,7 +591,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ul>
 <p>For small jobs, one invoice at pickup is fine. For larger corporate or team orders, shops usually send a deposit invoice at approval and a final invoice on delivery. Our guide to <a href="/blog/deposit-invoice">deposit invoices</a> explains how to bill and credit that first payment.</p>
 
-<h2>What should an embroidery invoice include?</h2>
+<h2>Fields every embroidery invoice needs</h2>
 <table><thead><tr><th>Section</th><th>What to include</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Name, logo, address, phone, email, sales tax permit number if required</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, job number, issue date, due date, customer PO</td></tr>
@@ -677,7 +677,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ul>
 <p>Your state revenue department has the final rules, and the IRS <a href="https://www.irs.gov/businesses/small-businesses-self-employed">small business and self-employed center</a> covers the federal income tax side of running a shop. This is general information, not tax advice.</p>
 
-<h2>How to create an embroidery invoice step by step</h2>
+<h2>Filling in an embroidery invoice, step by step</h2>
 <ol>
 <li><strong>Get the design approved.</strong> Record the sew-out or proof approval date, stitch count, size and thread colors.</li>
 <li><strong>List items by size and color</strong>, with brand and style numbers.</li>
@@ -689,7 +689,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 <li><strong>Add terms</strong> on customer-supplied goods, file ownership, spelling approvals and pickup time limits.</li>
 </ol>
 
-<h2>Common embroidery invoicing mistakes</h2>
+<h2>Embroidery billing errors that delay payment</h2>
 <ul>
 <li><strong>Quoting without a stitch count.</strong> A logo that looks simple can sew at twice the stitches you guessed. Estimate before quoting.</li>
 <li><strong>Using a flat design on caps.</strong> Cap versions often need separate digitizing; bill it.</li>
@@ -699,7 +699,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 <li><strong>Ignoring minimums.</strong> Set a minimum or a small-order fee so one-off pieces still pay for setup.</li>
 </ul>
 
-<h2>Embroidery invoice checklist</h2>
+<h2>Before you send: embroidery invoice checks</h2>
 <ul>
 <li>Invoice and job numbers, dates, PO</li>
 <li>Design name, stitch count, size and thread colors</li>
@@ -723,7 +723,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       "Sign invoice template for sign companies: bill design, fabrication, materials, installation, permits and deposits, with a channel letter example and checklist.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "progress-billing",
       "printing-services-invoice-template",
@@ -764,9 +764,9 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A sign invoice template bills a customer for a custom sign project. It separates design and proof rounds, fabrication and materials (such as channel letters, panels, vinyl or LED lighting), installation labor and equipment, permit fees and drawings, then shows sales tax where applicable, deposits or progress payments received and the balance due.</p>
+<p>A sign invoice template bills a customer for a custom sign project. It separates design and proof rounds, fabrication and materials (such as channel letters, panels, vinyl or LED lighting), installation labor and equipment, permit fees and drawings, then shows sales tax where applicable, deposits or progress payments received and the balance due.</p>
 
-<p>Sign companies sit between manufacturing and construction. A single job can involve graphic design, metal and acrylic fabrication, electrical components, a bucket truck, a city permit and a landlord's approval. When the invoice collapses all of that into one line, customers question the price and slow down payment. A sign invoice template that mirrors each stage of the project makes the price easier to accept and gives you a paper trail if something goes wrong. This guide covers what to include, common pricing methods, a worked example and the mistakes to avoid.</p>
+<p>Sign companies sit between manufacturing and construction. A single job can involve graphic design, metal and acrylic fabrication, electrical components, a bucket truck, a city permit and a landlord's approval. When the invoice collapses all of that into one line, customers question the price and slow down payment. A sign invoice template that mirrors each stage of the project makes the price easier to accept and gives you a paper trail if something goes wrong. The article below covers what to include, common pricing methods, a worked example and the mistakes to avoid.</p>
 
 <h2>What is a sign company invoice?</h2>
 <p>A sign company invoice is a bill from a sign shop, fabricator or installer for signage products and services: storefront signs, channel letters, monument signs, pylon signs, banners, vehicle graphics, window vinyl, wayfinding and ADA signs. Depending on the job, it may follow:</p>
@@ -862,7 +862,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 <li><strong>Electrical connection</strong> by a licensed electrician where your state requires it. If you subcontract, see our <a href="/blog/electrician-invoice-template">electrician invoice template</a> for how they bill.</li>
 </ul>
 
-<h2>How to create a sign invoice step by step</h2>
+<h2>Filling in a sign invoice, step by step</h2>
 <ol>
 <li><strong>Start from the signed quote and approved proof.</strong> Reference both by date.</li>
 <li><strong>List design and survey work</strong> as separate lines.</li>
@@ -876,7 +876,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 </ol>
 <p>If you install permanent signs, learn your state's <a href="/blog/mechanics-lien">mechanic's lien</a> rules, including any preliminary notice deadlines, before work starts.</p>
 
-<h2>Common sign company invoicing mistakes</h2>
+<h2>Common sign company invoice mistakes</h2>
 <ul>
 <li><strong>One lump sum for the whole job.</strong> Customers push back on totals they cannot see broken down.</li>
 <li><strong>Starting fabrication before the deposit and proof approval.</strong> Custom letters cannot be resold.</li>
@@ -886,7 +886,7 @@ export const INDUSTRY_POSTS_AA: PostDraft[] = [
 <li><strong>Wrong tax treatment of installed signs.</strong> Check whether your state treats them as real property improvements.</li>
 </ul>
 
-<h2>Sign invoice checklist</h2>
+<h2>Before you send: sign invoice checks</h2>
 <ul>
 <li>Invoice and project numbers, dates and PO</li>
 <li>Installation address and approved proof date</li>

@@ -9,7 +9,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
     category: "payments",
     jurisdiction: "UK",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "recurring-payments-small-business",
       "pay-by-bank",
@@ -52,9 +52,9 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Direct Debit in the UK lets a business pull payments from a customer's bank account after the customer signs a Direct Debit Instruction. Collections run through Bacs on a three working day cycle, payers get advance notice (normally 10 working days) and the Direct Debit Guarantee protects them with immediate refunds for errors.</p>
+<p>Direct Debit in the UK lets a business pull payments from a customer's bank account after the customer signs a Direct Debit Instruction. Collections run through Bacs on a three working day cycle, payers get advance notice (normally 10 working days) and the Direct Debit Guarantee protects them with immediate refunds for errors.</p>
 
-<p>If you run a subscription, membership, maintenance contract or any business that bills the same customers every month, chasing individual bank transfers gets old quickly. Direct Debit in the UK flips the process: instead of waiting for the customer to remember to pay, you collect on the agreed date. This guide explains how the scheme works, who is involved, what the Direct Debit Guarantee means for you as the collector, how long collections take and how invoices fit alongside it. If you collect in euros, read our separate guide to <a href="/blog/sepa-direct-debit">SEPA Direct Debit for eurozone customers</a>, because the rules there are different.</p>
+<p>If you run a subscription, membership, maintenance contract or any business that bills the same customers every month, chasing individual bank transfers gets old quickly. Direct Debit in the UK flips the process: instead of waiting for the customer to remember to pay, you collect on the agreed date. This post explains how the scheme works, who is involved, what the Direct Debit Guarantee means for you as the collector, how long collections take and how invoices fit alongside it. If you collect in euros, read our separate guide to <a href="/blog/sepa-direct-debit">SEPA Direct Debit for eurozone customers</a>, because the rules there are different.</p>
 
 <h2>What is Direct Debit in the UK?</h2>
 
@@ -182,7 +182,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
 <li>Reconcile collections and payouts against invoices every month.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 
 <ul>
 <li><strong>Collecting without proper notice.</strong> Taking a changed amount without notice is a common trigger for indemnity claims.</li>
@@ -203,7 +203,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       "B2B buy now pay later explained: how BNPL providers pay suppliers upfront, what it costs, and how it compares with trade credit, factoring and net terms.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-factoring", "dynamic-discounting", "embedded-finance-invoicing"],
     faqs: [
       {
@@ -240,9 +240,9 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> B2B buy now pay later lets a business buyer take 30 to 90 days to pay while the supplier gets paid within days. A third-party provider approves the buyer, pays the supplier upfront minus a fee and collects from the buyer later. It is a modern, outsourced version of trade credit.</p>
+<p>B2B buy now pay later lets a business buyer take 30 to 90 days to pay while the supplier gets paid within days. A third-party provider approves the buyer, pays the supplier upfront minus a fee and collects from the buyer later. It is a modern, outsourced version of trade credit.</p>
 
-<p>Business buyers have always expected credit terms. A wholesaler, manufacturer or agency that insists on payment upfront often loses orders to competitors that offer net 30 or net 60. But extending credit yourself means waiting for cash, checking customers and chasing late payers. B2B BNPL providers sit in the middle: they offer terms to the buyer and pay the supplier quickly. This guide explains how the model works, what it costs, how invoices fit in and how it compares with factoring, dynamic discounting and simply offering your own terms.</p>
+<p>Business buyers have always expected credit terms. A wholesaler, manufacturer or agency that insists on payment upfront often loses orders to competitors that offer net 30 or net 60. But extending credit yourself means waiting for cash, checking customers and chasing late payers. B2B BNPL providers sit in the middle: they offer terms to the buyer and pay the supplier quickly. The article below explains how the model works, what it costs, how invoices fit in and how it compares with factoring, dynamic discounting and simply offering your own terms.</p>
 
 <h2>How B2B buy now pay later works</h2>
 
@@ -371,7 +371,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
 <li>Review approval rates and fees after three months.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 
 <ul>
 <li><strong>Recording only the net payout as revenue.</strong> Revenue is the full sale; the fee is an expense.</li>
@@ -392,7 +392,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       "Cash on delivery invoicing made simple: what to put on COD invoices, how courier remittances work, handling returns (RTO) and reconciling every rupee or dollar.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cash-receipt-template",
       "courier-delivery-invoice-template",
@@ -435,9 +435,9 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> With cash on delivery, the customer pays the courier when the parcel arrives and the courier later remits the money to you, minus its charges. Issue an invoice for every COD order, match the COD amount on the label to the invoice, and reconcile each courier remittance shipment by shipment, including returns.</p>
+<p>With cash on delivery, the customer pays the courier when the parcel arrives and the courier later remits the money to you, minus its charges. Issue an invoice for every COD order, match the COD amount on the label to the invoice, and reconcile each courier remittance shipment by shipment, including returns.</p>
 
-<p>COD is still a major payment method for online sellers in many markets, especially in Pakistan, South Asia, the Middle East and parts of Africa, where many shoppers prefer to see the product before paying. It removes the trust barrier for customers but moves the work to the seller: cash sits with couriers, some parcels come back and remittance statements arrive with deductions you have to check. This guide covers how COD works, what to put on the invoice, how to handle returns and how to reconcile what the courier pays you against what you shipped.</p>
+<p>COD is still a major payment method for online sellers in many markets, especially in Pakistan, South Asia, the Middle East and parts of Africa, where many shoppers prefer to see the product before paying. It removes the trust barrier for customers but moves the work to the seller: cash sits with couriers, some parcels come back and remittance statements arrive with deductions you have to check. The article below covers how COD works, what to put on the invoice, how to handle returns and how to reconcile what the courier pays you against what you shipped.</p>
 
 <h2>How cash on delivery works</h2>
 
@@ -579,7 +579,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
 <li>Incentives for prepaid orders reviewed monthly.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 
 <ul>
 <li><strong>Only checking the bank total.</strong> A correct-looking total can hide a missing parcel offset by a wrong fee.</li>
@@ -600,7 +600,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       "Payment confirmation email templates for full, partial, deposit and final payments, with subject lines, what to include and how to attach a receipt.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "order-confirmation-email-template",
       "review-request-templates",
@@ -644,9 +644,9 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A payment confirmation email tells a client their payment has arrived. Send it once funds clear, state the amount, date, method and invoice number, show any remaining balance and attach a receipt or paid invoice. Below are copy-ready templates for full, partial, deposit, final and overpaid payments.</p>
+<p>A payment confirmation email tells a client their payment has arrived. Send it once funds clear, state the amount, date, method and invoice number, show any remaining balance and attach a receipt or paid invoice. Below are copy-ready templates for full, partial, deposit, final and overpaid payments.</p>
 
-<p>Most invoicing advice focuses on getting paid: payment terms, reminders and late fees. What happens after the money arrives gets less attention, but it matters. A clear confirmation stops clients from paying twice, gives their accounts team the paperwork they need and ends the transaction on a professional note that makes repeat work more likely. This guide covers what to include, when to send it and templates you can adapt. If you are still chasing a payment, start with our <a href="/blog/payment-reminder-emails">payment reminder email templates</a> instead.</p>
+<p>Most invoicing advice focuses on getting paid: payment terms, reminders and late fees. What happens after the money arrives gets less attention, but it matters. A clear confirmation stops clients from paying twice, gives their accounts team the paperwork they need and ends the transaction on a professional note that makes repeat work more likely. This article covers what to include, when to send it and templates you can adapt. If you are still chasing a payment, start with our <a href="/blog/payment-reminder-emails">payment reminder email templates</a> instead.</p>
 
 <h2>What a payment confirmation email should include</h2>
 
@@ -806,7 +806,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
 <li>Payment is recorded in your own tracker or accounts.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 
 <ul>
 <li><strong>Confirming before funds clear.</strong> A bounced check or reversed transfer then needs an awkward follow-up.</li>
@@ -827,7 +827,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       "Upwork vs Fiverr compared for freelancers in 2026: service fees, Connects, clearance periods, withdrawals, how clients find you and which platform suits you.",
     category: "freelancing",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "upwork-fees",
       "fiverr-upwork-invoice",
@@ -869,9 +869,9 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the Upwork vs Fiverr choice, Upwork usually suits freelancers who pitch for larger, ongoing projects and can win proposals, with a variable 0–15% fee plus paid Connects. Fiverr suits freelancers selling clearly packaged services that buyers order directly, with a flat 20% commission. Fees below are checked as of October 2026.</p>
+<p>In the Upwork vs Fiverr choice, Upwork usually suits freelancers who pitch for larger, ongoing projects and can win proposals, with a variable 0–15% fee plus paid Connects. Fiverr suits freelancers selling clearly packaged services that buyers order directly, with a flat 20% commission. Fees below are checked as of October 2026.</p>
 
-<p>Upwork and Fiverr are the two marketplaces most freelancers consider first, and Upwork vs Fiverr articles often reduce the choice to "which takes less". Fees matter, but how clients find you, how you get paid and what kind of work each platform rewards matter just as much. This guide compares fees, payments and day-to-day workflow so you can decide where to spend your time. All figures are from the platforms' own help and pricing pages as of October 2026; platforms change fees, so check before you set prices.</p>
+<p>Upwork and Fiverr are the two marketplaces most freelancers consider first, and Upwork vs Fiverr articles often reduce the choice to "which takes less". Fees matter, but how clients find you, how you get paid and what kind of work each platform rewards matter just as much. The article below compares fees, payments and day-to-day workflow so you can decide where to spend your time. All figures are from the platforms' own help and pricing pages as of October 2026; platforms change fees, so check before you set prices.</p>
 
 <h2>How each platform works</h2>
 
@@ -1007,7 +1007,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
 <li>Read each platform's rules on off-platform payments.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 
 <ul>
 <li><strong>Comparing only headline percentages.</strong> Include Connects, withdrawal fees, exchange rates and your win rate.</li>
@@ -1029,7 +1029,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
     category: "freelancing",
     jurisdiction: "Pakistan",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "receive-payment-from-abroad-pakistan",
       "how-to-start-freelancing-in-pakistan",
@@ -1074,9 +1074,9 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A freelancer digital account in Pakistan is a bank account opened online or at a branch under State Bank of Pakistan rules, with a linked dollar account (ESFCA). Freelancers can keep 50% of export proceeds or USD 5,000 a month, whichever is higher, in dollars. You usually need a CNIC, a registered mobile number and proof of freelance work.</p>
+<p>A freelancer digital account in Pakistan is a bank account opened online or at a branch under State Bank of Pakistan rules, with a linked dollar account (ESFCA). Freelancers can keep 50% of export proceeds or USD 5,000 a month, whichever is higher, in dollars. You usually need a CNIC, a registered mobile number and proof of freelance work.</p>
 
-<p>For Pakistani freelancers, getting paid is often harder than winning the work. Money from clients abroad needs to reach a Pakistani bank account through proper channels, be recognized as export proceeds and ideally not all be converted to rupees immediately. The State Bank of Pakistan (SBP) created a framework for freelancer bank accounts to make this easier. This guide explains what the account is, the retention rules, how to open one, which documents banks ask for and how it fits with platforms, Payoneer and tax. Rules here were checked against SBP publications as of October 2026; confirm details with your bank before applying.</p>
+<p>For Pakistani freelancers, getting paid is often harder than winning the work. Money from clients abroad needs to reach a Pakistani bank account through proper channels, be recognized as export proceeds and ideally not all be converted to rupees immediately. The State Bank of Pakistan (SBP) created a framework for freelancer bank accounts to make this easier. This article explains what the account is, the retention rules, how to open one, which documents banks ask for and how it fits with platforms, Payoneer and tax. Rules here were checked against SBP publications as of October 2026; confirm details with your bank before applying.</p>
 
 <h2>What is a Freelancer Digital Account?</h2>
 
@@ -1202,7 +1202,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
 <li>Decide whether PSEB and FBR registration make sense for your income level.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 
 <ul>
 <li><strong>Name mismatches.</strong> If your Payoneer or platform name differs from the bank account title, transfers can be delayed or returned.</li>
@@ -1225,7 +1225,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       "Cold email for freelancers: how to find prospects, write short personal pitches, follow up without spamming, and stay within CAN-SPAM, GDPR and PECR rules.",
     category: "freelancing",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "elevator-pitch-examples",
       "how-to-get-clients-as-a-freelancer",
@@ -1267,9 +1267,9 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Cold email for freelancers works best when you send short, personal messages to a small list of businesses that clearly need your skill. Mention something specific about them, offer one relevant result, ask a simple question and follow up politely once or twice. Include your identity, a postal address where required and an easy opt-out.</p>
+<p>Cold email for freelancers works best when you send short, personal messages to a small list of businesses that clearly need your skill. Mention something specific about them, offer one relevant result, ask a simple question and follow up politely once or twice. Include your identity, a postal address where required and an easy opt-out.</p>
 
-<p>Waiting for clients to find you on platforms or through referrals can leave long gaps between projects. Cold outreach puts you in control: you choose who you want to work with and contact them directly. Done badly, it is spam. Done well, it is a short, relevant note from a specialist who has noticed a real opportunity. This guide covers finding prospects, writing emails, templates, follow-ups, the legal basics in the US, UK and EU, and how to track results. For the bigger picture on client acquisition, see our guide to <a href="/blog/how-to-get-clients-as-a-freelancer">getting clients as a freelancer</a>.</p>
+<p>Waiting for clients to find you on platforms or through referrals can leave long gaps between projects. Cold outreach puts you in control: you choose who you want to work with and contact them directly. Done badly, it is spam. Done well, it is a short, relevant note from a specialist who has noticed a real opportunity. This article covers finding prospects, writing emails, templates, follow-ups, the legal basics in the US, UK and EU, and how to track results. For the bigger picture on client acquisition, see our guide to <a href="/blog/how-to-get-clients-as-a-freelancer">getting clients as a freelancer</a>.</p>
 
 <h2>Why cold outreach works for freelancers</h2>
 
@@ -1409,7 +1409,7 @@ export const PAYMENTS_FREELANCE_2026_B_POSTS: PostDraft[] = [
 <li>Results tracked weekly.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 
 <ul>
 <li><strong>Writing about yourself instead of them.</strong> Lead with their situation, not your biography.</li>

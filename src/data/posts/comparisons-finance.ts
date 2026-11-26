@@ -8,7 +8,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       "Invoice vs purchase order explained: who issues each, when, and why they must match. Includes a comparison table, a three-way match example and a PO workflow.",
     category: "comparisons",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-vs-sales-order",
       "three-way-match",
@@ -59,9 +59,9 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the invoice vs purchase order relationship, the purchase order (PO) comes first: the buyer sends it to the seller to order specific goods or services at agreed prices. The invoice comes last: the seller sends it after delivery to request payment for what was supplied. The PO authorizes a purchase; the invoice asks to be paid for it, and the two should match.</p>
+<p>In the invoice vs purchase order relationship, the purchase order (PO) comes first: the buyer sends it to the seller to order specific goods or services at agreed prices. The invoice comes last: the seller sends it after delivery to request payment for what was supplied. The PO authorizes a purchase; the invoice asks to be paid for it, and the two should match.</p>
 
-<p>This guide compares both documents side by side, walks through the full PO-to-payment workflow, shows a worked example of invoicing against a PO with a partial delivery, and lists the mismatches that get invoices stuck. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> has a dedicated field for the client's PO number, and our guide to the <a href="/blog/po-number-on-invoice">PO number on an invoice</a> explains where it should appear.</p>
+<p>This article compares both documents side by side, walks through the full PO-to-payment workflow, shows a worked example of invoicing against a PO with a partial delivery, and lists the mismatches that get invoices stuck. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> has a dedicated field for the client's PO number, and our guide to the <a href="/blog/po-number-on-invoice">PO number on an invoice</a> explains where it should appear.</p>
 
 <h2>What is a purchase order?</h2>
 <p>A purchase order is a buyer-created document that tells a supplier exactly what the buyer wants to purchase. It is usually generated inside the buyer's procurement or accounting system after an internal approval, and it gives the supplier a reference number to quote on every later document.</p>
@@ -158,7 +158,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       "Invoice generator vs accounting software: compare cost, features and setup time, see a decision checklist by invoice volume, and learn when it's time to switch.",
     category: "comparisons",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "online-invoicing",
       "honeybook-vs-dubsado",
@@ -211,7 +211,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Choosing between an invoice generator vs accounting software comes down to volume and scope. An invoice generator creates a professional invoice PDF in minutes for free, with no setup. Accounting software does that too, but also tracks payments, expenses, bank transactions and taxes for a monthly fee. If you mainly need to bill clients, start with a generator; if you need full books, choose accounting software.</p>
+<p>Choosing between an invoice generator vs accounting software comes down to volume and scope. An invoice generator creates a professional invoice PDF in minutes for free, with no setup. Accounting software does that too, but also tracks payments, expenses, bank transactions and taxes for a monthly fee. If you mainly need to bill clients, start with a generator; if you need full books, choose accounting software.</p>
 
 <p>This comparison covers what each tool actually does, a side-by-side feature table, a cost illustration, and a checklist to decide which fits your business in 2026. You can try the lightweight option right now with our <a href="/invoice-generator">free online invoice generator</a> (no sign-up, no watermark) and see the full feature walkthrough in the <a href="/user-guide">user guide</a>.</p>
 
@@ -324,7 +324,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       "Cash vs accrual accounting explained with a worked example: how each method records invoices and bills, pros and cons, and which businesses can use cash.",
     category: "comparisons",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "double-entry-bookkeeping",
       "balance-sheet-small-business",
@@ -376,7 +376,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Cash vs accrual accounting is a question of timing. The cash method records income when money arrives and expenses when you pay them. The accrual method records income when you earn it (usually when you invoice) and expenses when you incur them, even if no cash has moved. Cash is simpler; accrual shows true profitability.</p>
+<p>Cash vs accrual accounting is a question of timing. The cash method records income when money arrives and expenses when you pay them. The accrual method records income when you earn it (usually when you invoice) and expenses when you incur them, even if no cash has moved. Cash is simpler; accrual shows true profitability.</p>
 
 <p>Below we compare the two methods side by side, run the same two months of invoices and bills through both, and summarize the general rules on who can use which. Whichever method you choose, it starts with accurate invoices: our <a href="/invoice-generator">invoice generator</a> gives every invoice a clear issue date and due date, which is exactly the information both methods depend on.</p>
 
@@ -475,7 +475,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       "Invoice factoring explained: how advances, fees and rebates work, a worked cost calculation, recourse vs non-recourse, and how it compares with financing.",
     category: "business-finance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-discounting-vs-factoring",
       "b2b-buy-now-pay-later",
@@ -526,9 +526,9 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Invoice factoring is when a business sells its unpaid invoices to a factoring company for an immediate cash advance, typically a large share of the invoice value. The factor collects payment from the customer, then pays the business the remaining balance minus its fees. It turns slow-paying receivables into cash within days, at a cost.</p>
+<p>Invoice factoring is when a business sells its unpaid invoices to a factoring company for an immediate cash advance, typically a large share of the invoice value. The factor collects payment from the customer, then pays the business the remaining balance minus its fees. It turns slow-paying receivables into cash within days, at a cost.</p>
 
-<p>This guide explains how invoice factoring works step by step, works through a full cost calculation, compares factoring with invoice financing in a table, and covers the alternatives worth trying first. Factoring only works with clean, verifiable invoices, so start with a professional invoice from our <a href="/invoice-generator">free invoice generator</a> and clear <a href="/blog/invoice-payment-terms">payment terms</a>.</p>
+<p>The article below explains how invoice factoring works step by step, works through a full cost calculation, compares factoring with invoice financing in a table, and covers the alternatives worth trying first. Factoring only works with clean, verifiable invoices, so start with a professional invoice from our <a href="/invoice-generator">free invoice generator</a> and clear <a href="/blog/invoice-payment-terms">payment terms</a>.</p>
 
 <p><em>This article is general information, not financial advice. Factoring contracts vary widely; read every term and consider independent advice before signing.</em></p>
 
@@ -641,7 +641,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       "Accounts receivable explained for small businesses: how AR works, the journal entries, a step-by-step AR process, and how to calculate DSO and AR turnover.",
     category: "business-finance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "split-billing",
       "accounts-receivable-turnover-ratio",
@@ -692,9 +692,9 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Accounts receivable (AR) is the money customers owe your business for goods or services you have delivered but not yet been paid for. Every unpaid invoice is part of your accounts receivable. AR is recorded as a current asset, and managing it well means invoicing promptly, tracking due dates and collecting on time.</p>
+<p>Accounts receivable (AR) is the money customers owe your business for goods or services you have delivered but not yet been paid for. Every unpaid invoice is part of your accounts receivable. AR is recorded as a current asset, and managing it well means invoicing promptly, tracking due dates and collecting on time.</p>
 
-<p>This guide explains how accounts receivable works, shows the bookkeeping entries, lays out a repeatable AR process and walks through the two metrics that tell you whether it is healthy. Good AR starts with a clear invoice: our <a href="/invoice-generator">free invoice generator</a> puts the invoice number, due date and payment details where your customers' finance team expects them.</p>
+<p>The article below explains how accounts receivable works, shows the bookkeeping entries, lays out a repeatable AR process and walks through the two metrics that tell you whether it is healthy. Good AR starts with a clear invoice: our <a href="/invoice-generator">free invoice generator</a> puts the invoice number, due date and payment details where your customers' finance team expects them.</p>
 
 <h2>What is accounts receivable?</h2>
 <p>When you sell on credit (deliver now, get paid later), you create a receivable. A freelancer who finishes a project and sends an invoice on Net 30 terms has a receivable for the next 30 days. A wholesaler with 50 customers on account may have hundreds of open receivables at any time.</p>
@@ -792,7 +792,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       "Learn how to build an accounts receivable aging report with a worked example, aging buckets, an allowance for bad debts and the action to take per bucket.",
     category: "business-finance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-ledger-format",
       "accounts-payable-aging-report",
@@ -844,9 +844,9 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An accounts receivable aging report is a table of every unpaid customer invoice, grouped by how long each one has been outstanding: usually current, 1–30, 31–60, 61–90 and over 90 days past due. It shows at a glance who owes you money, how much, and which balances are at risk, so you can prioritize collections.</p>
+<p>An accounts receivable aging report is a table of every unpaid customer invoice, grouped by how long each one has been outstanding: usually current, 1–30, 31–60, 61–90 and over 90 days past due. It shows at a glance who owes you money, how much, and which balances are at risk, so you can prioritize collections.</p>
 
-<p>This guide shows how to build an aging report step by step, works through a full five-customer example with correct totals, explains how to estimate bad debts from it and lists what to do with each bucket. Clean aging starts with clean invoices, so make sure every invoice from our <a href="/invoice-generator">invoice generator</a> has a unique number and a real calendar due date.</p>
+<p>This page shows how to build an aging report step by step, works through a full five-customer example with correct totals, explains how to estimate bad debts from it and lists what to do with each bucket. Clean aging starts with clean invoices, so make sure every invoice from our <a href="/invoice-generator">invoice generator</a> has a unique number and a real calendar due date.</p>
 
 <h2>What an accounts receivable aging report shows</h2>
 <p>An aging report (or AR aging schedule) answers three questions:</p>
@@ -962,7 +962,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       "Cash flow management for small business made practical: build a 3-month forecast, calculate how DSO ties up cash, and use 10 tactics to avoid cash shortfalls.",
     category: "business-finance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "biweekly-vs-semimonthly-payroll",
       "hmrc-time-to-pay",
@@ -1016,9 +1016,9 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Cash flow management for a small business means tracking, forecasting and controlling the timing of money coming in and going out so you can always pay your bills. In practice it comes down to three habits: forecast cash weekly, collect from customers faster, and time your own payments and big expenses carefully.</p>
+<p>Cash flow management for a small business means tracking, forecasting and controlling the timing of money coming in and going out so you can always pay your bills. In practice it comes down to three habits: forecast cash weekly, collect from customers faster, and time your own payments and big expenses carefully.</p>
 
-<p>This guide explains the difference between cash and profit, walks through building a simple three-month cash flow forecast with real numbers, shows how slow collections tie up cash, and lists practical tactics. Since customer payments are most businesses' main source of cash, it starts with invoicing: send clear, prompt invoices with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This page explains the difference between cash and profit, walks through building a simple three-month cash flow forecast with real numbers, shows how slow collections tie up cash, and lists practical tactics. Since customer payments are most businesses' main source of cash, it starts with invoicing: send clear, prompt invoices with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Cash flow vs profit: why both matter</h2>
 <p>Profit tells you whether your business model works. Cash flow tells you whether you can pay rent on Friday. The two diverge because of timing: you may invoice $20,000 this month but not receive it until next month, while payroll and rent leave your account now.</p>
@@ -1127,7 +1127,7 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       "Bookkeeping for small business explained: single vs double entry, a starter chart of accounts, worked journal entries, bank reconciliation and a routine.",
     category: "business-finance",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bookkeeping-for-freelancers",
       "bookkeeper-vs-accountant",
@@ -1184,9 +1184,9 @@ export const COMPARISON_FINANCE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Bookkeeping for small business is the routine of recording every sale, expense and payment, organizing the supporting documents, and reconciling your records with your bank statements. Done weekly, it tells you what you earn, what you owe and what you are owed, and it makes tax time straightforward.</p>
+<p>Bookkeeping for small business is the routine of recording every sale, expense and payment, organizing the supporting documents, and reconciling your records with your bank statements. Done weekly, it tells you what you earn, what you owe and what you are owed, and it makes tax time straightforward.</p>
 
-<p>This guide covers the core concepts, a starter chart of accounts, worked double-entry examples, bank reconciliation and a simple monthly routine. Bookkeeping starts with source documents, and your <a href="/blog/what-is-a-sales-invoice">sales invoices</a> are the most important ones: create consistent, numbered invoices with our <a href="/invoice-generator">free invoice generator</a> so every sale is easy to record.</p>
+<p>The article below covers the core concepts, a starter chart of accounts, worked double-entry examples, bank reconciliation and a simple monthly routine. Bookkeeping starts with source documents, and your <a href="/blog/what-is-a-sales-invoice">sales invoices</a> are the most important ones: create consistent, numbered invoices with our <a href="/invoice-generator">free invoice generator</a> so every sale is easy to record.</p>
 
 <p><em>This is general information, not accounting or tax advice. Requirements vary by country and business type; check with an accountant or your tax authority.</em></p>
 

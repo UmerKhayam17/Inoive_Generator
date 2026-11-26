@@ -8,7 +8,7 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       "ACH return codes explained: what R01, R02, R03, R10, R11 and R29 mean, return timeframes, Nacha return rate limits and how to rebill a returned payment.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "ach-debit-vs-ach-credit",
@@ -52,9 +52,9 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> ACH return codes are two-character reasons (R01, R02, R10 and so on) that a bank attaches when it sends an ACH payment back. R01 means insufficient funds, R02 means the account is closed, R03 means no account was found, and R10 means the account holder says the debit was not authorized. Each code tells you whether to retry, fix details or get new authorization.</p>
+<p>ACH return codes are two-character reasons (R01, R02, R10 and so on) that a bank attaches when it sends an ACH payment back. R01 means insufficient funds, R02 means the account is closed, R03 means no account was found, and R10 means the account holder says the debit was not authorized. Each code tells you whether to retry, fix details or get new authorization.</p>
 
-<p>If you collect invoice payments by ACH, a return notice is the moment a "paid" invoice quietly turns back into an unpaid one. This guide explains the ACH return codes small businesses actually see, the return timeframes under the Nacha Operating Rules, the return rate limits that can put your account under review, and exactly how to rebill the client. If you are still setting up bank payments, start with <a href="/blog/how-to-accept-ach-payments">how to accept ACH payments</a>, and use the <a href="/invoice-generator">free invoice generator</a> to send a clean replacement invoice when a payment bounces.</p>
+<p>If you collect invoice payments by ACH, a return notice is the moment a "paid" invoice quietly turns back into an unpaid one. This page explains the ACH return codes small businesses actually see, the return timeframes under the Nacha Operating Rules, the return rate limits that can put your account under review, and exactly how to rebill the client. If you are still setting up bank payments, start with <a href="/blog/how-to-accept-ach-payments">how to accept ACH payments</a>, and use the <a href="/invoice-generator">free invoice generator</a> to send a clean replacement invoice when a payment bounces.</p>
 
 <p>This article is general information about US payment rules, not legal or banking advice. Your bank or processor agreement may add stricter rules.</p>
 
@@ -210,7 +210,7 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       "Routing number vs account number explained: what each identifies, where to find them on a check or app, ACH vs wire routing numbers, and invoice tips.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "bank-details-on-invoice",
@@ -253,9 +253,9 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the routing number vs account number question, the routing number is a public nine-digit code that identifies your bank, while the account number identifies your specific account at that bank. Payers need both to send ACH payments, direct deposits or domestic wires. You can find them in your banking app, on a statement, or along the bottom of a check.</p>
+<p>In the routing number vs account number question, the routing number is a public nine-digit code that identifies your bank, while the account number identifies your specific account at that bank. Payers need both to send ACH payments, direct deposits or domestic wires. You can find them in your banking app, on a statement, or along the bottom of a check.</p>
 
-<p>Both numbers sit side by side on checks, direct deposit forms and the payment section of an invoice, so they are easy to mix up. This guide explains what each one does, where to find them, why your bank may have more than one routing number, and how to print them safely on invoices. For the full list of international details (IBAN, SWIFT and sort codes), see our companion guide to <a href="/blog/bank-details-on-invoice">bank details on an invoice</a>. When you are ready to bill, add your payment details once in the <a href="/invoice-generator">free invoice generator</a> and reuse them.</p>
+<p>Both numbers sit side by side on checks, direct deposit forms and the payment section of an invoice, so they are easy to mix up. This post explains what each one does, where to find them, why your bank may have more than one routing number, and how to print them safely on invoices. For the full list of international details (IBAN, SWIFT and sort codes), see our companion guide to <a href="/blog/bank-details-on-invoice">bank details on an invoice</a>. When you are ready to bill, add your payment details once in the <a href="/invoice-generator">free invoice generator</a> and reuse them.</p>
 
 <h2>Routing Number vs Account Number at a Glance</h2>
 
@@ -426,7 +426,7 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       "PayPal business vs personal account compared: features, fees, invoicing, team access, how to upgrade and what changes, with a worked fee example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "paypal-fees",
       "how-to-send-paypal-invoice",
@@ -468,9 +468,9 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the PayPal business vs personal account choice, pick a personal account for shopping and sending money to friends, and a business account if you invoice clients, sell regularly or want to trade under a business name. Both are free to open; fees apply when you receive commercial payments. A business account adds team logins, business branding and fuller invoicing and reporting tools.</p>
+<p>In the PayPal business vs personal account choice, pick a personal account for shopping and sending money to friends, and a business account if you invoice clients, sell regularly or want to trade under a business name. Both are free to open; fees apply when you receive commercial payments. A business account adds team logins, business branding and fuller invoicing and reporting tools.</p>
 
-<p>Plenty of freelancers start with a personal PayPal account because it is what they already have, then wonder whether they should switch once clients start paying them. This guide compares the two account types feature by feature, explains what really changes with fees, walks through upgrading (and what breaks when you do), and runs a worked fee example on a real invoice amount. If you only need the fee table, see our <a href="/blog/paypal-fees">PayPal fees guide</a>; to bill clients outside PayPal, use the <a href="/invoice-generator">free invoice generator</a> and add a PayPal option to your payment terms.</p>
+<p>Plenty of freelancers start with a personal PayPal account because it is what they already have, then wonder whether they should switch once clients start paying them. This article compares the two account types feature by feature, explains what really changes with fees, walks through upgrading (and what breaks when you do), and runs a worked fee example on a real invoice amount. If you only need the fee table, see our <a href="/blog/paypal-fees">PayPal fees guide</a>; to bill clients outside PayPal, use the <a href="/invoice-generator">free invoice generator</a> and add a PayPal option to your payment terms.</p>
 
 <h2>PayPal Business vs Personal Account: Side by Side</h2>
 
@@ -647,7 +647,7 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       "The best payment methods for small business compared: ACH, cards, PayPal, wires, checks and instant payments, with 2026 fees and the cheapest way to get paid.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freshbooks-vs-wave",
       "ach-vs-wire-transfer",
@@ -690,9 +690,9 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The best payment methods for small business are usually a bank payment (ACH or local bank transfer) as the default, because it is the cheapest way to get paid, plus a card or PayPal option for convenience and a wire option for large or international invoices. As of 2026, processor ACH fees are capped at a few dollars, while card payments typically cost around 3% of the invoice.</p>
+<p>The best payment methods for small business are usually a bank payment (ACH or local bank transfer) as the default, because it is the cheapest way to get paid, plus a card or PayPal option for convenience and a wire option for large or international invoices. As of 2026, processor ACH fees are capped at a few dollars, while card payments typically cost around 3% of the invoice.</p>
 
-<p>Every payment method you accept is a trade-off between cost, speed, convenience for the client, and the risk the money comes back later. This guide compares the main payment methods for small business side by side, shows the 2026 fees from processors' own pricing pages, works through the real cost on a $3,000 invoice, and explains how to present your options on an invoice so clients pick the one you prefer. Once you have chosen, add your payment details to the <a href="/invoice-generator">free invoice generator</a> so every invoice shows them.</p>
+<p>Every payment method you accept is a trade-off between cost, speed, convenience for the client, and the risk the money comes back later. This article compares the main payment methods for small business side by side, shows the 2026 fees from processors' own pricing pages, works through the real cost on a $3,000 invoice, and explains how to present your options on an invoice so clients pick the one you prefer. Once you have chosen, add your payment details to the <a href="/invoice-generator">free invoice generator</a> so every invoice shows them.</p>
 
 <h2>Payment Methods for Small Business Compared</h2>
 
@@ -833,7 +833,7 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       "A no commercial value invoice explained: when to use an NCV invoice for samples, gifts and replacements, what value to declare, and a worked example.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sample-charges-invoice",
       "commercial-invoice-template",
@@ -876,9 +876,9 @@ export const PAYMENTS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A no commercial value invoice (NCV invoice) is the customs document you use when shipping goods that are not being sold, such as free samples, gifts, warranty replacements or returned items. It shows the same details as a commercial invoice, but states no payment is due. It must still declare a realistic value for customs, because "free" does not mean "worth nothing".</p>
+<p>A no commercial value invoice (NCV invoice) is the customs document you use when shipping goods that are not being sold, such as free samples, gifts, warranty replacements or returned items. It shows the same details as a commercial invoice, but states no payment is due. It must still declare a realistic value for customs, because "free" does not mean "worth nothing".</p>
 
-<p>Small exporters often hit this problem when sending a prospect a few product samples: the courier asks for a commercial invoice, but there is no sale to invoice. This guide explains when a no commercial value invoice is the right document, how customs authorities in the US and UK treat free goods, what value to declare, the fields to include, and a worked example. For sold goods, use our <a href="/blog/commercial-invoice-template">commercial invoice template guide</a> instead; to lay out an NCV invoice quickly, the <a href="/invoice-generator">free invoice generator</a> handles line items, values and shipping.</p>
+<p>Small exporters often hit this problem when sending a prospect a few product samples: the courier asks for a commercial invoice, but there is no sale to invoice. What follows explains when a no commercial value invoice is the right document, how customs authorities in the US and UK treat free goods, what value to declare, the fields to include, and a worked example. For sold goods, use our <a href="/blog/commercial-invoice-template">commercial invoice template guide</a> instead; to lay out an NCV invoice quickly, the <a href="/invoice-generator">free invoice generator</a> handles line items, values and shipping.</p>
 
 <p>This article is general information, not customs or legal advice. Rules vary by country and change often, so confirm with your carrier, broker or customs authority for each shipment.</p>
 

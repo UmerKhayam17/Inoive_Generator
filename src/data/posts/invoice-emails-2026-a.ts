@@ -8,7 +8,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
       "Please find attached invoice wording that sounds natural: 15 email examples for first invoices, repeat clients, deposits and resends, plus better alternatives.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-cover-letter",
       "invoice-email-subject-lines",
@@ -150,7 +150,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
       "An invoice cover letter template with a filled-in example: when to send one, what to include, wording for projects, grants and posted invoices, and mistakes.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "please-find-attached-invoice",
       "how-to-send-an-invoice",
@@ -181,7 +181,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>An invoice cover letter is a one-page letter that travels with an invoice and explains it: which invoice is enclosed, what it covers, what supporting documents are attached and how the client should pay. You do not need one for routine billing, but for large projects, first invoices, grant claims and posted invoices it helps the right person approve the payment faster.</p>
 
-<p>This guide gives you a ready-to-use invoice cover letter template, a completed example with real figures, variations for common situations and a list of mistakes to avoid.</p>
+<p>The article below gives you a ready-to-use invoice cover letter template, a completed example with real figures, variations for common situations and a list of mistakes to avoid.</p>
 
 <h2>When an invoice cover letter is worth sending</h2>
 <p>Most invoices only need a short email. A cover letter earns its place when the invoice alone does not tell the full story:</p>
@@ -282,7 +282,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
 <li><strong>Print on the same paper size</strong> as the invoice when posting, A4 in most countries and Letter in the US and Canada.</li>
 </ul>
 
-<h2>Mistakes to avoid</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Putting new charges in the letter.</strong> Every amount owed must appear on the invoice itself.</li>
 <li><strong>Figures that do not match.</strong> A one-digit difference between letter and invoice will hold up approval.</li>
@@ -302,7 +302,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
       "20 friendly payment reminder examples for email, text and WhatsApp: before the due date, on the day and a few days late, with timing, tone tips and mistakes.",
     category: "payments",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "payment-reminder-emails",
       "past-due-invoice-letter",
@@ -442,7 +442,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
       "A past due invoice letter template with a filled-in example: what to include, interest and fee wording, firm but professional phrasing, and when to escalate.",
     category: "payments",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "friendly-payment-reminder",
@@ -566,7 +566,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
 <p><strong>Consumers rather than businesses:</strong> the UK late payment act applies to business-to-business debts only. For individual customers, rely on what your contract says and keep the tone especially measured.</p>
 <p><strong>Ongoing work:</strong> say plainly whether work will pause. "Further deliveries will be scheduled once the balance is cleared" is clear without sounding punitive.</p>
 
-<h2>Mistakes to avoid</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Threatening action you will not take.</strong> It costs credibility at the next stage.</li>
 <li><strong>Adding fees with no basis</strong> in the contract or the law.</li>
@@ -586,7 +586,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
       "Invoice approval request email templates for AP teams and suppliers: wording for routine, urgent, over-budget and missing-PO invoices, plus a sample log.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-approval-workflow",
       "invoice-received-acknowledgement-email",
@@ -715,7 +715,7 @@ export const INVOICE_EMAILS_2026_A_POSTS: PostDraft[] = [
 <li><strong>File the approval</strong> with the invoice and schedule payment as part of your <a href="/blog/accounts-payable-process">accounts payable process</a>.</li>
 </ol>
 
-<h2>Mistakes to avoid</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Forwarding the supplier's email with "please approve"</strong> and no summary.</li>
 <li><strong>Asking for approval before checking the invoice</strong>, which pushes AP's job onto the approver.</li>

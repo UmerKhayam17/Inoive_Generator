@@ -8,7 +8,7 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       "The accounting equation (assets = liabilities + equity) explained with nine worked transactions, the expanded formula and how invoices keep your books balanced.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "debt-to-equity-ratio",
       "balance-sheet-small-business",
@@ -51,9 +51,9 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The accounting equation is Assets = Liabilities + Equity. It means everything a business owns was financed either by creditors (liabilities) or by the owner and retained profits (equity). Every transaction changes at least two parts of the equation by equal amounts, so the two sides always balance in correctly kept books.</p>
+<p>The accounting equation is Assets = Liabilities + Equity. It means everything a business owns was financed either by creditors (liabilities) or by the owner and retained profits (equity). Every transaction changes at least two parts of the equation by equal amounts, so the two sides always balance in correctly kept books.</p>
 
-<p>The accounting equation is the foundation of double-entry bookkeeping and of every balance sheet you will ever read. If you send invoices, pay suppliers or take money out of your business, you are moving numbers around this equation whether you notice or not. This guide explains each part in plain English, shows the expanded version, and walks through nine real transactions for a small business so you can see the equation balance after every one. If you want the mechanics behind it, our guide to <a href="/blog/double-entry-bookkeeping">double-entry bookkeeping</a> is a good companion.</p>
+<p>The accounting equation is the foundation of double-entry bookkeeping and of every balance sheet you will ever read. If you send invoices, pay suppliers or take money out of your business, you are moving numbers around this equation whether you notice or not. This article explains each part in plain English, shows the expanded version, and walks through nine real transactions for a small business so you can see the equation balance after every one. If you want the mechanics behind it, our guide to <a href="/blog/double-entry-bookkeeping">double-entry bookkeeping</a> is a good companion.</p>
 
 <p>A quick note on scope: the <a href="/invoice-generator">free invoice generator</a> on this site creates professional PDF invoices in your browser. It does not keep a ledger, so you record each invoice in your bookkeeping software or spreadsheet. Everything below applies whichever system you use.</p>
 
@@ -223,7 +223,7 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       "Debits and credits explained simply: a debit vs credit accounting cheat sheet, normal balances by account type, and invoice journal entries that balance.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["double-entry-bookkeeping", "journal-entries", "chart-of-accounts", "trial-balance"],
     faqs: [
       {
@@ -260,9 +260,9 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Debits and credits are the two sides of every accounting entry. A debit is recorded on the left and a credit on the right. Debits increase assets, expenses and owner's draws; credits increase liabilities, equity and revenue. Every transaction must have equal total debits and credits, which keeps the books balanced.</p>
+<p>Debits and credits are the two sides of every accounting entry. A debit is recorded on the left and a credit on the right. Debits increase assets, expenses and owner's draws; credits increase liabilities, equity and revenue. Every transaction must have equal total debits and credits, which keeps the books balanced.</p>
 
-<p>Debits and credits confuse almost everyone at first, mainly because the words mean something different on your bank statement than in your own books. This guide gives you a debit vs credit accounting cheat sheet you can keep beside your desk, explains the logic so you do not have to memorize it, and walks through the full life of an invoice as journal entries that balance. The rules all come from the <a href="/blog/accounting-equation">accounting equation</a>, so start there if you want the foundation first.</p>
+<p>Debits and credits confuse almost everyone at first, mainly because the words mean something different on your bank statement than in your own books. This article gives you a debit vs credit accounting cheat sheet you can keep beside your desk, explains the logic so you do not have to memorize it, and walks through the full life of an invoice as journal entries that balance. The rules all come from the <a href="/blog/accounting-equation">accounting equation</a>, so start there if you want the foundation first.</p>
 
 <p>On scope: our <a href="/invoice-generator">free invoice generator</a> creates PDF invoices in your browser. It does not post journal entries, so you will record each invoice in your bookkeeping software or spreadsheet using the rules below.</p>
 
@@ -445,7 +445,7 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
 
 <p>For the last row, our sibling guide to the <a href="/blog/allowance-for-doubtful-accounts">allowance for doubtful accounts</a> shows the full set of entries. The depreciation row is covered in <a href="/blog/amortization-vs-depreciation">amortization vs depreciation</a>.</p>
 
-<h2>Mistakes to avoid</h2>
+<h2>Where people go wrong</h2>
 
 <ul>
 <li><strong>Reading debits as "bad".</strong> A debit to cash is good news. The word only means left side.</li>
@@ -467,7 +467,7 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       "How to calculate profit margin step by step: gross, operating and net margin formulas, a worked example, per-invoice margins and pricing for a target margin.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "average-profit-margin-by-industry",
       "financial-ratios-small-business",
@@ -515,11 +515,11 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To calculate profit margin, divide profit by revenue and multiply by 100. Gross margin = (revenue minus cost of goods sold) divided by revenue. Net margin = net profit divided by revenue. For example, $33,000 of net profit on $180,000 of revenue gives a net profit margin of 18.3%.</p>
+<p>To calculate profit margin, divide profit by revenue and multiply by 100. Gross margin = (revenue minus cost of goods sold) divided by revenue. Net margin = net profit divided by revenue. For example, $33,000 of net profit on $180,000 of revenue gives a net profit margin of 18.3%.</p>
 
-<p>Knowing how to calculate profit margin tells you how much of every dollar you invoice actually stays in the business. Revenue can grow while margins quietly shrink, so this is one of the most useful numbers a small business owner can track. This guide covers the gross, operating and net margin formulas, a full worked example, how to check the margin on a single invoice, and how to price new work for a target margin. If the difference between revenue and profit is new to you, read <a href="/blog/revenue-vs-profit">revenue vs profit</a> first.</p>
+<p>Knowing how to calculate profit margin tells you how much of every dollar you invoice actually stays in the business. Revenue can grow while margins quietly shrink, so this is one of the most useful numbers a small business owner can track. This article covers the gross, operating and net margin formulas, a full worked example, how to check the margin on a single invoice, and how to price new work for a target margin. If the difference between revenue and profit is new to you, read <a href="/blog/revenue-vs-profit">revenue vs profit</a> first.</p>
 
-<p>The numbers in this guide come from two places: the invoices you send and your profit and loss report. The <a href="/invoice-generator">free invoice generator</a> helps with the first by keeping prices, tax and totals on separate lines, which makes margin calculations straightforward.</p>
+<p>The numbers in this article come from two places: the invoices you send and your profit and loss report. The <a href="/invoice-generator">free invoice generator</a> helps with the first by keeping prices, tax and totals on separate lines, which makes margin calculations straightforward.</p>
 
 <h2>What is profit margin?</h2>
 
@@ -673,7 +673,7 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       "Allowance for doubtful accounts explained: how to estimate it, the journal entry for bad debt expense, write-offs and recoveries, with a worked aging example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bad-debt-write-off",
       "accounts-receivable-aging-report",
@@ -719,9 +719,9 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The allowance for doubtful accounts is a contra-asset that estimates how much of your accounts receivable will never be collected. The journal entry to build it is a debit to bad debt expense and a credit to the allowance. When a specific invoice is written off, debit the allowance and credit accounts receivable.</p>
+<p>The allowance for doubtful accounts is a contra-asset that estimates how much of your accounts receivable will never be collected. The journal entry to build it is a debit to bad debt expense and a credit to the allowance. When a specific invoice is written off, debit the allowance and credit accounts receivable.</p>
 
-<p>Every business that lets customers pay later will eventually issue an invoice that never gets paid. The allowance for doubtful accounts lets you recognize that cost in the same period as the sale, so your profit and your balance sheet are not overstated. This guide explains how the allowance works, the main estimation methods, every journal entry you will need (with amounts that balance), and how the book treatment differs from the tax deduction. If you need the basics of receivables first, start with our <a href="/blog/accounts-receivable-guide">accounts receivable guide</a>.</p>
+<p>Every business that lets customers pay later will eventually issue an invoice that never gets paid. The allowance for doubtful accounts lets you recognize that cost in the same period as the sale, so your profit and your balance sheet are not overstated. The article below explains how the allowance works, the main estimation methods, every journal entry you will need (with amounts that balance), and how the book treatment differs from the tax deduction. If you need the basics of receivables first, start with our <a href="/blog/accounts-receivable-guide">accounts receivable guide</a>.</p>
 
 <p>A note on scope: invoices you create with our <a href="/invoice-generator">free invoice generator</a> become receivables in your books, but the generator itself does not keep a ledger. You will make these entries in your accounting software or spreadsheet. This article is general information, not accounting or tax advice.</p>
 
@@ -859,7 +859,7 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
 <li><strong>Before year end:</strong> review every large overdue invoice individually and decide whether it needs a specific allowance or a write-off.</li>
 </ul>
 
-<p>On the balance sheet, show receivables net of the allowance, either as two lines (as in the table at the top of this guide) or as one net figure with the allowance disclosed in the notes. Bad debt expense usually sits within operating expenses on the income statement. If you keep cash-basis books, none of this applies, because you never recorded the receivable as income; our guide to <a href="/blog/cash-vs-accrual-accounting">cash vs accrual accounting</a> explains the difference.</p>
+<p>On the balance sheet, show receivables net of the allowance, either as two lines (as in the table at the top of this page) or as one net figure with the allowance disclosed in the notes. Bad debt expense usually sits within operating expenses on the income statement. If you keep cash-basis books, none of this applies, because you never recorded the receivable as income; our guide to <a href="/blog/cash-vs-accrual-accounting">cash vs accrual accounting</a> explains the difference.</p>
 
 <h2>Allowance method vs direct write-off method</h2>
 
@@ -907,7 +907,7 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       "Amortization vs depreciation explained: which assets each applies to, methods, journal entries, tax rules like Section 197, and a worked example that balances.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "fixed-asset-register",
       "how-to-calculate-depreciation",
@@ -950,9 +950,9 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Amortization vs depreciation comes down to the type of asset. Depreciation spreads the cost of tangible assets, like equipment and vehicles, over their useful lives. Amortization does the same for intangible assets, like patents, software licenses and customer lists. Both are non-cash expenses; amortization is usually straight-line with no salvage value.</p>
+<p>Amortization vs depreciation comes down to the type of asset. Depreciation spreads the cost of tangible assets, like equipment and vehicles, over their useful lives. Amortization does the same for intangible assets, like patents, software licenses and customer lists. Both are non-cash expenses; amortization is usually straight-line with no salvage value.</p>
 
-<p>If you have bought a laptop, a van or the client list of a retiring competitor, you have assets whose cost should be spread over the years they help your business earn money. Understanding amortization vs depreciation helps you record those costs correctly, read your financial statements, and talk to your accountant about tax deductions. This guide compares the two side by side, explains the methods and tax rules, and works through an example with journal entries that balance. For the mechanics of the depreciation side, see our guide on <a href="/blog/how-to-calculate-depreciation">how to calculate depreciation</a>.</p>
+<p>If you have bought a laptop, a van or the client list of a retiring competitor, you have assets whose cost should be spread over the years they help your business earn money. Understanding amortization vs depreciation helps you record those costs correctly, read your financial statements, and talk to your accountant about tax deductions. What follows compares the two side by side, explains the methods and tax rules, and works through an example with journal entries that balance. For the mechanics of the depreciation side, see our guide on <a href="/blog/how-to-calculate-depreciation">how to calculate depreciation</a>.</p>
 
 <p>On scope: the <a href="/invoice-generator">free invoice generator</a> on this site creates PDF invoices but does not keep fixed asset registers. You will record these entries in your accounting software or with your accountant. This article is general information, not tax or accounting advice.</p>
 
@@ -1112,7 +1112,7 @@ export const ACCOUNTING_BASICS_2026_C_POSTS: PostDraft[] = [
 
 <p>A final note on the word itself: "amortization" also describes paying down a loan in scheduled installments. Loan amortization splits each payment between interest (an expense) and principal (a reduction of the liability). It is a different concept from amortizing an intangible asset, even though the word is the same.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Mistakes that cause problems</h2>
 
 <ul>
 <li><strong>Expensing a multi-year asset immediately on the books</strong> without a capitalization policy, which distorts profit between years.</li>

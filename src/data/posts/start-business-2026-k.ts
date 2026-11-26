@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
       "How to start a home care business in 2026: non-medical vs home health, state licensing, startup costs, caregiver pay rules, pricing per hour and billing clients.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "home-health-care-invoice-template",
       "hiring-your-first-employee",
@@ -43,7 +43,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
     content: `
 <p>To start a home care business, decide whether you will offer non-medical personal care or skilled home health care, confirm your state's licensing rules, form a legal entity, hire and screen caregivers as employees, and set an hourly rate that covers wages, payroll taxes and insurance with a real margin. Most new owners begin with private-pay, non-medical care because it needs no clinical staff and no Medicare certification.</p>
 
-<p>Demand is strong: the US population is aging, families want parents to stay at home longer, and the Bureau of Labor Statistics counted about 4.3 million home health and personal care aide jobs in 2024. But home care is a people-heavy, compliance-heavy business with thin margins if you price badly. This guide walks through the decisions in order, with a worked pricing example and the billing setup that keeps cash coming in.</p>
+<p>Demand is strong: the US population is aging, families want parents to stay at home longer, and the Bureau of Labor Statistics counted about 4.3 million home health and personal care aide jobs in 2024. But home care is a people-heavy, compliance-heavy business with thin margins if you price badly. This article walks through the decisions in order, with a worked pricing example and the billing setup that keeps cash coming in.</p>
 
 <h2>Non-medical home care vs home health: choose your model first</h2>
 <p>The model you pick determines your licenses, staff, payers and startup budget. Do not try to blur the two at launch.</p>
@@ -142,7 +142,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
       "Start a medical billing business in 2026: skills and certification, HIPAA business associate rules, software, pricing as a percentage of collections, and invoicing.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "medical-invoice-template",
       "how-to-start-a-bookkeeping-business",
@@ -292,7 +292,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
       "How to start a window tinting business: training, tint laws, equipment and film costs, shop vs mobile setup, pricing per vehicle, warranties and invoicing customers.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-car-detailing-business",
       "car-detailing-invoice-template",
@@ -323,7 +323,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
     content: `
 <p>To start a window tinting business, learn professional installation, pick a mobile or shop model, choose a film supplier with a manufacturer warranty, learn your state's tint laws, and register the business with a local license and sales tax permit. Most new owners start in automotive tint, then add residential and commercial flat glass once they have steady car work.</p>
 
-<p>Window tint is a strong add-on or standalone trade because the material cost is low relative to the price of the job and demand is year-round in sunny regions. The catch is skill: a poor install shows every speck of dust. This guide covers the setup, the legal side, realistic pricing and how to invoice so warranty claims never become arguments.</p>
+<p>Window tint is a strong add-on or standalone trade because the material cost is low relative to the price of the job and demand is year-round in sunny regions. The catch is skill: a poor install shows every speck of dust. The article below covers the setup, the legal side, realistic pricing and how to invoice so warranty claims never become arguments.</p>
 
 <h2>Is a window tint business right for you?</h2>
 <p>You need patience, steady hands and a very clean work environment. Owners with an auto detailing background often do well because they already have customers who ask for tint; if that is you, our guide on <a href="/blog/how-to-start-a-car-detailing-business">how to start a car detailing business</a> pairs naturally with this one. Expect a learning curve of weeks to months before you can tint a full car quickly without defects.</p>
@@ -418,7 +418,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
       "How to start a lash business in 2026: lash tech licensing by state, startup kit costs, suite vs home studio, pricing full sets and fills, deposits and booking policies.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "salon-invoice-template",
       "cancellation-fee-invoice",
@@ -453,7 +453,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
     content: `
 <p>To start a lash business, first get the state license your board requires for eyelash extensions, then choose a home studio, salon suite or chair rental, buy a professional kit, set prices for full sets and fills, and protect your schedule with deposits and a written cancellation policy. Retention is the business: clients who return for fills every two to three weeks are what make a lash business profitable.</p>
 
-<p>Lash extensions are one of the most popular beauty services because they save clients daily makeup time, and a skilled lash artist can build a full book within a year. This guide covers licensing, startup costs, pricing math and the client policies that keep income steady.</p>
+<p>Lash extensions are one of the most popular beauty services because they save clients daily makeup time, and a skilled lash artist can build a full book within a year. What follows covers licensing, startup costs, pricing math and the client policies that keep income steady.</p>
 
 <h2>Lash tech licensing: what most states require</h2>
 <p>Eyelash extensions involve applying adhesive close to the eye, so most state boards regulate them as cosmetology or esthetics. In practice there are three patterns:</p>
@@ -561,7 +561,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
       "How to start a hair braiding business in 2026: state braiding license rules, home vs suite setup, startup costs, pricing braids by style and time, and deposits.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "salon-invoice-template",
       "deposit-invoice",
@@ -592,7 +592,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
     content: `
 <p>To start a hair braiding business, check whether your state requires a braiding or cosmetology license, choose a home, mobile or salon suite setup, build a price list by style, size and length, and require deposits so long appointments are protected. Most states now let natural hair braiders work without a full cosmetology license, which makes braiding one of the most accessible beauty businesses to start.</p>
 
-<p>Braiding is skilled, time-intensive work that clients book well in advance, especially for protective styles before holidays, vacations and the school year. The main business challenge is not finding demand but pricing hours of labor correctly and avoiding no-shows. This guide covers the legal rules, setup, pricing math and the client paperwork that keeps a braiding business healthy.</p>
+<p>Braiding is skilled, time-intensive work that clients book well in advance, especially for protective styles before holidays, vacations and the school year. The main business challenge is not finding demand but pricing hours of labor correctly and avoiding no-shows. This post covers the legal rules, setup, pricing math and the client paperwork that keeps a braiding business healthy.</p>
 
 <h2>Do you need a license to start a hair braiding business?</h2>
 <p>Braiding licensing has changed fast. Over the past decade, many states removed natural hair braiding from cosmetology licensing, often after legal challenges by braiders. The Institute for Justice, which tracks these laws, reported that <a href="https://ij.org/?p=249384" target="_blank" rel="noopener noreferrer">New Mexico became the 37th state to exempt natural hair braiders</a> from licensing in April 2025, and other states have reformed since.</p>
@@ -686,7 +686,7 @@ export const START_BUSINESS_2026_K_POSTS: PostDraft[] = [
 </ul>
 <p>If you later open a shop with several chairs, the setup in our <a href="/blog/how-to-start-a-barbershop">barbershop startup guide</a> covers lease, booth rent and staffing decisions that apply to braiding salons too.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li>Assuming the exemption covers every service, including chemical or cutting work.</li>
 <li>Pricing by competitor rates without timing your own work.</li>

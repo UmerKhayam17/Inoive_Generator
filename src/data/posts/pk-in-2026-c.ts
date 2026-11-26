@@ -8,7 +8,7 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       "SECP company registration explained: how to register a private limited company in Pakistan on eZfile, documents, fees, timelines and steps after incorporation.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "how-to-get-ntn-number-pakistan",
@@ -51,8 +51,8 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> SECP company registration is done online on SECP's eZfile (eServices) portal. To register a private limited company in Pakistan you create an account, reserve a company name, upload the memorandum and articles with director and subscriber details, pay the fee based on authorised capital, and receive a digital certificate of incorporation, usually within a few working days.</p>
-<p>Registering a company with the Securities and Exchange Commission of Pakistan (SECP) turns your business into a separate legal person with limited liability. It also changes how you invoice, file tax and open bank accounts. Once incorporated, your invoices carry the company's name, registration number and NTN, which you can set up in minutes with our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>. This guide covers who should incorporate, the documents you need, the eZfile process step by step, typical costs and the compliance that starts the day your certificate is issued.</p>
+<p>SECP company registration is done online on SECP's eZfile (eServices) portal. To register a private limited company in Pakistan you create an account, reserve a company name, upload the memorandum and articles with director and subscriber details, pay the fee based on authorised capital, and receive a digital certificate of incorporation, usually within a few working days.</p>
+<p>Registering a company with the Securities and Exchange Commission of Pakistan (SECP) turns your business into a separate legal person with limited liability. It also changes how you invoice, file tax and open bank accounts. Once incorporated, your invoices carry the company's name, registration number and NTN, which you can set up in minutes with our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>. This article covers who should incorporate, the documents you need, the eZfile process step by step, typical costs and the compliance that starts the day your certificate is issued.</p>
 <p><em>This is general information about the Companies Act, 2017 and SECP procedures as of 2026, not legal or tax advice. Fees and forms change, so confirm details on SECP's portal before you file.</em></p>
 
 <h2>What SECP company registration means</h2>
@@ -187,7 +187,7 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       "How to fill the wealth statement in IRIS for tax year 2026: assets at cost, liabilities, personal expenses and a worked reconciliation that balances to zero.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "income-tax-return-pakistan-iris",
@@ -230,8 +230,8 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To fill the wealth statement in IRIS, open the section 116 form linked to your income tax return, enter every asset you own at 30 June at cost, list liabilities, record personal expenses for the year, and complete the reconciliation of wealth. The goal is an unreconciled amount of zero: the growth in your net assets must equal your inflows minus outflows.</p>
-<p>The wealth statement is the part of the Pakistani tax return that worries people most, because it asks for more than income. It wants a snapshot of everything you own and owe, plus an explanation of how that snapshot changed. Done right, it protects you: it documents the legitimate sources of your property, car and savings, and the invoices you issue through a tool like our <a href="/invoice-generator">free invoice generator</a> become the evidence for your declared income. This guide explains how to fill the wealth statement in IRIS field by field, with a worked reconciliation. For the overall filing process, read our step-by-step guide to <a href="/blog/income-tax-return-pakistan-iris">filing your income tax return in IRIS</a> first.</p>
+<p>To fill the wealth statement in IRIS, open the section 116 form linked to your income tax return, enter every asset you own at 30 June at cost, list liabilities, record personal expenses for the year, and complete the reconciliation of wealth. The goal is an unreconciled amount of zero: the growth in your net assets must equal your inflows minus outflows.</p>
+<p>The wealth statement is the part of the Pakistani tax return that worries people most, because it asks for more than income. It wants a snapshot of everything you own and owe, plus an explanation of how that snapshot changed. Done right, it protects you: it documents the legitimate sources of your property, car and savings, and the invoices you issue through a tool like our <a href="/invoice-generator">free invoice generator</a> become the evidence for your declared income. This page explains how to fill the wealth statement in IRIS field by field, with a worked reconciliation. For the overall filing process, read our step-by-step guide to <a href="/blog/income-tax-return-pakistan-iris">filing your income tax return in IRIS</a> first.</p>
 <p><em>This is general information based on the Income Tax Ordinance, 2001 and FBR's IRIS forms as of 2026, not tax advice. Forms and deadlines change each year.</em></p>
 
 <h2>What is a wealth statement and who must file it?</h2>
@@ -361,7 +361,7 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       "Sole proprietorship registration in Pakistan step by step: add your business to your NTN in IRIS, then sales tax, licences, a bank account and invoices.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "how-to-get-ntn-number-pakistan",
@@ -404,7 +404,7 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Sole proprietorship registration in Pakistan is done with FBR, not SECP. Register as an individual on IRIS to get your NTN, then add your business name, activity and address to your profile. Add sales tax registration only if your goods or services are taxable, plus any chamber, local or PSEB registrations your trade needs, and open a business bank account.</p>
+<p>Sole proprietorship registration in Pakistan is done with FBR, not SECP. Register as an individual on IRIS to get your NTN, then add your business name, activity and address to your profile. Add sales tax registration only if your goods or services are taxable, plus any chamber, local or PSEB registrations your trade needs, and open a business bank account.</p>
 <p>A sole proprietorship is the simplest legal form for a business in Pakistan: you and the business are the same person for tax and liability. That simplicity is why most shops, home businesses, freelancers and consultants start this way. But "simple" does not mean "unregistered". Without an NTN and a business profile you cannot easily open a business account, issue professional invoices or stay on the Active Taxpayer List. When you are ready to bill clients, our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a> lets you put your business name and NTN on every invoice.</p>
 <p><em>This is general information as of 2026, not legal or tax advice. Registration screens and provincial rules change, so check with FBR, your provincial revenue authority or a tax practitioner.</em></p>
 
@@ -510,7 +510,7 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
 </table>
 <p>In our <a href="/invoice-generator">free invoice generator</a> she enters the line item, a 5 percent discount, an 18 percent tax rate, Rs 1,500 in the shipping field and Rs 20,000 as the amount paid. The tool applies the discount before tax and adds delivery after tax, giving the same Rs 37,550 balance. (Whether delivery charges are themselves subject to sales tax depends on the transaction, so check with your adviser.) You can test rates with the <a href="/tools/sales-tax-calculator">sales tax calculator</a>. Her invoice shows her name, "Sana Textiles", NTN and STRN; our <a href="/blog/sales-tax-invoice-pakistan">sales tax invoice guide</a> lists every required field.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Thinking SECP registration is required.</strong> It is not, unless you choose a company.</li>
 <li><strong>Using the business name without adding it in IRIS.</strong> Banks and clients may then refuse payments in that name.</li>
@@ -534,7 +534,7 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       "TDS rate chart 2026-27 under the Income-tax Act 2025: section 393 rates and thresholds for fees, contractors, rent and commission, with old section numbers.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "tds-on-professional-fees",
@@ -577,8 +577,8 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The TDS rate chart for 2026-27 is set by section 393 of the Income-tax Act, 2025, which replaced sections 194A to 194T from 1 April 2026. Key TDS rates: professional fees 10 percent, technical services 2 percent, contractors 1 or 2 percent, commission 2 percent, rent of buildings 10 percent, rent of machinery 2 percent and purchase of goods 0.1 percent.</p>
-<p>India's TDS system kept most of its rates when the new law arrived, but nearly everything else changed: section numbers, the layout of the rules and the forms. If you pay contractors, landlords or professionals, or if you invoice Indian businesses that deduct tax from your payments, you need an up-to-date TDS rates table under the Income-tax Act 2025. This guide gives you that chart with the old section numbers alongside, explains thresholds and the no-PAN rule, and shows how TDS interacts with invoices you create in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The TDS rate chart for 2026-27 is set by section 393 of the Income-tax Act, 2025, which replaced sections 194A to 194T from 1 April 2026. Key TDS rates: professional fees 10 percent, technical services 2 percent, contractors 1 or 2 percent, commission 2 percent, rent of buildings 10 percent, rent of machinery 2 percent and purchase of goods 0.1 percent.</p>
+<p>India's TDS system kept most of its rates when the new law arrived, but nearly everything else changed: section numbers, the layout of the rules and the forms. If you pay contractors, landlords or professionals, or if you invoice Indian businesses that deduct tax from your payments, you need an up-to-date TDS rates table under the Income-tax Act 2025. The article below gives you that chart with the old section numbers alongside, explains thresholds and the no-PAN rule, and shows how TDS interacts with invoices you create in our <a href="/invoice-generator">free invoice generator</a>.</p>
 <p><em>This is general information, not tax advice. Rates below are from published 2026-27 TDS charts based on the Income-tax Act, 2025 as of October 2026. Verify against the Act and CBDT notifications before you deduct.</em></p>
 
 <h2>What changed for TDS on 1 April 2026</h2>
@@ -696,7 +696,7 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       "Advance tax due dates for 2026-27: 15 June, 15 Sept, 15 Dec and 15 March, how to work out instalments, and interest under 234B and 234C (now 424 and 425).",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "income-tax-act-2025-india",
@@ -739,8 +739,8 @@ export const PK_IN_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Advance tax due dates for tax year 2026-27 are 15 June 2026 (15 percent of estimated tax), 15 September 2026 (45 percent), 15 December 2026 (75 percent) and 15 March 2027 (100 percent). It applies if tax after TDS is Rs 10,000 or more. Late or short payment triggers interest formerly under sections 234B and 234C, now sections 424 and 425.</p>
-<p>If you are a freelancer, consultant or small business owner in India, no employer deducts tax for you each month. Advance tax is the system that makes you pay income tax as you earn it, in four instalments, rather than in one lump sum after the year ends. Miss the advance tax due dates and you pay interest. This guide covers the 2026-27 dates under the Income-tax Act, 2025, who must pay, how to calculate each instalment, the interest rules formerly known as 234B and 234C, and a worked example. To keep income records that make estimates easy, issue every invoice through our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Advance tax due dates for tax year 2026-27 are 15 June 2026 (15 percent of estimated tax), 15 September 2026 (45 percent), 15 December 2026 (75 percent) and 15 March 2027 (100 percent). It applies if tax after TDS is Rs 10,000 or more. Late or short payment triggers interest formerly under sections 234B and 234C, now sections 424 and 425.</p>
+<p>If you are a freelancer, consultant or small business owner in India, no employer deducts tax for you each month. Advance tax is the system that makes you pay income tax as you earn it, in four instalments, rather than in one lump sum after the year ends. Miss the advance tax due dates and you pay interest. The article below covers the 2026-27 dates under the Income-tax Act, 2025, who must pay, how to calculate each instalment, the interest rules formerly known as 234B and 234C, and a worked example. To keep income records that make estimates easy, issue every invoice through our <a href="/invoice-generator">free invoice generator</a>.</p>
 <p><em>This is general information, not tax advice. Section references reflect the Income-tax Act, 2025 as reported in published commentary as of October 2026; confirm with a chartered accountant for your situation.</em></p>
 
 <h2>Advance tax due dates for tax year 2026-27</h2>

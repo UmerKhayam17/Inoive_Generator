@@ -8,7 +8,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
       "Segregation of duties for small businesses with 2-10 people: who should approve, pay, record and reconcile, a duty matrix, compensating controls and examples.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-approval-workflow",
       "bank-reconciliation",
@@ -41,7 +41,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Segregation of duties is the practice of splitting a money task so that no one person can approve a payment, make it, record it and check it. In a small team you will not get textbook separation, but you can get close: the owner keeps approval and bank review, staff handle the day-to-day processing, and an outside bookkeeper or a few simple compensating controls cover the gaps. This guide shows how to assign duties with two, five or ten people, which combinations are dangerous, and how to fit the controls around your invoicing and payment process.</p>
+<p>Segregation of duties is the practice of splitting a money task so that no one person can approve a payment, make it, record it and check it. In a small team you will not get textbook separation, but you can get close: the owner keeps approval and bank review, staff handle the day-to-day processing, and an outside bookkeeper or a few simple compensating controls cover the gaps. This page shows how to assign duties with two, five or ten people, which combinations are dangerous, and how to fit the controls around your invoicing and payment process.</p>
 
 <p>It matters because small businesses are hit hard by internal fraud. The Association of Certified Fraud Examiners' <a href="https://www.acfe.com/report-to-the-nations.aspx" target="_blank" rel="noopener noreferrer">Occupational Fraud 2026: A Report to the Nations</a> analyzed 2,402 cases and found a median loss of $104,000 per case, with organizations of fewer than 100 employees reporting a median loss of $126,000, higher than any other size group. Small firms also have fewer anti-fraud controls in place, so schemes run longer before anyone notices.</p>
 
@@ -133,7 +133,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
 </ul>
 <p>The cost is a few hundred dollars a month and a little owner time. Against a typical small-business fraud loss measured in six figures, it is cheap insurance.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Shared logins.</strong> If three people use one banking or accounting password, the audit trail cannot show who did what.</li>
 <li><strong>Trusting the long-serving employee.</strong> Many frauds are committed by trusted staff with years of service. Controls are not an accusation; they protect honest people too.</li>
@@ -154,7 +154,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
       "Employee embezzlement signs to watch for in a small business: behavioral and accounting red flags, common schemes, what to do if you suspect theft, and taxes.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "positive-pay-check-fraud",
@@ -188,7 +188,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Employee embezzlement rarely looks like a dramatic theft. It looks like a trusted bookkeeper who never takes a holiday, a vendor nobody quite remembers hiring, or a customer insisting they paid an invoice your books say is still open. The warning signs are usually there long before the loss is discovered; the trick is knowing what to look for and acting carefully once you see it. This guide covers the behavioral and accounting red flags, the schemes most common in small businesses, and the steps to take if you suspect someone.</p>
+<p>Employee embezzlement rarely looks like a dramatic theft. It looks like a trusted bookkeeper who never takes a holiday, a vendor nobody quite remembers hiring, or a customer insisting they paid an invoice your books say is still open. The warning signs are usually there long before the loss is discovered; the trick is knowing what to look for and acting carefully once you see it. This page covers the behavioral and accounting red flags, the schemes most common in small businesses, and the steps to take if you suspect someone.</p>
 
 <p>The scale is real. In its <a href="https://www.acfe.com/report-to-the-nations.aspx" target="_blank" rel="noopener noreferrer">2026 Report to the Nations</a>, the Association of Certified Fraud Examiners studied 2,402 occupational fraud cases. The median loss was $104,000, organizations lost an estimated 5% of revenue to fraud, and schemes typically ran around a year before discovery. Organizations with fewer than 100 employees had a median loss of $126,000, and only about a quarter of small businesses had a formal way for staff to report wrongdoing. Asset misappropriation, which includes embezzlement, appeared in roughly 90% of cases.</p>
 
@@ -292,7 +292,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
       "Free liability waiver template for small businesses: clauses to include, what waivers cannot cover, state limits, minors, e-signatures and a sample release.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "business-insurance",
@@ -431,7 +431,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
       "Return policy template with copy-ready examples for online and retail stores, plus US posting laws, UK 14-day rights, restocking fees and refund invoices.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "clothing-store-bill-format",
       "credit-note-guide",
@@ -564,7 +564,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
       "Shipping policy template for online stores: processing times, rates, delays, lost parcels and FTC 30-day rule compliance, with copy-ready wording and examples.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "sales-tax-on-shipping",
@@ -598,7 +598,7 @@ export const FRAUD_LEGAL_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A shipping policy template sets out how fast you process orders, which carriers and methods you use, what shipping costs, and what happens when parcels are late, lost or damaged. It answers customer questions before they become support tickets, and in the US it also keeps you on the right side of the FTC's rule on shipping promises: if you state a shipping time, you must be able to meet it. This guide gives copy-ready wording, the legal points that matter, and a worked example of handling a delay.</p>
+<p>A shipping policy template sets out how fast you process orders, which carriers and methods you use, what shipping costs, and what happens when parcels are late, lost or damaged. It answers customer questions before they become support tickets, and in the US it also keeps you on the right side of the FTC's rule on shipping promises: if you state a shipping time, you must be able to meet it. The article below gives copy-ready wording, the legal points that matter, and a worked example of handling a delay.</p>
 
 <p>This is general information, not legal advice. If you sell in several countries or ship regulated goods, get specific advice on carrier, customs and consumer rules.</p>
 

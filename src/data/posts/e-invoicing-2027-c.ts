@@ -8,7 +8,7 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       "Egypt e-invoice rules explained: who must use the ETA portal, how signing and validation work, the B2C e-receipt rollout and what each invoice must contain.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Egypt",
     related: [
       "e-invoicing-guide",
@@ -51,9 +51,9 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An Egypt e-invoice is a signed, structured invoice submitted to the Egyptian Tax Authority (ETA) platform, which validates it before it counts as a valid tax document. Registered taxpayers have had to issue e-invoices for B2B sales since the rollout finished in December 2022, and B2C sellers named in ETA decisions must issue e-receipts from registered POS systems.</p>
+<p>An Egypt e-invoice is a signed, structured invoice submitted to the Egyptian Tax Authority (ETA) platform, which validates it before it counts as a valid tax document. Registered taxpayers have had to issue e-invoices for B2B sales since the rollout finished in December 2022, and B2C sellers named in ETA decisions must issue e-receipts from registered POS systems.</p>
 
-<p>Egypt runs one of the strictest e-invoicing systems in the region. A PDF or a paper invoice is not enough for a registered business: every sale has to pass through the ETA platform, carry a digital seal and get a unique identifier. This guide explains how the Egypt e-invoice system works as of 2026, who is covered by the e-invoice and e-receipt rules, what each document must contain and how small businesses and foreign suppliers fit in. If you only need a clean commercial invoice for a client outside the system, our <a href="/invoice-generator">free invoice generator</a> creates one in a few minutes.</p>
+<p>Egypt runs one of the strictest e-invoicing systems in the region. A PDF or a paper invoice is not enough for a registered business: every sale has to pass through the ETA platform, carry a digital seal and get a unique identifier. The article below explains how the Egypt e-invoice system works as of 2026, who is covered by the e-invoice and e-receipt rules, what each document must contain and how small businesses and foreign suppliers fit in. If you only need a clean commercial invoice for a client outside the system, our <a href="/invoice-generator">free invoice generator</a> creates one in a few minutes.</p>
 
 <p><strong>Note:</strong> This is general information, not tax or legal advice. ETA decisions change often, so confirm your own position with the authority or a registered Egyptian tax adviser.</p>
 
@@ -199,7 +199,7 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       "Turkey e-fatura explained: the 3 million TL threshold, when e-Arşiv applies, the 2026 end of paper invoices for most sellers and how to issue one correctly.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Turkey",
     related: [
       "e-invoicing-guide",
@@ -246,9 +246,9 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Turkey e-fatura is a mandatory XML e-invoice exchanged through the Revenue Administration (GİB) between registered taxpayers. Businesses with 3 million TL or more in gross sales must join from the seventh month of the following year, and since 1 January 2026 most other invoices must be e-Arşiv invoices whatever their amount.</p>
+<p>Turkey e-fatura is a mandatory XML e-invoice exchanged through the Revenue Administration (GİB) between registered taxpayers. Businesses with 3 million TL or more in gross sales must join from the seventh month of the following year, and since 1 January 2026 most other invoices must be e-Arşiv invoices whatever their amount.</p>
 
-<p>Turkey has run electronic invoicing since 2012, and the system now reaches most businesses. The 2026 change matters for small firms in particular: the old rule that let you issue a paper invoice below a per-invoice amount has gone for most taxpayers. This guide explains how e-Fatura and e-Arşiv Fatura work, the current thresholds, what an invoice must show and how to issue one. If you bill clients outside Turkey and only need a clear commercial invoice, our <a href="/invoice-generator">invoice generator</a> creates one in minutes.</p>
+<p>Turkey has run electronic invoicing since 2012, and the system now reaches most businesses. The 2026 change matters for small firms in particular: the old rule that let you issue a paper invoice below a per-invoice amount has gone for most taxpayers. What follows explains how e-Fatura and e-Arşiv Fatura work, the current thresholds, what an invoice must show and how to issue one. If you bill clients outside Turkey and only need a clear commercial invoice, our <a href="/invoice-generator">invoice generator</a> creates one in minutes.</p>
 
 <p><strong>Note:</strong> This is general information, not tax or legal advice. Turkish thresholds are updated by communiqué, so check the current GİB text or ask a certified accountant (SMMM) about your case.</p>
 
@@ -377,7 +377,7 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
 
 <p>For a small retailer that used to hand customers a paper invoice from a printed book, the 2026 rule means three practical changes. First, every invoice, even for a small sale, now goes through the GİB portal or an integrator as an e-Arşiv invoice. Second, the business needs a working electronic signature or seal to sign them. Third, staff need a quick routine at the counter: enter the buyer's details, issue the e-Arşiv invoice and email or print it. Cash register receipts from approved payment recorder devices remain a separate matter for retail sales where no invoice is requested; ask your accountant how the two interact in your sector.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Pitfalls to avoid</h2>
 
 <ul>
 <li><strong>Missing the July start date:</strong> the obligation starts on the first day of the seventh month after the year you crossed the threshold, not at the next year-end.</li>
@@ -403,7 +403,7 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       "e-Faktur in Indonesia explained: how Coretax issues faktur pajak, automatic NSFP, the 12% VAT with 11/12 base, input VAT crediting and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Indonesia",
     related: [
       "e-invoicing-guide",
@@ -446,9 +446,9 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> e-Faktur is Indonesia's electronic tax invoice (faktur pajak) that VAT-registered businesses (PKP) must issue for taxable sales. Since January 2025 it is created and signed in the DJP Coretax system, which assigns the serial number (NSFP) automatically. Most sales carry 12% VAT on an 11/12 base, an effective 11%.</p>
+<p>e-Faktur is Indonesia's electronic tax invoice (faktur pajak) that VAT-registered businesses (PKP) must issue for taxable sales. Since January 2025 it is created and signed in the DJP Coretax system, which assigns the serial number (NSFP) automatically. Most sales carry 12% VAT on an 11/12 base, an effective 11%.</p>
 
-<p>The move to Coretax was the biggest change to Indonesian invoicing in a decade. Requesting serial number quotas, juggling the e-Faktur desktop client and uploading files separately gave way to one integrated system. This guide explains how e-Faktur works under Coretax as of 2026, who must issue it, how the NSFP and VAT base rules work, and walks through an example. If you need a commercial invoice for a client abroad, our <a href="/invoice-generator">invoice generator</a> builds one quickly.</p>
+<p>The move to Coretax was the biggest change to Indonesian invoicing in a decade. Requesting serial number quotas, juggling the e-Faktur desktop client and uploading files separately gave way to one integrated system. This page explains how e-Faktur works under Coretax as of 2026, who must issue it, how the NSFP and VAT base rules work, and walks through an example. If you need a commercial invoice for a client abroad, our <a href="/invoice-generator">invoice generator</a> builds one quickly.</p>
 
 <p><strong>Note:</strong> This is general information, not tax advice. DJP updates Coretax procedures through regulations and announcements, so confirm details with DJP or a registered tax consultant.</p>
 
@@ -607,7 +607,7 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       "Irish VAT invoice requirements in one checklist: mandatory details, EUR 100 simplified invoices, credit notes, currency rules and the 2028 e-invoicing plan.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Ireland",
     related: [
       "vat-invoice-guide",
@@ -654,9 +654,9 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Irish VAT invoice requirements, set by Revenue, include the issue date, a unique sequential number, both parties' names and addresses, the supplier's VAT number, a description and date of supply, VAT-exclusive prices, a breakdown by VAT rate and the total VAT. Invoices up to EUR 100 can be simplified, and mandatory e-invoicing starts with large companies in November 2028.</p>
+<p>Irish VAT invoice requirements, set by Revenue, include the issue date, a unique sequential number, both parties' names and addresses, the supplier's VAT number, a description and date of supply, VAT-exclusive prices, a breakdown by VAT rate and the total VAT. Invoices up to EUR 100 can be simplified, and mandatory e-invoicing starts with large companies in November 2028.</p>
 
-<p>Ireland's invoice rules follow the EU VAT Directive but add a few local details, such as the 15-day issuing window and the euro conversion rule for foreign currency invoices. This guide gives you a full checklist of Irish VAT invoice requirements as of 2026, explains simplified invoices, credit notes and reverse charge wording, and sets out Revenue's e-invoicing roadmap. You can build an invoice that meets the checklist in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Ireland's invoice rules follow the EU VAT Directive but add a few local details, such as the 15-day issuing window and the euro conversion rule for foreign currency invoices. This post gives you a full checklist of Irish VAT invoice requirements as of 2026, explains simplified invoices, credit notes and reverse charge wording, and sets out Revenue's e-invoicing roadmap. You can build an invoice that meets the checklist in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Note:</strong> This is general information, not tax advice. Check Revenue guidance or ask a chartered accountant or tax adviser about your own situation.</p>
 
@@ -842,7 +842,7 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       "NF-e and nota fiscal in Brazil explained: NF-e, NFC-e and NFS-e, the national NFS-e standard, the CBS and IBS reform fields from 2026, and how invoicing works.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Brazil",
     related: [
       "mexico-cfdi-invoice",
@@ -885,9 +885,9 @@ export const EINVOICING_2027_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> NF-e is Brazil's mandatory electronic invoice (nota fiscal) for goods: an XML file signed with a digital certificate and authorised by the state tax authority before the goods move. Services use the NFS-e, now moving to a national standard, and from 2026 invoices are gaining new CBS and IBS fields as Brazil's VAT reform begins.</p>
+<p>NF-e is Brazil's mandatory electronic invoice (nota fiscal) for goods: an XML file signed with a digital certificate and authorised by the state tax authority before the goods move. Services use the NFS-e, now moving to a national standard, and from 2026 invoices are gaining new CBS and IBS fields as Brazil's VAT reform begins.</p>
 
-<p>Brazil has one of the oldest and most complex e-invoicing systems in the world. A business may need several different notas fiscais depending on whether it sells goods or services, to companies or consumers, and in which state or city. On top of that, the consumption tax reform is changing invoice layouts in 2026 and 2027. This guide explains NF-e, NFC-e and NFS-e as of 2026, the national NFS-e rollout and what the CBS and IBS reform means for invoicing. If you need a commercial invoice for a client outside Brazil, our <a href="/invoice-generator">invoice generator</a> creates one in minutes.</p>
+<p>Brazil has one of the oldest and most complex e-invoicing systems in the world. A business may need several different notas fiscais depending on whether it sells goods or services, to companies or consumers, and in which state or city. On top of that, the consumption tax reform is changing invoice layouts in 2026 and 2027. This article explains NF-e, NFC-e and NFS-e as of 2026, the national NFS-e rollout and what the CBS and IBS reform means for invoicing. If you need a commercial invoice for a client outside Brazil, our <a href="/invoice-generator">invoice generator</a> creates one in minutes.</p>
 
 <p><strong>Note:</strong> This is general information, not tax or legal advice. Brazilian rules vary by state and municipality and are changing quickly under the reform, so confirm details with a Brazilian accountant (contador).</p>
 

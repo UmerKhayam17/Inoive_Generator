@@ -8,7 +8,7 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       "AI freelance pricing explained: how to charge for AI-assisted work, pass through AI tool costs, write an AI disclosure clause and show it all on an invoice.",
     category: "freelancing",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "chatgpt-vs-claude-vs-gemini",
       "how-to-set-freelance-rates",
@@ -58,9 +58,9 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI freelance pricing works best when you charge for the outcome rather than the minutes. Price AI-assisted work per deliverable or by value, keep a minimum floor based on your old hourly maths, treat general AI subscriptions as overhead, pass through project-specific AI costs at cost, and add an AI disclosure clause to your contract so the client knows how the work was made.</p>
+<p>AI freelance pricing works best when you charge for the outcome rather than the minutes. Price AI-assisted work per deliverable or by value, keep a minimum floor based on your old hourly maths, treat general AI subscriptions as overhead, pass through project-specific AI costs at cost, and add an AI disclosure clause to your contract so the client knows how the work was made.</p>
 
-<p>Generative AI tools can cut drafting time sharply for writers, designers, developers and marketers. That creates an awkward question: if a job that took ten hours now takes five, should the client pay half? This guide answers that with a pricing framework, a worked example with real arithmetic, sample contract wording and the invoice layout to use. When you are ready to bill, you can build the invoice in our <a href="/invoice-generator">free invoice generator</a> and download it as a PDF.</p>
+<p>Generative AI tools can cut drafting time sharply for writers, designers, developers and marketers. That creates an awkward question: if a job that took ten hours now takes five, should the client pay half? The article below answers that with a pricing framework, a worked example with real arithmetic, sample contract wording and the invoice layout to use. When you are ready to bill, you can build the invoice in our <a href="/invoice-generator">free invoice generator</a> and download it as a PDF.</p>
 
 <h2>What is AI-assisted freelance work?</h2>
 <p>AI-assisted work is any deliverable where you used a generative AI tool (a chat assistant, an image or video generator, a code assistant or a transcription tool) for part of the process, while you stayed responsible for the brief, the judgement and the final quality. It covers a wide spectrum:</p>
@@ -170,7 +170,7 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       "UGC invoice template guide: what to include, how to bill usage rights, whitelisting and raw footage fees, a worked example and the contract terms brands expect.",
     category: "freelancing",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "influencer-invoice-template",
       "ugc-rates",
@@ -222,9 +222,9 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A UGC invoice template should list your details, the brand's legal name, an invoice number and due date, and separate lines for each video or photo set, raw footage, paid usage rights (with channels and duration), whitelisting or Spark Ads access, and any deposit already paid. Separating content from rights makes the price clear and stops brands using your content beyond what they paid for.</p>
+<p>A UGC invoice template should list your details, the brand's legal name, an invoice number and due date, and separate lines for each video or photo set, raw footage, paid usage rights (with channels and duration), whitelisting or Spark Ads access, and any deposit already paid. Separating content from rights makes the price clear and stops brands using your content beyond what they paid for.</p>
 
-<p>User-generated content (UGC) creators make short videos and photos that brands use in their own social posts, product pages and paid ads. The work itself is fast to describe and easy to undervalue, which is why the invoice and contract matter so much. This guide shows a UGC invoice layout, explains each fee type, works through a full example, and covers the terms brands expect. You can build your invoice with our <a href="/invoice-generator">free invoice generator</a>; the <a href="/invoice-templates/creative">creative template</a> suits creator branding.</p>
+<p>User-generated content (UGC) creators make short videos and photos that brands use in their own social posts, product pages and paid ads. The work itself is fast to describe and easy to undervalue, which is why the invoice and contract matter so much. The article below shows a UGC invoice layout, explains each fee type, works through a full example, and covers the terms brands expect. You can build your invoice with our <a href="/invoice-generator">free invoice generator</a>; the <a href="/invoice-templates/creative">creative template</a> suits creator branding.</p>
 
 <h2>What is a UGC invoice?</h2>
 <p>A UGC invoice is a bill from a content creator to a brand or agency for producing content and licensing it for agreed uses. Unlike an influencer invoice, it is usually not charging for posting to your own audience. The brand is paying for two things: the content you create, and the right to use it in specific places for a specific time.</p>
@@ -341,7 +341,7 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       "A kill fee pays freelancers when a client cancels a project. Learn commonly cited kill fee percentages, sample clause wording, and how to invoice a kill fee.",
     category: "freelancing",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-a-freelance-writer",
       "freelance-contract-template",
@@ -391,9 +391,9 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A kill fee is a payment a client owes a freelancer when it cancels a project before completion. Contracts commonly set it as a percentage of the total fee, with figures of 25% to 50% often cited, or tiered by project stage up to 100% of work already done. You invoice it as a separate line citing the contract clause, minus any deposit already paid.</p>
+<p>A kill fee is a payment a client owes a freelancer when it cancels a project before completion. Contracts commonly set it as a percentage of the total fee, with figures of 25% to 50% often cited, or tiered by project stage up to 100% of work already done. You invoice it as a separate line citing the contract clause, minus any deposit already paid.</p>
 
-<p>Cancelled projects are one of the most expensive surprises in freelancing. You have blocked time, turned down other work and often finished a large part of the job. A kill fee clause turns that risk into a predictable payment. This guide covers what a kill fee is, how kill fee percentages are usually set, sample clause wording, a worked example and the invoice layout. You can create the kill fee invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Cancelled projects are one of the most expensive surprises in freelancing. You have blocked time, turned down other work and often finished a large part of the job. A kill fee clause turns that risk into a predictable payment. The article below covers what a kill fee is, how kill fee percentages are usually set, sample clause wording, a worked example and the invoice layout. You can create the kill fee invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is a kill fee?</h2>
 <p>A kill fee (also called a cancellation fee or termination fee) is an agreed amount payable to a freelancer or contractor if the client "kills" the project before it is finished, for reasons that are not the freelancer's fault. The term comes from journalism, where publications agreed to pay writers a portion of the fee if a commissioned article was not published. It is now common in design, photography, video, copywriting, development and consulting contracts.</p>
@@ -508,7 +508,7 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       "Stop scope creep from eating your profit. Learn to spot out-of-scope work, write a change order, price it with a worked example and bill it on your invoice.",
     category: "freelancing",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "remodeling-invoice-template",
       "seo-services-invoice-template",
@@ -559,9 +559,9 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Scope creep is the gradual growth of a project beyond what was agreed, without extra time or money. To bill extra work, define scope in writing, flag any out-of-scope request as soon as it arrives, send a change order with the added work, price and new deadline, get written approval before starting, and then invoice the change order as its own line or invoice.</p>
+<p>Scope creep is the gradual growth of a project beyond what was agreed, without extra time or money. To bill extra work, define scope in writing, flag any out-of-scope request as soon as it arrives, send a change order with the added work, price and new deadline, get written approval before starting, and then invoice the change order as its own line or invoice.</p>
 
-<p>Scope creep rarely arrives as one big demand. It is "one more page", "a quick tweak to the logo" or "can you also set up the newsletter?" Each request looks small; together they can wipe out your margin. This guide shows how to recognise scope creep, a step-by-step change order process, a worked example with real numbers, and how to put the extra work on your invoice. When it is time to bill, use our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Scope creep rarely arrives as one big demand. It is "one more page", "a quick tweak to the logo" or "can you also set up the newsletter?" Each request looks small; together they can wipe out your margin. This article shows how to recognise scope creep, a step-by-step change order process, a worked example with real numbers, and how to put the extra work on your invoice. When it is time to bill, use our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is scope creep?</h2>
 <p>Scope creep is uncontrolled expansion of a project's scope without matching changes to budget, timeline or resources. The Project Management Institute (<a href="https://www.pmi.org" target="_blank" rel="noopener noreferrer">PMI</a>), whose PMBOK Guide is a standard reference for project managers, uses the term in essentially this sense. For a freelancer, it means doing more work for the same fee.</p>
@@ -701,7 +701,7 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       "Freelancer tax in Pakistan 2026: the reported 0.25% final tax for PSEB-registered IT exporters, 1% otherwise, filing with FBR and what invoices should show.",
     category: "freelancing",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "pseb-registration-freelancers",
@@ -751,13 +751,13 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       },
       {
         q: "Do I need to register a company to get the freelancer tax rates?",
-        a: "No. The reduced rates described in this guide are available to individuals, provided you meet the conditions, such as PSEB registration and receiving proceeds into your own account through banking channels. Some freelancers later form a sole proprietorship or company for larger teams or contracts, but that brings extra compliance. Discuss the trade-offs with a tax adviser first.",
+        a: "No. The reduced rates described in this article are available to individuals, provided you meet the conditions, such as PSEB registration and receiving proceeds into your own account through banking channels. Some freelancers later form a sole proprietorship or company for larger teams or contracts, but that brings extra compliance. Discuss the trade-offs with a tax adviser first.",
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Freelancer tax in Pakistan for IT and IT-enabled export income received through banking channels is a final tax deducted by your bank: 0.25% if you are registered with the Pakistan Software Export Board (PSEB) and 1% if you are not. Budget 2026-27 reportedly extended the 0.25% concession through Tax Year 2029. Income from local clients is taxed under normal rules.</p>
+<p>Freelancer tax in Pakistan for IT and IT-enabled export income received through banking channels is a final tax deducted by your bank: 0.25% if you are registered with the Pakistan Software Export Board (PSEB) and 1% if you are not. Budget 2026-27 reportedly extended the 0.25% concession through Tax Year 2029. Income from local clients is taxed under normal rules.</p>
 
-<p>Pakistan has one of the largest freelance workforces in the world, and most of it earns in foreign currency. The tax regime for those earnings is favourable but conditional: the route your money takes, your PSEB status and whether you file a return all change what you pay. This guide covers the rates, the conditions, PSEB registration, filing with the Federal Board of Revenue (FBR), a worked example and what your invoices should show. You can create invoices in USD or PKR with our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>.</p>
+<p>Pakistan has one of the largest freelance workforces in the world, and most of it earns in foreign currency. The tax regime for those earnings is favourable but conditional: the route your money takes, your PSEB status and whether you file a return all change what you pay. This post covers the rates, the conditions, PSEB registration, filing with the Federal Board of Revenue (FBR), a worked example and what your invoices should show. You can create invoices in USD or PKR with our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Rates and conditions below are based on budget coverage and secondary reporting as of October 2026. Confirm current rules on the <a href="https://www.fbr.gov.pk" target="_blank" rel="noopener noreferrer">FBR website</a> or with a qualified tax adviser before filing.</p>
 
@@ -868,7 +868,7 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       "Net 60 means payment is due 60 days after the invoice date. Learn what net 60 and net 90 cost you, how to negotiate shorter terms, and invoice wording to use.",
     category: "freelancing",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "net-30-payment-terms",
       "customer-credit-policy",
@@ -919,9 +919,9 @@ export const FREELANCING_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Net 60 means the full invoice amount is due 60 calendar days after the invoice date; net 90 means 90 days. These long payment terms are common with large companies but strain a freelancer's cash flow. Before accepting net 60, negotiate a deposit, milestone billing, an early payment discount or a higher price, and make sure your invoice meets every approval requirement.</p>
+<p>Net 60 means the full invoice amount is due 60 calendar days after the invoice date; net 90 means 90 days. These long payment terms are common with large companies but strain a freelancer's cash flow. Before accepting net 60, negotiate a deposit, milestone billing, an early payment discount or a higher price, and make sure your invoice meets every approval requirement.</p>
 
-<p>You win a big client, then the supplier agreement arrives: "payment terms net 90". For a freelancer or small agency that is three months of work before any money arrives. This guide explains what net 60 and net 90 mean, why buyers use them, what they really cost you with the arithmetic shown, and how to negotiate. For the basics of net 30 and due on receipt, see our guide to <a href="/blog/invoice-payment-terms">invoice payment terms</a>. You can set any terms and due date in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>You win a big client, then the supplier agreement arrives: "payment terms net 90". For a freelancer or small agency that is three months of work before any money arrives. This article explains what net 60 and net 90 mean, why buyers use them, what they really cost you with the arithmetic shown, and how to negotiate. For the basics of net 30 and due on receipt, see our guide to <a href="/blog/invoice-payment-terms">invoice payment terms</a>. You can set any terms and due date in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What does net 60 mean?</h2>
 <p>Net 60 is a payment term meaning the buyer must pay the net (full) amount of the invoice within 60 days. Unless the contract says otherwise, the count starts on the invoice date and uses calendar days. An invoice dated 1 October is due on 30 November.</p>

@@ -8,7 +8,7 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       "Credit card processing fees explained: interchange, network fees and processor markups, average 2026 rates by provider, and a worked invoice example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "pci-compliance-small-business",
       "merchant-account-vs-payment-processor",
@@ -55,9 +55,9 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Credit card processing fees for small businesses typically run about 2.5% to 3.5% per transaction as of 2026, plus a fixed fee of up to 30 cents. Each fee combines three parts: interchange paid to the card-issuing bank, a network assessment for Visa or Mastercard, and the processor's markup. Interchange is the biggest piece, and it varies by card type.</p>
+<p>Credit card processing fees for small businesses typically run about 2.5% to 3.5% per transaction as of 2026, plus a fixed fee of up to 30 cents. Each fee combines three parts: interchange paid to the card-issuing bank, a network assessment for Visa or Mastercard, and the processor's markup. Interchange is the biggest piece, and it varies by card type.</p>
 
-<p>If you send invoices and accept cards, these fees come straight out of your revenue. This guide breaks down how credit card processing fees are built, what interchange actually costs according to the card networks' own schedules, average rates by provider, and how to lower your effective rate. If you just need a professional invoice with a clear payment section, our <a href="/invoice-generator">free invoice generator</a> lets you list card, ACH and bank details in a few minutes.</p>
+<p>If you send invoices and accept cards, these fees come straight out of your revenue. The article below breaks down how credit card processing fees are built, what interchange actually costs according to the card networks' own schedules, average rates by provider, and how to lower your effective rate. If you just need a professional invoice with a clear payment section, our <a href="/invoice-generator">free invoice generator</a> lets you list card, ACH and bank details in a few minutes.</p>
 
 <p>We cover individual providers in detail elsewhere, so this page stays focused on the big picture. For provider breakdowns, see <a href="/blog/stripe-fees">Stripe fees</a>, <a href="/blog/paypal-fees">PayPal fees</a> and <a href="/blog/square-invoice-fees">Square invoice fees</a>.</p>
 
@@ -244,7 +244,7 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       "Cash App business fees for 2026: the 2.75% fee on payments received, instant deposit costs, what is free, and how it compares with Venmo, Square and PayPal.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "venmo-zelle-cash-app-invoice",
@@ -287,9 +287,9 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Cash App business fees are 2.75% of every payment received into a Cash App for Business account, deducted automatically, according to Cash App's help center as of 2026. There is no monthly fee and standard deposits to your bank are free. Instant deposits cost an extra 0.5% to 1.75% of the amount, with a $0.25 minimum.</p>
+<p>Cash App business fees are 2.75% of every payment received into a Cash App for Business account, deducted automatically, according to Cash App's help center as of 2026. There is no monthly fee and standard deposits to your bank are free. Instant deposits cost an extra 0.5% to 1.75% of the amount, with a $0.25 minimum.</p>
 
-<p>Cash App is popular with barbers, food trucks, cleaners, tutors and other small service businesses because so many customers already have it. But the 2.75% fee is higher than several alternatives. This guide explains every Cash App business fee, works through real numbers, and shows where it fits next to Venmo, Square and bank transfers. You can still send a proper invoice listing your $Cashtag with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Cash App is popular with barbers, food trucks, cleaners, tutors and other small service businesses because so many customers already have it. But the 2.75% fee is higher than several alternatives. This article explains every Cash App business fee, works through real numbers, and shows where it fits next to Venmo, Square and bank transfers. You can still send a proper invoice listing your $Cashtag with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Cash App Business Fees at a Glance</h2>
 
@@ -496,7 +496,7 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       "QuickBooks Payments fees for 2026: 2.99% on invoice card payments, 1% ACH, swiped and keyed rates, instant deposits, and a worked example vs Stripe and Square.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-create-invoice-in-quickbooks",
       "square-invoice-fees",
@@ -542,9 +542,9 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> QuickBooks Payments fees in 2026 are 2.99% for invoice payments by card or digital wallet (including PayPal and Venmo) and 1% for ACH bank transfers, according to Intuit's rate page as of September 18, 2026. Swiped cards cost 2.5%, keyed-in cards 3.5%, and instant deposits 1.75%. Sending invoices has no per-invoice fee.</p>
+<p>QuickBooks Payments fees in 2026 are 2.99% for invoice payments by card or digital wallet (including PayPal and Venmo) and 1% for ACH bank transfers, according to Intuit's rate page as of September 18, 2026. Swiped cards cost 2.5%, keyed-in cards 3.5%, and instant deposits 1.75%. Sending invoices has no per-invoice fee.</p>
 
-<p>If you already keep your books in QuickBooks, turning on Payments is convenient: clients pay from the invoice and payments match automatically. But convenience has a price, and invoice payment fees can be your largest software-related cost. This guide sets out every QuickBooks Payments fee, works through real invoices, and compares the result with Stripe, Square and PayPal. If you only need a clean invoice without a subscription, our <a href="/invoice-generator">free invoice generator</a> is an alternative.</p>
+<p>If you already keep your books in QuickBooks, turning on Payments is convenient: clients pay from the invoice and payments match automatically. But convenience has a price, and invoice payment fees can be your largest software-related cost. The article below sets out every QuickBooks Payments fee, works through real invoices, and compares the result with Stripe, Square and PayPal. If you only need a clean invoice without a subscription, our <a href="/invoice-generator">free invoice generator</a> is an alternative.</p>
 
 <h2>QuickBooks Payments Fees at a Glance</h2>
 
@@ -742,7 +742,7 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       "Payoneer fees for 2026: receiving fees, withdrawal fee to your bank, currency conversion ranges, the annual account fee and card costs, with a worked example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wise-vs-payoneer",
       "payoneer-vs-paypal",
@@ -788,9 +788,9 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Payoneer fees in 2026 depend on how you are paid and how you withdraw. Receiving into a local-currency receiving account is free, non-local currency costs 1% (minimum $1), and card payments cost up to 3.99% + $0.49. Withdrawals involving currency conversion cost 1.2% to 4%, and a $29.95 annual fee applies if you receive under $6,000 a year.</p>
+<p>Payoneer fees in 2026 depend on how you are paid and how you withdraw. Receiving into a local-currency receiving account is free, non-local currency costs 1% (minimum $1), and card payments cost up to 3.99% + $0.49. Withdrawals involving currency conversion cost 1.2% to 4%, and a $29.95 annual fee applies if you receive under $6,000 a year.</p>
 
-<p>Payoneer is a common choice for freelancers and agencies paid by overseas clients and marketplaces, especially in countries where PayPal or Wise are limited. Its fees are split across receiving, conversion, withdrawal and account charges, which makes the true cost hard to see. This guide sets out each Payoneer fee from Payoneer's own pricing page, shows a full worked example, and explains how to pay less. To send a professional invoice that lists your Payoneer receiving details, use our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Payoneer is a common choice for freelancers and agencies paid by overseas clients and marketplaces, especially in countries where PayPal or Wise are limited. Its fees are split across receiving, conversion, withdrawal and account charges, which makes the true cost hard to see. This page sets out each Payoneer fee from Payoneer's own pricing page, shows a full worked example, and explains how to pay less. To send a professional invoice that lists your Payoneer receiving details, use our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Payoneer Fees at a Glance</h2>
 
@@ -997,7 +997,7 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       "Wise Business fees for 2026: the one-time setup cost, receive fees for ACH, wires and Swift, conversion from 0.23%, card and ATM costs, with a worked example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wise-vs-payoneer",
       "revolut-business-vs-wise",
@@ -1039,9 +1039,9 @@ export const PAYMENTS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Wise Business fees in 2026 start with a one-time 31 USD setup fee and no monthly fees. Receiving USD by ACH is free, while USD wires and Swift payments cost 6.11 USD each. Currency conversion starts from 0.23% at the mid-market rate, card spending is free in held currencies, and ATM withdrawals are free up to 250 USD a month.</p>
+<p>Wise Business fees in 2026 start with a one-time 31 USD setup fee and no monthly fees. Receiving USD by ACH is free, while USD wires and Swift payments cost 6.11 USD each. Currency conversion starts from 0.23% at the mid-market rate, card spending is free in held currencies, and ATM withdrawals are free up to 250 USD a month.</p>
 
-<p>Wise Business is popular with freelancers, agencies and small exporters who invoice clients in other currencies. Its appeal is simple: local account details in many currencies and conversion at the real exchange rate with a visible fee. This guide walks through every Wise Business fee from Wise's own US pricing page, works through real payments, and shows when Wise is cheaper than the alternatives. To send an invoice that lists your Wise account details, use our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Wise Business is popular with freelancers, agencies and small exporters who invoice clients in other currencies. Its appeal is simple: local account details in many currencies and conversion at the real exchange rate with a visible fee. The article below walks through every Wise Business fee from Wise's own US pricing page, works through real payments, and shows when Wise is cheaper than the alternatives. To send an invoice that lists your Wise account details, use our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Wise Business Fees at a Glance</h2>
 

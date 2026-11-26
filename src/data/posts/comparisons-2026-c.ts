@@ -8,7 +8,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
       "Wise vs PayPal for freelancers: October 2026 receiving fees, exchange rate markups, withdrawals and a worked example showing which keeps more of your invoice.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["wise-business-fees", "wise-vs-payoneer", "stripe-vs-paypal", "payoneer-vs-paypal"],
     faqs: [
       {
@@ -49,7 +49,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the Wise vs PayPal choice, Wise is usually cheaper for freelancers because clients pay into local bank details for free and Wise converts at the mid-market rate plus a visible fee. PayPal costs more, with percentage fees, cross-border charges and a 3% to 4% conversion spread, but wins on card payments and client familiarity.</p>
+<p>In the Wise vs PayPal choice, Wise is usually cheaper for freelancers because clients pay into local bank details for free and Wise converts at the mid-market rate plus a visible fee. PayPal costs more, with percentage fees, cross-border charges and a 3% to 4% conversion spread, but wins on card payments and client familiarity.</p>
 
 <p>If you invoice clients in other countries, the way you get paid can quietly take a bigger slice of your income than any software subscription. Wise and PayPal are two of the most common options freelancers consider, and they work in very different ways. PayPal is a payment network: the client pays from a PayPal account or card, and you receive a balance. Wise is closer to a multi-currency bank account: you share local account details and clients pay by bank transfer.</p>
 
@@ -147,7 +147,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
 </ol>
 <p>Our guide to <a href="/blog/bank-details-on-invoice">bank details on an invoice</a> shows a clean layout, and <a href="/blog/invoice-international-clients">invoicing international clients</a> covers tax and currency points. You can build the PDF itself in the free <a href="/invoice-generator">invoice generator</a>, which supports multiple currencies and lets you paste a PayPal or other payment link into the notes. The generator creates the document only; it does not send invoices, track payments or move money.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Comparing headline fees only.</strong> PayPal's conversion spread can cost more than its percentage fee.</li>
 <li><strong>Forgetting the cross-border surcharge.</strong> The extra 1.50% applies to international commercial payments on top of the domestic rate.</li>
@@ -168,7 +168,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
       "Payoneer vs PayPal for freelancers: October 2026 fees, marketplace payouts, withdrawals, Pakistan availability and a worked example on a $1,000 invoice.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "fiverr-fees",
       "wise-vs-paypal",
@@ -210,7 +210,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the Payoneer vs PayPal choice, Payoneer is usually better for marketplace freelancers and for anyone in countries PayPal does not serve, such as Pakistan, because clients can pay receiving accounts cheaply by bank transfer. PayPal is better when clients want to pay by card or PayPal login, but its percentage fees and conversion spreads cost more.</p>
+<p>In the Payoneer vs PayPal choice, Payoneer is usually better for marketplace freelancers and for anyone in countries PayPal does not serve, such as Pakistan, because clients can pay receiving accounts cheaply by bank transfer. PayPal is better when clients want to pay by card or PayPal login, but its percentage fees and conversion spreads cost more.</p>
 
 <p>Payoneer and PayPal both help freelancers and small businesses get paid across borders, but they were built for different jobs. PayPal is a consumer payment network that millions of buyers already use to check out. Payoneer is a cross-border business account that gives you receiving account details in several currencies and plugs into marketplaces that pay freelancers in bulk.</p>
 
@@ -308,7 +308,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
 <li>Keep the provider's transaction record with each invoice for tax time.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Comparing only the receiving fee.</strong> Conversion and withdrawal often cost more.</li>
 <li><strong>Using PayPal through someone else's account.</strong> It can lead to frozen funds and a closed account.</li>
@@ -330,7 +330,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
     category: "comparisons",
     jurisdiction: "United States",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-make-a-pay-stub",
       "how-to-do-payroll-yourself",
@@ -378,7 +378,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> W-2 vs 1099 comes down to control. A W-2 employee works under the business's direction, has income tax withheld and shares Social Security and Medicare costs with the employer. A 1099 independent contractor runs their own business, is paid gross, and pays self-employment tax and estimated taxes. The IRS judges the real relationship, not the label.</p>
+<p>W-2 vs 1099 comes down to control. A W-2 employee works under the business's direction, has income tax withheld and shares Social Security and Medicare costs with the employer. A 1099 independent contractor runs their own business, is paid gross, and pays self-employment tax and estimated taxes. The IRS judges the real relationship, not the label.</p>
 
 <p>The terms come from tax forms. Employers report an employee's wages and withholding on Form W-2. Businesses report payments to independent contractors on Form 1099-NEC. But the form follows the relationship, not the other way round. Choosing to "pay someone on a 1099" does not make them a contractor if the facts say they are an employee.</p>
 
@@ -465,7 +465,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
 <li>Review the relationship each year; arrangements drift as work continues.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Relying on the contract label.</strong> The IRS looks at the real relationship.</li>
 <li><strong>Converting an employee to a contractor for the same job.</strong> Same duties, same supervision, different form is a classic red flag.</li>
@@ -490,7 +490,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
     category: "comparisons",
     jurisdiction: "United States",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "late-s-corp-election-relief",
       "llc-vs-corporation",
@@ -538,7 +538,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> S corp vs LLC is not an either-or choice of entity. An LLC is a legal structure; an S corporation is a tax election that an LLC can make. Default LLC owners pay self-employment tax on all profit. With an S election, owners take a reasonable salary and pay payroll tax only on that, which can save money once profits are high enough.</p>
+<p>S corp vs LLC is not an either-or choice of entity. An LLC is a legal structure; an S corporation is a tax election that an LLC can make. Default LLC owners pay self-employment tax on all profit. With an S election, owners take a reasonable salary and pay payroll tax only on that, which can save money once profits are high enough.</p>
 
 <p>Small business owners hear the same advice at almost every networking event: "You should be an S corp." Sometimes that is right. Often it is premature. The election can cut Social Security and Medicare taxes, but it adds payroll, a separate tax return, stricter bookkeeping and an IRS rule on owner pay that you cannot ignore.</p>
 
@@ -642,7 +642,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
 <li>Set up payroll before the first owner paycheck and keep business and personal money separate.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Electing too early.</strong> At modest profits, fixed costs can exceed the payroll tax saved.</li>
 <li><strong>Paying no salary or a token salary.</strong> The IRS can reclassify distributions as wages and assess tax, penalties and interest.</li>
@@ -667,7 +667,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
     category: "comparisons",
     jurisdiction: "United Kingdom",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-register-as-self-employed-uk",
       "companies-house-identity-verification",
@@ -714,11 +714,11 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Sole trader vs limited company depends on profit, risk and admin appetite. Sole traders pay income tax and Class 4 National Insurance on all profit, with simple admin. A limited company pays corporation tax at 19% to 25%, then owners draw salary and dividends. After the April 2026 dividend tax rise, the tax saving at modest profits is small or gone.</p>
+<p>Sole trader vs limited company depends on profit, risk and admin appetite. Sole traders pay income tax and Class 4 National Insurance on all profit, with simple admin. A limited company pays corporation tax at 19% to 25%, then owners draw salary and dividends. After the April 2026 dividend tax rise, the tax saving at modest profits is small or gone.</p>
 
 <p>Choosing a business structure is one of the first decisions UK freelancers and small business owners make, and one of the most debated. For years, the standard advice was to incorporate once profits reached a certain level, because a small salary plus dividends beat paying income tax and National Insurance as a sole trader. Successive changes to corporation tax, National Insurance and dividend tax have eroded that advantage, and the 2026/27 dividend rates eroded it again.</p>
 
-<p>This guide compares the two structures on tax, liability, admin, credibility and invoicing, with a worked example using 2026/27 rates. It is written for England, Wales and Northern Ireland income tax bands; Scotland sets different income tax rates on non-savings, non-dividend income.</p>
+<p>The article below compares the two structures on tax, liability, admin, credibility and invoicing, with a worked example using 2026/27 rates. It is written for England, Wales and Northern Ireland income tax bands; Scotland sets different income tax rates on non-savings, non-dividend income.</p>
 
 <p><em>This is general information based on GOV.UK rates checked in October 2026, not tax advice. Your result depends on your profit, other income, pension plans and circumstances. Speak to an accountant before changing structure.</em></p>
 
@@ -804,7 +804,7 @@ export const COMPARISONS_2026_C_POSTS: PostDraft[] = [
 <li>Review the decision each tax year as rates and profits change.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Relying on old advice.</strong> Comparisons from before April 2026 used lower dividend rates and overstate the company advantage.</li>
 <li><strong>Ignoring running costs.</strong> A small tax saving can disappear into accountancy fees.</li>

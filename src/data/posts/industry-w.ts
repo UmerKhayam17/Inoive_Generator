@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       "Free therapist invoice template for counseling and therapy practices: session fees, CPT codes, sliding scale, cancellation fees and privacy-safe wording.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "superbill-template",
@@ -54,9 +54,9 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A therapist invoice template is a bill for counseling or psychotherapy sessions that lists the practice details, the client's name, each date of service, a short service description, the fee, any sliding scale rate or cancellation fee, payments received and the balance due. Keep it to the minimum necessary information and use a superbill for insurance claims.</p>
+<p>A therapist invoice template is a bill for counseling or psychotherapy sessions that lists the practice details, the client's name, each date of service, a short service description, the fee, any sliding scale rate or cancellation fee, payments received and the balance due. Keep it to the minimum necessary information and use a superbill for insurance claims.</p>
 
-<p>Therapists, counselors, psychologists, marriage and family therapists and social workers in private practice all need a reliable way to bill clients. A therapy invoice template looks simple, but it carries more risk than a typical service invoice: it can reveal that someone is in treatment, and it often travels through shared inboxes, printers and family bank statements. This guide shows what a counseling invoice should include, when to add CPT codes, how to bill sliding scale and cancellation fees, and how to keep invoices privacy-safe. It includes a full example and a worked month of billing.</p>
+<p>Therapists, counselors, psychologists, marriage and family therapists and social workers in private practice all need a reliable way to bill clients. A therapy invoice template looks simple, but it carries more risk than a typical service invoice: it can reveal that someone is in treatment, and it often travels through shared inboxes, printers and family bank statements. This post shows what a counseling invoice should include, when to add CPT codes, how to bill sliding scale and cancellation fees, and how to keep invoices privacy-safe. It includes a full example and a worked month of billing.</p>
 
 <p>You can build the invoice in our <a href="/invoice-generator">free invoice generator</a> and download a PDF, then use the separate <a href="/blog/superbill-template">superbill template</a> when a client wants to claim out-of-network reimbursement.</p>
 
@@ -68,7 +68,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 </ul>
 <p>The everyday counseling invoice sits before both. Many self-pay clients only ever need an invoice and a <a href="/blog/payment-receipt-template">payment receipt</a>. Others need an invoice for their own records and a superbill once a month. Keeping the two separate lets you put less sensitive information on the document that gets seen the most.</p>
 
-<h2>What should a therapy invoice include?</h2>
+<h2>What belongs on a therapy invoice</h2>
 <p>Every invoice needs the basics covered in our guide on <a href="/blog/how-to-write-an-invoice">how to write an invoice</a>. For a therapy practice, the fields look like this:</p>
 <table><thead><tr><th>Field</th><th>What to include</th><th>Privacy note</th></tr></thead><tbody>
 <tr><td>Practice details</td><td>Practice name, clinician name and license type (for example LMFT, LPC, LCSW, PsyD), address, phone, email</td><td>A neutral practice name helps when invoices are visible to others</td></tr>
@@ -131,7 +131,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <h3>Cancellation and no-show fees</h3>
 <p>A late cancellation fee needs a signed policy before care begins. Bill it as a separate line and never code it as a session. Our guide to a <a href="/blog/cancellation-fee-invoice">cancellation fee invoice</a> has wording you can adapt.</p>
 
-<h2>Example therapist invoice</h2>
+<h2>Sample therapist invoice</h2>
 <p>Here is a complete example of a monthly counseling invoice for a self-pay client billed at a sliding scale rate. All names are fictional.</p>
 <p><strong>Northside Counseling, PLLC</strong> | Dana Reyes, LMFT | 410 Elm Street, Suite 3, Columbus, OH 43215<br>
 <strong>Invoice:</strong> NC-2026-0142 | <strong>Issued:</strong> October 31, 2026 | <strong>Due:</strong> November 14, 2026<br>
@@ -172,7 +172,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <li><strong>Download the PDF and send it securely,</strong> through a portal or encrypted email, with a neutral subject line.</li>
 </ol>
 
-<h2>Common therapist invoicing mistakes</h2>
+<h2>Therapist invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Putting diagnosis codes on every invoice.</strong> It adds risk and is only needed on a superbill.</li>
 <li><strong>Coding missed sessions.</strong> A no-show is not psychotherapy. Bill it as a cancellation fee and leave it off any superbill.</li>
@@ -182,7 +182,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <li><strong>Billing the wrong person.</strong> In couples or family therapy, agree in advance who pays and who receives billing documents.</li>
 <li><strong>Letting balances build.</strong> Collect at the time of service where possible, and use polite <a href="/blog/payment-reminder-emails">payment reminder emails</a> for anything outstanding.</li>
 </ul>
-<p>This guide is general information, not legal, tax or compliance advice. HIPAA, state confidentiality law and payer rules differ by situation, so check with your licensing board, a healthcare attorney or a billing specialist for your practice.</p>
+<p>The article below is general information, not legal, tax or compliance advice. HIPAA, state confidentiality law and payer rules differ by situation, so check with your licensing board, a healthcare attorney or a billing specialist for your practice.</p>
 
 <h2>Therapy invoice template vs other healthcare templates</h2>
 <p>If you also offer bodywork or coaching, the billing rules differ. A <a href="/blog/massage-therapy-invoice-template">massage therapy invoice</a> may involve sales tax or gift cards in some states, and a <a href="/blog/life-coach-invoice-template">life coach invoice</a> is a non-clinical service that should never be described as therapy. Group practices with several clinicians may prefer a broader <a href="/blog/medical-invoice-template">medical invoice template</a> with a rendering provider on each line.</p>
@@ -197,7 +197,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       "Nonprofit invoice template with examples: when to invoice vs issue a donation receipt, grant reimbursement requests, tax-exempt status lines and sales tax.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["donation-receipt-template", "tax-exempt-invoice", "how-to-start-a-nonprofit"],
     faqs: [
@@ -235,12 +235,12 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A nonprofit invoice template is a bill a tax-exempt organization sends for earned revenue such as program fees, training, rentals, sponsorships or grant reimbursements. It looks like any invoice but adds the legal name, EIN and a tax-exempt status line. Donations are acknowledged with a receipt, not invoiced.</p>
+<p>A nonprofit invoice template is a bill a tax-exempt organization sends for earned revenue such as program fees, training, rentals, sponsorships or grant reimbursements. It looks like any invoice but adds the legal name, EIN and a tax-exempt status line. Donations are acknowledged with a receipt, not invoiced.</p>
 
 <p>Nonprofits receive money in more ways than most small businesses, and each type of payment needs the right paperwork. A school district paying for after-school workshops needs an invoice. A donor writing a check needs a contribution acknowledgment. A foundation releasing grant funds may need a reimbursement request. Mixing these up creates problems at audit time and can mislead donors about what they can deduct.</p>
-<p>This guide explains which payments a nonprofit should invoice, what a nonprofit invoice template should include, how to word the tax-exempt status line, how sales tax and unrelated business income fit in, and how to invoice grants. It includes a full example and a step-by-step checklist. You can build the invoice itself in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This post explains which payments a nonprofit should invoice, what a nonprofit invoice template should include, how to word the tax-exempt status line, how sales tax and unrelated business income fit in, and how to invoice grants. It includes a full example and a step-by-step checklist. You can build the invoice itself in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is a nonprofit invoice?</h2>
+<h2>How a nonprofit invoice works</h2>
 <p>A nonprofit invoice is a formal request for payment issued by a charity, foundation, association or other tax-exempt organization when someone owes it money for goods or services. Legally and practically it works like a business invoice: it identifies the seller and buyer, lists what was provided, gives the amount due and sets payment terms. The guide to <a href="/blog/how-to-write-an-invoice">writing an invoice</a> covers the universal parts.</p>
 <p>What makes a nonprofit invoice different is context. The organization's tax-exempt status, its accounting for restricted funds and the donor rules in IRS <a href="https://www.irs.gov/pub/irs-pdf/p1771.pdf">Publication 1771</a> all affect how a payment should be documented.</p>
 
@@ -351,7 +351,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <li>Set terms, download the PDF and record it in your books against the correct program or fund.</li>
 </ol>
 
-<h2>Common mistakes on nonprofit invoices</h2>
+<h2>Nonprofit billing errors that delay payment</h2>
 <ul>
 <li><strong>Invoicing donors.</strong> Use pledge reminders and acknowledgments for gifts.</li>
 <li><strong>Calling service fees "donations".</strong> It misleads payers and can create tax problems for them.</li>
@@ -371,7 +371,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       "Software development invoice template with examples for sprints, time and materials, fixed bid milestones, IP transfer on payment and hosting pass-throughs.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "software-development-quotation-template",
       "web-development-invoice-template",
@@ -417,12 +417,12 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A software development invoice template bills a client for custom software work. It lists the project and statement of work, the billing method (time and materials, fixed-bid milestone or retainer), hours by role or milestone percentages, pass-through costs such as hosting and licenses, payment terms and a note on IP transfer on full payment.</p>
+<p>A software development invoice template bills a client for custom software work. It lists the project and statement of work, the billing method (time and materials, fixed-bid milestone or retainer), hours by role or milestone percentages, pass-through costs such as hosting and licenses, payment terms and a note on IP transfer on full payment.</p>
 
-<p>Software projects are long, change often and involve many people, so the software development invoice is where scope disputes tend to surface. A clear invoice that matches the contract, shows what each sprint or milestone delivered and separates third-party costs gets approved faster. This guide covers billing models, what a dev invoice should include, how to handle sprints, IP transfer, hosting pass-throughs and maintenance, with a full example invoice and a worked comparison of time and materials and fixed bid.</p>
+<p>Software projects are long, change often and involve many people, so the software development invoice is where scope disputes tend to surface. A clear invoice that matches the contract, shows what each sprint or milestone delivered and separates third-party costs gets approved faster. The article below covers billing models, what a dev invoice should include, how to handle sprints, IP transfer, hosting pass-throughs and maintenance, with a full example invoice and a worked comparison of time and materials and fixed bid.</p>
 <p>Whether you are a freelance developer, a two-person studio or an agency, you can create the invoice in our <a href="/invoice-generator">free invoice generator</a> in a few minutes.</p>
 
-<h2>What is a software development invoice?</h2>
+<h2>How a software development invoice works</h2>
 <p>A software development invoice is a request for payment for designing, building, testing, deploying or maintaining software. It is a service invoice, but it usually ties back to a master services agreement (MSA) and a <a href="/blog/statement-of-work-template">statement of work</a> that sets scope, rates and acceptance criteria. If you build mainly websites, the <a href="/blog/web-development-invoice-template">web development invoice template</a> fits better; for mobile apps, see the <a href="/blog/app-developer-invoice-template">app developer invoice</a>.</p>
 
 <h2>Time and materials vs fixed bid: which billing model?</h2>
@@ -439,7 +439,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <h3>Fixed-bid milestones</h3>
 <p>A fixed bid is typically split into a deposit and milestone payments tied to acceptance, for example 30% at signing, 30% at beta, 30% at acceptance and 10% after the warranty period. Our guide to <a href="/blog/milestone-payments">milestone payments</a> explains how to define acceptance so invoices are not held up.</p>
 
-<h2>What should a software development invoice include?</h2>
+<h2>What a software development invoice should include</h2>
 <ul>
 <li><strong>Your business details:</strong> legal name, address, tax ID if required (for example an EIN for US clients or a VAT number in the EU).</li>
 <li><strong>Client details</strong> and the client's PO number. Enterprise accounts payable often rejects invoices without one.</li>
@@ -533,7 +533,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <li>Download the PDF, attach the timesheet and receipts, and send it to the contact named in the contract.</li>
 </ol>
 
-<h2>Common software invoicing mistakes</h2>
+<h2>Software invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Missing PO or SOW numbers,</strong> which sends the invoice back from accounts payable.</li>
 <li><strong>Billing out-of-scope work without a change order.</strong> Clients dispute surprises.</li>
@@ -553,7 +553,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       "Engineering invoice template for PE firms and consultants: bill by design phase, hourly by role or percent complete, with reimbursables and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["architect-invoice-template", "progress-billing", "consulting-invoice-template"],
     faqs: [
       {
@@ -590,12 +590,12 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An engineering invoice template bills a client for professional engineering services. It references the project, contract and billing period, then shows fees by phase with percent complete, hours by role and rate, or both, plus reimbursable expenses, subconsultant costs, previous billings, retainage and the amount due this period.</p>
+<p>An engineering invoice template bills a client for professional engineering services. It references the project, contract and billing period, then shows fees by phase with percent complete, hours by role and rate, or both, plus reimbursable expenses, subconsultant costs, previous billings, retainage and the amount due this period.</p>
 
 <p>Consulting engineers bill differently from most service businesses. A single project can run for a year or more across several design phases, involve subconsultants and pass-through permit fees, and be invoiced monthly against a fixed fee for each phase. Owners and their project managers review engineering invoices closely, so the format needs to show the contract value, what was earned this period and what remains.</p>
-<p>This guide explains the main engineering fee structures, how to invoice by phase and percent complete, how to present hourly rates by role and reimbursables, and how to handle retainage. It includes a full engineering invoice example with real arithmetic. You can recreate it in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article explains the main engineering fee structures, how to invoice by phase and percent complete, how to present hourly rates by role and reimbursables, and how to handle retainage. It includes a full engineering invoice example with real arithmetic. You can recreate it in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is an engineering invoice?</h2>
+<h2>What an engineering invoice covers</h2>
 <p>An engineering invoice is a progress bill from a professional engineering firm or licensed Professional Engineer (PE) for design, analysis, inspection or consulting work. Civil, structural, mechanical, electrical, plumbing (MEP), geotechnical and environmental engineers all use one. Unlike a contractor's invoice, it bills professional services, not construction work, though the structure is similar to <a href="/blog/progress-billing">progress billing</a> in construction.</p>
 <p>Engineering is a large profession: the US Bureau of Labor Statistics profiles civil engineering alone in its <a href="https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm">Occupational Outlook Handbook</a>. Firms range from solo PEs doing residential structural letters to multi-office firms billing public agencies. The invoice principles are the same.</p>
 
@@ -638,7 +638,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <p>Reimbursable expenses are costs the firm pays on the project's behalf. Common examples are mileage and travel, large-format printing, courier fees, permit and plan review fees, lab testing and subconsultant invoices. Mileage is often billed at the IRS business rate (72.5 cents per mile for January to June 2026 and 76 cents from July 1, 2026, per <a href="https://www.irs.gov/tax-professionals/standard-mileage-rates">irs.gov</a>). See the <a href="/blog/mileage-invoice">mileage invoice guide</a> for formatting.</p>
 <p>Subconsultants (survey, geotechnical, MEP, landscape) are often billed with a markup for coordination and risk, commonly stated in the contract as a percentage. Show cost and markup separately, and attach backup if required. Our guide to <a href="/blog/reimbursable-expenses-invoice">reimbursable expenses on invoices</a> explains how to present receipts.</p>
 
-<h2>What should an engineering invoice include?</h2>
+<h2>What an engineering invoice should include</h2>
 <ul>
 <li>Firm name, address, license or certificate of authorization number where your state requires it on business documents.</li>
 <li>Client name, project name and number, contract or task order number, PO.</li>
@@ -729,7 +729,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <li>Add a brief progress narrative and send the PDF with backup by the date the client's AP cycle needs.</li>
 </ol>
 
-<h2>Common engineering invoicing mistakes</h2>
+<h2>Common engineering invoice mistakes</h2>
 <ul>
 <li><strong>Front-loading percent complete.</strong> It erodes trust and leaves little fee for late phases.</li>
 <li><strong>Billing additional services without an amendment.</strong> Get written authorization first; our <a href="/blog/scope-creep-change-order">change order guide</a> shows how.</li>
@@ -738,7 +738,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <li><strong>Ignoring retainage.</strong> If the owner holds back a percentage, track it and send a <a href="/blog/retainage-invoice">retainage release invoice</a> at completion.</li>
 <li><strong>Late invoices.</strong> Missing the client's monthly cutoff can add 30 days to payment.</li>
 </ul>
-<p>Licensing and seal rules vary by state board; this guide is general information, not legal advice.</p>
+<p>Licensing and seal rules vary by state board; this article is general information, not legal advice.</p>
 
 <p>A clear engineering invoice template shows the contract value, percent complete by phase, hourly work, reimbursables and the amount due, so owners can approve it without a call. Our invoice generator is free, needs no sign-up and creates the PDF in your browser, which makes it a fast way to produce consistent progress invoices for every project.</p>
 `,
@@ -750,7 +750,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       "Wedding planner invoice template for full, partial and day-of coordination: deposit schedules, vendor coordination fees, travel and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "event-management-quotation-format",
       "event-planner-invoice-template",
@@ -796,12 +796,12 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A wedding planner invoice template bills a couple for planning and coordination services. It lists the package (full planning, partial planning or day-of coordination), the planning fee, retainer and payment schedule, extras such as additional assistants, vendor coordination, travel or overtime, payments received, any sales tax and the balance due with dates.</p>
+<p>A wedding planner invoice template bills a couple for planning and coordination services. It lists the package (full planning, partial planning or day-of coordination), the planning fee, retainer and payment schedule, extras such as additional assistants, vendor coordination, travel or overtime, payments received, any sales tax and the balance due with dates.</p>
 
 <p>Weddings are booked a year or more ahead, paid in installments and often funded by more than one family member. That makes the wedding planner invoice part of a longer billing story: a retainer at booking, interim payments, a final balance before the date and sometimes a post-event bill for overtime. A clear wedding planner invoice keeps everyone aligned on what has been paid and what is still due.</p>
-<p>This guide explains how planners price packages, how to set up a deposit and payment schedule, how to bill vendor coordination and pass-through costs, and what to put on each invoice. It includes a complete example and a payment schedule worked out with real numbers. You can build each invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article explains how planners price packages, how to set up a deposit and payment schedule, how to bill vendor coordination and pass-through costs, and what to put on each invoice. It includes a complete example and a payment schedule worked out with real numbers. You can build each invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is a wedding planner invoice?</h2>
+<h2>What a wedding planner invoice covers</h2>
 <p>A wedding planner invoice is a request for payment from a wedding planner, coordinator or planning company for services under a signed planning agreement. Unlike a general <a href="/blog/event-planner-invoice-template">event planner invoice</a>, it usually covers a long engagement with several scheduled payments, a fixed event date and personal clients rather than a business with an accounts payable team.</p>
 <p>Each invoice in the series should show the full contract value, payments to date and the amount due now. That way, a parent paying one installment or a couple checking their budget can see the whole picture.</p>
 
@@ -813,7 +813,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <tr><td>Destination planning</td><td>Full or partial planning with travel and local vendor management</td><td>Flat fee plus travel</td></tr>
 <tr><td>A la carte</td><td>Design only, vendor search, rehearsal only</td><td>Hourly or per service</td></tr>
 </tbody></table>
-<p>Prices vary widely by market and experience. The figures in this guide are illustrative, not a survey. Some full-service planners charge a percentage of the wedding budget (with a floor so small weddings remain profitable), while others prefer a flat fee so their pay does not rise just because the couple spends more. Whichever you choose, the invoice should name the package exactly as the contract does.</p>
+<p>Prices vary widely by market and experience. The figures in this page are illustrative, not a survey. Some full-service planners charge a percentage of the wedding budget (with a floor so small weddings remain profitable), while others prefer a flat fee so their pay does not rise just because the couple spends more. Whichever you choose, the invoice should name the package exactly as the contract does.</p>
 
 <h2>How to set a deposit and payment schedule</h2>
 <p>Because planners turn down other bookings for the date, nearly all require a retainer when the contract is signed. A typical schedule for a full planning package:</p>
@@ -837,7 +837,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 </ul>
 <p>Be open about vendor commissions. If you accept referral fees, disclose them in writing; many planners decline them entirely.</p>
 
-<h2>What should a wedding planner invoice include?</h2>
+<h2>Fields every wedding planner invoice needs</h2>
 <ul>
 <li>Your business name, logo, address, phone, email and website.</li>
 <li>Invoice number, issue date and due date.</li>
@@ -908,7 +908,7 @@ export const INDUSTRY_POSTS_W: PostDraft[] = [
 <li>Send the PDF two weeks before the due date with a friendly note and payment link.</li>
 </ol>
 
-<h2>Common wedding planner invoicing mistakes</h2>
+<h2>Wedding planner billing errors that delay payment</h2>
 <ul>
 <li><strong>Calling a non-refundable retainer a "deposit"</strong> without clear contract terms.</li>
 <li><strong>No running balance.</strong> Couples lose track of what has been paid across months.</li>

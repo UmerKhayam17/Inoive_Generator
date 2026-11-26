@@ -8,7 +8,7 @@ export const PAYMENTS_POSTS: PostDraft[] = [
       "Learn how to accept credit card payments as a small business in 2026: compare processors, card readers and invoice payment links, fees and security basics.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "virtual-terminal",
       "best-payment-methods-for-small-business",
@@ -61,9 +61,9 @@ export const PAYMENTS_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To accept credit card payments as a small business, sign up with a payment processor, connect it to your business bank account, and give customers a way to pay: a card reader in person, a checkout on your website, or a pay-now link on every invoice. You pay a fee on each transaction, usually a percentage plus a small fixed amount, and the money lands in your bank account a few business days later.</p>
+<p>To accept credit card payments as a small business, sign up with a payment processor, connect it to your business bank account, and give customers a way to pay: a card reader in person, a checkout on your website, or a pay-now link on every invoice. You pay a fee on each transaction, usually a percentage plus a small fixed amount, and the money lands in your bank account a few business days later.</p>
 
-<p>This guide explains how card payments work, the main ways a small business can take them, how processing fees are structured, and the security rules you need to follow. It finishes with a setup checklist and shows how to put card payment options on the invoices you create with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The article below explains how card payments work, the main ways a small business can take them, how processing fees are structured, and the security rules you need to follow. It finishes with a setup checklist and shows how to put card payment options on the invoices you create with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>How credit card payments work</h2>
 <p>Every card payment involves the same handful of parties, even if you only ever deal with one company:</p>
@@ -172,7 +172,7 @@ export const PAYMENTS_POSTS: PostDraft[] = [
       "Add an invoice payment link or pay now button so clients can pay in one click. Learn link types, placement, security tips and a sample invoice payment section.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-send-invoice-on-whatsapp",
       "how-to-accept-credit-card-payments",
@@ -222,7 +222,7 @@ export const PAYMENTS_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice payment link is a secure web address, often shown as a "Pay now" button, that takes your client straight to a checkout page where they can pay the invoice by card or another supported method. To add one, create a link for the invoice amount in your payment provider, paste it into the payment section of the invoice, export a PDF and test that it opens correctly.</p>
+<p>An invoice payment link is a secure web address, often shown as a "Pay now" button, that takes your client straight to a checkout page where they can pay the invoice by card or another supported method. To add one, create a link for the invoice amount in your payment provider, paste it into the payment section of the invoice, export a PDF and test that it opens correctly.</p>
 
 <p>Below we cover the types of payment links, a step-by-step setup, where to place the pay now button, how to keep reconciliation simple, and how to protect your clients from payment-link scams. You can add a link to any invoice you build with our <a href="/invoice-generator">free invoice generator</a> by pasting it into the payment instructions.</p>
 
@@ -319,7 +319,7 @@ Questions? Call 555-0142 before paying if anything on this invoice looks differe
       "Which bank details to put on an invoice for US, UK, EU and international clients: routing numbers, sort codes, IBAN and SWIFT, plus tips to prevent fraud.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "swift-code-vs-iban",
       "routing-number-vs-account-number",
@@ -371,9 +371,9 @@ Questions? Call 555-0142 before paying if anything on this invoice looks differe
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The bank details on an invoice should include the account holder name, bank name, and the identifiers your client's bank needs: a routing number and account number for US payments, a sort code and account number in the UK, an IBAN and BIC in Europe, and a SWIFT/BIC code plus IBAN or account number for international transfers. Add a payment reference, ideally your invoice number, so the payment can be matched.</p>
+<p>The bank details on an invoice should include the account holder name, bank name, and the identifiers your client's bank needs: a routing number and account number for US payments, a sort code and account number in the UK, an IBAN and BIC in Europe, and a SWIFT/BIC code plus IBAN or account number for international transfers. Add a payment reference, ideally your invoice number, so the payment can be matched.</p>
 
-<p>This guide lists exactly which details to show by country, explains IBAN, SWIFT and routing numbers in plain English, shows a sample payment block, and covers the fraud risks every business should guard against. You can paste your details into the payment section of any invoice built with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The article below lists exactly which details to show by country, explains IBAN, SWIFT and routing numbers in plain English, shows a sample payment block, and covers the fraud risks every business should guard against. You can paste your details into the payment section of any invoice built with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Why bank details belong on the invoice itself</h2>
 <p>Clients pay faster when everything they need is on one page. If your bank details are buried in an old email or a supplier form, the client's accounts team has to go looking, and some will simply wait for you to chase. Putting payment details on every invoice also reduces the chance that a client pays into an outdated account, and it creates a clear record of where you asked to be paid. It is one of the basic fields in our guide to <a href="/blog/how-to-create-an-invoice">how to create an invoice</a>.</p>
@@ -462,7 +462,7 @@ Our bank details will never change by email. If you receive a message saying the
       "How an early payment discount like 2/10 net 30 works, what it really costs you, how to show it on an invoice, and when offering one makes sense for cash flow.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "black-friday-ideas-service-business",
       "2-10-net-30",
@@ -515,7 +515,7 @@ Our bank details will never change by email. If you receive a message saying the
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An early payment discount is a small reduction, such as 2%, that a client can take if they pay an invoice before a set date. The most common format is "2/10 net 30": take 2% off if you pay within 10 days, otherwise pay the full amount within 30 days. It speeds up cash flow, but it is an expensive form of financing, so use it deliberately.</p>
+<p>An early payment discount is a small reduction, such as 2%, that a client can take if they pay an invoice before a set date. The most common format is "2/10 net 30": take 2% off if you pay within 10 days, otherwise pay the full amount within 30 days. It speeds up cash flow, but it is an expensive form of financing, so use it deliberately.</p>
 
 <p>This article explains how to read early payment discount terms, calculates what a discount really costs, shows how to put one on an invoice, and covers the tax and bookkeeping points to check. You can add discount terms to the notes or payment terms of any invoice made with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
@@ -610,7 +610,7 @@ Our bank details will never change by email. If you receive a message saying the
       "ACH vs wire transfer compared for invoice payments: speed, typical fees, reversibility, international use and security, plus which to ask clients for and when.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wire-transfer-fees",
       "how-long-does-a-wire-transfer-take",
@@ -663,7 +663,7 @@ Our bank details will never change by email. If you receive a message saying the
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the ACH vs wire transfer choice, ACH is the cheaper, slower option: payments move in batches through the ACH network and usually arrive in one to two business days, with low or no fees. A wire transfer moves money individually and usually arrives the same day, but typically costs more and is very hard to reverse. For routine domestic invoices, ACH is usually best; for large, urgent or international payments, wires are common.</p>
+<p>In the ACH vs wire transfer choice, ACH is the cheaper, slower option: payments move in batches through the ACH network and usually arrive in one to two business days, with low or no fees. A wire transfer moves money individually and usually arrives the same day, but typically costs more and is very hard to reverse. For routine domestic invoices, ACH is usually best; for large, urgent or international payments, wires are common.</p>
 
 <p>Below we compare the two side by side, explain how each one works, walk through a worked example, and show how to word the payment section of your invoice so clients use the method you prefer. Our <a href="/invoice-generator/usa">USA invoice generator</a> sets USD and US fields by default, and the main <a href="/invoice-generator">invoice generator</a> works for every country.</p>
 
@@ -753,7 +753,7 @@ Our bank details never change by email. Call 555-0187 to verify before sending a
       "Use this payment receipt template to confirm payments: what to include, a worked example for full and partial payments, numbering and record-keeping tips.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "receipt-book",
       "gift-certificate-template",
@@ -807,9 +807,9 @@ Our bank details never change by email. Call 555-0187 to verify before sending a
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A payment receipt template is a ready-made layout for confirming that a customer has paid you. A good receipt shows a receipt number, payment date, your business details, the payer, the amount received, the payment method, the invoice it settles, and any balance still owed. Send one every time money arrives, including deposits and partial payments.</p>
+<p>A payment receipt template is a ready-made layout for confirming that a customer has paid you. A good receipt shows a receipt number, payment date, your business details, the payer, the amount received, the payment method, the invoice it settles, and any balance still owed. Send one every time money arrives, including deposits and partial payments.</p>
 
-<p>This guide lists every field a payment receipt should include, gives a worked example for a partial payment, explains when a paid invoice can serve as a receipt, and covers numbering and record keeping. You can produce a clean receipt-style document with our <a href="/invoice-generator">free invoice generator</a> by adding a PAID watermark and payment details.</p>
+<p>The article below lists every field a payment receipt should include, gives a worked example for a partial payment, explains when a paid invoice can serve as a receipt, and covers numbering and record keeping. You can produce a clean receipt-style document with our <a href="/invoice-generator">free invoice generator</a> by adding a PAID watermark and payment details.</p>
 
 <h2>What is a payment receipt?</h2>
 <p>A payment receipt is written proof that a payment was made and received. It protects both sides: the customer can prove they paid, and you have a record that ties money in your bank account to a specific sale. It differs from an invoice, which asks for payment; our explainer on <a href="/blog/invoice-vs-receipt">invoice vs receipt</a> covers the distinction in detail.</p>
@@ -924,7 +924,7 @@ Thank you for your payment.</blockquote>
       "What to do about an overdue invoice: check your side first, follow a clear timeline, use statutory interest where it applies, and know when to escalate.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "past-due-invoice-letter",
       "dunning-process",
@@ -976,9 +976,9 @@ Thank you for your payment.</blockquote>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An overdue invoice is any invoice still unpaid after its due date. To handle it, first confirm the client received a correct invoice, then send a polite reminder, follow up by phone, and agree a firm payment date. If payment still doesn't arrive, apply any agreed late fees or statutory interest, pause further work, send a final notice, and escalate to collections or a small claims court as a last resort.</p>
+<p>An overdue invoice is any invoice still unpaid after its due date. To handle it, first confirm the client received a correct invoice, then send a polite reminder, follow up by phone, and agree a firm payment date. If payment still doesn't arrive, apply any agreed late fees or statutory interest, pause further work, send a final notice, and escalate to collections or a small claims court as a last resort.</p>
 
-<p>This guide gives you a practical timeline for dealing with an overdue invoice, what to check before you chase, how statutory interest works in the UK and EU, and how to decide when to escalate. If you need to reissue or resend the invoice, our <a href="/invoice-generator">free invoice generator</a> lets you recreate a clean PDF in minutes.</p>
+<p>The article below gives you a practical timeline for dealing with an overdue invoice, what to check before you chase, how statutory interest works in the UK and EU, and how to decide when to escalate. If you need to reissue or resend the invoice, our <a href="/invoice-generator">free invoice generator</a> lets you recreate a clean PDF in minutes.</p>
 
 <h2>What makes an invoice overdue?</h2>
 <p>An invoice becomes overdue the day after its due date passes without full payment. That sounds obvious, but many overdue invoices start with vague terms. "Net 30" without a calendar date, or no terms at all, leaves room for argument. Where nothing was agreed, some laws fill the gap: in the UK and the EU, business-to-business payments generally default to 30 days after the invoice or delivery. Our guide to <a href="/blog/invoice-payment-terms">invoice payment terms</a> shows how to set terms that are hard to misread.</p>
@@ -1072,7 +1072,7 @@ Thank you for your payment.</blockquote>
       "Thinking of sending an invoice to collections? Learn when to do it, what it costs, how to prepare, how agencies work and the alternatives to try first.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "collection-agency-for-unpaid-invoices",
       "overdue-invoice",
@@ -1122,9 +1122,9 @@ Thank you for your payment.</blockquote>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Sending an invoice to collections means handing an unpaid debt to a collection agency, or pursuing it through a lawyer or court, after your own reminders have failed. It is usually a last resort for invoices 60 to 90 or more days overdue where the client has stopped engaging. Before you do it, confirm the invoice is correct and undisputed, gather your evidence, and send a final notice with a deadline.</p>
+<p>Sending an invoice to collections means handing an unpaid debt to a collection agency, or pursuing it through a lawyer or court, after your own reminders have failed. It is usually a last resort for invoices 60 to 90 or more days overdue where the client has stopped engaging. Before you do it, confirm the invoice is correct and undisputed, gather your evidence, and send a final notice with a deadline.</p>
 
-<p>This guide explains when an invoice to collections makes sense, how collection agencies work and charge, what to prepare, the legal and relationship points to consider, and cheaper alternatives to try first. If you need a clean copy of the original invoice for your evidence pack, recreate it with our <a href="/invoice-generator">free invoice generator</a> using the same number and dates.</p>
+<p>The article below explains when an invoice to collections makes sense, how collection agencies work and charge, what to prepare, the legal and relationship points to consider, and cheaper alternatives to try first. If you need a clean copy of the original invoice for your evidence pack, recreate it with our <a href="/invoice-generator">free invoice generator</a> using the same number and dates.</p>
 
 <h2>What "sending an invoice to collections" means</h2>
 <p>When an invoice goes to collections, someone other than your accounts team takes over recovering the money. Usually that is a collection agency, which contacts the client, negotiates payment and, if needed, recommends legal action. It can also mean instructing a lawyer to send a formal demand, or filing a claim yourself in a small claims court. In each case the tone changes from "friendly reminder" to "formal recovery," and the client relationship usually changes with it.</p>
@@ -1224,7 +1224,7 @@ Jordan Lee, Lee Analytics LLC</blockquote>
       "How to resolve an invoice dispute quickly: common causes, a step-by-step process, when to use a credit note, a worked example and how to prevent disputes.",
     category: "payments",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "reply-to-invoice-query",
       "freight-invoice",
@@ -1276,9 +1276,9 @@ Jordan Lee, Lee Analytics LLC</blockquote>
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice dispute happens when a client won't pay all or part of an invoice because they disagree with it. To resolve it fast, acknowledge the dispute the same day, ask exactly which lines are in question, check your contract and delivery records, and reply with evidence or an agreed fix, such as a credit note. Ask the client to pay the undisputed amount while you sort out the rest.</p>
+<p>An invoice dispute happens when a client won't pay all or part of an invoice because they disagree with it. To resolve it fast, acknowledge the dispute the same day, ask exactly which lines are in question, check your contract and delivery records, and reply with evidence or an agreed fix, such as a credit note. Ask the client to pay the undisputed amount while you sort out the rest.</p>
 
-<p>This guide covers the most common causes of invoice disputes and how to fix each one, a step-by-step resolution process, a worked example with a credit note, and the contract and invoicing habits that prevent disputes. When you need to issue a corrected document, our <a href="/invoice-generator">free invoice generator</a> makes it quick to produce a clean PDF.</p>
+<p>The article below covers the most common causes of invoice disputes and how to fix each one, a step-by-step resolution process, a worked example with a credit note, and the contract and invoicing habits that prevent disputes. When you need to issue a corrected document, our <a href="/invoice-generator">free invoice generator</a> makes it quick to produce a clean PDF.</p>
 
 <h2>Why invoice disputes happen</h2>
 <p>Most invoice disputes are not about a client trying to avoid payment. They come from a mismatch between what the client expected and what the invoice says. Common causes and their usual fixes:</p>

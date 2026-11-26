@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       "Jewelry invoice template and receipt guide: describe metal, karat, stones and carat weight, bill custom work and repairs, and add a clear appraisal note.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "appraisal-invoice-template",
       "artist-commission-invoice-template",
@@ -49,9 +49,9 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A jewelry invoice template bills a customer for jewelry sold, made or repaired. It describes each piece precisely, including metal type and karat or fineness, weight, each stone's type, shape, carat weight and grades, any grading report number and lab-grown disclosure, then lists labor, design or repair charges, sales tax, deposits and the balance due.</p>
+<p>A jewelry invoice template bills a customer for jewelry sold, made or repaired. It describes each piece precisely, including metal type and karat or fineness, weight, each stone's type, shape, carat weight and grades, any grading report number and lab-grown disclosure, then lists labor, design or repair charges, sales tax, deposits and the balance due.</p>
 
-<p>Jewelry invoices do more work than most. Customers rely on them for insurance, warranty claims and proof of ownership long after the sale, and a precise description is part of the value you deliver. Custom work adds deposits, design fees and stone sourcing; repairs add intake records and condition notes. This guide explains how to write a jewelry invoice or jewelry receipt that holds up, with a custom ring example, a repair example and the details the FTC Jewelry Guides expect you to get right.</p>
+<p>Jewelry invoices do more work than most. Customers rely on them for insurance, warranty claims and proof of ownership long after the sale, and a precise description is part of the value you deliver. Custom work adds deposits, design fees and stone sourcing; repairs add intake records and condition notes. The article below explains how to write a jewelry invoice or jewelry receipt that holds up, with a custom ring example, a repair example and the details the FTC Jewelry Guides expect you to get right.</p>
 
 <h2>What is a jewelry invoice (and how is it different from a receipt)?</h2>
 <p>A jewelry invoice is a bill requesting payment for jewelry or jewelry services, while a jewelry receipt confirms payment has been received. In retail, one document often serves both purposes: the invoice is marked "Paid" with the payment method and date. For custom pieces and repairs, you usually send an invoice first (often for a deposit) and give a paid receipt at pickup. Our guide on <a href="/blog/invoice-vs-receipt">invoices versus receipts</a> explains the difference, and the <a href="/blog/payment-receipt-template">payment receipt template</a> covers the receipt side.</p>
@@ -63,7 +63,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 <li><strong>Wholesale and consignment</strong> to other retailers. See our <a href="/blog/consignment-invoice">consignment invoice guide</a> for memo terms.</li>
 </ul>
 
-<h2>What should a jewelry invoice include?</h2>
+<h2>What to include on a jewelry invoice</h2>
 <table><thead><tr><th>Field</th><th>What to write</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Name, address, phone, email, website, sales tax permit number if required</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, date, job or repair envelope number, due date</td></tr>
@@ -174,7 +174,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 <li><strong>Mark it paid at pickup</strong> with method and date, and give the customer a copy.</li>
 </ol>
 
-<h2>Common jewelry invoicing mistakes</h2>
+<h2>Common jewelry invoice mistakes</h2>
 <ul>
 <li><strong>Vague descriptions</strong> like "diamond ring, gold". Useless for insurance and risky under the FTC Guides.</li>
 <li><strong>Burying the lab-grown disclosure</strong> in the footer instead of on the stone line.</li>
@@ -195,7 +195,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       "Upholstery invoice template: bill labor per piece, fabric yardage, foam, supplies, COM fabric and pickup and delivery, with a sofa example and checklist.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "furniture-maker-invoice-template",
       "interior-design-invoice-template",
@@ -236,11 +236,11 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An upholstery invoice template bills a customer for reupholstering or repairing furniture. It lists labor per piece (sofa, chair, cushions), fabric by yardage and price per yard or a customer's own material (COM) note, foam, batting, webbing and other supplies, frame or spring repairs, pickup and delivery, sales tax, the deposit paid and the balance due.</p>
+<p>An upholstery invoice template bills a customer for reupholstering or repairing furniture. It lists labor per piece (sofa, chair, cushions), fabric by yardage and price per yard or a customer's own material (COM) note, foam, batting, webbing and other supplies, frame or spring repairs, pickup and delivery, sales tax, the deposit paid and the balance due.</p>
 
-<p>Upholstery customers often do not know what goes into the price. They see one sofa, but you see stripping, frame tightening, new webbing, foam, batting, 16 yards of fabric cut to match a pattern, welting and two trips with a van. A clear upholstery invoice separates labor from materials so customers understand the value, and it documents fabric and supplies for any sales tax rules in your state. This guide covers what to include, how to estimate fabric, a worked sofa example and common mistakes.</p>
+<p>Upholstery customers often do not know what goes into the price. They see one sofa, but you see stripping, frame tightening, new webbing, foam, batting, 16 yards of fabric cut to match a pattern, welting and two trips with a van. A clear upholstery invoice separates labor from materials so customers understand the value, and it documents fabric and supplies for any sales tax rules in your state. The article below covers what to include, how to estimate fabric, a worked sofa example and common mistakes.</p>
 
-<h2>What is an upholstery invoice?</h2>
+<h2>What an upholstery invoice covers</h2>
 <p>An upholstery invoice is a bill from an upholsterer or upholstery shop for work on furniture or other upholstered items: sofas, armchairs, dining chairs, headboards, ottomans, cushions, boat and auto interiors, and commercial seating for restaurants or offices. The usual document flow is:</p>
 <ol>
 <li><strong>Estimate</strong> after inspecting the piece or photos, with fabric yardage and options. See our <a href="/blog/estimate-template">estimate template</a>.</li>
@@ -249,7 +249,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 </ol>
 <p>If you build new furniture as well as reupholster, our <a href="/blog/furniture-maker-invoice-template">custom furniture invoice template</a> covers design and build pricing. If you mainly sew garments, see the <a href="/blog/alterations-tailoring-invoice-template">alterations and tailoring invoice template</a>.</p>
 
-<h2>What should an upholstery invoice include?</h2>
+<h2>What an upholstery invoice should include</h2>
 <table><thead><tr><th>Section</th><th>What to include</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Name, address, phone, email, license number where your state requires one</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, job number, issue date, due date</td></tr>
@@ -337,7 +337,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 <li><strong>Add terms</strong>: warranty on workmanship, storage fees for uncollected pieces, and care instructions for the fabric.</li>
 </ol>
 
-<h2>Common upholstery invoicing mistakes</h2>
+<h2>Common upholstery invoice mistakes</h2>
 <ul>
 <li><strong>One lump price for labor and fabric.</strong> It hides your value and complicates tax.</li>
 <li><strong>Underestimating yardage on patterned fabric</strong>, then absorbing the extra yard yourself.</li>
@@ -358,7 +358,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       "Laundry invoice template for wash and fold services: per pound pricing, minimums, pickup and delivery, commercial accounts and monthly billing, with examples.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-laundromat",
       "cleaning-service-invoice-template",
@@ -399,11 +399,11 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A laundry invoice template bills a customer for wash and fold or laundry services. It shows each order's date and weight in pounds at the per-pound rate, any minimum charge, per-piece items such as comforters, add-ons like stain treatment or same-day service, pickup and delivery fees, sales tax where applicable, and the total due or payment received.</p>
+<p>A laundry invoice template bills a customer for wash and fold or laundry services. It shows each order's date and weight in pounds at the per-pound rate, any minimum charge, per-piece items such as comforters, add-ons like stain treatment or same-day service, pickup and delivery fees, sales tax where applicable, and the total due or payment received.</p>
 
-<p>Laundry services run on volume and repeat customers. A household might use you every week; an Airbnb host or a salon might send hundreds of pounds a month. Either way, the invoice has to be accurate about weights, simple to read, and easy to pay. This guide covers what a laundry invoice needs, how per-pound pricing and minimums work, worked examples for a household and a commercial account, and the mistakes that cause disputes.</p>
+<p>Laundry services run on volume and repeat customers. A household might use you every week; an Airbnb host or a salon might send hundreds of pounds a month. Either way, the invoice has to be accurate about weights, simple to read, and easy to pay. This article covers what a laundry invoice needs, how per-pound pricing and minimums work, worked examples for a household and a commercial account, and the mistakes that cause disputes.</p>
 
-<h2>What is a laundry service invoice?</h2>
+<h2>What a laundry service invoice covers</h2>
 <p>A laundry service invoice is a bill from a wash and fold service, laundromat with drop-off service, or laundry pickup and delivery business. It covers:</p>
 <ul>
 <li><strong>Wash and fold</strong>, priced per pound.</li>
@@ -414,7 +414,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 </ul>
 <p>Retail customers often pay at drop-off or through an app, so a receipt is enough. Commercial clients, subscriptions and delivery customers on account need proper invoices. If you are setting up a business, our guide on <a href="/blog/how-to-start-a-laundromat">how to start a laundromat</a> covers equipment, leases and adding wash and fold.</p>
 
-<h2>What should a laundry invoice include?</h2>
+<h2>What to include on a laundry invoice</h2>
 <table><thead><tr><th>Field</th><th>Example</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Name, address, phone, email, website or app</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, date, due date, account number for commercial clients</td></tr>
@@ -525,7 +525,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 <li><strong>Set terms</strong>: paid at delivery, card on file, or net 15 or <a href="/blog/net-30-payment-terms">net 30</a> for commercial accounts.</li>
 </ol>
 
-<h2>Common laundry invoicing mistakes</h2>
+<h2>Common laundry invoice mistakes</h2>
 <ul>
 <li><strong>No weight on the invoice.</strong> Customers cannot check a per-pound bill without it.</li>
 <li><strong>Weighing with the bag.</strong> Deduct the bag weight or customers will notice the difference.</li>
@@ -546,7 +546,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       "Nail tech and nail salon invoice template: bill manicures, gel and acrylic sets, nail art, bridal parties and booth rent, and record tips the right way.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "salon-invoice-template",
       "no-tax-on-tips-self-employed",
@@ -587,11 +587,11 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A nail tech invoice template bills a client for nail services such as manicures, pedicures, gel, acrylic or dip sets, fills and nail art, plus products sold, travel for mobile or event work, any deposit paid and the balance due. Tips are recorded on a separate line only when the client chooses to add them. Salon owners also use invoices to bill booth rent.</p>
+<p>A nail tech invoice template bills a client for nail services such as manicures, pedicures, gel, acrylic or dip sets, fills and nail art, plus products sold, travel for mobile or event work, any deposit paid and the balance due. Tips are recorded on a separate line only when the client chooses to add them. Salon owners also use invoices to bill booth rent.</p>
 
-<p>Most nail appointments end with a quick card payment and a receipt, so many technicians never think about invoices. But as soon as you book bridal parties, photo shoots, mobile appointments, corporate events or rent a booth, you need a proper nail salon invoice: numbered, itemized and clear about deposits, products and tips. This guide covers what to include, how to handle tips and the no tax on tips deduction, a bridal party example, a booth rent example and the mistakes to avoid.</p>
+<p>Most nail appointments end with a quick card payment and a receipt, so many technicians never think about invoices. But as soon as you book bridal parties, photo shoots, mobile appointments, corporate events or rent a booth, you need a proper nail salon invoice: numbered, itemized and clear about deposits, products and tips. What follows covers what to include, how to handle tips and the no tax on tips deduction, a bridal party example, a booth rent example and the mistakes to avoid.</p>
 
-<h2>What is a nail technician invoice?</h2>
+<h2>Nail technician invoices explained</h2>
 <p>A nail technician invoice is a bill from a nail tech or nail salon to a client for nail care services and related products. Nail techs commonly invoice for:</p>
 <ul>
 <li><strong>Events and bridal parties</strong>, often on location with a deposit.</li>
@@ -602,7 +602,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 </ul>
 <p>Hair stylists face many of the same questions. Our <a href="/blog/salon-invoice-template">salon invoice template</a> covers hair services and booth rent in more detail, and our <a href="/blog/makeup-artist-invoice-template">makeup artist invoice template</a> covers bridal beauty billing that often runs alongside nail bookings.</p>
 
-<h2>What should a nail salon invoice include?</h2>
+<h2>What to include on a nail salon invoice</h2>
 <table><thead><tr><th>Field</th><th>Example</th></tr></thead><tbody>
 <tr><td>Business details</td><td>Salon or tech name, address, phone, email, booking link, license number if your state requires display</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, date, due date</td></tr>
@@ -689,7 +689,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 <h2>Do nail salons charge sales tax?</h2>
 <p>In most US states, personal care services like manicures and pedicures are not taxable, but some states and localities do tax them, and retail products are generally taxable. Itemize services and products separately, apply tax to the correct lines and check your state's rules. Our overview of <a href="/blog/sales-tax-on-services-by-state">sales tax on services by state</a> is a starting point, and the <a href="/tools/sales-tax-calculator">sales tax calculator</a> can confirm the math.</p>
 
-<h2>How to create a nail tech invoice step by step</h2>
+<h2>Step by step: writing a nail tech invoice</h2>
 <ol>
 <li><strong>Confirm the booking</strong>: date, time, location, number of clients and services.</li>
 <li><strong>List services per person</strong>, with add-ons such as nail art on separate lines.</li>
@@ -700,7 +700,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 <li><strong>Add terms</strong>: cancellation and no-show policy, service guarantee, payment methods.</li>
 </ol>
 
-<h2>Common mistakes on nail salon invoices</h2>
+<h2>Nail salon invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Adding a "gratuity" automatically</strong> and calling it a tip. It is a service charge.</li>
 <li><strong>No deposit for events.</strong> Bridal parties book your whole morning; protect it.</li>
@@ -720,7 +720,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       "Recording studio invoice template: bill hourly and day rates, engineer time, mixing and mastering per song, session players and deposits, with an EP example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["musician-invoice-template", "voice-over-invoice-template", "deposit-invoice"],
     faqs: [
       {
@@ -757,11 +757,11 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A recording studio invoice template bills an artist, band, label or producer for studio services. It lists room time by the hour or as day lockouts, engineer or producer time, overtime, editing, mixing and mastering per song, session musicians, gear rentals, media or file delivery, any deposit paid and the balance due, with notes on file ownership and delivery.</p>
+<p>A recording studio invoice template bills an artist, band, label or producer for studio services. It lists room time by the hour or as day lockouts, engineer or producer time, overtime, editing, mixing and mastering per song, session musicians, gear rentals, media or file delivery, any deposit paid and the balance due, with notes on file ownership and delivery.</p>
 
-<p>Studio work mixes time-based billing and project pricing. A band might book two tracking days, add three hours of vocal overdubs, then pay per song for mixing and mastering. Without a clear invoice, it is easy to forget the overtime, the hired drummer or the extra revision round. A well-built recording studio invoice keeps every hour and service visible and makes payment, file delivery and credits straightforward. This guide covers what to include, pricing models, an EP worked example, ownership notes and mistakes to avoid.</p>
+<p>Studio work mixes time-based billing and project pricing. A band might book two tracking days, add three hours of vocal overdubs, then pay per song for mixing and mastering. Without a clear invoice, it is easy to forget the overtime, the hired drummer or the extra revision round. A well-built recording studio invoice keeps every hour and service visible and makes payment, file delivery and credits straightforward. What follows covers what to include, pricing models, an EP worked example, ownership notes and mistakes to avoid.</p>
 
-<h2>What is a recording studio invoice?</h2>
+<h2>Recording studio invoices explained</h2>
 <p>A recording studio invoice is a bill from a recording studio, independent engineer or producer for recording, editing, mixing, mastering and related services. Clients include solo artists, bands, labels, podcasters, voice actors, ad agencies and video producers. Typical projects:</p>
 <ul>
 <li><strong>Tracking sessions</strong>: recording instruments and vocals.</li>
@@ -772,7 +772,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 </ul>
 <p>Session players and touring musicians bill differently; see our <a href="/blog/musician-invoice-template">musician invoice template</a>. If you record voice talent for ads and narration, our <a href="/blog/voice-over-invoice-template">voice-over invoice template</a> covers usage and licensing lines that clients will expect.</p>
 
-<h2>What should a recording studio invoice include?</h2>
+<h2>What a recording studio invoice should include</h2>
 <table><thead><tr><th>Section</th><th>What to include</th></tr></thead><tbody>
 <tr><td>Studio details</td><td>Studio or engineer name, address, phone, email, website</td></tr>
 <tr><td>Invoice details</td><td>Invoice number, project name, issue date, due date</td></tr>
@@ -788,7 +788,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 <p>Listing deliverables and file formats (for example, 24-bit/48 kHz WAV masters, stems for each song, instrumental versions) prevents the common dispute where the client expected stems and you only quoted stereo mixes.</p>
 
 <h2>How do recording studios price their services?</h2>
-<p>Studios use a mix of models. The table below explains them; any amounts in this guide are <strong>illustrative</strong>, because rates vary by room, gear, engineer experience and city.</p>
+<p>Studios use a mix of models. The table below explains them; any amounts in this article are <strong>illustrative</strong>, because rates vary by room, gear, engineer experience and city.</p>
 <table><thead><tr><th>Model</th><th>How it works</th><th>Good for</th></tr></thead><tbody>
 <tr><td>Hourly with minimum</td><td>Room plus engineer per hour, 2 to 3 hour minimum</td><td>Vocals, podcasts, demos</td></tr>
 <tr><td>Day lockout</td><td>Exclusive room for 8 to 12 hours at a day rate</td><td>Band tracking, album projects</td></tr>
@@ -866,7 +866,7 @@ export const INDUSTRY_POSTS_AB: PostDraft[] = [
 <li><strong>Add terms</strong>: delivery on payment, file retention, credits, cancellation.</li>
 </ol>
 
-<h2>Common recording studio invoicing mistakes</h2>
+<h2>Recording studio billing errors that delay payment</h2>
 <ul>
 <li><strong>Not logging overtime</strong> at the time it happens. Bands rarely remember agreeing at midnight.</li>
 <li><strong>Unlimited mix revisions.</strong> State how many rounds are included and the rate for extras.</li>

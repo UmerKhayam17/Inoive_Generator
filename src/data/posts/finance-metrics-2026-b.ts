@@ -8,7 +8,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
       "EBITDA explained in plain English: the formula, how to calculate it from your P&L, EBITDA margin, adjusted EBITDA add-backs and the mistakes to avoid.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "operating-income",
       "how-to-value-a-small-business",
@@ -56,7 +56,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p><strong>EBITDA</strong> stands for earnings before interest, taxes, depreciation and amortization. It measures how much profit a business makes from its core operations before financing costs, tax and non-cash write-downs of assets. The formula is: net income + interest + taxes + depreciation + amortization. Divide it by revenue to get the margin.</p>
 
-<p>Owners usually meet the term in three places: when a lender sets loan covenants, when a buyer values a business, or when an investor asks how profitable the operations really are. This guide shows the formula, walks through a full calculation with numbers, explains margin and adjusted versions, and covers the limits you should keep in mind before relying on the figure.</p>
+<p>Owners usually meet the term in three places: when a lender sets loan covenants, when a buyer values a business, or when an investor asks how profitable the operations really are. The article below shows the formula, walks through a full calculation with numbers, explains margin and adjusted versions, and covers the limits you should keep in mind before relying on the figure.</p>
 
 <h2>What EBITDA measures (and what it leaves out)</h2>
 
@@ -251,7 +251,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
       "Burn rate explained: gross vs net burn, the cash runway formula, a worked example with real numbers, and practical ways to cut burn and extend runway.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cash-flow-forecast", "cash-flow-management", "working-capital"],
     faqs: [
       {
@@ -293,7 +293,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p><strong>Burn rate</strong> is how much cash a business spends each month. Gross burn is total monthly cash outflow. Net burn is outflow minus cash collected from customers. Cash runway is how many months you can last: current cash divided by monthly net burn. If you hold $600,000 and net burn is $50,000, runway is 12 months.</p>
 
-<p>Startups talk about burn constantly, but the idea matters to any business that is not yet profitable, is investing ahead of revenue, or is going through a slow season. This guide explains the formulas, works through a full example, and shows practical ways to slow the burn and stretch your runway.</p>
+<p>Startups talk about burn constantly, but the idea matters to any business that is not yet profitable, is investing ahead of revenue, or is going through a slow season. This page explains the formulas, works through a full example, and shows practical ways to slow the burn and stretch your runway.</p>
 
 <h2>Burn rate vs runway: the two numbers you need</h2>
 
@@ -465,7 +465,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
       "Unit economics explained with worked examples for a service and a product business: contribution margin per unit, CAC, CAC payback and LTV:CAC ratio.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["customer-lifetime-value", "break-even-point", "fixed-vs-variable-costs"],
     faqs: [
       {
@@ -503,7 +503,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p><strong>Unit economics</strong> measure whether one unit of your business, usually one product or one customer, makes money. The core formulas are contribution margin per unit (price minus variable costs), customer acquisition cost (CAC), CAC payback period and the LTV:CAC ratio. If a single unit loses money, more sales will only increase the loss.</p>
 
-<p>This guide explains each formula, then works through two full examples: a service business and a product business. You will see exactly where the numbers come from and how to tell whether growth will make you more profitable or just busier.</p>
+<p>The article below explains each formula, then works through two full examples: a service business and a product business. You will see exactly where the numbers come from and how to tell whether growth will make you more profitable or just busier.</p>
 
 <h2>Why unit economics matter</h2>
 
@@ -685,7 +685,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
       "Customer lifetime value explained: the CLV formula for one-off and subscription businesses, a worked LTV calculation, and how to use CLV to set budgets.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["email-marketing-small-business", "unit-economics", "how-to-price-a-product", "recurring-invoices-guide"],
     faqs: [
       {
@@ -727,7 +727,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p><strong>Customer lifetime value</strong> (CLV or LTV) is the total profit a business expects from an average customer over the whole relationship. The basic CLV formula is average purchase value x purchase frequency x customer lifespan x gross margin. For subscriptions, use monthly revenue per customer x gross margin / monthly churn rate.</p>
 
-<p>Knowing this number tells you how much you can afford to spend to win a customer, which customers deserve the most attention, and whether your retention work is paying off. This guide covers the main formulas, works through two LTV calculations with real numbers, and shows how to use the result in day-to-day decisions.</p>
+<p>Knowing this number tells you how much you can afford to spend to win a customer, which customers deserve the most attention, and whether your retention work is paying off. This post covers the main formulas, works through two LTV calculations with real numbers, and shows how to use the result in day-to-day decisions.</p>
 
 <h2>Why customer lifetime value matters</h2>
 
@@ -911,7 +911,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
       "What a fractional CFO does, typical cost ranges, how it compares with a bookkeeper or accountant, and the signs your small business is ready to hire one.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["ai-vs-accountant", "bookkeeping-basics", "cash-flow-forecast"],
     faqs: [
       {
@@ -953,7 +953,7 @@ export const FINANCE_METRICS_2026_B_POSTS: PostDraft[] = [
     ],
     content: `<p>A <strong>fractional CFO</strong> is an experienced chief financial officer who works for your business part-time, usually on a monthly retainer. They handle forecasting, cash planning, pricing analysis, fundraising and lender relationships. Pricing guides from US providers commonly quote around $3,000 to $12,000 a month or $150 to $500 an hour, though fees vary widely.</p>
 
-<p>This guide explains what the role covers, how it compares with a bookkeeper and an accountant, what it typically costs, and the signs that your business is ready. It also includes a simple worked example so you can judge whether the fee is likely to pay for itself.</p>
+<p>This post explains what the role covers, how it compares with a bookkeeper and an accountant, what it typically costs, and the signs that your business is ready. It also includes a simple worked example so you can judge whether the fee is likely to pay for itself.</p>
 
 <h2>What does a fractional CFO do?</h2>
 

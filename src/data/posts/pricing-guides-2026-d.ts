@@ -8,7 +8,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       "Personal trainer rates for 2026: how to set your per-session price, price packages and online coaching, with a worked example and an invoice you can copy.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "personal-trainer-invoice-template",
       "how-to-set-freelance-rates",
@@ -54,9 +54,9 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Personal trainer rates in 2026 should be set from your own costs, not a competitor's price list. Add your target income, business costs and self-employment tax, divide by the sessions you can deliver in a year, and use that as your floor. For many independent trainers this lands roughly between $60 and $100 for a 60-minute session, with packages discounted slightly for commitment.</p>
+<p>Personal trainer rates in 2026 should be set from your own costs, not a competitor's price list. Add your target income, business costs and self-employment tax, divide by the sessions you can deliver in a year, and use that as your floor. For many independent trainers this lands roughly between $60 and $100 for a 60-minute session, with packages discounted slightly for commitment.</p>
 
-<p>This guide explains how to set personal trainer rates you can defend: what drives the price of a session, how to price 30-minute sessions, semi-private training and online coaching, how much to charge for packages, and a full worked example with an invoice. When you are ready to bill, you can turn any of these prices into a professional invoice with our <a href="/invoice-generator">free invoice generator</a>, and our <a href="/blog/personal-trainer-invoice-template">personal trainer invoice template guide</a> covers the fields to include.</p>
+<p>This article explains how to set personal trainer rates you can defend: what drives the price of a session, how to price 30-minute sessions, semi-private training and online coaching, how much to charge for packages, and a full worked example with an invoice. When you are ready to bill, you can turn any of these prices into a professional invoice with our <a href="/invoice-generator">free invoice generator</a>, and our <a href="/blog/personal-trainer-invoice-template">personal trainer invoice template guide</a> covers the fields to include.</p>
 
 <h2>Personal trainer rates in 2026: what the data says</h2>
 
@@ -209,7 +209,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
 
 <p>A good training invoice shows the client exactly what they bought and how many sessions remain. Include your business name and contact details, the client's name, a unique invoice number, the issue and due dates, sessions by date or by package, any discount, the amount paid so far and the balance due. A consistent numbering system, such as one from our <a href="/tools/invoice-number-generator">invoice number generator</a>, keeps your records tidy for tax time.</p>
 
-<p>Ask for payment before or at the session, or upfront for packages. If your state taxes training or you sell products, our <a href="/tools/sales-tax-calculator">sales tax calculator</a> helps you check totals. For a clean, professional look, the <a href="/invoice-templates/modern">modern invoice template</a> works well for one-to-one clients and corporate wellness programs alike. This guide is general information, not tax or legal advice; check local rules before you rely on it.</p>
+<p>Ask for payment before or at the session, or upfront for packages. If your state taxes training or you sell products, our <a href="/tools/sales-tax-calculator">sales tax calculator</a> helps you check totals. For a clean, professional look, the <a href="/invoice-templates/modern">modern invoice template</a> works well for one-to-one clients and corporate wellness programs alike. The article below is general information, not tax or legal advice; check local rules before you rely on it.</p>
 
 <h2>Create your personal trainer invoice</h2>
 
@@ -223,7 +223,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       "Virtual assistant rates for 2026: how to set a VA hourly rate, price retainer packages and charge for specialist tasks, with a worked example and invoice.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "virtual-assistant-invoice-template",
       "retainer-invoice",
@@ -265,9 +265,9 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Virtual assistant rates in 2026 should start from your floor: target income plus business costs plus self-employment tax, divided by realistic billable hours. For many US-based general VAs that works out at roughly $35 to $50 an hour, with specialists charging more. Most VAs sell monthly retainers of 10 to 40 hours, priced slightly below their ad hoc rate, with overage billed at the full rate.</p>
+<p>Virtual assistant rates in 2026 should start from your floor: target income plus business costs plus self-employment tax, divided by realistic billable hours. For many US-based general VAs that works out at roughly $35 to $50 an hour, with specialists charging more. Most VAs sell monthly retainers of 10 to 40 hours, priced slightly below their ad hoc rate, with overage billed at the full rate.</p>
 
-<p>This guide shows how to set virtual assistant rates that pay your bills and still win clients: how to calculate a VA hourly rate, how to build retainer packages, how to price specialist tasks, and a worked example with a real invoice. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> turns your rate into a professional PDF, and the <a href="/blog/virtual-assistant-invoice-template">virtual assistant invoice template guide</a> covers what each invoice should include.</p>
+<p>The article below shows how to set virtual assistant rates that pay your bills and still win clients: how to calculate a VA hourly rate, how to build retainer packages, how to price specialist tasks, and a worked example with a real invoice. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> turns your rate into a professional PDF, and the <a href="/blog/virtual-assistant-invoice-template">virtual assistant invoice template guide</a> covers what each invoice should include.</p>
 
 <h2>Virtual assistant rates in 2026: the benchmarks</h2>
 
@@ -415,7 +415,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
 <li><strong>Long payment terms:</strong> monthly retainers should be paid in advance, not 30 days after the work.</li>
 </ul>
 
-<p>This guide is general information, not tax or legal advice. Check your local tax rules and platform terms before relying on any figure.</p>
+<p>What follows is general information, not tax or legal advice. Check your local tax rules and platform terms before relying on any figure.</p>
 
 <h2>Create your virtual assistant invoice</h2>
 
@@ -429,7 +429,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       "Social media management pricing for 2026: how to set monthly packages, price per platform and ad management, with a worked example and an invoice to copy.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-a-freelance-social-media-manager",
       "social-media-manager-invoice-template",
@@ -476,9 +476,9 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Social media management pricing in 2026 is usually a monthly package built from hours: estimate how long planning, content, posting, community management and reporting take, multiply by your hourly floor, and round. At a $65 hourly floor, a starter package of around 12 hours costs about $780 a month, while full-service packages with 30 to 40 hours run well over $2,000. Ad management and video are priced as extras.</p>
+<p>Social media management pricing in 2026 is usually a monthly package built from hours: estimate how long planning, content, posting, community management and reporting take, multiply by your hourly floor, and round. At a $65 hourly floor, a starter package of around 12 hours costs about $780 a month, while full-service packages with 30 to 40 hours run well over $2,000. Ad management and video are priced as extras.</p>
 
-<p>This guide explains how to set social media management pricing that covers your time and is easy for clients to buy. You will see how to calculate a social media manager's hourly floor, how to build monthly packages, how to charge for ads and content creation, and a full worked example. To bill your first client, use our <a href="/invoice-generator">free invoice generator</a>, and see the <a href="/blog/social-media-manager-invoice-template">social media manager invoice template guide</a> for the fields to include.</p>
+<p>This article explains how to set social media management pricing that covers your time and is easy for clients to buy. You will see how to calculate a social media manager's hourly floor, how to build monthly packages, how to charge for ads and content creation, and a full worked example. To bill your first client, use our <a href="/invoice-generator">free invoice generator</a>, and see the <a href="/blog/social-media-manager-invoice-template">social media manager invoice template guide</a> for the fields to include.</p>
 
 <h2>Social media manager rates in 2026: benchmarks</h2>
 
@@ -628,7 +628,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
 <li><strong>Never reviewing hours:</strong> time each client for a month every quarter to see if the package still pays.</li>
 </ul>
 
-<p>If you also offer admin or inbox support, compare these packages with our sibling guide to <a href="/blog/virtual-assistant-rates">virtual assistant rates</a>. Agencies with several staff should also read the <a href="/blog/marketing-agency-invoice-template">marketing agency invoice template guide</a>. This guide is general information, not tax or legal advice.</p>
+<p>If you also offer admin or inbox support, compare these packages with our sibling guide to <a href="/blog/virtual-assistant-rates">virtual assistant rates</a>. Agencies with several staff should also read the <a href="/blog/marketing-agency-invoice-template">marketing agency invoice template guide</a>. This page is general information, not tax or legal advice.</p>
 
 <h2>Create your social media management invoice</h2>
 
@@ -642,7 +642,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       "Consulting rates for 2026: how much to charge for consulting by the hour, day or project, which fee structure to use, with a worked example and invoice.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "hr-consultant-invoice-template",
       "consulting-invoice-template",
@@ -685,9 +685,9 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Consulting rates in 2026 should start from your floor: target income plus business costs plus self-employment tax, divided by realistic billable hours. Because independent consultants often bill only 15 to 25 hours a week, many land between $100 and $250 an hour. From that floor you can set a day rate, quote fixed project fees, sell retainers or move to value-based pricing.</p>
+<p>Consulting rates in 2026 should start from your floor: target income plus business costs plus self-employment tax, divided by realistic billable hours. Because independent consultants often bill only 15 to 25 hours a week, many land between $100 and $250 an hour. From that floor you can set a day rate, quote fixed project fees, sell retainers or move to value-based pricing.</p>
 
-<p>If you are wondering how much to charge for consulting, this guide gives you a method, not a guess. It covers benchmarks from official wage data, the main consulting fee structures, how to calculate an hourly and day rate, and a worked project quote with a full payment schedule. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> turns the quote into a professional invoice, and our <a href="/blog/consulting-invoice-template">consulting invoice template guide</a> lists the fields to include.</p>
+<p>If you are wondering how much to charge for consulting, this page gives you a method, not a guess. It covers benchmarks from official wage data, the main consulting fee structures, how to calculate an hourly and day rate, and a worked project quote with a full payment schedule. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> turns the quote into a professional invoice, and our <a href="/blog/consulting-invoice-template">consulting invoice template guide</a> lists the fields to include.</p>
 
 <h2>Consulting rates in 2026: what the data shows</h2>
 
@@ -835,7 +835,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
 <li><strong>Quoting the same rate for every client,</strong> even when one project carries far more risk, travel or stakeholder management than another. Keep your floor fixed, but let scope, contingency and value shape the final fee.</li>
 </ul>
 
-<p>Setting up for the first time? Our sibling guide on <a href="/blog/how-to-start-a-consulting-business">how to start a consulting business</a> covers structure, insurance and finding clients, and the guide to <a href="/blog/quarterly-estimated-taxes-freelancers">quarterly estimated taxes</a> explains how to pay tax on irregular consulting income. This guide is general information, not tax or legal advice.</p>
+<p>Setting up for the first time? Our sibling guide on <a href="/blog/how-to-start-a-consulting-business">how to start a consulting business</a> covers structure, insurance and finding clients, and the guide to <a href="/blog/quarterly-estimated-taxes-freelancers">quarterly estimated taxes</a> explains how to pay tax on irregular consulting income. This page is general information, not tax or legal advice.</p>
 
 <h2>Create your consulting invoice</h2>
 
@@ -849,7 +849,7 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       "UGC rates for 2026: how to price a UGC video, hooks, raw footage, usage rights and whitelisting, with a rate card formula and a worked example invoice.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "voice-over-rates",
       "ugc-creator-invoice",
@@ -896,9 +896,9 @@ export const PRICING_GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> UGC rates in 2026 work best as a base fee plus add-ons. Price the base video from your hourly floor and the hours it takes, often four to six hours for a short video, so $300 per video at a $60 floor. Then charge separately for extra hooks, raw footage, paid usage rights by duration, whitelisting and exclusivity. Never give unlimited paid usage for the base price.</p>
+<p>UGC rates in 2026 work best as a base fee plus add-ons. Price the base video from your hourly floor and the hours it takes, often four to six hours for a short video, so $300 per video at a $60 floor. Then charge separately for extra hooks, raw footage, paid usage rights by duration, whitelisting and exclusivity. Never give unlimited paid usage for the base price.</p>
 
-<p>If you are working out how much to charge for UGC, this guide gives you a rate card method rather than a number pulled from social media. It explains how to set your base video price, how to price usage rights and whitelisting, and walks through a full worked order with an invoice. To bill your next brand, use our <a href="/invoice-generator">free invoice generator</a>. For the invoice fields themselves, our <a href="/blog/ugc-creator-invoice">UGC invoice template guide</a> covers the details.</p>
+<p>If you are working out how much to charge for UGC, this article gives you a rate card method rather than a number pulled from social media. It explains how to set your base video price, how to price usage rights and whitelisting, and walks through a full worked order with an invoice. To bill your next brand, use our <a href="/invoice-generator">free invoice generator</a>. For the invoice fields themselves, our <a href="/blog/ugc-creator-invoice">UGC invoice template guide</a> covers the details.</p>
 
 <h2>What UGC rates cover in 2026</h2>
 

@@ -8,7 +8,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
       "Build a brand style guide in a day: logo rules, color codes, fonts, accessible contrast, voice and templates for invoices and social posts, with a fill-in template.",
     category: "design-templates",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "ai-logo-generator",
       "best-fonts-for-invoices",
@@ -39,7 +39,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>A brand style guide is a short reference document that records how your business looks and sounds: which logo files to use, your exact colors, fonts, image style and tone of voice. For a small business it can be 5 to 10 pages, and its real job is practical: anyone who makes a social post, flyer, proposal or invoice for you can make it look like it came from the same company.</p>
 
-<p>This guide gives you a fill-in brand style guide template, explains each section with examples, covers accessibility rules for color and text, and shows how to apply the guide to everyday business documents such as invoices and quotes, which clients often see more than your website.</p>
+<p>This article gives you a fill-in brand style guide template, explains each section with examples, covers accessibility rules for color and text, and shows how to apply the guide to everyday business documents such as invoices and quotes, which clients often see more than your website.</p>
 
 <h2>Why a small business needs a brand style guide</h2>
 <ul>
@@ -149,7 +149,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
       "How to build a landing page for a service business: section-by-section structure, copy formulas, forms, speed targets, tracking and a worked conversion example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "local-seo-checklist",
       "web-design-pricing",
@@ -184,7 +184,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>A landing page for a service business is a single, focused web page built to turn one type of visitor into one type of lead, such as a quote request or a booked call. The structure that works most often is simple: a headline that matches what the visitor searched for, proof that you deliver, a clear explanation of the service and price range, answers to objections, and a short form or click-to-call button repeated down the page.</p>
 
-<p>This guide breaks the page down section by section, gives copy formulas you can adapt, covers speed and tracking, and works through the numbers so you can see why small conversion improvements change your marketing costs dramatically.</p>
+<p>The article below breaks the page down section by section, gives copy formulas you can adapt, covers speed and tracking, and works through the numbers so you can see why small conversion improvements change your marketing costs dramatically.</p>
 
 <h2>Why service businesses need dedicated landing pages</h2>
 <p>When someone clicks an ad for "emergency boiler repair" and lands on a homepage about all your services, they have to hunt for what they wanted. Many leave. A dedicated page:</p>
@@ -301,7 +301,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
       "25 lead magnet ideas for service businesses and freelancers: checklists, calculators, audits and quizzes, plus how to deliver them, follow up and stay CAN-SPAM compliant.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "email-marketing-small-business",
       "how-to-get-clients-as-a-freelancer",
@@ -475,7 +475,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
       "Upselling and cross-selling for service businesses: the difference, tiered packages, add-on menus, scripts that do not feel pushy, invoice line items and margin math.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-lifetime-value",
       "how-to-raise-prices",
@@ -506,7 +506,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>Upselling and cross-selling are how service businesses grow revenue from customers who already trust them. Upselling means offering a better version of what the customer is buying, such as a premium package; cross-selling means offering a related service, such as gutter cleaning with a roof inspection. Done well, both raise your average invoice and customer lifetime value without any extra marketing spend, and customers feel helped rather than sold to.</p>
 
-<p>This guide explains the difference with examples by industry, shows how to design tiered packages and add-on menus, gives scripts that do not feel pushy, covers how to show upsells on quotes and invoices, and works through the margin math.</p>
+<p>The article below explains the difference with examples by industry, shows how to design tiered packages and add-on menus, gives scripts that do not feel pushy, covers how to show upsells on quotes and invoices, and works through the margin math.</p>
 
 <h2>Upselling vs cross-selling: examples for service businesses</h2>
 <table><thead><tr><th>Business</th><th>Upsell (better version)</th><th>Cross-sell (related service)</th></tr></thead><tbody>
@@ -597,7 +597,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
 <p>If employees or subcontractors deal with customers, give them a one-page guide: the two or three offers to mention for each service, the exact price, a sample sentence, and when not to offer (for example, when the customer is upset or the job ran late). Let technicians take photos to support recommendations, and require written approval before extra work. Track three numbers per offer each month: how often it was offered, how often it was accepted, and any refunds or complaints linked to it. Reward staff for accepted offers with no complaints, rather than raw sales, so the incentive stays aligned with customer trust.</p>
 <p>Review your add-on menu each quarter. Offers with high acceptance and good margins deserve a more visible place on your booking form; offers with low acceptance or frequent complaints should be reworded, repriced or dropped.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Surprise charges</strong> on the final invoice that were never approved.</li>
 <li><strong>Offering everything to everyone</strong>, which overwhelms customers. Pick the one or two most relevant offers.</li>
@@ -622,7 +622,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
       "Customer segmentation for small business: the main segmentation types, an RFM method you can run from your invoices in a spreadsheet, examples and how to act on segments.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-lifetime-value",
       "churn-rate",
@@ -653,7 +653,7 @@ export const MARKETING_2026_D_POSTS: PostDraft[] = [
     content: `
 <p>Customer segmentation for small business means grouping your customers by what they buy, how often, how much they spend, where they are or why they hire you, then treating each group differently. You do not need big data or expensive software: your invoice history already holds the dates and amounts needed for a simple RFM (recency, frequency, monetary) analysis in a spreadsheet, which shows who your best customers are, who is slipping away and where to focus marketing.</p>
 
-<p>This guide covers the main types of segmentation with small business examples, walks through an RFM analysis step by step using invoice data, gives a worked example, and shows what to actually do with each segment.</p>
+<p>This article covers the main types of segmentation with small business examples, walks through an RFM analysis step by step using invoice data, gives a worked example, and shows what to actually do with each segment.</p>
 
 <h2>Why segment your customers?</h2>
 <ul>

@@ -1,3 +1,4 @@
+import { NOINDEX_POST_SLUGS } from "./noindex-posts";
 import { INDUSTRY_POSTS_A } from "./posts/industry-a";
 import { INDUSTRY_POSTS_B } from "./posts/industry-b";
 import { HOW_TO_POSTS_A } from "./posts/how-to-a";
@@ -325,7 +326,7 @@ const CORE_POSTS: PostDraft[] = [
       "Learn how to generate an invoice online for free: compare invoice generators, Word, Excel and accounting software, then create a PDF invoice in minutes.",
     category: "guides",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "How long does it take to generate an invoice online?",
@@ -369,9 +370,9 @@ const CORE_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To generate an invoice, open a free online invoice generator, add your business details and your client's billing details, set a unique invoice number, issue date and due date, list each product or service with its quantity and rate, apply any tax or discount, add payment instructions, and then download the invoice as a PDF and email it to your client. With a good invoice maker, this takes about five minutes and you don't need any accounting software.</p>
+<p>To generate an invoice, open a free online invoice generator, add your business details and your client's billing details, set a unique invoice number, issue date and due date, list each product or service with its quantity and rate, apply any tax or discount, add payment instructions, and then download the invoice as a PDF and email it to your client. With a good invoice maker, this takes about five minutes and you don't need any accounting software.</p>
 
-<p>This guide covers the four common ways to generate an invoice, which one suits which business, and a step-by-step walkthrough using our <a href="/invoice-generator">free invoice generator</a>. If you want a field-by-field explanation of what an invoice must contain, read our companion guide on <a href="/blog/how-to-create-an-invoice">how to create an invoice</a>.</p>
+<p>This post covers the four common ways to generate an invoice, which one suits which business, and a step-by-step walkthrough using our <a href="/invoice-generator">free invoice generator</a>. If you want a field-by-field explanation of what an invoice must contain, read our companion guide on <a href="/blog/how-to-create-an-invoice">how to create an invoice</a>.</p>
 
 <h2>What "generating an invoice" actually means</h2>
 <p>Generating an invoice means producing a finished, sendable billing document (usually a PDF) from your business details, your client's details and the work you delivered. The difference between <em>creating</em> an invoice by hand and <em>generating</em> one is automation: a generator calculates line totals, subtotals, tax and the amount due for you, formats the layout, and exports a clean file you can send straight away.</p>
@@ -486,7 +487,7 @@ const CORE_POSTS: PostDraft[] = [
       "What a sales tax invoice in Pakistan should show (supplier and buyer NTN/STRN, value excluding tax, sales tax amount and more), with a sample layout and common mistakes.",
     category: "tax-compliance",
     date: "2026-10-08",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "pra-sales-tax-on-services",
       "withholding-tax-rates-pakistan",
@@ -571,7 +572,7 @@ const CORE_POSTS: PostDraft[] = [
 </tbody></table>
 <p>The 18% rate above is an example only. Rates differ for goods and services, between provinces, and for specific items, and they change in federal and provincial budgets. Services such as delivery may fall under provincial sales tax at a different rate, so many businesses invoice goods and services on separate lines (or separate invoices) and show the correct tax for each.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Charging sales tax without being registered.</strong> Only registered persons should charge and collect sales tax.</li>
 <li><strong>Missing buyer registration details.</strong> Registered buyers often cannot claim input tax if their NTN/STRN is missing or wrong.</li>
@@ -599,7 +600,7 @@ const CORE_POSTS: PostDraft[] = [
       "What a UAE tax invoice must include under VAT (TRN, amounts in AED, VAT per line) and when a simplified tax invoice is allowed, with a sample layout.",
     category: "tax-compliance",
     date: "2026-10-07",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["uae-vat-registration", "uae-vat-changes-2026", "trn-number-uae"],
     jurisdiction: "United Arab Emirates",
     faqs: [
@@ -686,7 +687,7 @@ const CORE_POSTS: PostDraft[] = [
 <h2>Correcting a tax invoice</h2>
 <p>If an invoice is wrong after it has been issued, issue a <strong>tax credit note</strong> referencing the original invoice. Do not alter or reissue the same number. See our general <a href="/blog/credit-note-guide">credit note guide</a> for how this works.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li>Leaving out the customer's TRN on B2B invoices</li>
 <li>Showing VAT only in a foreign currency</li>
@@ -708,7 +709,7 @@ const CORE_POSTS: PostDraft[] = [
       "What a UK sole trader invoice must include, when to add VAT details, how limited companies differ, and a complete example you can copy.",
     category: "tax-compliance",
     date: "2026-10-06",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-get-utr-number",
       "ir35-off-payroll-rules",
@@ -825,7 +826,7 @@ jane@smithdesign.example</p>
       "A practical guide to billing by the hour: tracking time, rounding rules, writing hourly line items, attaching timesheets and avoiding disputes.",
     category: "guides",
     date: "2026-10-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "time-management-for-freelancers",
       "carpentry-invoice-template",
@@ -943,7 +944,7 @@ jane@smithdesign.example</p>
       "Everything to get right when billing clients abroad: choosing the currency, exchange rates, cross-border tax, payment methods and the details banks need.",
     category: "guides",
     date: "2026-10-01",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "lut-under-gst",
       "upi-international-payments",
@@ -1059,7 +1060,7 @@ jane@smithdesign.example</p>
       "A purchase order number links your invoice to the buyer's approved purchase. Learn what it is, where to put it, and what to do if a client doesn't give you one.",
     category: "invoicing-basics",
     date: "2026-09-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Is a PO number legally required on an invoice?",
@@ -1157,7 +1158,7 @@ jane@smithdesign.example</p>
       "How contractors and tradespeople should invoice: deposits, progress payments, retainage, materials and labour lines, change orders and final invoices.",
     category: "guides",
     date: "2026-09-26",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["bill-of-quantities-format", "equipment-rental-invoice-template", "architect-invoice-template"],
     faqs: [
       {
@@ -1275,7 +1276,7 @@ jane@smithdesign.example</p>
       "Invoice and bill often describe the same document from different sides. Learn when each word is used, how accountants treat them, and how they relate to receipts and statements.",
     category: "comparisons",
     date: "2026-09-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Is a bill the same as a receipt?",
@@ -1369,7 +1370,7 @@ jane@smithdesign.example</p>
       "Practical, low-friction ways to shorten the time between finishing work and money landing in your account, from contract terms to invoice layout to follow-up rhythm.",
     category: "guides",
     date: "2026-09-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "How do I calculate days sales outstanding (DSO)?",
@@ -1475,7 +1476,7 @@ jane@smithdesign.example</p>
       "When late fees are appropriate, how to calculate them, the wording to put on your invoice, and how to apply them fairly while keeping good client relationships.",
     category: "invoicing-basics",
     date: "2026-09-15",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["prompt-payment-act"],
     jurisdiction: "General",
     faqs: [
@@ -1569,7 +1570,7 @@ jane@smithdesign.example</p>
 <p>Waiving a fee can be a smart relationship move: a long-standing client with a one-off delay, a genuine banking error, or a client who contacted you before the due date to explain. Say so explicitly ("We've waived the late fee on this occasion") so the client knows the policy exists and that you are being generous.</p>
 <p>Repeated lateness is a different matter. For clients who are regularly late, shortening payment terms or requiring deposits is often more effective than fees.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li>Introducing a fee only after the invoice is overdue</li>
 <li>Charging a rate above the legal maximum where one applies</li>
@@ -1589,7 +1590,7 @@ jane@smithdesign.example</p>
       "Formats, examples and rules for invoice numbers that stay unique, sequential and audit-friendly, including multiple businesses, voided invoices and switching software.",
     category: "guides",
     date: "2026-09-08",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["sales-register-format", "limited-company-invoice-requirements"],
     faqs: [
       {
@@ -1704,7 +1705,7 @@ jane@smithdesign.example</p>
       "A credit note reduces or cancels an invoice you already sent. Learn when you need one, what it must contain, and how it differs from a refund or a debit note.",
     category: "invoicing-basics",
     date: "2026-09-01",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["credit-memo-vs-credit-note", "gstr-1-vs-gstr-3b", "journal-entries"],
     faqs: [
       {
@@ -1818,7 +1819,7 @@ jane@smithdesign.example</p>
       "A proforma invoice is a preliminary bill sent before goods ship or work starts. Learn how it differs from a commercial invoice, when to use each, and what to include.",
     category: "comparisons",
     date: "2026-08-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["proforma-invoice-vs-quotation", "proforma-invoice-for-customs", "hs-code-on-commercial-invoice"],
     faqs: [
       {
@@ -1905,7 +1906,7 @@ jane@smithdesign.example</p>
 <p>Once the goods ship or the work is delivered, issue a proper commercial invoice with a number from your main invoice sequence. If the buyer has already paid in full against the proforma, mark the invoice as paid and reference the proforma number and payment date. Your accounting records and tax reports are based on the final invoice, not the proforma.</p>
 <p>In some jurisdictions, receiving an advance payment can itself create a tax obligation and may require an invoice at that point. If you take prepayments regularly, confirm the rules with an accountant. See our <a href="/blog/tax-invoice-guide">tax invoice guide</a> for background.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li>Leaving the word "Invoice" alone on the title, so the buyer books it as a real invoice</li>
 <li>Using the main invoice numbering series for proformas</li>
@@ -1924,7 +1925,7 @@ jane@smithdesign.example</p>
       "How to set up recurring invoices for retainers, maintenance plans and subscriptions: billing dates, line descriptions, price changes, and handling missed payments.",
     category: "guides",
     date: "2026-08-18",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["monthly-invoice-template", "monthly-recurring-revenue", "music-lesson-invoice-template"],
     faqs: [
       {
@@ -2032,7 +2033,7 @@ jane@smithdesign.example</p>
       "Copy-ready payment reminder emails for every stage: before the due date, on the due date, and overdue, plus timing, subject lines and tone tips.",
     category: "guides",
     date: "2026-08-11",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quote-follow-up-email", "final-notice-before-legal-action", "ai-payment-reminder-emails"],
     faqs: [
       {
@@ -2139,7 +2140,7 @@ jane@smithdesign.example</p>
       "What Net 7, Net 30, EOM, 2/10 Net 30 and other payment terms mean, how to choose the right ones for your business, and exactly how to word them on an invoice.",
     category: "invoicing-basics",
     date: "2026-08-04",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["net-30-vendor-accounts", "due-upon-receipt"],
     faqs: [
       {
@@ -2227,7 +2228,7 @@ jane@smithdesign.example</p>
 </ul>
 <p>Add your accepted payment methods and, if agreed in the contract, your late payment policy. The <a href="/invoice-generator">invoice generator</a> has dedicated due date and terms fields so this information always appears in the same place.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li>Writing "Net 30" with no actual date, as clients count from different starting points</li>
 <li>Putting different terms on the invoice from the ones in the contract</li>
@@ -2248,7 +2249,7 @@ jane@smithdesign.example</p>
     category: "invoicing-basics",
     date: "2026-07-28",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Is an invoice legally binding?",
@@ -2352,7 +2353,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-07-22",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Can I create an invoice in Word, Excel or Google Docs?",
@@ -2469,7 +2470,7 @@ jane@smithdesign.example</p>
     category: "comparisons",
     date: "2026-07-15",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sales-receipt-template",
       "paid-invoice-template",
@@ -2559,7 +2560,7 @@ jane@smithdesign.example</p>
 <p>Invoices support revenue recognition and receivables tracking. Receipts support proof of settlement and, for buyers, expense evidence. Tax authorities often want both sides of the story for larger B2B transactions: the tax invoice showing tax charged, and evidence that it was paid.</p>
 <p>Never treat a bank statement line alone as a substitute for a proper receipt when a client asks for one. The statement proves money moved; the receipt ties that money to a specific invoice and supply.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li>Labelling a paid document "Invoice" without marking it paid: clients may pay twice or file it as unpaid.</li>
 <li>Issuing a receipt with no reference to the original invoice number.</li>
@@ -2601,7 +2602,7 @@ jane@smithdesign.example</p>
     category: "comparisons",
     date: "2026-07-08",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["estimate-template"],
     faqs: [
       {
@@ -2717,7 +2718,7 @@ jane@smithdesign.example</p>
     category: "comparisons",
     date: "2026-07-01",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Can I withdraw a quotation after sending it?",
@@ -2837,7 +2838,7 @@ jane@smithdesign.example</p>
     category: "design-templates",
     date: "2026-06-24",
     updated: "2026-10-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Are these invoice templates free to use, and can I match them to my brand?",
@@ -2984,7 +2985,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-06-17",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "What does a deposit invoice look like?",
@@ -3120,7 +3121,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-06-10",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "kenya-etims-invoice",
       "business-bank-account-for-freelancers",
@@ -3244,7 +3245,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-06-03",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "When should a small business move from templates to accounting software?",
@@ -3358,7 +3359,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-05-27",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Can I send an invoice by text message or WhatsApp?",
@@ -3483,7 +3484,7 @@ jane@smithdesign.example</p>
     category: "invoicing-basics",
     date: "2026-05-20",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Is an invoice still valid if it contains a mistake?",
@@ -3604,7 +3605,7 @@ jane@smithdesign.example</p>
     category: "tax-compliance",
     date: "2026-05-13",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["tax-invoice-vs-commercial-invoice", "tax-invoice-vs-retail-invoice"],
     jurisdiction: "General",
     faqs: [
@@ -3714,7 +3715,7 @@ jane@smithdesign.example</p>
 <p>Your invoice-level tax totals should reconcilable to the returns you file. If staff issue ad-hoc credits without tax adjustments, filings drift from documents. Close each period with a quick match: invoices issued, credits issued, tax collected, tax on credits.</p>
 <p>When rates change mid-year, update product defaults on the day the new rate applies and double-check drafts created earlier. Old drafts with stale rates are a quiet source of errors.</p>
 <h2>Working with accountants</h2>
-<p>Send your accountant samples of domestic, reverse-charge, exempt, and mixed-rate invoices for a quick review once a year, or whenever you enter a new sales pattern. A thirty-minute review prevents months of brittle templates. Keep this guide as orientation only; their advice reflects your registration and jurisdiction.</p>
+<p>Send your accountant samples of domestic, reverse-charge, exempt, and mixed-rate invoices for a quick review once a year, or whenever you enter a new sales pattern. A thirty-minute review prevents months of brittle templates. Keep this article as orientation only; their advice reflects your registration and jurisdiction.</p>
 
 <h2>Cross-border first invoices</h2>
 <p>The first time you sell into a new country, pause before reusing your domestic tax invoice layout. Ask whether reverse charge, local registration, or marketplace collection rules apply. A correctly unpaid VAT line with reverse-charge wording is often safer than charging domestic tax to a foreign VAT-registered business by habit.</p>
@@ -3734,7 +3735,7 @@ jane@smithdesign.example</p>
     category: "tax-compliance",
     date: "2026-05-06",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "amc-invoice-format",
       "bill-of-supply-gst",
@@ -3857,7 +3858,7 @@ jane@smithdesign.example</p>
 
 <h2>Create and cross-check</h2>
 <p>Use the notes and tax fields in our <a href="/invoice-generator">invoice generator</a> to capture registration IDs, rate lines, and reverse-charge statements. For general tax-invoice principles that apply across regimes, read the <a href="/blog/tax-invoice-guide">tax invoice guide</a>. Browse <a href="/invoice-templates">invoice templates</a> when you need a clearer AP-friendly layout.</p>
-<p>Always confirm current field lists, rates, and e-invoicing thresholds with your accountant or the relevant authority. This guide is informational, not a filing manual.</p>
+<p>Always confirm current field lists, rates, and e-invoicing thresholds with your accountant or the relevant authority. The article below is informational, not a filing manual.</p>
 `,
   },
   {
@@ -3868,7 +3869,7 @@ jane@smithdesign.example</p>
     category: "tax-compliance",
     date: "2026-04-29",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-rounding-rules",
       "cis-invoice-template",
@@ -3997,7 +3998,7 @@ jane@smithdesign.example</p>
     category: "design-templates",
     date: "2026-04-22",
     updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["letterhead-template", "best-fonts-for-invoices"],
     faqs: [
       {
@@ -4038,7 +4039,7 @@ jane@smithdesign.example</p>
       },
       {
         q: "Can I customize templates in the free invoice generator?",
-        a: "Yes. You can choose from the generator's templates, upload your logo and signature, pick one of eight currencies, and add tax, discount, shipping and notes. The layouts already follow the hierarchy principles in this guide, so the amount due and payment details stay prominent. Download a test PDF and review it on screen and in print before sending.",
+        a: "Yes. You can choose from the generator's templates, upload your logo and signature, pick one of eight currencies, and add tax, discount, shipping and notes. The layouts already follow the hierarchy principles in this page, so the amount due and payment details stay prominent. Download a test PDF and review it on screen and in print before sending.",
       },
     ],
     content: `
@@ -4125,7 +4126,7 @@ jane@smithdesign.example</p>
       "Match invoice layout to the buyer: freelancers, enterprise AP, hospitality, legal and consumers. A practical decision guide with examples, not a generic template list.",
     category: "design-templates",
     date: "2026-10-19",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     faqs: [
       {
         q: "Can I use different invoice templates for different clients?",
@@ -4206,7 +4207,7 @@ jane@smithdesign.example</p>
       "A practical checklist for invoice PDFs that must survive printers, scanners and greyscale: margins, colour, logos, totals and payment details.",
     category: "design-templates",
     date: "2026-10-19",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-signature"],
     faqs: [
       {
@@ -4515,10 +4516,16 @@ export const POST_DRAFTS: PostDraft[] = [
 ];
 
 /** Reading time is derived from content length so it cannot drift from the article. */
-export const POSTS: Post[] = POST_DRAFTS.map((p) => ({
+/** Every post, including noindexed ones. Use only for building and resolving article pages. */
+export const ALL_POSTS: Post[] = POST_DRAFTS.map((p) => ({
   ...p,
   readingTime: estimateReadingTime(p.content),
 }));
+
+export const isNoindexPost = (slug: string) => NOINDEX_POST_SLUGS.has(slug);
+
+/** Indexed posts only: what listings, sitemaps, search and related cards show. */
+export const POSTS: Post[] = ALL_POSTS.filter((p) => !isNoindexPost(p.slug));
 
 /** Blog index order: newest first; posts sharing a date keep their authored order. */
 export const POSTS_BY_DATE: Post[] = [...POSTS].sort((a, b) => b.date.localeCompare(a.date));
@@ -4529,12 +4536,12 @@ export const blogPageHref = (page: number) => (page <= 1 ? "/blog" : `/blog/page
 export const blogPagePosts = (page: number) =>
   POSTS_BY_DATE.slice((page - 1) * BLOG_PAGE_SIZE, page * BLOG_PAGE_SIZE);
 
-export const getPost = (slug: string) => POSTS.find((p) => p.slug === slug);
+export const getPost = (slug: string) => ALL_POSTS.find((p) => p.slug === slug);
 export const getCategory = (slug: string) => CATEGORIES.find((c) => c.slug === slug);
 export const relatedPosts = (post: Post, limit = 3) => {
   const picked = (post.related ?? [])
     .map((slug) => getPost(slug))
-    .filter((p): p is Post => !!p && p.slug !== post.slug);
+    .filter((p): p is Post => !!p && p.slug !== post.slug && !isNoindexPost(p.slug));
   const fallback = POSTS.filter(
     (p) => p.slug !== post.slug && p.category === post.category && !picked.includes(p),
   );

@@ -8,7 +8,7 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       "Dynamic discounting explained: how sliding-scale early payment works, how it compares with 2/10 net 30 and supply chain finance, and when to say yes.",
     category: "payments",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["early-payment-discount", "invoice-factoring", "invoice-financing-vs-line-of-credit"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Dynamic discounting lets a buyer pay a supplier's approved invoice early in exchange for a discount that slides with the number of days paid early, usually priced from an annual rate. Unlike a fixed 2/10 net 30 term, the discount changes day by day, and unlike supply chain finance, the buyer funds the payment from its own cash.</p>
+<p>Dynamic discounting lets a buyer pay a supplier's approved invoice early in exchange for a discount that slides with the number of days paid early, usually priced from an annual rate. Unlike a fixed 2/10 net 30 term, the discount changes day by day, and unlike supply chain finance, the buyer funds the payment from its own cash.</p>
 
-<p>If you sell to large companies, you may receive an invitation to join a supplier portal that promises "get paid in days, not months." Behind most of those offers is dynamic discounting. It can be a cheap source of working capital for a supplier and a good return on idle cash for a buyer, but only if both sides understand how the discount is calculated. This guide explains the mechanics, compares it with a classic early payment discount and with supply chain finance, and walks through the numbers so you can decide whether an offer is worth accepting.</p>
+<p>If you sell to large companies, you may receive an invitation to join a supplier portal that promises "get paid in days, not months." Behind most of those offers is dynamic discounting. It can be a cheap source of working capital for a supplier and a good return on idle cash for a buyer, but only if both sides understand how the discount is calculated. This article explains the mechanics, compares it with a classic early payment discount and with supply chain finance, and walks through the numbers so you can decide whether an offer is worth accepting.</p>
 
 <h2>What is dynamic discounting?</h2>
 <p>Dynamic discounting is a buyer-led early payment program. Once the buyer has approved an invoice for payment, the supplier can choose to be paid before the due date. The earlier the payment, the larger the discount. The discount is typically expressed as an annual percentage rate (APR) and prorated by the number of days the payment is accelerated.</p>
@@ -157,7 +157,7 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       "Use this year-end invoicing checklist to bill unbilled work, clean up receivables, prepare 1099s and organize records so you close your 2026 books cleanly.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "year-end-tax-planning-small-business",
       "llc-annual-report",
@@ -205,7 +205,7 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A year-end invoicing checklist covers five jobs: bill all completed but unbilled work before clients close for the holidays, clean up accounts receivable, decide how invoice numbering continues into the new year, collect contractor details for 1099 forms, and archive every invoice and receipt. Doing these in November and December makes closing your books and filing taxes far easier.</p>
+<p>A year-end invoicing checklist covers five jobs: bill all completed but unbilled work before clients close for the holidays, clean up accounts receivable, decide how invoice numbering continues into the new year, collect contractor details for 1099 forms, and archive every invoice and receipt. Doing these in November and December makes closing your books and filing taxes far easier.</p>
 
 <p>The last weeks of the year are when small billing problems turn into expensive ones. Clients' accounts payable teams shut down, contractors chase their 1099 forms, and the unpaid invoice from March is suddenly a tax question. This year-end invoicing checklist, which doubles as a simple year-end accounting checklist, is written for freelancers and small businesses that do their own invoicing. It runs from late October through January, explains which decisions depend on cash or accrual accounting, and includes a worked example so you can see how timing affects your numbers. It is general information, not tax advice, so confirm specific decisions with your accountant.</p>
 
@@ -321,7 +321,7 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       "Embedded finance in invoicing explained: built-in payments, invoice financing and FX inside billing software, what they cost, and the risks to check first.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "add-payment-link-to-invoice",
       "invoice-financing-vs-line-of-credit",
@@ -362,9 +362,9 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Embedded finance in invoicing means payments, financing, currency exchange and similar services built directly into the software you use to bill clients, delivered by a licensed partner behind the scenes. It can get you paid faster with less admin, but fees, data sharing, lock-in and the stability of the partner behind the button are real risks to check.</p>
+<p>Embedded finance in invoicing means payments, financing, currency exchange and similar services built directly into the software you use to bill clients, delivered by a licensed partner behind the scenes. It can get you paid faster with less admin, but fees, data sharing, lock-in and the stability of the partner behind the button are real risks to check.</p>
 
-<p>Ten years ago, sending an invoice and collecting money were separate jobs. You created a document, emailed it, and waited for a bank transfer or a check. Today, much of that happens inside one product: the invoice carries a payment button, the software offers to advance cash on unpaid invoices, and a client abroad can pay in their own currency. That is embedded finance. This guide explains how it works in invoicing, what it costs, where the risks are, and how to decide which features are worth using for a small business.</p>
+<p>Ten years ago, sending an invoice and collecting money were separate jobs. You created a document, emailed it, and waited for a bank transfer or a check. Today, much of that happens inside one product: the invoice carries a payment button, the software offers to advance cash on unpaid invoices, and a client abroad can pay in their own currency. That is embedded finance. What follows explains how it works in invoicing, what it costs, where the risks are, and how to decide which features are worth using for a small business.</p>
 
 <h2>What is embedded finance?</h2>
 <p>Embedded finance is the delivery of financial services inside a non-financial product. The ride-hailing app that charges your card without a checkout page is one example. In business software, it shows up in accounting tools, invoicing apps, marketplaces, point-of-sale systems and vertical software for trades such as construction or salons.</p>
@@ -479,7 +479,7 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       "The future of invoicing in 2027: e-invoicing mandates, ViDA, AI agents, instant payments, stablecoins and more, with what each trend means for small businesses.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["e-invoicing-mandates-2027", "ai-invoicing-automation", "embedded-finance-invoicing"],
     faqs: [
       {
@@ -516,9 +516,9 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The future of invoicing is structured, connected and faster. In 2027 the biggest invoicing trends are mandatory e-invoicing in more countries, the EU's ViDA reform, AI agents in accounts receivable and payable, instant bank payments, stablecoin settlement, embedded finance, usage-based billing and stronger anti-fraud checks. PDFs remain common, but are no longer enough everywhere.</p>
+<p>The future of invoicing is structured, connected and faster. In 2027 the biggest invoicing trends are mandatory e-invoicing in more countries, the EU's ViDA reform, AI agents in accounts receivable and payable, instant bank payments, stablecoin settlement, embedded finance, usage-based billing and stronger anti-fraud checks. PDFs remain common, but are no longer enough everywhere.</p>
 
-<p>Invoicing used to change slowly. A business could use the same template and the same "pay by bank transfer within 30 days" line for a decade. That is no longer true. Tax authorities want invoice data in real time, payment networks settle in seconds, and software can now read, write and chase invoices with little human input. Understanding the future of invoicing now gives you time to adapt before deadlines arrive. This guide summarizes ten invoicing trends for 2027, explains who each one affects and what to do about it, and links to our deeper guides on each topic. It is written for freelancers and small businesses, not just finance teams at large companies.</p>
+<p>Invoicing used to change slowly. A business could use the same template and the same "pay by bank transfer within 30 days" line for a decade. That is no longer true. Tax authorities want invoice data in real time, payment networks settle in seconds, and software can now read, write and chase invoices with little human input. Understanding the future of invoicing now gives you time to adapt before deadlines arrive. This article summarizes ten invoicing trends for 2027, explains who each one affects and what to do about it, and links to our deeper guides on each topic. It is written for freelancers and small businesses, not just finance teams at large companies.</p>
 
 <h2>The 10 invoicing trends for 2027 at a glance</h2>
 <table><thead><tr><th>#</th><th>Trend</th><th>Who it affects most</th><th>Timing</th><th>What to do now</th></tr></thead><tbody>
@@ -604,7 +604,7 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       "ASC 606 revenue recognition for service businesses: the 5-step model, invoicing vs recognizing revenue, deferred and unbilled revenue, with retainer examples.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "deferred-revenue-vs-accrued-revenue",
       "cash-vs-accrual-accounting",
@@ -650,9 +650,9 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> ASC 606 revenue recognition says you record revenue when you transfer promised services to a customer, in the amount you expect to receive, not when you send an invoice or get paid. It uses a five-step model shared with IFRS 15. For service businesses, the key is separating invoicing from earning, which creates deferred revenue and unbilled revenue.</p>
+<p>ASC 606 revenue recognition says you record revenue when you transfer promised services to a customer, in the amount you expect to receive, not when you send an invoice or get paid. It uses a five-step model shared with IFRS 15. For service businesses, the key is separating invoicing from earning, which creates deferred revenue and unbilled revenue.</p>
 
-<p>Most freelancers and small service firms think of revenue as the total of the invoices they send. That works on a cash basis, and for many small businesses it is all the tax return needs. But as soon as you prepare accrual or GAAP financial statements, take on investors, apply for a significant loan or sell retainers and prepaid packages, the question becomes "when did we actually earn this money?" This guide explains ASC 606 and IFRS 15 for service businesses in plain English, walks through the five steps, and works through retainer, deposit, milestone and bundled-service examples with the numbers shown. It is an educational overview, not accounting advice; your accountant or auditor makes the final call.</p>
+<p>Most freelancers and small service firms think of revenue as the total of the invoices they send. That works on a cash basis, and for many small businesses it is all the tax return needs. But as soon as you prepare accrual or GAAP financial statements, take on investors, apply for a significant loan or sell retainers and prepaid packages, the question becomes "when did we actually earn this money?" The article below explains ASC 606 and IFRS 15 for service businesses in plain English, walks through the five steps, and works through retainer, deposit, milestone and bundled-service examples with the numbers shown. It is an educational overview, not accounting advice; your accountant or auditor makes the final call.</p>
 
 <h2>What are ASC 606 and IFRS 15?</h2>
 <p>ASC 606, "Revenue from Contracts with Customers," is the US GAAP standard issued by the <a href="https://www.fasb.org/" target="_blank" rel="noopener noreferrer">Financial Accounting Standards Board (FASB)</a>. IFRS 15, with the same title, is the international equivalent issued by the <a href="https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/" target="_blank" rel="noopener noreferrer">IFRS Foundation's International Accounting Standards Board</a>. The two boards developed them jointly, and they replaced a patchwork of industry-specific rules with one principle-based model. Public companies adopted them from 2018, and private US companies followed a year or two later.</p>
@@ -746,7 +746,7 @@ export const FINANCE_TRENDS_2027_POSTS: PostDraft[] = [
 <li>Show service periods and separate line items on every invoice.</li>
 <li>Reconcile deferred revenue balances to contract schedules each quarter.</li>
 </ul>
-<p>Revenue recognition is one of the jobs that matters most at the end of the year, when unbilled work and prepaid retainers straddle two periods. Pair this guide with our <a href="/blog/year-end-invoicing-checklist">year-end invoicing checklist</a> to close your books cleanly.</p>
+<p>Revenue recognition is one of the jobs that matters most at the end of the year, when unbilled work and prepaid retainers straddle two periods. Pair this article with our <a href="/blog/year-end-invoicing-checklist">year-end invoicing checklist</a> to close your books cleanly.</p>
 `,
   },
 ];

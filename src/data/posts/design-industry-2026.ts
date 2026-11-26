@@ -8,7 +8,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
       "Map an EN 16931 e-invoice template field by field: mandatory BT codes, the semantic data model, a worked VAT example and how a PDF layout relates to it.",
     category: "design-templates",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "European Union",
     related: [
       "romania-e-factura",
@@ -59,9 +59,9 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An e-invoice template built on EN 16931 must carry the core business terms: invoice number (BT-1), issue date (BT-2), type code (BT-3), currency (BT-5), seller and buyer names and countries, at least one invoice line with quantity, unit, price and VAT category, a VAT breakdown, and the document totals (BT-106 to BT-115).</p>
+<p>An e-invoice template built on EN 16931 must carry the core business terms: invoice number (BT-1), issue date (BT-2), type code (BT-3), currency (BT-5), seller and buyer names and countries, at least one invoice line with quantity, unit, price and VAT category, a VAT breakdown, and the document totals (BT-106 to BT-115).</p>
 
-<p>EN 16931 is the European standard that defines what a structured electronic invoice contains. It sits behind Peppol BIS Billing 3.0, Germany's XRechnung, the EN 16931 profile of ZUGFeRD and Factur-X, and many national mandates. This guide maps an EN 16931 template field by field, shows how the totals must reconcile, and explains where a readable PDF fits. If you only need a clean human-readable invoice today, the <a href="/invoice-generator">free invoice generator</a> lays out the same core fields, but be aware that it produces a PDF, not a structured XML e-invoice.</p>
+<p>EN 16931 is the European standard that defines what a structured electronic invoice contains. It sits behind Peppol BIS Billing 3.0, Germany's XRechnung, the EN 16931 profile of ZUGFeRD and Factur-X, and many national mandates. This article maps an EN 16931 template field by field, shows how the totals must reconcile, and explains where a readable PDF fits. If you only need a clean human-readable invoice today, the <a href="/invoice-generator">free invoice generator</a> lays out the same core fields, but be aware that it produces a PDF, not a structured XML e-invoice.</p>
 
 <h2>What is EN 16931?</h2>
 <p>EN 16931 is a family of standards published by CEN, the European Committee for Standardization, under the EU e-invoicing Directive 2014/55/EU. Part 1 (EN 16931-1) is the <strong>semantic data model</strong> of the core elements of an electronic invoice. "Semantic" means it defines the meaning of each piece of information, not how it is written in a file. Part 2 lists the syntaxes that may carry it: UBL 2.1 and UN/CEFACT CII.</p>
@@ -203,7 +203,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
       "30 invoice notes examples to copy: payment terms, late fees, thank you notes, tax wording and footer text, plus where to place each note on your invoice.",
     category: "design-templates",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-terms-and-conditions",
       "invoice-payment-terms",
@@ -253,7 +253,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Good invoice notes examples are short and specific: a thank you, the payment terms and due date, how to pay, the late fee policy, any tax wording such as reverse charge, and a project reference. Put job-specific notes above the totals or below the line items, and standing details like company and VAT numbers in the footer.</p>
+<p>Good invoice notes examples are short and specific: a thank you, the payment terms and due date, how to pay, the late fee policy, any tax wording such as reverse charge, and a project reference. Put job-specific notes above the totals or below the line items, and standing details like company and VAT numbers in the footer.</p>
 
 <p>The notes and footer are the least designed part of most invoices, yet they answer the questions that delay payment: when, how, and what happens if it is late. Below are 30 invoice notes examples you can copy, grouped by purpose, plus guidance on placement and wording. Paste any of them into the Notes field of the <a href="/invoice-generator">free invoice generator</a> and edit the details.</p>
 
@@ -395,7 +395,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
       "A personal trainer invoice template guide: bill single sessions, packages and memberships, track sessions used, handle no-shows and tax, with an example.",
     category: "industry-invoices",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "gym-membership-invoice-template",
       "massage-therapy-invoice-template",
@@ -446,9 +446,9 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A personal trainer invoice template should show your business and client details, the service type (single session, package or membership), the session dates or package size, the rate, any discount, sessions used and remaining, your cancellation policy, payment terms and how to pay. Bill packages upfront and attach a session log so clients can see what they used.</p>
+<p>A personal trainer invoice template should show your business and client details, the service type (single session, package or membership), the session dates or package size, the rate, any discount, sessions used and remaining, your cancellation policy, payment terms and how to pay. Bill packages upfront and attach a session log so clients can see what they used.</p>
 
-<p>Personal trainers often get paid by bank app, cash or card at the gym, with nothing written down. That works until a client disputes how many sessions are left, or you need records for your taxes. A simple, consistent invoice fixes both. This guide covers what to include, how to bill sessions, packages and memberships, how to handle no-shows and tax, and a worked example. You can create your invoice in the <a href="/invoice-generator?template=bold">free invoice generator with the Bold template</a>, or the <a href="/invoice-templates/modern">Modern template</a> if you prefer a lighter look.</p>
+<p>Personal trainers often get paid by bank app, cash or card at the gym, with nothing written down. That works until a client disputes how many sessions are left, or you need records for your taxes. A simple, consistent invoice fixes both. This article covers what to include, how to bill sessions, packages and memberships, how to handle no-shows and tax, and a worked example. You can create your invoice in the <a href="/invoice-generator?template=bold">free invoice generator with the Bold template</a>, or the <a href="/invoice-templates/modern">Modern template</a> if you prefer a lighter look.</p>
 
 <h2>What should a personal trainer invoice template include?</h2>
 <ul>
@@ -531,7 +531,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <h2>Corporate and wellness program invoices</h2>
 <p>When an employer or a wellness program pays, invoice the company, not the individual. Ask for a PO number or cost center, list the participants or class dates, and expect longer terms such as Net 30. Corporate clients often need a W-9 from you before they pay (see <a href="/blog/w9-and-1099-for-contractors">W-9 vs 1099</a>).</p>
 
-<h2>Common personal trainer invoice mistakes</h2>
+<h2>Personal trainer invoicing mistakes to avoid</h2>
 <ul>
 <li>No session log, so the client disputes how many sessions are left.</li>
 <li>Package discount hidden in a lower rate, which makes later price increases look bigger.</li>
@@ -540,7 +540,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <li>No invoice at all for cash payments, leaving gaps in your income records.</li>
 </ul>
 
-<h2>Personal trainer invoice checklist</h2>
+<h2>Before you send: personal trainer invoice checks</h2>
 <ul>
 <li>Your name, contact details and invoice number</li>
 <li>Client name, and company for corporate work</li>
@@ -562,7 +562,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
       "A videographer invoice template guide: bill shoot days, crew, editing, licensing fees, music, travel and revisions, with a worked video production example.",
     category: "industry-invoices",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "photography-pricing-guide",
       "photography-invoice-template",
@@ -612,9 +612,9 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A videographer invoice template should break the job into pre-production, shoot days (full or half), crew, equipment, editing (hours or per finished minute), music and stock licences, usage or licensing fees for the final video, travel, and revisions. Show the deposit paid, the balance due, the deliverables and who owns or may use the footage.</p>
+<p>A videographer invoice template should break the job into pre-production, shoot days (full or half), crew, equipment, editing (hours or per finished minute), music and stock licences, usage or licensing fees for the final video, travel, and revisions. Show the deposit paid, the balance due, the deliverables and who owns or may use the footage.</p>
 
-<p>Video jobs mix labor, gear, post-production and intellectual property, so a single "Video: $4,500" line invites questions. A clear, itemized invoice shows the client what they are paying for and protects you when they want more edits, more formats or wider usage. This guide covers the fields to include, how to price shoot days, editing and licensing, a worked example, and common mistakes. You can build it in the <a href="/invoice-generator?template=dark">free invoice generator with the Dark template</a>, which suits creative work, or the <a href="/invoice-templates/creative">Creative template</a>.</p>
+<p>Video jobs mix labor, gear, post-production and intellectual property, so a single "Video: $4,500" line invites questions. A clear, itemized invoice shows the client what they are paying for and protects you when they want more edits, more formats or wider usage. This page covers the fields to include, how to price shoot days, editing and licensing, a worked example, and common mistakes. You can build it in the <a href="/invoice-generator?template=dark">free invoice generator with the Dark template</a>, which suits creative work, or the <a href="/invoice-templates/creative">Creative template</a>.</p>
 
 <h2>What should a videographer invoice template include?</h2>
 <ul>
@@ -702,7 +702,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <h2>Sales tax on video production</h2>
 <p>Sales tax treatment of video production varies a lot by US state. Some states tax the sale of finished video or production services, some tax only physical media, and others exempt services entirely. Equipment rentals passed through to the client may also be taxable. Check with your state revenue department, and use the <a href="/tools/sales-tax-calculator">sales tax calculator</a> if you need to add tax. The guide to <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices</a> shows how to display it. In the UK and EU, VAT applies once you are registered.</p>
 
-<h2>Common videographer invoice mistakes</h2>
+<h2>Videographer invoicing mistakes to avoid</h2>
 <ul>
 <li>One lump-sum line, which makes every extra look like a surprise.</li>
 <li>No usage terms, so the client assumes unlimited, worldwide, perpetual rights.</li>
@@ -712,7 +712,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <li>Revision rounds not capped in the contract.</li>
 </ul>
 
-<h2>Videographer invoice checklist</h2>
+<h2>Before you send: videographer invoice checks</h2>
 <ul>
 <li>Project name, shoot dates and location</li>
 <li>Pre-production, shoot, crew and equipment lines</li>

@@ -8,7 +8,7 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       "How to set up a limited company in 2026: register with Companies House for £100, verify your identity, pick a SIC code, then sort tax, banking and invoices.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "sole-trader-vs-limited-company",
@@ -55,9 +55,9 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To set up a limited company in the UK in 2026, choose a name, appoint at least one director and shareholder, verify each director's identity with Companies House, then register online for £100 with a registered office address, a SIC code and articles of association. Online registration usually completes within 24 hours, and Corporation Tax registration normally happens at the same time.</p>
+<p>To set up a limited company in the UK in 2026, choose a name, appoint at least one director and shareholder, verify each director's identity with Companies House, then register online for £100 with a registered office address, a SIC code and articles of association. Online registration usually completes within 24 hours, and Corporation Tax registration normally happens at the same time.</p>
 
-<p>Knowing how to set up a limited company is easy; doing it in the right order is where people trip up. The process itself is mostly online and fast, but the 2026 version has two changes that catch founders out: Companies House fees doubled in February, and every director now has to verify their identity before the company can be registered. This guide walks through each step, the real costs, what happens after incorporation, and how to send your first compliant invoice using the free <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
+<p>Knowing how to set up a limited company is easy; doing it in the right order is where people trip up. The process itself is mostly online and fast, but the 2026 version has two changes that catch founders out: Companies House fees doubled in February, and every director now has to verify their identity before the company can be registered. What follows walks through each step, the real costs, what happens after incorporation, and how to send your first compliant invoice using the free <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
 
 <p>If you are still deciding whether incorporating is worth it at all, read our comparison of <a href="/blog/sole-trader-vs-limited-company">sole trader vs limited company</a> first. This article assumes you have decided to go ahead. It is general information, not legal or tax advice.</p>
 
@@ -228,7 +228,7 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       "Director's loan account rules for 2026: what goes in a DLA, when an overdrawn account triggers 33.75% s455 tax, the £10,000 benefit rule and how to clear it.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "corporation-tax-uk",
@@ -275,9 +275,9 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A director's loan account (DLA) records money you take from or put into your company that is not salary, dividends or expense repayments. If the DLA is overdrawn at the year end and not repaid within 9 months, the company pays s455 Corporation Tax at 33.75% on the balance, which it can reclaim once the loan is repaid. Loans over £10,000 can also create a benefit in kind.</p>
+<p>A director's loan account (DLA) records money you take from or put into your company that is not salary, dividends or expense repayments. If the DLA is overdrawn at the year end and not repaid within 9 months, the company pays s455 Corporation Tax at 33.75% on the balance, which it can reclaim once the loan is repaid. Loans over £10,000 can also create a benefit in kind.</p>
 
-<p>The director's loan account is where good intentions in a small company go to become tax bills. You pay a personal bill from the company card, move a few thousand pounds across before a dividend is declared, or cover a supplier from your own pocket, and each of those entries lands in the DLA. This guide explains how the account works, when an overdrawn DLA triggers s455 tax, how the £10,000 benefit rule works and the cleanest ways to clear the balance. If you are still setting up, start with <a href="/blog/how-to-set-up-a-limited-company">how to set up a limited company</a>, and keep the company's invoicing in the <a href="/invoice-generator">free invoice generator</a> so income is easy to trace.</p>
+<p>The director's loan account is where good intentions in a small company go to become tax bills. You pay a personal bill from the company card, move a few thousand pounds across before a dividend is declared, or cover a supplier from your own pocket, and each of those entries lands in the DLA. This article explains how the account works, when an overdrawn DLA triggers s455 tax, how the £10,000 benefit rule works and the cleanest ways to clear the balance. If you are still setting up, start with <a href="/blog/how-to-set-up-a-limited-company">how to set up a limited company</a>, and keep the company's invoicing in the <a href="/invoice-generator">free invoice generator</a> so income is easy to trace.</p>
 
 <p>This is general information based on HMRC guidance as of 2026, not tax advice. Director's loans have several overlapping rules, so check your own position with an accountant.</p>
 
@@ -417,7 +417,7 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       "Salary vs dividends for UK directors in 2026/27: compare £5,000, £6,708 and £12,570 salaries, see when Employment Allowance changes the answer, with sums.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "s-corp-election-form-2553",
@@ -465,9 +465,9 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> For salary vs dividends in 2026/27, most single-director companies do best with a £12,570 salary and the rest of their profit taken as dividends. The salary uses your Personal Allowance with no employee NI, and the small employer NI bill is outweighed by the Corporation Tax it saves. If the company can claim Employment Allowance, the case for £12,570, or occasionally more, gets stronger.</p>
+<p>For salary vs dividends in 2026/27, most single-director companies do best with a £12,570 salary and the rest of their profit taken as dividends. The salary uses your Personal Allowance with no employee NI, and the small employer NI bill is outweighed by the Corporation Tax it saves. If the company can claim Employment Allowance, the case for £12,570, or occasionally more, gets stronger.</p>
 
-<p>Choosing the director salary vs dividends split is the single biggest tax decision most owner-directors make each year. The rules moved again in April 2026: dividend tax rates rose by two percentage points, while the employer National Insurance threshold stayed at £5,000 after last year's cut. This guide compares the three salary levels directors actually use, shows the full arithmetic on one profit figure, and explains when Employment Allowance changes the answer. For the dividend rates themselves, see <a href="/blog/uk-dividend-tax-rates-2026">dividend tax rates for 2026</a>, and for invoicing the income that funds all of this, use the free <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
+<p>Choosing the director salary vs dividends split is the single biggest tax decision most owner-directors make each year. The rules moved again in April 2026: dividend tax rates rose by two percentage points, while the employer National Insurance threshold stayed at £5,000 after last year's cut. The article below compares the three salary levels directors actually use, shows the full arithmetic on one profit figure, and explains when Employment Allowance changes the answer. For the dividend rates themselves, see <a href="/blog/uk-dividend-tax-rates-2026">dividend tax rates for 2026</a>, and for invoicing the income that funds all of this, use the free <a href="/invoice-generator/uk">UK invoice generator</a>.</p>
 
 <p>This is general information for England, Wales and Northern Ireland as of 2026, not tax advice. Scottish income tax bands differ for salary, and your own figures may change the answer.</p>
 
@@ -643,7 +643,7 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       "VAT penalties in the UK explained: how late submission points lead to £200 fines, the 3% + 3% and 10% late payment penalties, interest at 7.75% and appeals.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "how-to-file-vat-return-uk",
@@ -686,9 +686,9 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> VAT penalties in the UK come in two parts. Late returns earn penalty points, and a £200 penalty is charged once you hit the threshold: 2 points for annual, 4 for quarterly and 5 for monthly filers. Late payments attract 3% of the unpaid VAT from day 16, another 3% at day 30, then 10% a year daily from day 31, plus interest at base rate plus 4%.</p>
+<p>VAT penalties in the UK come in two parts. Late returns earn penalty points, and a £200 penalty is charged once you hit the threshold: 2 points for annual, 4 for quarterly and 5 for monthly filers. Late payments attract 3% of the unpaid VAT from day 16, another 3% at day 30, then 10% a year daily from day 31, plus interest at base rate plus 4%.</p>
 
-<p>HMRC replaced the old default surcharge with a two-part system for VAT periods starting on or after 1 January 2023, and in 2025 it increased the late payment penalty rates. Understanding how VAT penalties work now matters for every VAT-registered sole trader and company, because the points build quietly and the charges compound. This guide explains late submission points, late payment penalties, interest, a full worked example and how to get points removed. If your VAT starts on the invoice, the <a href="/invoice-generator/uk">UK invoice generator</a> calculates it correctly so the return figures match.</p>
+<p>HMRC replaced the old default surcharge with a two-part system for VAT periods starting on or after 1 January 2023, and in 2025 it increased the late payment penalty rates. Understanding how VAT penalties work now matters for every VAT-registered sole trader and company, because the points build quietly and the charges compound. The article below explains late submission points, late payment penalties, interest, a full worked example and how to get points removed. If your VAT starts on the invoice, the <a href="/invoice-generator/uk">UK invoice generator</a> calculates it correctly so the return figures match.</p>
 
 <p>This is general information based on HMRC guidance as of 2026, not tax advice.</p>
 
@@ -853,7 +853,7 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       "Confirmation statement guide for 2026: the £50 Companies House fee, the 14-day deadline, what to check, director ID verification and how to file online.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "companies-house-identity-verification",
@@ -900,9 +900,9 @@ export const UK_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A confirmation statement (form CS01) is the yearly filing that confirms your company's details on the Companies House register are correct. In 2026 the Companies House fee is £50 online or £110 on paper, and the deadline is 14 days after the end of your 12-month review period. Every director must have verified their identity before the statement can be filed.</p>
+<p>A confirmation statement (form CS01) is the yearly filing that confirms your company's details on the Companies House register are correct. In 2026 the Companies House fee is £50 online or £110 on paper, and the deadline is 14 days after the end of your 12-month review period. Every director must have verified their identity before the statement can be filed.</p>
 
-<p>The confirmation statement used to be a two-minute job most directors barely noticed. In 2026 it carries more weight. The fee rose by almost half on 1 February, and since identity verification became law on 18 November 2025, it is the filing that tells Companies House whether your directors have verified. This guide explains what the confirmation statement covers, the deadline, the fee, how to file it step by step and what goes wrong. If you have just incorporated, read <a href="/blog/how-to-set-up-a-limited-company">how to set up a limited company</a> first, and keep your company details consistent on every invoice from the <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The confirmation statement used to be a two-minute job most directors barely noticed. In 2026 it carries more weight. The fee rose by almost half on 1 February, and since identity verification became law on 18 November 2025, it is the filing that tells Companies House whether your directors have verified. This article explains what the confirmation statement covers, the deadline, the fee, how to file it step by step and what goes wrong. If you have just incorporated, read <a href="/blog/how-to-set-up-a-limited-company">how to set up a limited company</a> first, and keep your company details consistent on every invoice from the <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p>This is general information as of 2026, not legal advice.</p>
 

@@ -8,7 +8,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       "Purchase invoice vs sales invoice explained: who issues each, how they hit payables and receivables, a worked example and a checklist for recording both.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "purchase-register-format",
       "what-is-a-sales-invoice",
@@ -50,11 +50,11 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the purchase invoice vs sales invoice comparison, the document is the same but the viewpoint differs. A sales invoice is issued by the seller and recorded as revenue and accounts receivable. A purchase invoice is that same invoice in the buyer's books, recorded as an expense or asset and accounts payable.</p>
+<p>In the purchase invoice vs sales invoice comparison, the document is the same but the viewpoint differs. A sales invoice is issued by the seller and recorded as revenue and accounts receivable. A purchase invoice is that same invoice in the buyer's books, recorded as an expense or asset and accounts payable.</p>
 
 <p>Small business owners run into both every week. You send invoices to customers, and suppliers send invoices to you. Because the same piece of paper (or PDF) plays a different role depending on which side of the deal you are on, the terms get mixed up in conversation, in software menus and even in some online guides. This article lays out the difference clearly, with a side-by-side table, a worked example showing how one transaction lands in two sets of books, a checklist for handling each type and the mistakes that cause the most trouble.</p>
 
-<p>If you mainly want to understand the document you send to customers, our guide to <a href="/blog/what-is-a-sales-invoice">what a sales invoice includes</a> covers its fields in detail. Here we focus on how the two sides compare.</p>
+<p>If you mainly want to understand the document you send to customers, our guide to <a href="/blog/what-is-a-sales-invoice">what a sales invoice includes</a> covers its fields in detail. The article below focuses on how the two sides compare.</p>
 
 <h2>Purchase invoice vs sales invoice: the core difference</h2>
 <p>An invoice is a request for payment. It lists what was supplied, the price, any tax and the payment terms. Who calls it what depends on the direction of the money:</p>
@@ -161,7 +161,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
 <li>Store the file so you can find it at tax time</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <h3>Recording sales tax as revenue or ignoring reclaimable input tax</h3>
 <p>Tax collected on a sales invoice is not income. Tax paid on a purchase invoice may be reclaimable under VAT or GST. Posting either to the wrong account distorts both profit and your tax return.</p>
 <h3>Paying a purchase invoice twice</h3>
@@ -185,7 +185,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       "Gross pay vs net pay explained with the formula, a worked paycheck example, common deductions and a checklist for reading payslips, plus tips for contractors.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "employer-national-insurance-2026",
       "salary-slip-format",
@@ -231,9 +231,9 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Gross pay vs net pay comes down to deductions. Gross pay is everything an employee earns in a pay period before anything is withheld. Net pay, or take-home pay, is what remains after income tax, payroll taxes, retirement contributions, insurance premiums and other deductions. The formula is simply gross pay minus total deductions equals net pay.</p>
+<p>Gross pay vs net pay comes down to deductions. Gross pay is everything an employee earns in a pay period before anything is withheld. Net pay, or take-home pay, is what remains after income tax, payroll taxes, retirement contributions, insurance premiums and other deductions. The formula is simply gross pay minus total deductions equals net pay.</p>
 
-<p>The gap between the two can be surprisingly large, which is why a salary that sounds generous on an offer letter can feel tighter once paychecks start arriving. Employers need to understand both figures to run payroll correctly, and employees need them to budget, compare job offers and check that their payslips are right. This guide explains each term, shows the formula, walks through a paycheck calculation step by step, and covers how the picture changes when you are a freelancer sending invoices rather than an employee on payroll.</p>
+<p>The gap between the two can be surprisingly large, which is why a salary that sounds generous on an offer letter can feel tighter once paychecks start arriving. Employers need to understand both figures to run payroll correctly, and employees need them to budget, compare job offers and check that their payslips are right. What follows explains each term, shows the formula, walks through a paycheck calculation step by step, and covers how the picture changes when you are a freelancer sending invoices rather than an employee on payroll.</p>
 
 <h2>What is gross pay?</h2>
 <p>Gross pay is the total compensation earned for a pay period before any deductions. It includes:</p>
@@ -347,7 +347,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
 <li>Year-to-date totals add up from the previous payslip</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <h3>Budgeting on gross pay</h3>
 <p>The most common personal finance error is planning rent and spending around the salary figure rather than the deposit. Start from net pay and treat any refund at tax time as a bonus.</p>
 <h3>Confusing net pay with taxable income</h3>
@@ -370,7 +370,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       "Revenue vs profit explained in plain English: formulas, a worked small business example, a comparison table and the mistakes that make busy firms look healthy.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["gross-profit-vs-net-profit", "profit-and-loss-statement", "markup-vs-margin"],
     faqs: [
       {
@@ -411,10 +411,10 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The revenue vs profit difference is simple: revenue is the total money a business brings in from sales before any costs, while profit is what remains after costs are subtracted. Revenue is the top line of the income statement; net profit is the bottom line. High revenue does not guarantee any profit at all.</p>
+<p>The revenue vs profit difference is simple: revenue is the total money a business brings in from sales before any costs, while profit is what remains after costs are subtracted. Revenue is the top line of the income statement; net profit is the bottom line. High revenue does not guarantee any profit at all.</p>
 
 <p>The two words get swapped in everyday conversation, but mixing them up leads to real decisions going wrong. An owner who celebrates record sales without checking costs may be growing a business that loses more money with every order. A freelancer who quotes a client based on what they want to earn, but forgets about software, taxes and unpaid admin time, ends up with far less profit than the invoice suggests.</p>
-<p>This guide defines each term, shows the formulas, compares them side by side, works through a numeric example and lists the mistakes that most often blur the line between the two.</p>
+<p>The article below defines each term, shows the formulas, compares them side by side, works through a numeric example and lists the mistakes that most often blur the line between the two.</p>
 
 <h2>What is revenue?</h2>
 <p>Revenue is income earned from a business's normal activities, mainly selling goods or services, during a period. It is often called sales, turnover (especially in the UK) or the top line, because it sits at the top of the income statement.</p>
@@ -511,7 +511,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
 <li>Profit is compared with actual cash movement to spot collection problems</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <h3>Treating revenue as money you can spend</h3>
 <p>Revenue still has to cover suppliers, rent, wages and tax. Only the profit, and only the part that has actually been collected in cash, is available for the owner.</p>
 <h3>Counting sales tax as revenue</h3>
@@ -534,7 +534,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       "Fixed vs variable costs explained with examples by industry, a worked contribution margin calculation, a classification checklist and the mistakes to avoid.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "contribution-margin",
       "break-even-point",
@@ -576,9 +576,9 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Fixed vs variable costs is about how a cost behaves when activity changes. Fixed costs, like rent and insurance, stay the same whether you sell one unit or a thousand. Variable costs, like materials, shipping and payment fees, rise and fall with each sale. Knowing which is which lets you price correctly and find your break-even point.</p>
+<p>Fixed vs variable costs is about how a cost behaves when activity changes. Fixed costs, like rent and insurance, stay the same whether you sell one unit or a thousand. Variable costs, like materials, shipping and payment fees, rise and fall with each sale. Knowing which is which lets you price correctly and find your break-even point.</p>
 
-<p>Every business owner eventually asks the same questions: How many sales do I need just to cover my costs? Can I afford to offer a discount? Should I take this big order at a lower price? The answers all depend on splitting costs into fixed and variable. This guide explains both types, gives examples for common kinds of small business, shows the contribution margin arithmetic with a worked example, and ends with a checklist and the mistakes that most often distort the numbers.</p>
+<p>Every business owner eventually asks the same questions: How many sales do I need just to cover my costs? Can I afford to offer a discount? Should I take this big order at a lower price? The answers all depend on splitting costs into fixed and variable. The article below explains both types, gives examples for common kinds of small business, shows the contribution margin arithmetic with a worked example, and ends with a checklist and the mistakes that most often distort the numbers.</p>
 
 <h2>What are fixed costs?</h2>
 <p>Fixed costs stay constant in total over a period, regardless of sales volume, as long as the business stays within its current capacity. They are the cost of being open for business. Typical examples:</p>
@@ -712,7 +712,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
 </ul>
 <p>Accurate categories start with recording every expense consistently; our guide on <a href="/blog/how-to-track-business-expenses">tracking business expenses</a> covers simple systems that work.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <h3>Treating fixed cost per unit as constant</h3>
 <p>Dividing last month's rent by last month's units and using that figure for every quote will overprice in busy months and underprice in quiet ones. Keep fixed costs as a monthly total.</p>
 <h3>Forgetting percentage-based fees</h3>
@@ -735,7 +735,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       "CapEx vs OpEx explained for small businesses: definitions, examples, a worked depreciation example and how US de minimis and Section 179 rules affect tax.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "section-174-rd-expensing",
       "how-to-calculate-depreciation",
@@ -781,9 +781,9 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the CapEx vs OpEx comparison, capital expenditure buys or improves long-term assets such as equipment and vehicles, which are recorded on the balance sheet and depreciated over time. Operating expenditure covers day-to-day running costs such as rent, wages and subscriptions, which are expensed immediately. Tax rules can let some CapEx be deducted sooner.</p>
+<p>In the CapEx vs OpEx comparison, capital expenditure buys or improves long-term assets such as equipment and vehicles, which are recorded on the balance sheet and depreciated over time. Operating expenditure covers day-to-day running costs such as rent, wages and subscriptions, which are expensed immediately. Tax rules can let some CapEx be deducted sooner.</p>
 
-<p>Whether a purchase counts as capital or operating spending changes how it appears in your accounts, when you can deduct it for tax and how profitable the business looks in a given year. For a small business, the distinction comes up every time you buy a laptop, renovate a shop, sign a lease or pick between owning and subscribing. This guide explains both categories, gives examples, compares them side by side, works through the numbers for a single purchase and summarizes the US tax rules that most often affect small businesses, with a short note for those filing elsewhere.</p>
+<p>Whether a purchase counts as capital or operating spending changes how it appears in your accounts, when you can deduct it for tax and how profitable the business looks in a given year. For a small business, the distinction comes up every time you buy a laptop, renovate a shop, sign a lease or pick between owning and subscribing. This article explains both categories, gives examples, compares them side by side, works through the numbers for a single purchase and summarizes the US tax rules that most often affect small businesses, with a short note for those filing elsewhere.</p>
 <p>This is general information, not tax advice. Thresholds and elections change, so confirm your situation with a qualified accountant.</p>
 
 <h2>What is CapEx?</h2>
@@ -892,7 +892,7 @@ export const COMPARISONS_2026_B_POSTS: PostDraft[] = [
 <li>Plan the cash outflow in your <a href="/blog/cash-flow-statement">cash flow statement</a> and forecast</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <h3>Expensing large assets in your books</h3>
 <p>Putting a vehicle or machine straight to expense makes one year look poor and later years look better than they are. Tax elections and book treatment are separate decisions.</p>
 <h3>Capitalizing routine repairs</h3>

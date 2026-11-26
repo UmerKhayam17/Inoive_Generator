@@ -8,7 +8,7 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       "The dunning process explained: the stages from friendly reminder to final notice, sample dunning letters, failed card payment recovery and how to automate it.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["payment-reminder-emails", "overdue-invoice", "late-payment-fees"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The dunning process is the planned sequence of reminders a business sends to collect overdue payments, moving from a friendly heads-up before the due date to firmer notices and finally a last warning before collections. Good dunning uses set stages, clear wording, a fixed timeline and automation for failed card payments.</p>
+<p>The dunning process is the planned sequence of reminders a business sends to collect overdue payments, moving from a friendly heads-up before the due date to firmer notices and finally a last warning before collections. Good dunning uses set stages, clear wording, a fixed timeline and automation for failed card payments.</p>
 
-<p>Most late invoices are not unpaid because the customer refuses. They are late because the invoice was buried, the card expired or nobody owned the follow-up. A written dunning process fixes the last problem, and it is the cheapest cash flow tool a small business has. This guide explains what dunning means, the stages most businesses use, sample dunning letters for each stage, how failed payment recovery works for subscriptions, and the mistakes that cost you money or customers.</p>
+<p>Most late invoices are not unpaid because the customer refuses. They are late because the invoice was buried, the card expired or nobody owned the follow-up. A written dunning process fixes the last problem, and it is the cheapest cash flow tool a small business has. The article below explains what dunning means, the stages most businesses use, sample dunning letters for each stage, how failed payment recovery works for subscriptions, and the mistakes that cost you money or customers.</p>
 
 <h2>What is dunning?</h2>
 
@@ -199,7 +199,7 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       "EOM payment terms explained: what net 30 EOM, MFI and prox mean, worked due-date examples, a cut-off date rule and how to write EOM terms on your invoices.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-payment-terms", "net-30-payment-terms", "2-10-net-30"],
     faqs: [
       {
@@ -236,9 +236,9 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> EOM payment terms start the payment period at the end of the month in which the invoice is dated. Plain EOM means payment is due on the last day of that month. Net 30 EOM means payment is due 30 days after that month ends, so an invoice dated October 3 or October 29, 2026 is due November 30, 2026.</p>
+<p>EOM payment terms start the payment period at the end of the month in which the invoice is dated. Plain EOM means payment is due on the last day of that month. Net 30 EOM means payment is due 30 days after that month ends, so an invoice dated October 3 or October 29, 2026 is due November 30, 2026.</p>
 
-<p>End of month terms show up in wholesale, retail, construction, manufacturing and any industry where large customers pay suppliers in monthly batches. They are simple once you see a few examples, but they cause real confusion when supplier and customer read them differently. This guide explains what EOM payment terms mean, the related MFI and prox terms, how to calculate due dates with worked examples, and how to write EOM terms on an invoice so nobody argues about the date.</p>
+<p>End of month terms show up in wholesale, retail, construction, manufacturing and any industry where large customers pay suppliers in monthly batches. They are simple once you see a few examples, but they cause real confusion when supplier and customer read them differently. This article explains what EOM payment terms mean, the related MFI and prox terms, how to calculate due dates with worked examples, and how to write EOM terms on an invoice so nobody argues about the date.</p>
 
 <h2>What are EOM payment terms?</h2>
 
@@ -412,7 +412,7 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       "What a convenience fee is, when card network rules allow it, how it differs from a surcharge, state and consumer law limits, and how to show one on an invoice.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "credit-card-surcharge-rules",
       "credit-card-processing-fees",
@@ -453,9 +453,9 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A convenience fee is a charge for paying through an optional, non-standard channel, such as online or by phone, when a business normally takes payment another way. Under card network rules it must be disclosed before payment, apply to every payment method in that channel and, under Visa's general rules, be a flat amount.</p>
+<p>A convenience fee is a charge for paying through an optional, non-standard channel, such as online or by phone, when a business normally takes payment another way. Under card network rules it must be disclosed before payment, apply to every payment method in that channel and, under Visa's general rules, be a flat amount.</p>
 
-<p>Card processing costs push many small businesses to look for a way to pass on fees. The convenience fee is one option, but it is often confused with a credit card surcharge, and the rules are different. This guide explains what a convenience fee is, the card network rules that apply, how it compares with a surcharge and a service fee, where state and consumer law limit it, a worked example with numbers, and how to show a convenience fee on an invoice.</p>
+<p>Card processing costs push many small businesses to look for a way to pass on fees. The convenience fee is one option, but it is often confused with a credit card surcharge, and the rules are different. This page explains what a convenience fee is, the card network rules that apply, how it compares with a surcharge and a service fee, where state and consumer law limit it, a worked example with numbers, and how to show a convenience fee on an invoice.</p>
 
 <p><strong>Important:</strong> This is general information, not legal advice. Card network rules, state laws and processor contracts change, and they apply differently by industry. Confirm with your payment processor and, if needed, a lawyer before charging any fee.</p>
 
@@ -612,7 +612,7 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       "Batch invoicing explained: when to bill many clients at once, a monthly batch workflow, invoice numbering rules, a worked example and mistakes to avoid in 2026.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["recurring-invoices-guide", "consolidated-invoice", "invoice-numbering-system"],
     faqs: [
       {
@@ -649,9 +649,9 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Batch invoicing means creating and sending many invoices in one session, usually on a fixed date such as the first business day of each month, instead of billing each client separately as work finishes. It suits businesses with many regular clients, keeps billing on schedule and works best with a clear numbering system and a pre-send checklist.</p>
+<p>Batch invoicing means creating and sending many invoices in one session, usually on a fixed date such as the first business day of each month, instead of billing each client separately as work finishes. It suits businesses with many regular clients, keeps billing on schedule and works best with a clear numbering system and a pre-send checklist.</p>
 
-<p>If you bill more than a handful of clients each month, invoicing one at a time eats hours and invites mistakes. Batch invoicing turns billing into a routine: gather the data, create every invoice, check, send. This guide explains what batch invoicing is, when it makes sense, how to number invoices in a batch, a step-by-step monthly workflow, a worked example with real numbers, and the mistakes that cause disputes.</p>
+<p>If you bill more than a handful of clients each month, invoicing one at a time eats hours and invites mistakes. Batch invoicing turns billing into a routine: gather the data, create every invoice, check, send. What follows explains what batch invoicing is, when it makes sense, how to number invoices in a batch, a step-by-step monthly workflow, a worked example with real numbers, and the mistakes that cause disputes.</p>
 
 <h2>What is batch invoicing?</h2>
 
@@ -832,7 +832,7 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       "Thank you for your payment message templates for email, text, WhatsApp and invoice notes, plus wording for partial, late and first payments and what to include.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["thank-you-letter-to-clients", "payment-confirmation-email", "payment-receipt-template", "dunning-process"],
     faqs: [
       {
@@ -869,7 +869,7 @@ export const INVOICING_BASICS_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A thank you for your payment message confirms that you received a customer's payment and thanks them for it. A good one states the amount, invoice number, date received, payment method and any remaining balance, attaches a receipt or paid invoice, and is sent within one business day by email, text or an invoice note.</p>
+<p>A thank you for your payment message confirms that you received a customer's payment and thanks them for it. A good one states the amount, invoice number, date received, payment method and any remaining balance, attaches a receipt or paid invoice, and is sent within one business day by email, text or an invoice note.</p>
 
 <p>Most businesses put real effort into chasing payments and almost none into acknowledging them. That is a missed opportunity. A short payment thank you message confirms the money arrived, prevents mistaken reminders, gives the customer a record and makes it more likely they will pay on time next time. Below you will find 30 templates for email, SMS, WhatsApp and invoice notes, plus wording for partial, late, first and recurring payments.</p>
 

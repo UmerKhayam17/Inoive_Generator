@@ -8,7 +8,7 @@ export const SALES_METRICS_2026_POSTS: PostDraft[] = [
       "Net Promoter Score explained: the NPS formula, a worked example, what counts as a good score, B2B benchmarks, survey timing and how to act on detractors.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-lifetime-value",
       "client-onboarding-checklist",
@@ -47,7 +47,7 @@ export const SALES_METRICS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Net Promoter Score (NPS) measures customer loyalty with one question: "How likely are you to recommend us to a friend or colleague?" on a 0 to 10 scale. You subtract the percentage of detractors (0-6) from the percentage of promoters (9-10) to get a score between -100 and +100. Above zero is positive, above +50 is strong, and the most useful benchmark is your own score tracked over time.</p>
 
-<p>For a small business, NPS is less about the number and more about what it starts: a short conversation with unhappy clients before they leave, and a list of happy clients ready to give referrals or testimonials. This guide covers the formula, a worked example, benchmarks, how to run the survey, and what to do with the results.</p>
+<p>For a small business, NPS is less about the number and more about what it starts: a short conversation with unhappy clients before they leave, and a list of happy clients ready to give referrals or testimonials. The article below covers the formula, a worked example, benchmarks, how to run the survey, and what to do with the results.</p>
 
 <h2>Where NPS comes from</h2>
 <p>Fred Reichheld of Bain &amp; Company introduced the metric in the December 2003 Harvard Business Review article "The One Number You Need to Grow." His argument was that willingness to recommend predicted repeat business and growth better than long satisfaction questionnaires. Net Promoter is a registered trademark associated with Bain, Reichheld and Satmetrix. The metric is widely used, but researchers have questioned whether it predicts growth better than ordinary satisfaction measures, so treat it as one useful signal rather than a complete picture.</p>
@@ -152,7 +152,7 @@ export const SALES_METRICS_2026_POSTS: PostDraft[] = [
       "Sales pipeline stages for small businesses and freelancers: a 7-stage model, exit criteria, conversion rates, a weighted pipeline example and how it ties to invoicing.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sales-forecast",
       "freelance-proposal-template",
@@ -187,7 +187,7 @@ export const SALES_METRICS_2026_POSTS: PostDraft[] = [
     content: `
 <p>A sales pipeline is a visual list of every potential deal, organized by stage from first contact to closed and paid. For a small business, a practical set of sales pipeline stages is: lead, qualified, discovery, proposal sent, negotiation, closed (won or lost) and onboarding/first invoice. Each stage needs a clear rule for when a deal moves forward, so you can forecast revenue and spot where deals stall.</p>
 
-<p>Many owners and freelancers manage sales from memory and their inbox, which works until it does not. A deal goes quiet, a follow-up is forgotten, or a busy month ends with nothing lined up for the next. A simple pipeline, even a spreadsheet, prevents that. This guide explains each stage, the conversion maths, and a worked example of a weighted pipeline.</p>
+<p>Many owners and freelancers manage sales from memory and their inbox, which works until it does not. A deal goes quiet, a follow-up is forgotten, or a busy month ends with nothing lined up for the next. A simple pipeline, even a spreadsheet, prevents that. The article below explains each stage, the conversion maths, and a worked example of a weighted pipeline.</p>
 
 <h2>Sales pipeline stages explained</h2>
 <table><thead><tr><th>Stage</th><th>What happens</th><th>Exit criterion (move on when...)</th></tr></thead><tbody>
@@ -306,7 +306,7 @@ export const SALES_METRICS_2026_POSTS: PostDraft[] = [
       "Best free CRM for small business in 2026: HubSpot, Zoho, Bitrix24, Freshsales and more compared on user limits, contacts, pipelines and what you outgrow first.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "honeybook-vs-dubsado",
       "freshbooks-vs-wave",
@@ -446,7 +446,7 @@ export const SALES_METRICS_2026_POSTS: PostDraft[] = [
       "Churn rate explained: customer and revenue churn formulas, worked examples, benchmarks, voluntary vs involuntary churn and practical ways to reduce churn in 2026.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-lifetime-value",
       "recurring-payments-small-business",
@@ -598,7 +598,7 @@ export const SALES_METRICS_2026_POSTS: PostDraft[] = [
       "Monthly recurring revenue (MRR) formula with worked examples: new, expansion, contraction and churned MRR, ARR, annual plan handling and common mistakes.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "recurring-invoices-guide",
       "revenue-recognition-asc-606",
@@ -633,7 +633,7 @@ export const SALES_METRICS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Monthly recurring revenue (MRR) is the predictable subscription or retainer income your business can expect each month, normalized to a monthly amount. The basic MRR formula is <strong>number of paying customers x average monthly revenue per customer</strong>, or simply the sum of every active customer's monthly recurring fee. One-time charges are excluded, and annual plans are divided by 12.</p>
 
-<p>MRR is the headline metric for SaaS and subscription businesses, but it is just as useful for service firms with retainers, maintenance plans or memberships. It shows at a glance whether your recurring base is growing, and breaking it into components shows why. This guide covers the formulas, a worked month-by-month example, how to handle annual plans and discounts, and the mistakes that inflate MRR.</p>
+<p>MRR is the headline metric for SaaS and subscription businesses, but it is just as useful for service firms with retainers, maintenance plans or memberships. It shows at a glance whether your recurring base is growing, and breaking it into components shows why. The article below covers the formulas, a worked month-by-month example, how to handle annual plans and discounts, and the mistakes that inflate MRR.</p>
 
 <h2>The MRR formula</h2>
 <p><strong>MRR = sum of monthly recurring fees from all active customers</strong></p>

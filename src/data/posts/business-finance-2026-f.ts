@@ -8,7 +8,7 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       "Average profit margin by industry for 2026: net margin benchmarks from NYU Stern data, what counts as a good margin for small firms, and how to compare yours.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-calculate-profit-margin", "markup-vs-margin", "how-to-price-a-product"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The average profit margin across all US industries was about 9.7% (net margin) in Professor Aswath Damodaran's January 2026 dataset at NYU Stern, or about 8.6% excluding financial firms. Industry averages range from roughly 1% for grocery retail to over 25% for software and semiconductors, so always benchmark against your own sector.</p>
+<p>The average profit margin across all US industries was about 9.7% (net margin) in Professor Aswath Damodaran's January 2026 dataset at NYU Stern, or about 8.6% excluding financial firms. Industry averages range from roughly 1% for grocery retail to over 25% for software and semiconductors, so always benchmark against your own sector.</p>
 
-<p>Knowing the average profit margin by industry helps you answer a simple question: is my business making as much money as it should on each dollar of sales? This guide explains the main margin types, shows 2026 benchmarks for common sectors, walks through a worked example and lists the mistakes owners make when they compare themselves with industry data.</p>
+<p>Knowing the average profit margin by industry helps you answer a simple question: is my business making as much money as it should on each dollar of sales? This article explains the main margin types, shows 2026 benchmarks for common sectors, walks through a worked example and lists the mistakes owners make when they compare themselves with industry data.</p>
 
 <h2>What is profit margin?</h2>
 <p>Profit margin is profit expressed as a percentage of revenue. It shows how many cents you keep from each dollar of sales after costs. There are three versions you will see in benchmark tables:</p>
@@ -172,7 +172,7 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       "Free business plan template with every section explained, a one-page plan version, a filled-in example with real numbers and tips for lenders like the SBA.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "mission-statement-examples",
       "how-to-start-a-laundromat",
@@ -215,7 +215,7 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A business plan template is a ready-made outline of the sections a plan needs: executive summary, company description, market analysis, products and pricing, marketing and sales, operations, management, financial projections and funding request. Fill each section with your own facts and numbers, keep it short, and write the executive summary last.</p>
+<p>A business plan template is a ready-made outline of the sections a plan needs: executive summary, company description, market analysis, products and pricing, marketing and sales, operations, management, financial projections and funding request. Fill each section with your own facts and numbers, keep it short, and write the executive summary last.</p>
 
 <p>This free business plan template gives you every section with prompts, a one-page plan for quick planning, and a filled-in example with real numbers. It follows the traditional structure the <a href="https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan">US Small Business Administration describes</a>, which is the format most banks and lenders expect.</p>
 
@@ -423,7 +423,7 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       "Startup costs explained: how to estimate them with a worksheet, typical cost categories, and how the IRS $5,000 startup cost deduction and amortization work.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-buy-a-domain-name",
       "business-insurance",
@@ -466,9 +466,9 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Startup costs are the one-time and pre-opening expenses of creating a business, such as research, licenses, equipment, deposits, initial inventory and launch marketing. For US taxes, you can generally deduct up to $5,000 of startup costs in your first year of business, reduced once costs pass $50,000, and amortize the rest over 180 months.</p>
+<p>Startup costs are the one-time and pre-opening expenses of creating a business, such as research, licenses, equipment, deposits, initial inventory and launch marketing. For US taxes, you can generally deduct up to $5,000 of startup costs in your first year of business, reduced once costs pass $50,000, and amortize the rest over 180 months.</p>
 
-<p>Estimating startup costs accurately is the difference between a confident launch and running out of cash in month three. This guide shows how to build a startup cost worksheet, what to include, a worked example, and how the IRS treats startup expenses. It is general information, not tax advice.</p>
+<p>Estimating startup costs accurately is the difference between a confident launch and running out of cash in month three. The article below shows how to build a startup cost worksheet, what to include, a worked example, and how the IRS treats startup expenses. It is general information, not tax advice.</p>
 
 <h2>What are startup costs?</h2>
 <p>Startup costs are everything you spend to get a business ready to sell. For planning, they fall into two groups:</p>
@@ -621,7 +621,7 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       "How to make a sales forecast for a small business: 5 forecasting methods, a month-by-month worked example, a simple template and the mistakes that throw it off.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["sales-pipeline-stages", "cash-flow-forecast", "business-plan-template", "budget-vs-actual"],
     faqs: [
       {
@@ -658,9 +658,9 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A sales forecast is an estimate of how much you will sell over a future period, usually month by month for the next 12 months. Small businesses build one from past sales, the sales pipeline, or a bottom-up model of leads, conversion rate and average sale, then adjust for seasonality and capacity.</p>
+<p>A sales forecast is an estimate of how much you will sell over a future period, usually month by month for the next 12 months. Small businesses build one from past sales, the sales pipeline, or a bottom-up model of leads, conversion rate and average sale, then adjust for seasonality and capacity.</p>
 
-<p>A good sales forecast drives almost every other plan: how much stock to buy, when to hire, how much cash you will have and whether you can afford a loan. This guide explains five practical forecasting methods, works through a full 12-month example and gives you a simple template you can copy into a spreadsheet.</p>
+<p>A good sales forecast drives almost every other plan: how much stock to buy, when to hire, how much cash you will have and whether you can afford a loan. The article below explains five practical forecasting methods, works through a full 12-month example and gives you a simple template you can copy into a spreadsheet.</p>
 
 <h2>What is a sales forecast?</h2>
 <p>A sales forecast projects future revenue, usually by month and often by product or customer group. It is the top line of your projected <a href="/blog/profit-and-loss-statement">profit and loss statement</a> and the starting point of your <a href="/blog/cash-flow-forecast">cash flow forecast</a>. Lenders reviewing a <a href="/blog/business-plan-template">business plan</a> look at the sales forecast first, because every other projection depends on it.</p>
@@ -821,7 +821,7 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       "Accounts payable aging report explained: what the 30/60/90-day buckets mean, how to read and build one, a worked example and how to use it to plan payments.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "accounts-receivable-aging-report",
       "accounts-payable-process",
@@ -862,9 +862,9 @@ export const BUSINESS_FINANCE_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An accounts payable aging report lists every unpaid supplier bill grouped by age, usually current, 1 to 30, 31 to 60, 61 to 90 and over 90 days past due. It shows what you owe, to whom and how late, so you can plan payments, avoid late fees and spot errors like duplicate bills.</p>
+<p>An accounts payable aging report lists every unpaid supplier bill grouped by age, usually current, 1 to 30, 31 to 60, 61 to 90 and over 90 days past due. It shows what you owe, to whom and how late, so you can plan payments, avoid late fees and spot errors like duplicate bills.</p>
 
-<p>The AP aging report is one of the simplest and most useful reports in small business bookkeeping. This guide explains what each part means, how to read it, how to build one in a spreadsheet, and how to use it to make better payment decisions.</p>
+<p>The AP aging report is one of the simplest and most useful reports in small business bookkeeping. This page explains what each part means, how to read it, how to build one in a spreadsheet, and how to use it to make better payment decisions.</p>
 
 <h2>What is an accounts payable aging report?</h2>
 <p>Accounts payable (AP) is money your business owes to suppliers for goods or services received but not yet paid for. An AP aging report (also called an AP aging schedule or aged payables report) sorts those unpaid bills into time buckets based on how many days have passed since the due date or invoice date. It is the mirror image of the <a href="/blog/accounts-receivable-aging-report">accounts receivable aging report</a>, which shows what customers owe you. Our guide to <a href="/blog/accounts-payable-vs-accounts-receivable">accounts payable vs accounts receivable</a> explains the difference in detail.</p>

@@ -8,7 +8,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
       "The Augusta Rule lets you rent your home to your business for up to 14 days a year tax-free. Learn the 280A(g) rules, fair rent, paperwork and audit risks.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "home-office-deduction",
@@ -48,7 +48,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
     content: `
 <p>The Augusta Rule lets a homeowner rent out the home they live in for 14 days or fewer a year without paying tax on the rent. Business owners use it by having their S corporation, C corporation or partnership rent the home for genuine meetings: the company deducts the rent, and the owner receives it tax-free. It works only with a fair market rate, a real business purpose and solid paperwork.</p>
 
-<p>The name comes from homeowners in Augusta, Georgia, who rent their houses to visitors during the Masters golf tournament each April and, thanks to Section 280A(g), keep that short-term rent free of federal income tax. The same rule applies to any homeowner anywhere in the United States. This guide covers who can use it, how to set a defensible rent, a worked example with numbers, how to paper the transaction with invoices, and the mistakes that get deductions cut. It is general information, not tax advice, so confirm the details with a CPA or enrolled agent before you rely on it.</p>
+<p>The name comes from homeowners in Augusta, Georgia, who rent their houses to visitors during the Masters golf tournament each April and, thanks to Section 280A(g), keep that short-term rent free of federal income tax. The same rule applies to any homeowner anywhere in the United States. What follows covers who can use it, how to set a defensible rent, a worked example with numbers, how to paper the transaction with invoices, and the mistakes that get deductions cut. It is general information, not tax advice, so confirm the details with a CPA or enrolled agent before you rely on it.</p>
 
 <h2>How the Augusta Rule works under Section 280A(g)</h2>
 <p>Section 280A generally limits deductions for homes that are also used personally. Subsection (g) carves out a special case: if a dwelling unit is used by the taxpayer as a residence during the year and is actually rented for fewer than 15 days, the rental income is not included in gross income and no rental deductions are allowed. In plain terms, 14 days or fewer means the rent is invisible for income tax purposes.</p>
@@ -131,7 +131,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
       "Hiring your children can cut family taxes legally. See 2026 FICA and FUTA exemptions, the $16,100 standard deduction, payroll steps and records you need.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "hiring-your-first-employee",
@@ -171,7 +171,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
     content: `
 <p>Hiring your children in your business lets you deduct reasonable wages you pay them, while your child often owes little or no federal income tax because of the standard deduction. If you run a sole proprietorship or a partnership owned only by the parents, wages paid to a child under 18 also escape Social Security and Medicare taxes. The work has to be real, the pay reasonable and the payroll handled properly.</p>
 
-<p>This guide explains the 2026 rules for hiring your children, which business structures get the payroll tax break, how to set a defensible wage, a worked example with numbers, and the records that keep the arrangement safe in an audit. It is general information, not tax advice; confirm the details for your situation with a tax professional.</p>
+<p>This article explains the 2026 rules for hiring your children, which business structures get the payroll tax break, how to set a defensible wage, a worked example with numbers, and the records that keep the arrangement safe in an audit. It is general information, not tax advice; confirm the details for your situation with a tax professional.</p>
 
 <h2>Why hiring your children saves tax</h2>
 <p>The savings come from three places at once:</p>
@@ -261,7 +261,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
       "Hiring your spouse can unlock tax benefits like a second 401(k) and a health reimbursement plan. Learn the 2026 FICA and FUTA rules, pitfalls and paperwork.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "solo-401k-vs-sep-ira",
@@ -301,7 +301,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
     content: `
 <p>Hiring your spouse is not mainly a payroll tax trick: in a sole proprietorship their wages still carry Social Security and Medicare tax, though not federal unemployment tax. The value lies elsewhere, in a second 401(k), employer-paid benefits such as a health reimbursement plan, and Social Security credits for the working spouse. Done properly, it can save a household thousands; done carelessly, it creates payroll work with no benefit.</p>
 
-<p>This guide covers the 2026 tax rules for hiring your spouse, when it pays off, how it compares with a partnership or qualified joint venture, a worked example, and the mistakes that sink these arrangements. It is general information, not tax advice; confirm the specifics with a CPA or enrolled agent.</p>
+<p>The article below covers the 2026 tax rules for hiring your spouse, when it pays off, how it compares with a partnership or qualified joint venture, a worked example, and the mistakes that sink these arrangements. It is general information, not tax advice; confirm the specifics with a CPA or enrolled agent.</p>
 
 <h2>How the IRS treats a spouse employee</h2>
 <p>The IRS page on <a href="https://www.irs.gov/businesses/small-businesses-self-employed/married-couples-in-business" target="_blank" rel="noopener noreferrer">married couples in business</a> explains that a spouse is an employee when there is an employer-employee relationship: one spouse substantially controls the business and the other takes direction. In that case the wages are subject to income tax withholding and Social Security and Medicare taxes, but not to FUTA tax, when the employer is the other spouse as an individual.</p>
@@ -390,7 +390,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
       "Cost segregation reclassifies building costs into 5, 7 and 15-year property so you can claim 100% bonus depreciation. Learn costs, risks and a 2026 example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "section-179-vs-bonus-depreciation",
@@ -426,7 +426,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
     content: `
 <p>A cost segregation study reclassifies parts of a building into shorter-lived property classes so you can depreciate them over 5, 7 or 15 years instead of 27.5 or 39. Because those components qualify for bonus depreciation, which is 100% for property acquired after January 19, 2025, a study can turn a slow 39-year write-off into a large first-year deduction. It is most valuable for buildings worth several hundred thousand dollars or more.</p>
 
-<p>This guide explains how cost segregation works, what a quality study includes, a worked example with numbers, the look-back option for older purchases, and the catches: recapture, passive loss limits and state conformity. It is general information, not tax advice; real estate depreciation is technical, so involve a CPA before acting.</p>
+<p>This page explains how cost segregation works, what a quality study includes, a worked example with numbers, the look-back option for older purchases, and the catches: recapture, passive loss limits and state conformity. It is general information, not tax advice; real estate depreciation is technical, so involve a CPA before acting.</p>
 
 <h2>How cost segregation works</h2>
 <p>Under MACRS, a commercial building is depreciated over 39 years and a residential rental building over 27.5 years, using the straight-line method. Land is not depreciable at all. But a building is not one asset. It contains components that the tax rules treat as personal property or land improvements, each with its own recovery period.</p>
@@ -505,7 +505,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
 <li><strong>Commission the study</strong> and update your fixed asset register and depreciation schedules.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Allocating too little to land</strong>, which inflates depreciable basis and is an easy audit adjustment.</li>
 <li><strong>Taking losses you cannot use</strong> because of passive activity rules, then carrying them forward for years.</li>
@@ -523,7 +523,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
       "The 6,000 lb vehicle deduction explained for 2026: the $32,000 Section 179 SUV cap, 100% bonus depreciation, business-use rules and a worked example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "section-179-vs-bonus-depreciation",
@@ -563,7 +563,7 @@ export const TAX_STRATEGIES_2026_POSTS: PostDraft[] = [
     content: `
 <p>The 6,000 lb vehicle deduction refers to the extra tax write-off available for business SUVs, pickups and vans with a gross vehicle weight rating above 6,000 pounds. For 2026, Section 179 lets you expense up to $32,000 of a heavy SUV's business cost, and 100% bonus depreciation can generally cover the rest, so a vehicle used mostly for business can often be written off in its first year. Lighter cars face much lower annual depreciation caps.</p>
 
-<p>This guide covers which vehicles qualify, the 2026 limits, how Section 179 and bonus depreciation combine, a worked example, and the traps: business-use tests, recapture, state rules and mileage logs. For the general comparison between the two write-offs, see <a href="/blog/section-179-vs-bonus-depreciation">Section 179 vs bonus depreciation</a>; this article focuses only on vehicles. It is general information, not tax advice.</p>
+<p>This article covers which vehicles qualify, the 2026 limits, how Section 179 and bonus depreciation combine, a worked example, and the traps: business-use tests, recapture, state rules and mileage logs. For the general comparison between the two write-offs, see <a href="/blog/section-179-vs-bonus-depreciation">Section 179 vs bonus depreciation</a>; this article focuses only on vehicles. It is general information, not tax advice.</p>
 
 <h2>2026 vehicle limits at a glance</h2>
 <p>IRS <a href="https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" target="_blank" rel="noopener noreferrer">Revenue Procedure 2025-32</a> sets the 2026 inflation-adjusted figures:</p>

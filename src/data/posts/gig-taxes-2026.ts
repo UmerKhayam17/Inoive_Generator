@@ -8,7 +8,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
       "DoorDash taxes for 2026: the 1099-NEC and $2,000 threshold, the 72.5 and 76 cent mileage rates, deductions, self-employment tax and quarterly payments.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["irs-mileage-rate-2026", "self-employment-tax", "1099-nec-threshold-2026"],
     faqs: [
@@ -44,7 +44,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
     content: `
 <p>DoorDash taxes come down to this: as a Dasher you are self-employed, so nothing is withheld, and you pay income tax plus 15.3% self-employment tax on your profit after deductions. Your biggest deduction is almost always mileage, worth 72.5 cents per business mile for January to June 2026 and 76 cents from July 1. DoorDash reports your earnings on Form 1099-NEC, now generally required only when you earn $2,000 or more in 2026, but all of it is taxable whether or not a form arrives.</p>
 
-<p>This guide covers the forms, what to deduct, a worked example with real-looking numbers, quarterly payments and the mistakes that cost Dashers the most. It is general information, not tax advice; a tax professional can check your situation.</p>
+<p>This post covers the forms, what to deduct, a worked example with real-looking numbers, quarterly payments and the mistakes that cost Dashers the most. It is general information, not tax advice; a tax professional can check your situation.</p>
 
 <h2>How DoorDash taxes work for Dashers</h2>
 <p>Dashers sign up as independent contractors. That means three things for tax purposes:</p>
@@ -145,7 +145,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
       "Instacart taxes for full-service shoppers: the 1099-NEC, the 2026 $2,000 threshold, mileage at 72.5 and 76 cents, deductions, tips and quarterly payments.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "standard-mileage-vs-actual-expenses",
@@ -181,7 +181,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
     content: `
 <p>Instacart shopper taxes work like any small business: full-service shoppers are independent contractors, so Instacart withholds nothing, and you pay income tax plus self-employment tax on your profit after expenses. You report earnings, including tips, on Schedule C, and deduct mileage, insulated bags, phone costs and parking. Instacart reports your earnings on Form 1099-NEC, generally required for 2026 if you earn $2,000 or more.</p>
 
-<p>Many shoppers pay more than they need to because they lose track of miles, or less than they should because they skip quarterly payments and get hit with penalties. This guide covers which form you get, what to deduct, a full worked example and a simple tax-saving routine. It is general information, not tax advice.</p>
+<p>Many shoppers pay more than they need to because they lose track of miles, or less than they should because they skip quarterly payments and get hit with penalties. This page covers which form you get, what to deduct, a full worked example and a simple tax-saving routine. It is general information, not tax advice.</p>
 
 <h2>Full-service vs in-store shoppers: why it matters</h2>
 <table><thead><tr><th>Factor</th><th>Full-service shopper</th><th>In-store shopper (employee roles)</th></tr></thead><tbody>
@@ -191,7 +191,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
 <tr><td>Where reported</td><td>Schedule C and Schedule SE</td><td>Wages line of Form 1040</td></tr>
 <tr><td>Can deduct mileage and supplies?</td><td>Yes, as business expenses</td><td>No federal deduction for unreimbursed employee expenses</td></tr>
 </tbody></table>
-<p>The rest of this guide is for full-service shoppers. If you are unsure which you are, our explainer on <a href="/blog/w2-vs-1099">W-2 vs 1099</a> shows the differences in practice.</p>
+<p>The rest of this page is for full-service shoppers. If you are unsure which you are, our explainer on <a href="/blog/w2-vs-1099">W-2 vs 1099</a> shows the differences in practice.</p>
 
 <h2>Your Instacart 1099-NEC</h2>
 <p>Instacart issues Form 1099-NEC to shoppers who meet the reporting threshold, showing gross payments including tips and any bonuses. In earlier years shoppers downloaded forms through Stripe Express, but Stripe's <a href="https://support.stripe.com/express/questions/guide-to-1099-tax-forms-for-instacart-shoppers" target="_blank" rel="noopener noreferrer">guide for Instacart shoppers</a> says recent forms are not delivered through Stripe and directs shoppers to Instacart. Look in the Shopper app and your email in January.</p>
@@ -295,7 +295,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
       "TikTok creator taxes explained: how Creator Rewards, LIVE gifts, TikTok Shop commissions and brand deals are taxed, which 1099s to expect and what to deduct.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["youtuber-taxes", "influencer-invoice-template", "self-employed-tax-deductions"],
     faqs: [
@@ -327,7 +327,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
     content: `
 <p>TikTok creator taxes work like any self-employed business: Creator Rewards payouts, LIVE gift earnings, TikTok Shop affiliate commissions and brand deals are all taxable income. You report them on Schedule C, deduct your content costs, and pay income tax plus 15.3% self-employment tax on the profit. TikTok may send a 1099 if you cross the reporting threshold, which is generally $2,000 for 2026, but you owe tax on every dollar either way.</p>
 
-<p>The tricky parts for creators are the number of income streams, payments in products rather than cash, and money paid through different platforms that issue different forms. This guide maps each income type to how it is taxed, includes a worked example and lists the deductions creators most often miss. It is general information, not tax advice.</p>
+<p>The tricky parts for creators are the number of income streams, payments in products rather than cash, and money paid through different platforms that issue different forms. What follows maps each income type to how it is taxed, includes a worked example and lists the deductions creators most often miss. It is general information, not tax advice.</p>
 
 <h2>Which TikTok income is taxable?</h2>
 <table><thead><tr><th>Income stream</th><th>How you are paid</th><th>Tax treatment</th><th>Form you may receive</th></tr></thead><tbody>
@@ -425,7 +425,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
       "Twitch taxes for US streamers: how subs, Bits, ads, donations and sponsorships are taxed, Twitch's royalty and service tax interviews, 1099s and deductions.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["youtuber-taxes", "schedule-c-for-freelancers", "youtube-sponsorship-invoice-template"],
     faqs: [
@@ -457,7 +457,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
     content: `
 <p>Twitch taxes work like any self-employed business: your subscription share, Bits, ad revenue, sponsorships, donations and merch sales are all taxable income. US streamers report them on Schedule C, deduct streaming costs such as equipment and software, and pay income tax plus 15.3% self-employment tax on the profit. Twitch collects your tax details through two interviews, one for royalties and one for services, and may send information returns at year end, but you owe tax whether or not a form arrives.</p>
 
-<p>Streamers often have six or more income streams paid by different companies, each with its own reporting rules. This guide sorts them out, explains the royalty and service split, works through an example and lists the deductions that hold up. It is general information, not tax advice.</p>
+<p>Streamers often have six or more income streams paid by different companies, each with its own reporting rules. The article below sorts them out, explains the royalty and service split, works through an example and lists the deductions that hold up. It is general information, not tax advice.</p>
 
 <h2>Twitch income streams and how they are taxed</h2>
 <table><thead><tr><th>Income</th><th>Paid by</th><th>Typical reporting</th><th>Tax treatment for an active US streamer</th></tr></thead><tbody>
@@ -565,7 +565,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
       "eBay 1099-K: the $20,000 and 200-transaction threshold, lower state thresholds, backup withholding, and how to report personal items vs business sales.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["1099-k-threshold", "hobby-vs-business", "1099-nec-vs-1099-misc-vs-1099-k"],
     faqs: [
@@ -597,7 +597,7 @@ export const GIG_TAXES_2026_POSTS: PostDraft[] = [
     content: `
 <p>An eBay 1099-K is the form eBay sends to you and the IRS showing your gross sales payments for the year. Federally, eBay must issue one when you have more than $20,000 in payments and more than 200 transactions, but some states use lower thresholds, so you can receive one for much smaller amounts. Getting a 1099-K does not automatically mean you owe tax: personal items sold at a loss are not taxable, while profits from reselling and business sales are.</p>
 
-<p>This guide explains the thresholds, what the number on the form includes, backup withholding, and exactly how to report personal sales and business sales, with worked examples. It is general information, not tax advice.</p>
+<p>This article explains the thresholds, what the number on the form includes, backup withholding, and exactly how to report personal sales and business sales, with worked examples. It is general information, not tax advice.</p>
 
 <h2>eBay 1099-K thresholds for 2025 and 2026</h2>
 <p>After several years of planned changes, the One Big Beautiful Bill Act of July 2025 permanently restored the federal 1099-K threshold for marketplaces and payment apps to more than $20,000 and more than 200 transactions. Both conditions must be met. eBay's <a href="https://www.ebay.com/sellercenter/resources/changes-to-ebay-and-your-1099-k" target="_blank" rel="noopener noreferrer">1099-K and tax withholding FAQ</a> confirms this rule and lists states with lower thresholds.</p>

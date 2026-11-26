@@ -8,7 +8,7 @@ export const QUOTATIONS_2026_A_POSTS: PostDraft[] = [
       "How to send a quotation by email: subject lines, a short cover message, PDF attachment tips and 4 copy-ready templates for new, revised and urgent quotes.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quote-follow-up-email", "quotation-format", "how-to-send-an-invoice"],
     faqs: [
       {
@@ -37,7 +37,7 @@ export const QUOTATIONS_2026_A_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The way you send a quotation by email can matter as much as the price on it. A clear subject line, a three-line message and a properly named PDF attachment make it easy for a client to read, forward to a manager and say yes. This guide covers each part of the email, then gives you four templates you can copy for new quotes, revised quotes, quotes that need approval and quotes sent after a site visit.</p>
+<p>The way you send a quotation by email can matter as much as the price on it. A clear subject line, a three-line message and a properly named PDF attachment make it easy for a client to read, forward to a manager and say yes. The article below covers each part of the email, then gives you four templates you can copy for new quotes, revised quotes, quotes that need approval and quotes sent after a site visit.</p>
 
 <h2>What a good quotation email does</h2>
 <p>A quotation is a formal offer to supply goods or services at a stated price for a stated period. The email that carries it has a smaller job: get the document opened, make the key numbers obvious and tell the client exactly how to accept. If you are unsure what the attached document itself should contain, start with our guide to a <a href="/blog/quotation-format">standard quotation format with sample fields</a>, then come back to the email.</p>
@@ -163,7 +163,7 @@ export const QUOTATIONS_2026_A_POSTS: PostDraft[] = [
       "Quote follow-up email templates for day 3, day 10 and the final nudge, plus timing, subject lines and what to say when a client goes quiet after a quotation.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-send-quotation-by-email", "quotation-validity-period", "payment-reminder-emails"],
     faqs: [
       {
@@ -317,7 +317,7 @@ export const QUOTATIONS_2026_A_POSTS: PostDraft[] = [
       "Request for quotation (RFQ) format with required fields, a filled RFQ sample, an email template and tips for comparing supplier quotes fairly and quickly.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["quotation-comparison-format", "purchase-order-template", "procurement-process"],
     faqs: [
@@ -487,7 +487,7 @@ export const QUOTATIONS_2026_A_POSTS: PostDraft[] = [
       "Bid proposal template for contractors: sections to include, a filled sample with pricing math, exclusions, schedule, bonding basics and common bid mistakes.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["construction-quotation-format", "bill-of-quantities-format", "estimate-template"],
     faqs: [
@@ -643,7 +643,7 @@ export const QUOTATIONS_2026_A_POSTS: PostDraft[] = [
       "Bill of quantities (BOQ) format explained: columns, units, sections, a priced BOQ sample with worked math, and how contractors use a BOQ in Excel to tender.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["bid-proposal-template", "construction-quotation-format", "construction-invoice-guide"],
     faqs: [
@@ -673,7 +673,7 @@ export const QUOTATIONS_2026_A_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A bill of quantities (BOQ) breaks a construction project into every measurable item, such as cubic metres of concrete, square metres of plaster or the number of doors, and lists each with a unit and quantity so contractors can price it line by line. The BOQ format is simple: item, description, unit, quantity, rate and amount. What takes skill is measuring consistently and writing descriptions that leave no doubt about what is included. This guide covers the structure, a priced sample and how to build one in Excel.</p>
+<p>A bill of quantities (BOQ) breaks a construction project into every measurable item, such as cubic metres of concrete, square metres of plaster or the number of doors, and lists each with a unit and quantity so contractors can price it line by line. The BOQ format is simple: item, description, unit, quantity, rate and amount. What takes skill is measuring consistently and writing descriptions that leave no doubt about what is included. This article covers the structure, a priced sample and how to build one in Excel.</p>
 
 <h2>Why a BOQ is used</h2>
 <p>When five contractors price a building from drawings alone, each measures differently, and the bids cannot be compared fairly. A BOQ fixes the quantities so every bidder prices the same thing. That gives the client a like-for-like comparison and gives everyone a shared basis for later valuations: if 20 extra square metres of blockwork are added, the agreed rate already exists.</p>

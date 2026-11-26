@@ -8,7 +8,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
       "What a consolidated invoice is, when to combine multiple orders into one monthly bill, what to include, tax point traps, and a worked example you can copy.",
     category: "invoicing-basics",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "unit-of-measure-on-invoice",
       "batch-invoicing",
@@ -52,7 +52,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
     ],
     content: `
 <p>A <strong>consolidated invoice</strong> is one invoice that bills a customer for several orders, deliveries or jobs made over a set period, usually a calendar month. Each order is still listed with its date and reference, but there is one invoice number, one total and one due date. It cuts paperwork for both sides and suits customers who order often.</p>
-<p>This guide explains when combining orders makes sense, what the combined bill must show, how it differs from a statement of account, the tax-date traps to watch, and a worked example you can copy into the <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article explains when combining orders makes sense, what the combined bill must show, how it differs from a statement of account, the tax-date traps to watch, and a worked example you can copy into the <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What a consolidated invoice is (and is not)</h2>
 <p>Think of it as monthly consolidated billing. Rather than raising an invoice every time a van leaves the warehouse or a support ticket is closed, you record each order as it happens and bill them together at the end of the period. The customer gets one document to approve and one payment to make.</p>
@@ -174,7 +174,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
       "How to write an invoice for services rendered: what to include, sample wording for line items and notes, a worked example, and a free template to download.",
     category: "invoicing-basics",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "zero-dollar-invoice",
       "service-invoice-template",
@@ -217,7 +217,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
     ],
     content: `
 <p>An <strong>invoice for services rendered</strong> is a bill for work you have already completed. It lists who did the work, who it was for, what was done and when, how the price was calculated, and when payment is due. The phrase "services rendered" simply means "work performed", so use it with specific dates and tasks, never on its own.</p>
-<p>This guide gives you a field-by-field template, sample wording you can copy for line items and notes, a worked example with numbers, and the mistakes that most often delay payment. You can build the finished invoice in the <a href="/invoice-generator">free invoice generator</a> in a few minutes.</p>
+<p>This article gives you a field-by-field template, sample wording you can copy for line items and notes, a worked example with numbers, and the mistakes that most often delay payment. You can build the finished invoice in the <a href="/invoice-generator">free invoice generator</a> in a few minutes.</p>
 
 <h2>What "services rendered" means on an invoice</h2>
 <p>"Rendered" is an old-fashioned word for "provided". On an invoice it signals that the service has been delivered and payment is now owed. It separates this kind of invoice from documents that ask for money before work starts:</p>
@@ -372,7 +372,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
       "Invoice date vs due date vs supply date: what each means, which one sets your tax point, how to calculate the due date, and worked UK VAT examples to follow.",
     category: "invoicing-basics",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-due-date", "invoice-payment-terms", "due-upon-receipt"],
     faqs: [
       {
@@ -519,7 +519,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
       "How to write a tax exempt invoice: when you can leave out VAT or sales tax, exempt vs zero-rated wording, exemption certificates and nonprofit customers.",
     category: "invoicing-basics",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "resale-certificate",
       "zero-rated-vs-exempt-vat",
@@ -562,7 +562,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
     ],
     content: `
 <p>A <strong>tax exempt invoice</strong> is an invoice that shows no VAT, GST or sales tax because the sale, the customer or the seller qualifies for an exemption. It still needs every normal invoice detail, plus one extra: a short, accurate statement explaining why tax is not charged. The wording depends on the reason, and getting it wrong can cost you the tax later.</p>
-<p>This guide covers the main reasons an invoice may carry no tax, the difference between exempt and zero-rated wording, how to handle US exemption certificates and nonprofit customers, and how to set it up in the <a href="/invoice-generator">free invoice generator</a> by setting the tax rate to 0.</p>
+<p>What follows covers the main reasons an invoice may carry no tax, the difference between exempt and zero-rated wording, how to handle US exemption certificates and nonprofit customers, and how to set it up in the <a href="/invoice-generator">free invoice generator</a> by setting the tax rate to 0.</p>
 
 <h2>Five reasons an invoice may have no tax</h2>
 <p>"Tax exempt" is often used loosely. In practice, an invoice without VAT or sales tax falls into one of five situations, and each one needs different wording.</p>
@@ -698,7 +698,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
       "Backdating invoices explained: when an earlier date is fine, when it becomes misleading or illegal, UK VAT and US tax angles, and how to invoice late safely.",
     category: "invoicing-basics",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-date-vs-due-date",
       "how-to-correct-an-invoice",
@@ -740,7 +740,7 @@ export const BASICS_2026_C_POSTS: PostDraft[] = [
     ],
     content: `
 <p><strong>Backdating invoices</strong> means putting an earlier issue date on an invoice than the day it was actually created. Showing an earlier date of supply, or reissuing a copy of an old invoice with its original date, is fine. Giving a new invoice a false issue date to change a tax period, financial year or payment deadline is not, and can lead to penalties.</p>
-<p>This guide explains where the line sits, what UK VAT and US tax rules mean for late invoices, and how to bill for old work honestly. It is general information, not legal or tax advice; check your situation with a qualified adviser.</p>
+<p>This article explains where the line sits, what UK VAT and US tax rules mean for late invoices, and how to bill for old work honestly. It is general information, not legal or tax advice; check your situation with a qualified adviser.</p>
 
 <h2>Backdating invoices: legitimate vs misleading</h2>
 <p>Most questions about whether you can backdate an invoice come from real situations: you forgot to bill, a client wants the invoice in last year's budget, or you are tidying up records before a year end. Here is how common cases compare.</p>

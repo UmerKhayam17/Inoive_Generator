@@ -8,7 +8,7 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Free packing list template guide: every field to include, a filled-in example, how it differs from an invoice, and how to use it for export shipments.",
     category: "design-templates",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["delivery-order-format", "packing-slip-vs-invoice", "commercial-invoice-template", "delivery-note-template"],
     faqs: [
       {
@@ -45,8 +45,8 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A packing list template is a reusable document that lists everything inside a shipment: shipper and consignee, order and invoice references, each item and quantity, how goods are packed (cartons, pallets), package marks, dimensions and net and gross weights. It travels with the goods and usually shows no prices, unlike an invoice.</p>
-<p>A good packing list prevents disputes ("we only got 9 cartons"), speeds up receiving, and makes export shipments smoother. This guide gives you a packing list template structure, the fields to include, a filled-in example and tips for international shipments.</p>
+<p>A packing list template is a reusable document that lists everything inside a shipment: shipper and consignee, order and invoice references, each item and quantity, how goods are packed (cartons, pallets), package marks, dimensions and net and gross weights. It travels with the goods and usually shows no prices, unlike an invoice.</p>
+<p>A good packing list prevents disputes ("we only got 9 cartons"), speeds up receiving, and makes export shipments smoother. This article gives you a packing list template structure, the fields to include, a filled-in example and tips for international shipments.</p>
 
 <h2>What Is a Packing List?</h2>
 <p>A packing list (also called a packing slip, shipping list or packing note) is a document prepared by the seller that describes the physical contents of a shipment. The buyer uses it to check the delivery, the warehouse uses it to confirm the pick, and carriers and customs use it to identify packages.</p>
@@ -180,7 +180,7 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Invoice header and footer guide: what belongs in each, required details by country, design tips and copy-ready examples for freelancers and small businesses.",
     category: "design-templates",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-add-logo-to-invoice",
       "invoice-terms-and-conditions",
@@ -221,8 +221,8 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice header identifies the document and the parties: your logo and business name, contact details, the word "Invoice", invoice number, invoice date, due date and the client's billing details. The invoice footer closes it: payment instructions, short terms, late fee note, legal or tax registration details, a thank-you line and page numbers.</p>
-<p>The header and footer are the first and last things a client reads. Getting them right makes invoices look professional, helps accounts payable process them quickly and keeps you compliant where specific details are required. This guide explains what to put in an invoice header and footer, with examples you can copy.</p>
+<p>An invoice header identifies the document and the parties: your logo and business name, contact details, the word "Invoice", invoice number, invoice date, due date and the client's billing details. The invoice footer closes it: payment instructions, short terms, late fee note, legal or tax registration details, a thank-you line and page numbers.</p>
+<p>The header and footer are the first and last things a client reads. Getting them right makes invoices look professional, helps accounts payable process them quickly and keeps you compliant where specific details are required. This post explains what to put in an invoice header and footer, with examples you can copy.</p>
 
 <h2>What Is an Invoice Header?</h2>
 <p>The invoice header is the top section of the invoice, above the line items. Its job is to answer three questions immediately: who sent this, who is it for, and what is it (which invoice, when, and when payment is due). A typical layout puts your branding on the left and the invoice details on the right, with the client's "Bill To" block underneath.</p>
@@ -356,7 +356,7 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Price list template guide: the fields to include, layouts for products and services, a filled-in example, and how to update prices without confusing customers.",
     category: "design-templates",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "rate-card-template",
       "map-pricing-policy",
@@ -400,8 +400,8 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A price list template is a reusable document that shows your standard prices: business details, an effective date, item or service names with codes, descriptions, units, prices, any quantity discounts, tax notes and terms. Keep the master in a spreadsheet, export a dated PDF for customers, and update it on a regular schedule.</p>
-<p>A clear price list answers the first question most customers have and saves you from writing the same quote over and over. This guide covers what a price list template should include, layouts for products and services, a filled-in example and how to update prices without causing confusion on invoices.</p>
+<p>A price list template is a reusable document that shows your standard prices: business details, an effective date, item or service names with codes, descriptions, units, prices, any quantity discounts, tax notes and terms. Keep the master in a spreadsheet, export a dated PDF for customers, and update it on a regular schedule.</p>
+<p>A clear price list answers the first question most customers have and saves you from writing the same quote over and over. The article below covers what a price list template should include, layouts for products and services, a filled-in example and how to update prices without causing confusion on invoices.</p>
 
 <h2>What Is a Price List?</h2>
 <p>A price list (also called a rate sheet, rate card, price sheet or menu of services) is a document listing the standard prices a business charges for its products or services. It is different from:</p>
@@ -529,7 +529,7 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Service agreement template guide: essential clauses, a sample payment clause, how the agreement links to deposits and invoices, and mistakes that cause disputes.",
     category: "design-templates",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["quotation-validity-period", "memorandum-of-understanding", "freelance-contract-template", "statement-of-work-template", "invoice-payment-terms"],
     faqs: [
       {
@@ -566,8 +566,8 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A service agreement template is a reusable contract between a service provider and a client that sets out the services, timeline, price, payment terms, deposits, late fees, ownership of work, confidentiality, liability limits and how either side can end the agreement. Its payment section should match exactly what you put on your invoices.</p>
-<p>A clear service agreement is the best tool you have against scope creep and late payment. This guide covers the clauses a service agreement template should include, a sample payment section, how the agreement connects to deposits and invoices, and the mistakes that lead to disputes.</p>
+<p>A service agreement template is a reusable contract between a service provider and a client that sets out the services, timeline, price, payment terms, deposits, late fees, ownership of work, confidentiality, liability limits and how either side can end the agreement. Its payment section should match exactly what you put on your invoices.</p>
+<p>A clear service agreement is the best tool you have against scope creep and late payment. What follows covers the clauses a service agreement template should include, a sample payment section, how the agreement connects to deposits and invoices, and the mistakes that lead to disputes.</p>
 <p>This is general information, not legal advice. Contract rules vary by state and country, so have a lawyer review your template, especially for large or regulated work.</p>
 
 <h2>What Is a Service Agreement?</h2>
@@ -694,7 +694,7 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       "Gift certificate template guide: what to print, numbering and tracking, US expiry rules, sales tax, and how to record gift certificates in your books.",
     category: "design-templates",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["small-business-saturday", "invoice-numbering-system", "payment-receipt-template", "price-list-template"],
     faqs: [
       {
@@ -731,8 +731,8 @@ export const TEMPLATES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A gift certificate template is a reusable design for prepaid vouchers that customers buy and give as gifts. Each certificate should show your business name, the value or service, a unique certificate number, issue date, any expiry date (in the US usually at least five years out), redemption terms and an authorized signature, with every number recorded in a tracking log.</p>
-<p>Gift certificates bring in cash before you deliver anything and attract new customers who receive them. They also create a liability on your books and come with consumer protection rules. This guide covers what to print on a gift certificate template, how to number and track certificates, expiry rules, sales tax and the accounting entries.</p>
+<p>A gift certificate template is a reusable design for prepaid vouchers that customers buy and give as gifts. Each certificate should show your business name, the value or service, a unique certificate number, issue date, any expiry date (in the US usually at least five years out), redemption terms and an authorized signature, with every number recorded in a tracking log.</p>
+<p>Gift certificates bring in cash before you deliver anything and attract new customers who receive them. They also create a liability on your books and come with consumer protection rules. This article covers what to print on a gift certificate template, how to number and track certificates, expiry rules, sales tax and the accounting entries.</p>
 
 <h2>What Is a Gift Certificate?</h2>
 <p>A gift certificate (or gift voucher) is a prepaid document that entitles the holder to goods or services from your business up to a stated value, or to a specific service such as "one 60-minute massage". It is common for salons, spas, restaurants, studios, retailers, photographers, trainers and makers.</p>

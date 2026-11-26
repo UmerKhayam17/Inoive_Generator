@@ -8,7 +8,7 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
       "Withholding tax rates Pakistan 2026-27 from FBR's tax year 2027 card: section 153 rates on goods, services and contracts, filer vs non-filer, with examples.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "active-taxpayer-list-pakistan",
       "finance-act-2026-pakistan-sales-tax",
@@ -53,8 +53,8 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
         a: "Usually not as a charge. Withholding tax is deducted by your client when they pay, so your invoice shows the full amount due plus any sales tax. Many suppliers add a note such as 'Income tax to be withheld under section 153 at the applicable ATL rate' and record the client's deduction against the invoice when payment arrives. Ask for the withholding certificate or CPR reference so you can claim the credit.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> Withholding tax rates Pakistan for tax year 2027 (1 July 2026 to 30 June 2027) come from FBR's rate card updated for the Finance Act 2026. Under section 153, filers pay 5% to 5.5% on goods, 4% on IT services, 7% on certain services, 15% for independent professionals and 14% on other services. Non-filers generally pay double.</p>
-<p>If you sell goods or services to companies, government bodies or larger businesses in Pakistan, your client usually deducts income tax before paying you. The rate depends on what you supply, whether you are a company, and whether you are on the Active Taxpayer List. This guide pulls together the withholding tax rates Pakistan businesses meet most often, explains the filer vs non-filer gap, and shows how deductions affect what actually lands in your bank account.</p>
+    content: `<p>Withholding tax rates Pakistan for tax year 2027 (1 July 2026 to 30 June 2027) come from FBR's rate card updated for the Finance Act 2026. Under section 153, filers pay 5% to 5.5% on goods, 4% on IT services, 7% on certain services, 15% for independent professionals and 14% on other services. Non-filers generally pay double.</p>
+<p>If you sell goods or services to companies, government bodies or larger businesses in Pakistan, your client usually deducts income tax before paying you. The rate depends on what you supply, whether you are a company, and whether you are on the Active Taxpayer List. This article pulls together the withholding tax rates Pakistan businesses meet most often, explains the filer vs non-filer gap, and shows how deductions affect what actually lands in your bank account.</p>
 <p><strong>Important:</strong> This is general information, not tax advice. Figures below are taken from FBR's Withholding Tax Rate Card for tax year 2027, which FBR itself describes as a facilitation document. The Income Tax Ordinance, 2001 is the law. Check the current card and, for anything significant, a qualified tax practitioner.</p>
 
 <h2>What is the WHT card 2026-27?</h2>
@@ -170,7 +170,7 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
       "How to generate a PSID in IRIS, pay FBR tax online through 1Link banking apps, ATMs or a branch, and download your CPR, with common errors and how to fix them.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "income-tax-return-pakistan-iris",
       "withholding-tax-rates-pakistan",
@@ -215,8 +215,8 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
         a: "Yes, for tax you paid yourself. When you file your return in IRIS, payments made with the return or as advance tax are entered using their CPR numbers so FBR can match them. Withholding deducted by others normally appears from the agents' statements instead. Keep every CPR in a folder by tax year so you can complete your return quickly and answer any notice that questions a payment.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> A PSID (Payment Slip ID) is a number you generate in FBR's IRIS portal for one tax payment. Log in to IRIS, open e-payments, create a payment, choose the tax type, period and amount, and save. Pay the slip through your bank's app, internet banking, an ATM or a branch, then download the CPR as proof.</p>
-<p>Paying tax in Pakistan used to mean filling a paper challan and queuing at a designated bank branch. Today almost every federal tax payment, from advance income tax to sales tax and withholding deposits, runs through a payment slip ID generated online. This guide explains how to generate one, how to pay FBR tax online through 1Link banking apps and other channels, what the CPR is and why you must keep it, and how to fix the problems people run into most.</p>
+    content: `<p>A PSID (Payment Slip ID) is a number you generate in FBR's IRIS portal for one tax payment. Log in to IRIS, open e-payments, create a payment, choose the tax type, period and amount, and save. Pay the slip through your bank's app, internet banking, an ATM or a branch, then download the CPR as proof.</p>
+<p>Paying tax in Pakistan used to mean filling a paper challan and queuing at a designated bank branch. Today almost every federal tax payment, from advance income tax to sales tax and withholding deposits, runs through a payment slip ID generated online. This article explains how to generate one, how to pay FBR tax online through 1Link banking apps and other channels, what the CPR is and why you must keep it, and how to fix the problems people run into most.</p>
 <p><strong>Important:</strong> This is general information, not tax advice. FBR's screens and menu names change from time to time. Follow the current instructions in IRIS and check with a tax practitioner if you are unsure which tax head or section to use.</p>
 
 <h2>What is a PSID and how does it fit with the CPR?</h2>
@@ -324,7 +324,7 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
       "Udyam registration explained: who can apply, MSME classification limits from April 2025, documents, the step-by-step process and how to use your certificate.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "proprietorship-registration-india",
       "msme-45-days-payment-rule",
@@ -370,8 +370,8 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
         a: "Old Udyog Aadhaar Memorandum (UAM) and EM-II registrations are not valid by themselves now. The Udyam portal asks holders of those registrations to re-register on the Udyam portal. The process uses the same Aadhaar and PAN-based form, and you can usually link your old UAM number during registration. Do it before a buyer, bank or tender asks for your Udyam certificate.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> Udyam registration is India's free, online, paperless registration for micro, small and medium enterprises. You register on the official Udyam portal using an Aadhaar number and the business PAN, and the system pulls turnover and investment data from tax records. You receive a permanent Udyam certificate with your MSME category, and there is no renewal.</p>
-<p>If you run a small business or freelance practice in India, a Udyam certificate is one of the cheapest and most useful documents you can have. Banks ask for it, government tenders ask for it, and large buyers ask for it during vendor onboarding because it changes how fast they must pay you. This guide explains who qualifies, the MSME classification limits that apply from April 2025, the step-by-step MSME registration process, and how to use the certificate on your invoices.</p>
+    content: `<p>Udyam registration is India's free, online, paperless registration for micro, small and medium enterprises. You register on the official Udyam portal using an Aadhaar number and the business PAN, and the system pulls turnover and investment data from tax records. You receive a permanent Udyam certificate with your MSME category, and there is no renewal.</p>
+<p>If you run a small business or freelance practice in India, a Udyam certificate is one of the cheapest and most useful documents you can have. Banks ask for it, government tenders ask for it, and large buyers ask for it during vendor onboarding because it changes how fast they must pay you. What follows explains who qualifies, the MSME classification limits that apply from April 2025, the step-by-step MSME registration process, and how to use the certificate on your invoices.</p>
 <p><strong>Note:</strong> This is general information, not legal or tax advice. The portal, limits and benefits are set by the Ministry of MSME and can change. Check the official Udyam portal and speak to a qualified adviser for decisions that matter to your business.</p>
 
 <h2>What is Udyam registration?</h2>
@@ -508,7 +508,7 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
       "The MSME 45 days payment rule explained: MSMED Act deadlines, compound interest on late payment, section 43B(h) and its Income Tax Act 2025 equivalent.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["udyam-registration", "income-tax-act-2025-india", "invoice-payment-terms"],
     jurisdiction: "India",
     faqs: [
@@ -549,8 +549,8 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
         a: "The clock runs from the day of acceptance or deemed acceptance of the goods or services. If the buyer raises no written objection within 15 days of delivery, the delivery date is treated as the acceptance date. If the buyer objects in writing within 15 days, acceptance is the day the objection is resolved. That is why suppliers should record delivery dates and get acknowledgements of completion.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> The MSME 45 days payment rule comes from section 15 of the MSMED Act, 2006. Buyers must pay registered micro and small suppliers within the agreed period, which cannot exceed 45 days from acceptance, or within 15 days if nothing is agreed in writing. Late payment attracts compound interest at three times the RBI bank rate, and buyers lose the tax deduction until they pay.</p>
-<p>For small suppliers in India, this is one of the few laws that puts real pressure on large customers to pay on time. For buyers, it is a compliance item that can raise their tax bill if they get it wrong. This guide explains how the MSME 45 days payment rule works, the interest on delayed payment, the income tax rule that used to be section 43B(h) and how it maps under the Income Tax Act 2025, and what to put on your invoices.</p>
+    content: `<p>The MSME 45 days payment rule comes from section 15 of the MSMED Act, 2006. Buyers must pay registered micro and small suppliers within the agreed period, which cannot exceed 45 days from acceptance, or within 15 days if nothing is agreed in writing. Late payment attracts compound interest at three times the RBI bank rate, and buyers lose the tax deduction until they pay.</p>
+<p>For small suppliers in India, this is one of the few laws that puts real pressure on large customers to pay on time. For buyers, it is a compliance item that can raise their tax bill if they get it wrong. This article explains how the MSME 45 days payment rule works, the interest on delayed payment, the income tax rule that used to be section 43B(h) and how it maps under the Income Tax Act 2025, and what to put on your invoices.</p>
 <p><strong>Note:</strong> This is general information, not legal or tax advice. The MSMED Act was amended by Parliament in 2026 and the new provisions depend on government notification. Check the current position with a chartered accountant or lawyer before acting on a disputed invoice.</p>
 
 <h2>What the MSME 45 days payment rule says</h2>
@@ -662,7 +662,7 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
       "GST composition scheme explained: the Rs 1.5 crore limit, 1%, 5% and 6% rates, who cannot opt in, CMP-08 and GSTR-4 dates, and why you issue a bill of supply.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bill-of-supply-gst",
       "gst-registration-india",
@@ -708,8 +708,8 @@ export const TAX_PK_IN_2026_B_POSTS: PostDraft[] = [
         a: "A composition dealer under the main goods scheme can supply services, other than restaurant services, up to 10% of turnover in the previous year or Rs 5 lakh, whichever is higher. Businesses that mainly supply services can use the separate scheme under Notification 2/2019 at 6%, with a Rs 50 lakh turnover limit. Both routes still mean issuing a bill of supply, paying tax from your own margin and claiming no input tax credit.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> The GST composition scheme lets small Indian businesses with turnover up to Rs 1.5 crore (Rs 75 lakh in some states) pay GST as a fixed percentage of turnover: 1% for manufacturers and traders, 5% for restaurants, and 6% for service providers up to Rs 50 lakh. In return they cannot charge GST or claim input credit, and they issue a bill of supply.</p>
-<p>For a small shop, local manufacturer or cafe, the scheme can cut GST compliance to one quarterly payment and one annual return. It also has real costs: no input tax credit, no inter-state sales of goods, and B2B buyers who cannot claim credit on what they buy from you. This guide explains who qualifies, the composition scheme limit and rates, the CMP-08 and GSTR-4 calendar, and why your document must be a bill of supply, not a tax invoice.</p>
+    content: `<p>The GST composition scheme lets small Indian businesses with turnover up to Rs 1.5 crore (Rs 75 lakh in some states) pay GST as a fixed percentage of turnover: 1% for manufacturers and traders, 5% for restaurants, and 6% for service providers up to Rs 50 lakh. In return they cannot charge GST or claim input credit, and they issue a bill of supply.</p>
+<p>For a small shop, local manufacturer or cafe, the scheme can cut GST compliance to one quarterly payment and one annual return. It also has real costs: no input tax credit, no inter-state sales of goods, and B2B buyers who cannot claim credit on what they buy from you. The article below explains who qualifies, the composition scheme limit and rates, the CMP-08 and GSTR-4 calendar, and why your document must be a bill of supply, not a tax invoice.</p>
 <p><strong>Note:</strong> This is general information, not tax advice. GST rules change through notifications and GST Council decisions. Check the GST portal and CBIC notifications, or a chartered accountant, before you opt in or out.</p>
 
 <h2>What is the GST composition scheme?</h2>

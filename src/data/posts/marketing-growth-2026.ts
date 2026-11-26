@@ -8,7 +8,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
       "Testimonial request email templates for freelancers and small businesses: when to ask, what to say, follow-ups, FTC rules and how to turn replies into proof.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freelance-portfolio",
       "how-to-get-clients-as-a-freelancer",
@@ -155,7 +155,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
       "Email marketing for small business explained: picking a platform, building a list, CAN-SPAM and Gmail sender rules, what to send, metrics and a worked ROI example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-lifetime-value",
       "how-to-raise-prices",
@@ -192,7 +192,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Email marketing for a small business means building a list of customers and prospects who agreed to hear from you, then sending them useful, regular messages that bring them back to buy or book again. You need three things to start: a free or low-cost email platform, a simple way to collect addresses, and a plan for what to send each month. This guide covers each step, the legal rules in the US, and how to tell whether it is paying off.</p>
+<p>Email marketing for a small business means building a list of customers and prospects who agreed to hear from you, then sending them useful, regular messages that bring them back to buy or book again. You need three things to start: a free or low-cost email platform, a simple way to collect addresses, and a plan for what to send each month. The article below covers each step, the legal rules in the US, and how to tell whether it is paying off.</p>
 
 <p>Unlike social media, where an algorithm decides who sees your posts, an email list is an asset you control. That matters most for businesses that depend on repeat customers: salons, trades, cafes, studios, consultants and online shops. If a past customer forgets you exist, they will book the next competitor they see. A short email every few weeks prevents that.</p>
 
@@ -303,7 +303,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
 </ul>
 <p>Tag people at the moment they join (a hidden field on the sign-up form, or a checkbox at checkout) rather than trying to sort a list of hundreds later. Recency segments also help you spot customers drifting away, which is the first step in protecting <a href="/blog/customer-lifetime-value">lifetime value</a>; and if you are still setting up the business itself, our guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a> covers the foundations to have in place before you market. If you also keep contacts in a CRM, decide which system is the master list so unsubscribes are never lost between tools.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li>Sending from a personal Gmail with everyone in CC or BCC.</li>
 <li>No postal address or unsubscribe link.</li>
@@ -323,7 +323,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
       "Value proposition examples for service businesses and freelancers, a fill-in formula, a worked rewrite, tests to check yours and where to use it in sales and invoices.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "value-based-pricing",
       "freelance-proposal-template",
@@ -453,7 +453,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
 </tbody></table>
 <p>Your spoken version becomes your <a href="/blog/elevator-pitch-examples">elevator pitch</a>, and a broader statement of purpose belongs in your mission statement. Keep all three consistent but do not copy them word for word; each has a different job.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Listing services instead of outcomes.</strong> "SEO, PPC and social media" is a menu, not a promise.</li>
 <li><strong>Trying to appeal to everyone.</strong> "Businesses of all sizes" signals that you are not a specialist in any of them.</li>
@@ -474,7 +474,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
       "Elevator pitch examples for freelancers by profession, a 30-second template, versions for networking, LinkedIn and email, and a worked rewrite you can copy today.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-get-clients-as-a-freelancer",
       "cold-email-for-freelancers",
@@ -619,7 +619,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
       "Customer loyalty program ideas for small businesses: punch cards, points, tiers, referrals and memberships, with costs, a worked margin example, rules and invoicing tips.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-lifetime-value",
       "discount-on-invoice",
@@ -652,7 +652,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The best customer loyalty program ideas for a small business are simple enough to explain in one sentence, cheap to run, and tied to how often your customers already buy. For frequent, low-ticket purchases that usually means a punch card or points; for service businesses it more often means referral rewards, prepaid packages or a membership. This guide walks through the main types, what they cost, a worked margin example, and the legal and invoicing details owners tend to miss.</p>
+<p>The best customer loyalty program ideas for a small business are simple enough to explain in one sentence, cheap to run, and tied to how often your customers already buy. For frequent, low-ticket purchases that usually means a punch card or points; for service businesses it more often means referral rewards, prepaid packages or a membership. This article walks through the main types, what they cost, a worked margin example, and the legal and invoicing details owners tend to miss.</p>
 
 <p>Loyalty programs are about retention. Winning a new customer usually means spending on ads, discounts or your own time, while bringing back an existing customer costs far less. Small gains in how often customers return add up, because each extra visit raises their <a href="/blog/customer-lifetime-value">customer lifetime value</a> without adding acquisition cost.</p>
 
@@ -759,7 +759,7 @@ export const MARKETING_GROWTH_2026_POSTS: PostDraft[] = [
 </ul>
 <p>Our guide to <a href="/blog/discount-on-invoice">showing a discount on an invoice</a> has layout examples. Clients notice and value a reward they can see in writing.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Rewards too far away.</strong> If it takes 20 visits to earn anything, most customers give up.</li>
 <li><strong>Discounting your best customers for nothing.</strong> Rewards should change behavior, not just reduce prices for people already loyal.</li>

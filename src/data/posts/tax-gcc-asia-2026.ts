@@ -8,7 +8,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
       "Saudi VAT registration explained: the SAR 375,000 mandatory threshold, the SAR 187,500 voluntary option, ZATCA registration steps, deadlines and fines.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Saudi Arabia",
     related: [
       "saudi-freelance-license",
@@ -56,7 +56,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
     ],
     content: `
 <p><strong>Saudi VAT registration</strong> is mandatory once a resident business's taxable supplies exceed SAR 375,000 in the past 12 months, or are expected to exceed it in the next 12. You can register voluntarily from SAR 187,500. You apply online with ZATCA, generally within 30 days of crossing the threshold, and late registration can mean a SAR 10,000 fine.</p>
-<p>This guide walks through the KSA VAT threshold rules, who has to register, the ZATCA registration steps, worked examples and what changes on your invoices the day your registration takes effect. It is written for small businesses, freelancers and foreign sellers. It is a practical overview, not legal or tax advice, so confirm your own position with ZATCA or a qualified adviser.</p>
+<p>This post walks through the KSA VAT threshold rules, who has to register, the ZATCA registration steps, worked examples and what changes on your invoices the day your registration takes effect. It is written for small businesses, freelancers and foreign sellers. It is a practical overview, not legal or tax advice, so confirm your own position with ZATCA or a qualified adviser.</p>
 
 <h2>What Saudi VAT registration means</h2>
 <p>Saudi Arabia introduced VAT on 1 January 2018 and raised the standard rate from 5% to 15% on 1 July 2020. The tax is run by the Zakat, Tax and Customs Authority (ZATCA). Once you are registered you must charge VAT on taxable sales, issue compliant tax invoices, file VAT returns and keep records. In exchange, you can usually recover the VAT you pay on business purchases.</p>
@@ -137,7 +137,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
 <p>After Saudi VAT registration, you file a VAT return for each tax period. Businesses with annual taxable supplies above SAR 40 million file monthly. Others usually file quarterly. The return and payment are due by the end of the month after the period ends. Keep invoices, contracts, import documents and accounting records for the period set in the VAT rules, and longer for real estate.</p>
 <p>If your business stops making taxable supplies, you must apply to deregister. If turnover falls, you may be able to apply voluntarily. Under the 2025 amendments, goods you still hold at deregistration can be treated as a deemed supply, so VAT may be due on them. Take advice before you apply.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Using the calendar year.</strong> The KSA VAT threshold uses a rolling 12 months.</li>
 <li><strong>Ignoring the next 12 months.</strong> A large signed contract can trigger registration before you invoice.</li>
@@ -162,7 +162,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
       "Oman e-invoicing under Fawtara starts 1 April 2027 for businesses above OMR 5 million and 1 October 2027 for the rest. Dates, model, scope and a prep plan.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Oman",
     related: ["e-invoicing-mandates-2027", "peppol-vs-clearance-model", "e-invoicing-guide"],
     faqs: [
@@ -201,7 +201,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
     ],
     content: `
 <p><strong>Oman e-invoicing</strong> is mandatory from 1 April 2027 for VAT-registered businesses whose annual supplies exceed OMR 5 million, and from 1 October 2027 for other covered taxpayers. The programme is called Fawtara. Invoices are exchanged as structured data through accredited service providers in a five-corner model, with the Oman Tax Authority receiving the data.</p>
-<p>The timeline has moved during 2026, so this guide sets out the latest dates, explains what changed, and gives small and mid-sized businesses a practical plan. It is based on the Oman Tax Authority's published e-invoicing FAQ and dated adviser reports at the time of writing. It is not legal or tax advice, so confirm your own position with the Tax Authority or a qualified adviser.</p>
+<p>The timeline has moved during 2026, so this article sets out the latest dates, explains what changed, and gives small and mid-sized businesses a practical plan. It is based on the Oman Tax Authority's published e-invoicing FAQ and dated adviser reports at the time of writing. It is not legal or tax advice, so confirm your own position with the Tax Authority or a qualified adviser.</p>
 
 <h2>Oman e-invoicing at a glance</h2>
 <table>
@@ -314,7 +314,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
       "Bahrain VAT invoice requirements explained: the 10% rate, NBR registration thresholds, mandatory tax invoice fields, simplified invoices and a worked example.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Bahrain",
     related: ["uae-vat-invoice-requirements", "vat-invoice-guide", "saudi-vat-registration"],
     faqs: [
@@ -357,7 +357,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
     ],
     content: `
 <p><strong>Bahrain VAT</strong> is charged at a standard rate of 10%, and a VAT-registered business must issue a tax invoice showing its VAT number, the customer's details, a sequential number, dates, a description of the supply, the VAT rate and the VAT amount in Bahraini dinars. Registration with the NBR is mandatory once annual taxable supplies exceed BHD 37,500.</p>
-<p>This guide covers the Bahrain VAT invoice requirements in practical terms: the rate, who registers with the National Bureau for Revenue (NBR), the fields a tax invoice needs, when you can use a simplified invoice, and a worked example. It is general information, not legal or tax advice, so check the NBR's current guides or a qualified adviser for your own case.</p>
+<p>This page covers the Bahrain VAT invoice requirements in practical terms: the rate, who registers with the National Bureau for Revenue (NBR), the fields a tax invoice needs, when you can use a simplified invoice, and a worked example. It is general information, not legal or tax advice, so check the NBR's current guides or a qualified adviser for your own case.</p>
 
 <h2>Bahrain VAT basics</h2>
 <p>Bahrain introduced VAT on 1 January 2019 under the GCC VAT framework, at 5%. The standard rate rose to 10% from 1 January 2022. The tax is administered by the National Bureau for Revenue. Like VAT elsewhere, a registered business charges VAT on its taxable sales, recovers VAT on its business purchases, and pays the difference to the NBR through periodic returns.</p>
@@ -478,7 +478,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
       "Philippines e-invoicing explained: who must issue e-invoices through the BIR EIS by 31 December 2026, how CAS users are affected, and the steps to prepare.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Philippines",
     related: ["e-invoicing-mandates-2027", "invoice-vs-receipt", "e-invoice-vs-pdf-invoice"],
     faqs: [
@@ -521,7 +521,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
     ],
     content: `
 <p><strong>Philippines e-invoicing</strong> requires covered taxpayers to issue structured electronic invoices and report sales data to the BIR through its Electronic Invoicing System (EIS). Under RR 26-2025, large taxpayers, e-commerce sellers (except micro) and users of a CAS or invoicing software must be issuing e-invoices by 31 December 2026. Micro taxpayers are exempt.</p>
-<p>The rules have moved several times, so this guide pulls together the current deadline, who is covered, how the EOPT changes to invoices and receipts fit in, and a practical plan. It reflects BIR issuances and dated adviser commentary at the time of writing. It is general information, not tax advice, so confirm your status with the BIR or a qualified adviser.</p>
+<p>The rules have moved several times, so this article pulls together the current deadline, who is covered, how the EOPT changes to invoices and receipts fit in, and a practical plan. It reflects BIR issuances and dated adviser commentary at the time of writing. It is general information, not tax advice, so confirm your status with the BIR or a qualified adviser.</p>
 
 <h2>Philippines e-invoicing at a glance</h2>
 <table>
@@ -623,7 +623,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
       "Vietnam e-invoice rules in plain English: Decree 123, the Decree 70/2025 changes, cash register e-invoices, household business rules for 2026 and examples.",
     category: "tax-compliance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Vietnam",
     related: [
       "indonesia-e-faktur",
@@ -671,7 +671,7 @@ export const TAX_GCC_ASIA_2026_POSTS: PostDraft[] = [
     ],
     content: `
 <p>A <strong>Vietnam e-invoice</strong> is mandatory for enterprises under Decree 123/2020, which made electronic invoices compulsory from 1 July 2022. Decree 70/2025, effective 1 June 2025, amended those rules: it expanded e-invoices generated from cash registers, clarified when invoices must be issued and changed how errors are corrected. Household businesses face tighter e-invoice rules from 2026.</p>
-<p>This guide explains how the Vietnam e-invoice system works for small businesses, freelancers and foreign companies selling into Vietnam. It covers the types of e-invoice, what Decree 70/2025 changed, the new rules for household businesses, and worked examples. It is general information based on official texts and dated adviser summaries, not tax advice, so confirm your position with the tax authority or a qualified adviser.</p>
+<p>This article explains how the Vietnam e-invoice system works for small businesses, freelancers and foreign companies selling into Vietnam. It covers the types of e-invoice, what Decree 70/2025 changed, the new rules for household businesses, and worked examples. It is general information based on official texts and dated adviser summaries, not tax advice, so confirm your position with the tax authority or a qualified adviser.</p>
 
 <h2>Vietnam e-invoice rules at a glance</h2>
 <table>

@@ -8,7 +8,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       "Learn what a general ledger is, how transactions flow into it from invoices and bills, and see a worked example with account balances you can follow.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["chart-of-accounts", "trial-balance", "journal-entries", "bookkeeping-basics"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A general ledger is the complete set of accounts a business uses to record its finances, with every transaction posted as equal debits and credits. Each account (cash, receivables, revenue, rent and so on) keeps a running balance, and those balances feed the trial balance and financial statements.</p>
+<p>A general ledger is the complete set of accounts a business uses to record its finances, with every transaction posted as equal debits and credits. Each account (cash, receivables, revenue, rent and so on) keeps a running balance, and those balances feed the trial balance and financial statements.</p>
 
-<p>If an accountant has asked for your GL, or you are setting up books for the first time, this guide explains what the ledger is, how it is organized, and how a single invoice travels from a PDF on your desk to a line on your balance sheet. You will see a worked example for one month of activity, a sample ledger account with running balances, and a checklist for keeping the books clean.</p>
+<p>If an accountant has asked for your GL, or you are setting up books for the first time, this article explains what the ledger is, how it is organized, and how a single invoice travels from a PDF on your desk to a line on your balance sheet. You will see a worked example for one month of activity, a sample ledger account with running balances, and a checklist for keeping the books clean.</p>
 
 <p>A quick note on scope: the <a href="/invoice-generator">free invoice generator</a> on this site creates PDF invoices in your browser. It does not keep a ledger, post transactions or produce reports, so you will record each invoice in your bookkeeping software or spreadsheet separately. Everything below applies whichever system you use.</p>
 
@@ -178,7 +178,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       "See the trial balance format, follow a worked example that balances to the cent, and learn how to prepare one, adjust it and track down errors quickly.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "debits-and-credits",
       "general-ledger",
@@ -220,9 +220,9 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A trial balance is a list of every ledger account with its closing balance shown in a debit or credit column. If total debits equal total credits, the books are arithmetically in balance. It is prepared at period end, before adjustments and financial statements, and it does not catch every kind of error.</p>
+<p>A trial balance is a list of every ledger account with its closing balance shown in a debit or credit column. If total debits equal total credits, the books are arithmetically in balance. It is prepared at period end, before adjustments and financial statements, and it does not catch every kind of error.</p>
 
-<p>This report is the checkpoint between day-to-day bookkeeping and the reports you show a lender or tax preparer. This guide gives you a format you can copy, a fully worked example that balances, the difference between unadjusted, adjusted and post-closing versions, and a practical method for tracking down a difference when the columns refuse to agree.</p>
+<p>This report is the checkpoint between day-to-day bookkeeping and the reports you show a lender or tax preparer. This article gives you a format you can copy, a fully worked example that balances, the difference between unadjusted, adjusted and post-closing versions, and a practical method for tracking down a difference when the columns refuse to agree.</p>
 
 <p>On scope: the <a href="/invoice-generator">invoice generator</a> on this site builds PDF invoices in your browser. It does not keep a ledger or produce accounting reports, so the balances in this article come from your bookkeeping software or spreadsheet, fed by the invoices you issue.</p>
 
@@ -333,7 +333,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
 </ol>
 <p>If you use accounting software and the totals still disagree, the cause is usually an imported opening balance, a manual entry made outside the normal workflow, or a corrupted conversion from an older system. Run the report for earlier dates to find the first month where the columns stopped agreeing, then review the manual entries posted in that month. Narrowing the date range is often faster than checking every account.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Treating a balanced report as proof the books are right.</strong> See the error table above.</li>
 <li><strong>Listing contra accounts on the wrong side.</strong> Accumulated depreciation is a credit.</li>
@@ -365,7 +365,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       "Journal entries examples for sales invoices, payments received, credit notes, deposits and bad debts, with debits and credits shown so your books balance.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "debits-and-credits",
       "prepaid-expenses",
@@ -409,9 +409,9 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Journal entries record each transaction as equal debits and credits. For a sales invoice, debit accounts receivable and credit revenue (plus sales tax payable). When the customer pays, debit cash and credit receivables. Credit notes, deposits and bad debts each follow their own pattern, shown with examples below.</p>
+<p>Journal entries record each transaction as equal debits and credits. For a sales invoice, debit accounts receivable and credit revenue (plus sales tax payable). When the customer pays, debit cash and credit receivables. Credit notes, deposits and bad debts each follow their own pattern, shown with examples below.</p>
 
-<p>Most small business owners never write journal entries by hand, because accounting software creates one every time an invoice or bill is saved. But knowing what the software is doing helps you fix miscategorized payments, record unusual items, and understand what your accountant means when they say "I posted an adjusting entry". This guide walks through the transactions around an invoice from start to finish, with every debit and credit spelled out.</p>
+<p>Most small business owners never write journal entries by hand, because accounting software creates one every time an invoice or bill is saved. But knowing what the software is doing helps you fix miscategorized payments, record unusual items, and understand what your accountant means when they say "I posted an adjusting entry". This article walks through the transactions around an invoice from start to finish, with every debit and credit spelled out.</p>
 
 <p>On scope: the <a href="/invoice-generator">free invoice generator</a> creates PDF invoices in your browser. It does not record entries, track payments or keep books, so you will enter each invoice in your accounting software or spreadsheet. The examples below show what that entry should look like.</p>
 
@@ -534,7 +534,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
 <h2>Checking that the journal entries balance</h2>
 <p>Adding the debits from examples 1 to 6 above: $2,160 + $2,160 + $1,000 + $216 + $1,500 + $5,000 + $600 = $12,636. The credits: $2,160 + $2,160 + $1,000 + $216 + $1,500 + $5,000 + $600 = $12,636. Because each entry balances individually, the totals always agree. Once posted to the <a href="/blog/general-ledger">general ledger</a>, these entries roll up into a trial balance at month-end.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Recording payments as revenue.</strong> If the invoice is already booked, payment only moves receivables to cash.</li>
 <li><strong>Including sales tax in revenue.</strong> It is a liability until you remit it.</li>
@@ -566,7 +566,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       "Learn double-entry bookkeeping with simple debit and credit rules, T-account examples and a worked startup scenario that proves the accounting equation.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["accounting-equation", "journal-entries", "bookkeeping-basics", "general-ledger"],
     faqs: [
       {
@@ -603,11 +603,11 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Double-entry bookkeeping records every transaction in at least two accounts, with total debits equal to total credits. Debits increase assets, expenses and draws; credits increase liabilities, equity and revenue. Because both sides are always recorded, assets always equal liabilities plus equity, and errors are easier to catch.</p>
+<p>Double-entry bookkeeping records every transaction in at least two accounts, with total debits equal to total credits. Debits increase assets, expenses and draws; credits increase liabilities, equity and revenue. Because both sides are always recorded, assets always equal liabilities plus equity, and errors are easier to catch.</p>
 
 <p>Debits and credits confuse almost everyone who starts double-entry bookkeeping, mostly because banks use the words in the opposite way to bookkeepers. This beginner's guide explains the accounting equation, gives you the debit and credit rules in one table, shows how T-accounts work, and walks through a startup's first transactions with the equation checked after every step. If you have read our <a href="/blog/bookkeeping-basics">bookkeeping basics</a> overview, this is the next layer down.</p>
 
-<p>On scope: the <a href="/invoice-generator">invoice generator</a> on this site creates PDF invoices in your browser. It does not record debits and credits or keep books. You will record each invoice in your accounting software or spreadsheet, and this guide explains what that recording does behind the scenes.</p>
+<p>On scope: the <a href="/invoice-generator">invoice generator</a> on this site creates PDF invoices in your browser. It does not record debits and credits or keep books. You will record each invoice in your accounting software or spreadsheet, and this page explains what that recording does behind the scenes.</p>
 
 <h2>What is double-entry bookkeeping?</h2>
 <p>The method rests on one equation:</p>
@@ -706,7 +706,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
 <li><strong>Reconcile and review monthly.</strong> Match cash to the bank and confirm debits equal credits.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Thinking "debit" means "bad" or "money out".</strong> It just means left side.</li>
 <li><strong>Recording only one side.</strong> Spreadsheets allow it; the books will not balance.</li>
@@ -738,7 +738,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       "Understand the cash flow statement: its three sections, direct vs indirect method, a worked example with every number reconciled, and how to read it well.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "income-statement-vs-balance-sheet",
       "cash-flow-management",
@@ -780,9 +780,9 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A cash flow statement shows the cash that came into and went out of a business over a period, split into operating, investing and financing activities. The three section totals add up to the change in your cash balance. It explains why profit and cash differ, which the P&amp;L alone cannot.</p>
+<p>A cash flow statement shows the cash that came into and went out of a business over a period, split into operating, investing and financing activities. The three section totals add up to the change in your cash balance. It explains why profit and cash differ, which the P&amp;L alone cannot.</p>
 
-<p>This article is about the historical financial report: how it is laid out, how to prepare it with the indirect and direct methods, and how to read it. If you want practical ways to improve your cash position, see our guide to <a href="/blog/cash-flow-management">cash flow management</a>; if you want to project future cash, see how to build a <a href="/blog/cash-flow-forecast">cash flow forecast</a>. Here we focus on understanding what already happened.</p>
+<p>This article is about the historical financial report: how it is laid out, how to prepare it with the indirect and direct methods, and how to read it. If you want practical ways to improve your cash position, see our guide to <a href="/blog/cash-flow-management">cash flow management</a>; if you want to project future cash, see how to build a <a href="/blog/cash-flow-forecast">cash flow forecast</a>. This post focuses on understanding what already happened.</p>
 
 <p>On scope: the <a href="/invoice-generator">invoice generator</a> on this site creates PDF invoices in your browser. It does not track payments or produce financial statements; your accounting software builds this report from your ledger. Getting invoices out promptly does, however, have a direct effect on the operating section, as the example below shows.</p>
 
@@ -888,7 +888,7 @@ export const ACCOUNTING_BASICS_2026_POSTS: PostDraft[] = [
 <h2>Who needs one, and how often</h2>
 <p>Larger companies that publish full financial statements under US GAAP or IFRS generally include a cash flow statement. For a small private business, whether you must prepare one depends on your country, legal structure and any loan agreements, so check with your accountant. Even when nobody requires it, reviewing the report quarterly is a sensible habit, and monthly is better if cash is tight. Most accounting software generates it automatically once your bank accounts are reconciled and your balance sheet is accurate, so the main effort is keeping the underlying books clean.</p>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Getting working capital signs backwards.</strong> An increase in an asset uses cash; an increase in a liability provides it.</li>
 <li><strong>Forgetting to add back depreciation.</strong> It reduced profit but used no cash.</li>

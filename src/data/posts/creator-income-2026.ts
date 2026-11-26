@@ -8,7 +8,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
       "How Amazon KDP royalties work in 2026: 35% vs 70% eBook rates, 50%/60% paperback rates, payment timing, 1099-MISC rules and how to track royalty income.",
     category: "payments",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["youtuber-taxes", "side-hustle-taxes", "1099-nec-vs-1099-misc-vs-1099-k"],
     faqs: [
       {
@@ -39,7 +39,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
     content: `
 <p>Amazon KDP royalties are the share of each sale that Amazon pays you as the author-publisher. For eBooks you choose between a 35% and a 70% royalty option, and for paperbacks you earn 50% or 60% of the list price minus the printing cost, with payments arriving about 60 days after the end of each month. If you are in the United States, those royalties are taxable income, usually reported on Schedule C when writing is your business.</p>
 
-<p>The headline percentages hide a lot of detail: delivery fees, price bands that changed in 2026, separate payments from every marketplace, and Kindle Unlimited page reads that pay from a shared pool. This guide walks through each royalty type with real math, explains when and how KDP pays, and shows how to keep clean records for tax time.</p>
+<p>The headline percentages hide a lot of detail: delivery fees, price bands that changed in 2026, separate payments from every marketplace, and Kindle Unlimited page reads that pay from a shared pool. What follows walks through each royalty type with real math, explains when and how KDP pays, and shows how to keep clean records for tax time.</p>
 
 <h2>How Amazon KDP royalties work for eBooks</h2>
 <p>Every Kindle eBook is enrolled in one of two royalty options. According to KDP's <a href="https://kdp.amazon.com/en_US/help/topic/G200644210" target="_blank" rel="noopener noreferrer">eBook royalty help page</a>, the 35% option pays 35% of the list price excluding VAT, with no delivery fee. The 70% option pays 70% of the list price excluding VAT, minus a delivery cost that depends on your file size, and only for sales in eligible territories.</p>
@@ -124,7 +124,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
       "Start a print on demand business with real numbers: base costs, Etsy and Shopify fees, profit margins per product, pricing formulas, sales tax and invoicing.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-price-a-product", "etsy-invoice", "how-to-start-a-screen-printing-business"],
     faqs: [
       {
@@ -155,7 +155,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
     content: `
 <p>A print on demand business sells custom-designed products, such as T-shirts, mugs, posters and phone cases, that a supplier prints and ships only after a customer orders. You never hold inventory, so startup costs are low, but every sale carries a base cost, shipping and platform fees that leave a typical margin of roughly 20% to 35% before advertising. Success comes down to pricing each product correctly and choosing niches where buyers will pay for the design.</p>
 
-<p>This guide breaks down what a print on demand business really costs, works through a per-product margin calculation with current Etsy fees, shows a pricing formula you can reuse, and covers the tax and paperwork side, including when you need invoices.</p>
+<p>The article below breaks down what a print on demand business really costs, works through a per-product margin calculation with current Etsy fees, shows a pricing formula you can reuse, and covers the tax and paperwork side, including when you need invoices.</p>
 
 <h2>How a print on demand business works</h2>
 <ol>
@@ -277,7 +277,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
       "Realistic passive income ideas for freelancers: templates, courses, eBooks, licensing and productized services, with platform fees, worked numbers and tax notes.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-become-a-freelancer", "side-hustle-taxes", "retainer-invoice"],
     faqs: [
       {
@@ -308,7 +308,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
     content: `
 <p>The most realistic passive income ideas for freelancers are products built from skills you already sell: templates, digital tools, online courses, eBooks, licensed work and productized services. None of them are truly hands-off, but each lets you do the work once and get paid repeatedly, which smooths out the feast-and-famine cycle of client work. Expect a slow start, platform fees of roughly 10% to 63% depending on where you sell, and full tax on the profit.</p>
 
-<p>Freelancers trade time for money. That works until you get sick, take a vacation or lose a big client. A small stream of product income will not replace client work in a few months, but built carefully it can cover fixed costs and give you breathing room. This guide compares realistic options with real platform fees, works through the numbers on a template product, and explains how to avoid letting side projects damage your main business.</p>
+<p>Freelancers trade time for money. That works until you get sick, take a vacation or lose a big client. A small stream of product income will not replace client work in a few months, but built carefully it can cover fixed costs and give you breathing room. The article below compares realistic options with real platform fees, works through the numbers on a template product, and explains how to avoid letting side projects damage your main business.</p>
 
 <h2>Passive income ideas that fit freelancers</h2>
 <table><thead><tr><th>Idea</th><th>Best for</th><th>Upfront effort</th><th>Typical platform cut</th><th>Ongoing work</th></tr></thead><tbody>
@@ -367,7 +367,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
 <p>This is general information, not tax advice. In the US, profit from products you create and sell is generally business income on Schedule C, subject to income tax and <a href="/blog/self-employment-tax">self-employment tax</a>, just like client fees. The tax code's "passive activity" label mostly applies to rentals and businesses you do not materially participate in, so most product income from your own work is not passive for tax purposes.</p>
 <p>Product income also counts toward platform reporting. Payment apps and marketplaces issue Form 1099-K above $20,000 and 200 transactions, and royalty payers issue Form 1099-MISC from $10. Add product income to your <a href="/blog/quarterly-estimated-taxes-freelancers">quarterly estimated taxes</a>, and see <a href="/blog/side-hustle-taxes">side hustle taxes</a> for how extra income streams combine with your main work. If you sell digital products to buyers outside the US, check whether the platform collects VAT or GST for you.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Building in secret for months.</strong> Validate demand with a waitlist or presale first.</li>
 <li><strong>Choosing ideas unrelated to your skills.</strong> You lose your built-in audience and credibility.</li>
@@ -405,7 +405,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
       "Get a self-employed mortgage: how lenders calculate your income from tax returns, what documents they want, where invoices help, and bank statement loan options.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["profit-and-loss-statement", "schedule-c-for-freelancers", "how-to-calculate-net-income"],
     faqs: [
@@ -437,7 +437,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
     content: `
 <p>To get a self-employed mortgage, you usually need two years of tax returns showing stable or rising income, because lenders qualify you on the net profit the IRS sees, not on what you invoice. Your invoices, bank statements and a year-to-date profit and loss statement then back up that history and show the income is continuing. If your tax returns show too little income after deductions, a bank statement loan is the main alternative.</p>
 
-<p>Being self-employed does not make you a worse borrower, but it does make you a more documented one. This guide explains how lenders calculate self-employed income, what they ask for, where invoices genuinely help, and how to prepare your paperwork a year before you apply.</p>
+<p>Being self-employed does not make you a worse borrower, but it does make you a more documented one. The article below explains how lenders calculate self-employed income, what they ask for, where invoices genuinely help, and how to prepare your paperwork a year before you apply.</p>
 
 <h2>How lenders calculate self-employed mortgage income</h2>
 <p>Most US mortgages follow the guidelines of Fannie Mae, Freddie Mac, the FHA or the VA. Fannie Mae's <a href="https://selling-guide.fanniemae.com/sel/b3-3.2-01/underwriting-factors-and-documentation-self-employed-borrower" target="_blank" rel="noopener noreferrer">Selling Guide section on self-employed borrowers</a> sets the standard most lenders know best:</p>
@@ -553,7 +553,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
       "Write a proof of income letter when you are self-employed: free template, what to include, supporting documents like invoices and IRS transcripts, and examples.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["profit-and-loss-statement", "paid-invoice-template", "statement-of-account"],
     faqs: [
       {
@@ -646,7 +646,7 @@ export const CREATOR_INCOME_2026_POSTS: PostDraft[] = [
 </ol>
 <p>If one client provides most of your income, a <a href="/blog/statement-of-account">statement of account</a> from that client relationship shows a consistent payment history at a glance.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Quoting gross invoiced revenue as income</strong> without saying so, when the recipient expects net income.</li>
 <li><strong>Including unpaid invoices</strong> as if they were income received. Separate paid from outstanding.</li>

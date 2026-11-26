@@ -5,10 +5,10 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
     slug: "tattoo-invoice-template",
     title: "Tattoo Invoice Template: Deposits, Receipts and Rates",
     description:
-      "Use this tattoo invoice template to bill deposits, hourly or flat-rate sessions, touch-ups and tips clearly, with a worked sample and receipt tips for artists.",
+      "With this tattoo invoice template you can bill deposits, hourly or flat-rate sessions, touch-ups and tips clearly, with a worked sample and receipt tips for artists.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["deposit-invoice", "payment-receipt-template", "salon-invoice-template"],
     faqs: [
       {
@@ -49,13 +49,13 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A tattoo invoice template lists your studio details, the client, a unique invoice number, the date, a description of the piece and placement, how it is priced (hourly, flat or shop minimum), any design fee, the deposit already paid, products such as aftercare, tax if it applies, and the balance due. Tips are recorded separately on the receipt.</p>
+<p>A tattoo invoice template lists your studio details, the client, a unique invoice number, the date, a description of the piece and placement, how it is priced (hourly, flat or shop minimum), any design fee, the deposit already paid, products such as aftercare, tax if it applies, and the balance due. Tips are recorded separately on the receipt.</p>
 
 <p>Most tattoo work is paid at the counter, so many artists never think about invoices until they need one: a large custom back piece booked months ahead, a deposit dispute, a brand that wants artwork tattooed at an event, or an accountant asking for clean records. A simple tattoo invoice template solves all of those without turning your shop into an office.</p>
 
-<p>This guide covers what to put on a tattoo artist invoice, how to handle deposits and multi-session pieces, common pricing models with typical ranges, when to issue a tattoo receipt instead, and a worked example you can copy into our free invoice generator.</p>
+<p>This article covers what to put on a tattoo artist invoice, how to handle deposits and multi-session pieces, common pricing models with typical ranges, when to issue a tattoo receipt instead, and a worked example you can copy into our free invoice generator.</p>
 
-<h2>What a tattoo invoice template should include</h2>
+<h2>What belongs on a tattoo invoice</h2>
 <p>A good tattoo invoice template is short. Clients want to see what they paid for and how the deposit was applied, and you want a numbered record for your books. Include these items:</p>
 <ul>
 <li><strong>Studio or artist details:</strong> trading name, address, phone or booking email, and a logo if you have one. Add your licence or registration number if your city or county expects it to be shown.</li>
@@ -143,7 +143,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
 <p>Sales tax on tattoos is not uniform. Some US states treat tattooing as a taxable service, while many do not tax it at all, and retail products such as aftercare are commonly taxable. Read our overview of <a href="/blog/sales-tax-on-invoices-us">sales tax on US invoices</a> and check your state revenue department. If tax applies, the <a href="/tools/sales-tax-calculator">sales tax calculator</a> helps you work out the figure.</p>
 <p>In the UK, VAT only applies once your taxable turnover passes the registration threshold or you register voluntarily. Other countries have their own rules. This is general information, not tax advice; check with a qualified accountant for your situation.</p>
 
-<h2>Common tattoo invoicing mistakes</h2>
+<h2>Where tattoo invoices go wrong</h2>
 <ul>
 <li><strong>No written deposit policy.</strong> Verbal policies lead to chargebacks and arguments. Print it on the deposit invoice.</li>
 <li><strong>Forgetting to deduct the deposit.</strong> Charging the full price and then refunding the deposit confuses everyone. Use the amount paid field.</li>
@@ -164,7 +164,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       "A drone services invoice template for aerial photography, video and survey work: day rates, licensing notes, deliverables and a worked sample you can copy free.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "photography-invoice-template",
       "videographer-invoice-template",
@@ -209,13 +209,13 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A drone services invoice template should show your business and licensing details, the client and site, the flight date, each service (flight time or package, editing, data processing), deliverables, travel and expenses, any image licence, tax where applicable, the deposit paid and the balance due. Itemising capture, processing and delivery separately makes approval faster.</p>
+<p>A drone services invoice template should show your business and licensing details, the client and site, the flight date, each service (flight time or package, editing, data processing), deliverables, travel and expenses, any image licence, tax where applicable, the deposit paid and the balance due. Itemising capture, processing and delivery separately makes approval faster.</p>
 
 <p>Drone work covers a wide range: real estate photos, wedding aerials, roof and mast inspections, construction progress video, agricultural mapping and full aerial survey jobs. The clients differ, but they all want the same thing from an invoice: a clear link between what they ordered and what they are paying for. A good drone services invoice template gives you that structure without starting from scratch every time.</p>
 
-<p>This guide explains what to include, the pricing models drone operators use, how to show licensing and insurance, a sample drone photography invoice built in our free invoice generator, and the mistakes that slow payment.</p>
+<p>The article below explains what to include, the pricing models drone operators use, how to show licensing and insurance, a sample drone photography invoice built in our free invoice generator, and the mistakes that slow payment.</p>
 
-<h2>What to include on a drone services invoice template</h2>
+<h2>What belongs on a drone services invoice</h2>
 <p>Use this checklist for every job:</p>
 <ul>
 <li><strong>Your business details:</strong> name, address, email, phone and logo.</li>
@@ -305,7 +305,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
 <h2>Building equipment and insurance into your rates</h2>
 <p>Drone operators carry real overheads: aircraft, batteries, spare propellers, cameras or sensors, processing software subscriptions, insurance, training and regulatory fees. None of those should appear as line items on a client invoice, but your rates must cover them. A simple check is to add up your yearly overheads, estimate how many billable jobs you realistically complete, and divide. If your overhead per job is $120 and your typical package is $250, your margin is thin once travel and editing time are counted. Specialist sensors, such as thermal or multispectral cameras, usually justify a higher rate or a separate equipment line for jobs that need them. Review your pricing at least once a year, as software subscriptions and insurance premiums change, and update your drone services invoice template with the new rates.</p>
 
-<h2>Common drone invoicing mistakes</h2>
+<h2>Drone invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>One-line invoices.</strong> "Drone services, $1,715" invites questions. Itemise capture, processing and delivery.</li>
 <li><strong>No usage licence.</strong> Without written terms, clients may assume they own everything outright.</li>
@@ -326,7 +326,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       "A cybersecurity invoice template for consultants: bill penetration tests, audits and retainers clearly, with typical security consultant rates and a sample.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "computer-repair-invoice-template",
       "consulting-invoice-template",
@@ -372,13 +372,13 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A cybersecurity invoice template should show your business details, the client and PO number, a reference to the statement of work, the engagement type and testing dates, fixed fees or hours per phase, any retest or retainer, expenses, tax where applicable and payment terms. Keep it general: findings, IP addresses and credentials never go on the invoice.</p>
+<p>A cybersecurity invoice template should show your business details, the client and PO number, a reference to the statement of work, the engagement type and testing dates, fixed fees or hours per phase, any retest or retainer, expenses, tax where applicable and payment terms. Keep it general: findings, IP addresses and credentials never go on the invoice.</p>
 
 <p>Security work is usually bought by technical teams and paid by finance teams, and those two groups read invoices very differently. The security lead wants to see that the scope matches what was tested. The accounts payable clerk wants a PO number, an approved statement of work and a total that matches the budget. A clear cybersecurity invoice template keeps both happy and gets you paid on time.</p>
 
-<p>This guide covers what to include, common pricing models and security consultant rates, how to invoice a penetration test, retainers and incident response, a worked sample in our free invoice generator, and the mistakes that delay payment.</p>
+<p>This article covers what to include, common pricing models and security consultant rates, how to invoice a penetration test, retainers and incident response, a worked sample in our free invoice generator, and the mistakes that delay payment.</p>
 
-<h2>What to include on a cybersecurity invoice template</h2>
+<h2>What a cybersecurity invoice should include</h2>
 <ul>
 <li><strong>Your business details:</strong> legal name, address, contact details and tax ID where required.</li>
 <li><strong>Invoice number and dates:</strong> a unique number, the invoice date and the due date.</li>
@@ -485,7 +485,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
 </ul>
 <p>Reference the SOW and PO numbers on every invoice, and use the same engagement names across all of these documents and your cybersecurity invoice template.</p>
 
-<h2>Common cybersecurity invoicing mistakes</h2>
+<h2>Common cybersecurity invoice mistakes</h2>
 <ul>
 <li><strong>Sensitive data on the invoice.</strong> Keep findings and system details in the report.</li>
 <li><strong>Missing PO or SOW number.</strong> The most common reason enterprise invoices are bounced.</li>
@@ -506,7 +506,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       "An app development invoice template for mobile developers: milestone billing, hourly sprints, app store fees and maintenance, with a worked sample to copy free.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "software-development-invoice-template",
       "web-development-invoice-template",
@@ -548,13 +548,13 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An app development invoice template should list your details, the client and PO number, the project and contract reference, the milestone or sprint being billed, fixed fees or hours with rates, third-party costs like developer accounts or APIs, any deposit received, tax where applicable, payment terms and the balance due. Tie every line to a signed-off milestone.</p>
+<p>An app development invoice template should list your details, the client and PO number, the project and contract reference, the milestone or sprint being billed, fixed fees or hours with rates, third-party costs like developer accounts or APIs, any deposit received, tax where applicable, payment terms and the balance due. Tie every line to a signed-off milestone.</p>
 
 <p>Building an app is a long project with a lot that can go wrong between the first wireframe and the store listing. Requirements shift, app store reviews delay launches, and clients get nervous about paying for work they cannot yet hold in their hand. A clear app development invoice template, tied to a sensible payment schedule, keeps cash flowing while giving the client confidence that each payment buys something real.</p>
 
-<p>This guide covers what a mobile app developer invoice should include, pricing models with typical rates, how to set up milestone billing, third-party costs, a worked example in our free invoice generator, and the mistakes to avoid.</p>
+<p>This post covers what a mobile app developer invoice should include, pricing models with typical rates, how to set up milestone billing, third-party costs, a worked example in our free invoice generator, and the mistakes to avoid.</p>
 
-<h2>What to include on an app development invoice template</h2>
+<h2>Fields every app development invoice needs</h2>
 <ul>
 <li><strong>Your details:</strong> business or trading name, address, email and tax ID if registered.</li>
 <li><strong>Invoice number and dates:</strong> a unique number, issue date and due date. Our <a href="/tools/invoice-number-generator">invoice number generator</a> helps you stay consistent.</li>
@@ -662,7 +662,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
 </ul>
 <p>Running through this list takes two minutes and prevents most of the back-and-forth that delays payment on a mobile app developer invoice. Save the finished draft as your own app development invoice template for the next milestone.</p>
 
-<h2>Common app development invoicing mistakes</h2>
+<h2>App development invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No acceptance criteria.</strong> Without them, clients can delay sign-off and payment indefinitely.</li>
 <li><strong>Back-loaded payment schedules.</strong> Leaving 50% until launch exposes you to store delays and disputes.</li>
@@ -683,7 +683,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       "A home health care invoice template for caregivers and agencies: hourly and live-in rates, visit logs, mileage and private-pay billing, with a worked sample.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "physical-therapy-invoice-template",
       "medical-invoice-template",
@@ -729,13 +729,13 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A home health care invoice template lists the provider, the client and the person paying, the service address, the billing period, a log of visit dates and hours, services provided, the hourly, daily or live-in rate, agreed mileage or reimbursed costs, prior payments, payment terms and the balance due. It suits private-pay billing; insurance claims need separate coded forms.</p>
+<p>A home health care invoice template lists the provider, the client and the person paying, the service address, the billing period, a log of visit dates and hours, services provided, the hourly, daily or live-in rate, agreed mileage or reimbursed costs, prior payments, payment terms and the balance due. It suits private-pay billing; insurance claims need separate coded forms.</p>
 
 <p>Families arranging care at home usually juggle several things at once: a parent's health, work, siblings sharing the cost, and sometimes an insurance policy that reimburses part of the bill. A clear invoice makes the money side simple. It shows exactly which hours were worked and what they cost, so the family can pay without having to chase you for details.</p>
 
-<p>This guide is for independent caregivers and small home care agencies billing private-pay clients. It covers what to include, typical rates, visit logs and mileage, a worked example in our <a href="/invoice-generator">free invoice generator</a>, and where a simple invoice stops and insurance billing begins.</p>
+<p>This article is for independent caregivers and small home care agencies billing private-pay clients. It covers what to include, typical rates, visit logs and mileage, a worked example in our <a href="/invoice-generator">free invoice generator</a>, and where a simple invoice stops and insurance billing begins.</p>
 
-<h2>What to include on a home health care invoice template</h2>
+<h2>What to include on a home health care invoice</h2>
 <ul>
 <li><strong>Provider details:</strong> business or caregiver name, address, phone, email and any licence or registration number your state or country requires.</li>
 <li><strong>Invoice number and date:</strong> unique and sequential. Our <a href="/tools/invoice-number-generator">invoice number generator</a> can suggest a format such as HC-2026-0207.</li>
@@ -835,7 +835,7 @@ export const INDUSTRY_POSTS_H: PostDraft[] = [
 </ul>
 <p>A consistent home health care invoice template, checked against this list, makes each billing cycle routine for you and the family.</p>
 
-<h2>Common home care invoicing mistakes</h2>
+<h2>Home care invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No visit log.</strong> Hours without dates and times invite disputes.</li>
 <li><strong>Medical details on the invoice.</strong> Keep clinical notes in the care record.</li>

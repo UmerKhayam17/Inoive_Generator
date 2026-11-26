@@ -8,7 +8,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
       "How a cash discount program works, how it differs from surcharging, where each is legal in 2026, Visa's posted-price rule and how to show it on an invoice.",
     category: "payments",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "credit-card-surcharge-rules",
@@ -145,7 +145,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
       "What a payment facilitator is, how PayFacs like Stripe and Square differ from a merchant account, plus costs, payout holds and when to switch.",
     category: "payments",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "merchant-account-vs-payment-processor",
       "stripe-fees",
@@ -180,7 +180,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>payment facilitator</strong> (PayFac) is a company that holds one master merchant account with an acquiring bank and signs up many smaller businesses underneath it as sub-merchants. Stripe, Square and PayPal are the best-known examples. A traditional merchant account, by contrast, gives your business its own merchant ID and its own contract with an acquirer after full underwriting. The PayFac route is faster and simpler; the merchant account route usually costs less at higher volume and gives you more control.</p>
 
-<p>If you have ever opened a Stripe account in ten minutes and taken a card payment the same day, you have used a payment facilitator. This guide explains how the model works, what you give up for that speed, how pricing compares, and the signals that it is time to move to a dedicated merchant account. For the broader terminology, see our explainer on <a href="/blog/merchant-account-vs-payment-processor">merchant accounts vs payment processors</a>.</p>
+<p>If you have ever opened a Stripe account in ten minutes and taken a card payment the same day, you have used a payment facilitator. The article below explains how the model works, what you give up for that speed, how pricing compares, and the signals that it is time to move to a dedicated merchant account. For the broader terminology, see our explainer on <a href="/blog/merchant-account-vs-payment-processor">merchant accounts vs payment processors</a>.</p>
 
 <h2>How the payment facilitator model works</h2>
 <p>Card payments involve the cardholder's bank (issuer), the card network, an acquiring bank and the merchant. Acquirers are responsible for the merchants they sign up, so historically every business had to be individually underwritten. The PayFac model, which the card networks formalized in the 2010s, lets a registered facilitator take on that role for many small merchants:</p>
@@ -291,7 +291,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
       "What a high risk merchant account is, who needs one, typical fees and rolling reserves, MATCH list and 2026 VAMP chargeback rules, and how to get approved.",
     category: "payments",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "merchant-account-vs-payment-processor",
       "how-to-handle-chargebacks",
@@ -322,7 +322,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>high risk merchant account</strong> is a card processing account built for businesses that mainstream processors consider likely to generate chargebacks, fraud or regulatory trouble. It lets you accept cards when Stripe, Square or your bank say no, but at a price: higher fees, longer contracts and usually a rolling reserve. You need one if your industry, sales model or processing history puts you outside a standard provider's risk appetite.</p>
 
-<p>This guide explains who gets labelled high risk, what these accounts cost, the 2026 chargeback thresholds that matter, how the MATCH list works, and practical steps to get approved and eventually move to standard pricing. If you are new to the terminology, start with our explainer on <a href="/blog/merchant-account-vs-payment-processor">merchant accounts vs payment processors</a>.</p>
+<p>This article explains who gets labelled high risk, what these accounts cost, the 2026 chargeback thresholds that matter, how the MATCH list works, and practical steps to get approved and eventually move to standard pricing. If you are new to the terminology, start with our explainer on <a href="/blog/merchant-account-vs-payment-processor">merchant accounts vs payment processors</a>.</p>
 
 <h2>Who needs a high risk merchant account?</h2>
 <p>Processors assess risk in three broad areas: what you sell, how you sell it, and your history.</p>
@@ -429,7 +429,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
       "What 3D Secure is, how 3DS2 works, the fraud liability shift, UK and EU SCA rules and exemptions, and when small businesses should turn it on.",
     category: "payments",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-handle-chargebacks",
       "ai-fraud-detection-payments",
@@ -464,7 +464,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
     content: `
 <p><strong>3D Secure</strong> (3DS) is an extra authentication step for online card payments in which the cardholder's bank confirms the buyer is really the cardholder, often through a banking app approval, a one-time code or biometrics. For a small business, the main benefits are fewer fraudulent payments and a liability shift: if an authenticated payment later turns out to be fraud, the card issuer, not you, usually absorbs the chargeback. The cost is a little extra friction at checkout.</p>
 
-<p>You have probably seen 3D Secure branded as Visa Secure, Mastercard Identity Check or American Express SafeKey. This guide explains how it works, when it is required (UK and EU) or optional (US), what it does and does not protect, and how to set it up sensibly for online sales and invoice payment links.</p>
+<p>You have probably seen 3D Secure branded as Visa Secure, Mastercard Identity Check or American Express SafeKey. The article below explains how it works, when it is required (UK and EU) or optional (US), what it does and does not protect, and how to set it up sensibly for online sales and invoice payment links.</p>
 
 <h2>How 3D Secure works</h2>
 <p>The "3D" refers to three domains: the merchant and its acquirer, the card issuer, and the card network infrastructure that connects them. A typical 3DS2 payment runs like this:</p>
@@ -577,7 +577,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
       "Mercury vs Relay vs Bluevine compared for 2026: plan prices, interest rates, FDIC sweep limits, wires and cash deposits, and which account suits you.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-bank-account-for-freelancers",
       "wire-transfer-fees",
@@ -608,7 +608,7 @@ export const PAYMENTS_2026_N_POSTS: PostDraft[] = [
     content: `
 <p>Comparing <strong>Mercury vs Relay</strong> vs Bluevine comes down to how your business moves money. Mercury suits startups and online businesses that send wires and hold larger balances; Relay suits small businesses that want many sub-accounts for budgeting and Profit First; Bluevine suits owners who want interest on checking and the option to deposit cash or write checks. All three offer free starter plans and are fintechs backed by FDIC-insured partner banks rather than banks themselves.</p>
 
-<p>Below, we compare 2026 plan prices, interest rates, FDIC coverage, wires, cash deposits and invoicing features, using each provider's own pricing pages checked in November 2026. Rates and fees change frequently, so treat the numbers as a snapshot and confirm before you open an account. If you are still deciding whether you need a separate account at all, read our guide to a <a href="/blog/business-bank-account-for-freelancers">business bank account for freelancers</a> first.</p>
+<p>What follows compares 2026 plan prices, interest rates, FDIC coverage, wires, cash deposits and invoicing features, using each provider's own pricing pages checked in November 2026. Rates and fees change frequently, so treat the numbers as a snapshot and confirm before you open an account. If you are still deciding whether you need a separate account at all, read our guide to a <a href="/blog/business-bank-account-for-freelancers">business bank account for freelancers</a> first.</p>
 
 <h2>Mercury vs Relay vs Bluevine at a glance</h2>
 <table><thead><tr><th>Feature</th><th>Mercury</th><th>Relay</th><th>Bluevine</th></tr></thead><tbody>

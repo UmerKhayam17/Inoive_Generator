@@ -8,7 +8,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       "Build an invoice approval workflow that pays the right bills on time: the steps, an approval matrix, tolerance rules, a worked example and a setup checklist.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["invoice-approval-request-email", "three-way-match", "touchless-invoice-processing", "duplicate-invoice-payments"],
     faqs: [
       {
@@ -49,11 +49,11 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice approval workflow is the set of steps every supplier bill follows before payment: receive and log it, check it for duplicates and errors, match it to the purchase order and receipt, code it, route it to the right approver by amount, then schedule payment. A written approval matrix and tolerance rules keep it fast and controlled.</p>
+<p>An invoice approval workflow is the set of steps every supplier bill follows before payment: receive and log it, check it for duplicates and errors, match it to the purchase order and receipt, code it, route it to the right approver by amount, then schedule payment. A written approval matrix and tolerance rules keep it fast and controlled.</p>
 
 <p>Most late supplier payments are not caused by a lack of cash. They happen because an invoice sat in someone's inbox, went to the wrong approver, or was missing a purchase order number. Most overpayments happen for the opposite reason: invoices were approved too easily. A clear invoice approval workflow fixes both problems by deciding in advance who checks what, in which order, and what happens when something does not match.</p>
 
-<p>This guide walks through the standard steps, shows how to build an approval matrix, works through a tolerance example with real numbers, and ends with a checklist and the most common mistakes. It is written for small and mid-sized businesses that pay suppliers, but suppliers can use it too: once you know how a client approves bills, you can send invoices that sail through. If you are on that side, the <a href="/invoice-generator">free invoice generator</a> creates a clean PDF with all the fields approvers look for.</p>
+<p>The article below walks through the standard steps, shows how to build an approval matrix, works through a tolerance example with real numbers, and ends with a checklist and the most common mistakes. It is written for small and mid-sized businesses that pay suppliers, but suppliers can use it too: once you know how a client approves bills, you can send invoices that sail through. If you are on that side, the <a href="/invoice-generator">free invoice generator</a> creates a clean PDF with all the fields approvers look for.</p>
 
 <h2>What an invoice approval workflow does</h2>
 <p>An approval workflow is a control. It exists to answer three questions before money leaves the business:</p>
@@ -160,7 +160,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
 <li>Document retention and an annual review of the whole policy.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Approving from the PDF alone.</strong> An approver who only sees the invoice cannot tell whether goods arrived. Give them the PO and receipt status alongside it.</li>
 <li><strong>Too many approval levels.</strong> If every invoice needs four signatures, people stop reading and click approve. Reserve extra levels for higher risk.</li>
@@ -191,7 +191,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       "A vendor onboarding checklist for both sides: the tax forms, bank verification and portal steps suppliers complete, and the checks buyers run before paying.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "minority-business-certification",
       "what-is-a-voided-check",
@@ -238,11 +238,11 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A vendor onboarding checklist covers the legal name and address, tax forms (W-9 or W-8 in the US, VAT or GST numbers elsewhere), verified bank details, sanctions and risk checks, agreed payment terms, insurance documents and any supplier portal registration. Suppliers who complete it early get paid on time; buyers who enforce it avoid fraud.</p>
+<p>A vendor onboarding checklist covers the legal name and address, tax forms (W-9 or W-8 in the US, VAT or GST numbers elsewhere), verified bank details, sanctions and risk checks, agreed payment terms, insurance documents and any supplier portal registration. Suppliers who complete it early get paid on time; buyers who enforce it avoid fraud.</p>
 
 <p>Winning a contract with a large client feels like the finish line, but the first invoice often reveals a second race: vendor onboarding. Until the client's accounts payable team has created a supplier record for you, your invoice may sit unpaid no matter how good the work was. On the other side of the table, businesses that skip onboarding checks are the ones that end up paying a fake supplier or the wrong bank account.</p>
 
-<p>This guide covers both sides. The first half is for suppliers, freelancers and contractors being set up by a client. The second half is for businesses onboarding their own suppliers. Both end in a practical vendor onboarding checklist you can copy.</p>
+<p>The article below covers both sides. The first half is for suppliers, freelancers and contractors being set up by a client. The second half is for businesses onboarding their own suppliers. Both end in a practical vendor onboarding checklist you can copy.</p>
 
 <h2>Why vendor onboarding matters for getting paid</h2>
 <p>In most accounts payable systems, an invoice can only be entered against an existing supplier record. That record holds the legal name, tax identification, address, payment method, bank details and terms. If the record does not exist, the invoice has nowhere to go. If the details on your invoice do not match the record, it can be rejected or held.</p>
@@ -349,7 +349,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
 </ul>
 <p>Keep copies of every form and certificate you submit. Most clients ask for refreshed documents every year or two, and having them ready keeps renewals quick.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Suppliers waiting until the first invoice.</strong> Start onboarding when the work is agreed. Ask for the supplier pack on day one.</li>
 <li><strong>Name mismatches.</strong> A W-9 in one name, a bank account in another and an invoice in a trading name will trigger holds. Keep them consistent.</li>
@@ -371,7 +371,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       "Purchase requisition vs purchase order explained: who creates each, which is binding, how they fit the procure-to-pay process, with a worked example and table.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["request-for-quotation-format", "procurement-process", "invoice-vs-purchase-order", "purchase-order-template", "three-way-match"],
     faqs: [
       {
@@ -408,11 +408,11 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the purchase requisition vs purchase order comparison, the requisition is an internal request from an employee asking permission to buy, approved by a budget holder. The purchase order is an external document that purchasing sends to a supplier, stating items, prices and terms. A requisition creates no supplier commitment; an accepted PO usually does.</p>
+<p>In the purchase requisition vs purchase order comparison, the requisition is an internal request from an employee asking permission to buy, approved by a budget holder. The purchase order is an external document that purchasing sends to a supplier, stating items, prices and terms. A requisition creates no supplier commitment; an accepted PO usually does.</p>
 
 <p>Purchase requisitions and purchase orders sound alike and often share a form layout, so people mix them up. The difference matters because they sit on opposite sides of a key control point. The requisition is where a business decides whether it should spend money. The purchase order is where it commits that money to a specific supplier. Understanding the purchase requisition vs purchase order split helps buyers keep spending under control and helps suppliers understand why they need a PO number before they invoice.</p>
 
-<p>This guide compares the two documents side by side, shows how they fit into the procure-to-pay process, works through an example with real numbers and lists the mistakes that cause unauthorized spending or unpaid invoices.</p>
+<p>This article compares the two documents side by side, shows how they fit into the procure-to-pay process, works through an example with real numbers and lists the mistakes that cause unauthorized spending or unpaid invoices.</p>
 
 <h2>Purchase requisition vs purchase order at a glance</h2>
 <table>
@@ -538,7 +538,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
 <li>Open POs reviewed monthly and closed when complete.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Treating the requisition as the order.</strong> Sending a requisition to a supplier, or a supplier acting on one, skips the purchasing controls and can leave terms undefined.</li>
 <li><strong>Raising the PO after the invoice.</strong> "After-the-fact" POs defeat the purpose. They are sometimes unavoidable, but if they are common, the process is being bypassed.</li>
@@ -560,7 +560,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       "How to show Incoterms on an invoice: the 11 Incoterms 2020 rules, the correct format with a named place, which costs to bill, and a filled sample invoice.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "fob-shipping-point-vs-destination",
       "commercial-invoice-template",
@@ -606,11 +606,11 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Show Incoterms on an invoice as the three-letter rule, the named place and the edition, for example "FCA Savannah, GA, USA, Incoterms 2020", near the shipping details or totals of the commercial invoice. Use the term agreed in your sales contract, and list any freight and insurance the seller pays as separate lines.</p>
+<p>Show Incoterms on an invoice as the three-letter rule, the named place and the edition, for example "FCA Savannah, GA, USA, Incoterms 2020", near the shipping details or totals of the commercial invoice. Use the term agreed in your sales contract, and list any freight and insurance the seller pays as separate lines.</p>
 
 <p>Incoterms are the trade terms that tell buyer and seller who arranges transport, who pays which costs and at what point the risk of loss passes from one to the other. They are published by the International Chamber of Commerce (ICC), and the current edition is Incoterms 2020. Getting Incoterms on an invoice right matters more than it first appears: the term shapes the invoice total, the customs value and, if goods are lost in transit, who absorbs the loss.</p>
 
-<p>This guide explains the 11 rules, shows exactly where and how to write the term on a commercial invoice, walks through a filled sample with the arithmetic, and lists the mistakes that most often cause border delays or disputes. It covers sales of physical goods; services do not use Incoterms.</p>
+<p>The article below explains the 11 rules, shows exactly where and how to write the term on a commercial invoice, walks through a filled sample with the arithmetic, and lists the mistakes that most often cause border delays or disputes. It covers sales of physical goods; services do not use Incoterms.</p>
 
 <h2>What Incoterms do, and what they do not do</h2>
 <p>According to the <a href="https://iccwbo.org/business-solutions/incoterms-rules/" target="_blank" rel="noopener noreferrer">ICC's Incoterms rules</a>, each term sets out:</p>
@@ -729,7 +729,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
 <li>Country of origin and HS codes shown for each line.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>No named place.</strong> "FOB" alone is ambiguous and can mean different costs at different ports.</li>
 <li><strong>Using sea terms for air or road freight.</strong> FOB has no meaning when goods never board a vessel.</li>
@@ -751,7 +751,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       "How to find the right HS code and show it on a commercial invoice: 6-digit vs national codes, lookup tools, a filled sample, the HS 2028 update and mistakes.",
     category: "guides",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "proforma-invoice-for-customs",
       "de-minimis-exemption-end",
@@ -799,11 +799,11 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Put the HS code on a commercial invoice next to each line item, using at least the six-digit international code (for example 6109.10 for cotton knitted T-shirts) and, if known, the importing country's longer national code. Find it in official tariff lookup tools, label it clearly, and keep it consistent with your packing list and export filings.</p>
+<p>Put the HS code on a commercial invoice next to each line item, using at least the six-digit international code (for example 6109.10 for cotton knitted T-shirts) and, if known, the importing country's longer national code. Find it in official tariff lookup tools, label it clearly, and keep it consistent with your packing list and export filings.</p>
 
 <p>Every physical product that crosses a border gets classified under the Harmonized System, usually shortened to HS. The HS code decides the duty rate, whether licenses or restrictions apply, and how the shipment is counted in trade statistics. Putting the correct HS code on a commercial invoice helps the importer's broker clear the goods quickly and reduces the chance of customs questions, delays or reassessed duty.</p>
 
-<p>This guide explains how HS codes are structured, the difference between international and national codes, how to look up the right number, how to show it on the invoice with a filled sample, and what the upcoming HS 2028 edition means for exporters.</p>
+<p>The article below explains how HS codes are structured, the difference between international and national codes, how to look up the right number, how to show it on the invoice with a filled sample, and what the upcoming HS 2028 edition means for exporters.</p>
 
 <h2>What an HS code is</h2>
 <p>The Harmonized System is maintained by the <a href="https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx" target="_blank" rel="noopener noreferrer">World Customs Organization (WCO)</a> and is used by the vast majority of the world's customs administrations. It organizes goods into sections and chapters by type and degree of processing, broadly moving from raw materials and animal products toward manufactured goods. The current edition is HS 2022.</p>
@@ -911,7 +911,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
 <li>Product master list reviewed annually and ahead of HS 2028.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Vague descriptions.</strong> "Parts", "samples" or "gifts" cannot be classified. Describe what the item actually is.</li>
 <li><strong>Using another country's full code as if it were universal.</strong> Only the first six digits are shared.</li>
@@ -932,7 +932,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       "What a consignment invoice is, who issues it and when, plus a worked commission example, a field checklist and the export version for goods sent on consignment.",
     category: "invoicing-basics",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["proforma-invoice-guide", "delivery-challan-format", "commercial-invoice-template"],
     faqs: [
       {
@@ -969,11 +969,11 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A consignment invoice bills for goods that a consignee, such as a shop or overseas agent, has sold on the owner's behalf. Ownership stays with the consignor until sale, so you invoice only for units sold in the period, after a sales report, with any agreed commission deducted. Deliveries themselves are documented with a consignment note.</p>
+<p>A consignment invoice bills for goods that a consignee, such as a shop or overseas agent, has sold on the owner's behalf. Ownership stays with the consignor until sale, so you invoice only for units sold in the period, after a sales report, with any agreed commission deducted. Deliveries themselves are documented with a consignment note.</p>
 
 <p>Consignment is common for artists and makers selling through galleries and boutiques, for wholesalers placing stock with retailers, for secondhand and resale shops, and for exporters who send goods to an overseas agent to sell. In all of these, the usual invoicing rhythm breaks: you hand over goods, but nobody owes you anything yet. A consignment invoice is how you bill once the goods actually sell.</p>
 
-<p>This guide explains the documents involved, who invoices whom, how to calculate the amount with a worked example, what fields to include, and how the export version of a consignment invoice differs. It is general information; tax and accounting treatment depends on your country and agreement.</p>
+<p>The article below explains the documents involved, who invoices whom, how to calculate the amount with a worked example, what fields to include, and how the export version of a consignment invoice differs. It is general information; tax and accounting treatment depends on your country and agreement.</p>
 
 <h2>How consignment works</h2>
 <p>There are two parties:</p>
@@ -1086,7 +1086,7 @@ export const PROCUREMENT_TRADE_2026_POSTS: PostDraft[] = [
 <li>Unsold stock collected or rotated after an agreed time.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Invoicing on delivery.</strong> Billing the full stock value when it goes to the shop treats consignment as a sale and confuses both parties' books.</li>
 <li><strong>No written agreement.</strong> Without one, disputes over commission, damage and unsold stock are hard to resolve.</li>

@@ -8,7 +8,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
       "Form 8832 explained: who files it, default LLC tax rules, the 75-day and 60-month limits, late election relief and when to use Form 2553 instead.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "s-corp-election-form-2553",
@@ -44,7 +44,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
     content: `
 <p>Form 8832 is the IRS form an eligible business entity, usually an LLC, files to choose how it is taxed: as a corporation, a partnership, or an entity disregarded from its owner. Most new LLCs never need it, because the default rules already give them sole-proprietor or partnership treatment. You file Form 8832 when you want something other than the default, most often C corporation taxation, or when an existing entity wants to change its classification.</p>
 
-<p>The form itself is two pages, but the timing rules, the 60-month lock-in and the tax effects of switching catch many owners out. This guide covers who files, how to fill it in, the deadlines, late relief, and how the choice shows up on your invoices and books. It is general information, not tax advice; for your own facts, check with a CPA or enrolled agent before you mail anything.</p>
+<p>The form itself is two pages, but the timing rules, the 60-month lock-in and the tax effects of switching catch many owners out. This page covers who files, how to fill it in, the deadlines, late relief, and how the choice shows up on your invoices and books. It is general information, not tax advice; for your own facts, check with a CPA or enrolled agent before you mail anything.</p>
 
 <h2>What is Form 8832 and who files it?</h2>
 <p>The IRS calls Form 8832 the Entity Classification Election. Under the so-called check-the-box regulations, an "eligible entity" is a business entity that is not automatically a corporation. That covers LLCs, partnerships and many foreign entities. Entities formed as corporations under state law are already corporations and cannot use the form.</p>
@@ -147,7 +147,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
       "Wyoming vs Delaware LLC compared: filing fees, the $60 vs $400 annual cost, privacy, courts and taxes, plus why your home state usually matters most.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["how-to-start-an-llc", "registered-agent", "llc-annual-report"],
     faqs: [
@@ -247,7 +247,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
 <li><strong>Calendar the deadlines.</strong> Wyoming: first day of your anniversary month. Delaware: June 1. Missing them costs your good standing with the state, which banks and lenders check before they work with you.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Chasing "no state income tax"</strong> while living in a state that taxes you anyway.</li>
 <li><strong>Skipping foreign registration</strong> in the home state, then discovering penalties and back fees when opening a bank account or applying for a loan.</li>
@@ -278,7 +278,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
       "What a certificate of good standing is, who asks for one, how to order it online from your state, what it costs, and how to fix a business not in good standing.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["llc-annual-report", "registered-agent", "how-to-dissolve-an-llc"],
     faqs: [
@@ -310,7 +310,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
     content: `
 <p>A certificate of good standing is an official document from your state's business filing office confirming that your LLC or corporation legally exists and is current on its required state filings and fees. Banks, lenders, other states and larger clients ask for one before opening accounts, approving loans or signing contracts. In most states you can order it online from the Secretary of State in minutes, often for a small fee or free.</p>
 
-<p>The hard part is not ordering the certificate. It is finding out you cannot get one because an annual report or franchise tax slipped. This guide explains what the certificate shows, who asks for it, how to get it, what it costs, and how to restore good standing if you have lost it.</p>
+<p>The hard part is not ordering the certificate. It is finding out you cannot get one because an annual report or franchise tax slipped. This article explains what the certificate shows, who asks for it, how to get it, what it costs, and how to restore good standing if you have lost it.</p>
 
 <h2>What is a certificate of good standing?</h2>
 <p>The certificate is a one-page statement, often with a seal and an authentication number, that says something like "the entity is duly formed under the laws of this state and is in good standing as of" a given date. It confirms two things: the business exists on the state's records, and it has met the state filing office's requirements, typically its annual report or tax and keeping a registered agent.</p>
@@ -423,7 +423,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
       "What a DUNS number is, how to get one free from Dun & Bradstreet, how long it takes, and when you need it now that SAM.gov uses the Unique Entity ID.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-invoice-the-federal-government",
       "business-credit-score",
@@ -458,7 +458,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
     content: `
 <p>A DUNS number is a free nine-digit identifier that Dun &amp; Bradstreet assigns to a business location in its commercial database. You can request one at no cost on D&amp;B's website; the free route can take up to 30 business days, and a paid expedited option is faster. Today you mainly need one for large corporate supplier portals, app store organization accounts and business credit, not for federal contracts, which switched to SAM.gov's Unique Entity ID in 2022.</p>
 
-<p>The signup process mixes the free number with paid credit products, so many owners either overpay or give up. This guide explains who needs a DUNS number, the free step-by-step route, how long it takes, and how it connects to your business credit and billing.</p>
+<p>The signup process mixes the free number with paid credit products, so many owners either overpay or give up. What follows explains who needs a DUNS number, the free step-by-step route, how long it takes, and how it connects to your business credit and billing.</p>
 
 <h2>What is a DUNS number?</h2>
 <p>D-U-N-S stands for Data Universal Numbering System. Dun &amp; Bradstreet created it in the 1960s to identify businesses in its credit reports, and it is now used worldwide by procurement teams and trade partners. Each number points to a D&amp;B record holding your legal name, address, phone, industry, year founded, employee count, ownership and payment history with suppliers.</p>
@@ -545,7 +545,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
       "What an EORI number is, who needs one to import or export, how to apply for a GB, XI or EU EORI for free, and where the EORI goes on customs invoices.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "commercial-invoice-template",
@@ -581,7 +581,7 @@ export const ENTITY_SETUP_2026_POSTS: PostDraft[] = [
     content: `
 <p>An EORI number (Economic Operators Registration and Identification number) is the identifier customs authorities in the UK and EU use to track businesses that import or export goods. If your business moves goods into or out of Great Britain, Northern Ireland or the EU, you will usually need one before your first shipment clears customs. Applying is free: UK businesses apply to HMRC and often receive a GB EORI immediately, while EU businesses apply to the customs authority of their member state.</p>
 
-<p>This guide covers who needs an EORI, GB vs XI vs EU numbers, how to apply step by step, where the number goes on your commercial invoice and customs paperwork, and the mistakes that leave parcels stuck. It is general information, not customs or legal advice; for complex supply chains, speak to a customs broker.</p>
+<p>The article below covers who needs an EORI, GB vs XI vs EU numbers, how to apply step by step, where the number goes on your commercial invoice and customs paperwork, and the mistakes that leave parcels stuck. It is general information, not customs or legal advice; for complex supply chains, speak to a customs broker.</p>
 
 <h2>What is an EORI number?</h2>
 <p>The EORI number identifies an "economic operator" in customs systems. Customs declarations, entry and exit summary declarations, and many transit and temporary storage filings require it. The European Commission's <a href="https://taxation-customs.ec.europa.eu/customs-4/customs-procedures-import-and-export-0/customs-procedures/economic-operators-registration-and-identification-number-eori_en" target="_blank" rel="noopener noreferrer">EORI guidance</a> describes it as mandatory for clearing all types of customs operations in the EU customs territory, valid with no expiry, and limited to one valid number per operator.</p>

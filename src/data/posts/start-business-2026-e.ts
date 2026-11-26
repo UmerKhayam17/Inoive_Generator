@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       "How to start a small business in 2026: 12 steps from idea and plan to LLC, EIN, licenses, bank account, taxes and your first invoice, with a cost example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-name-ideas",
       "small-business-grants",
@@ -59,9 +59,9 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a small business, validate your idea with real customers, write a simple business plan, estimate startup costs, choose a legal structure (sole proprietorship or LLC), register your name, get an EIN, obtain licenses and permits, open a business bank account, set up bookkeeping and invoicing, sort out taxes and insurance, then launch and market to your first customers.</p>
+<p>To start a small business, validate your idea with real customers, write a simple business plan, estimate startup costs, choose a legal structure (sole proprietorship or LLC), register your name, get an EIN, obtain licenses and permits, open a business bank account, set up bookkeeping and invoicing, sort out taxes and insurance, then launch and market to your first customers.</p>
 
-<p>This guide walks through how to start a small business in the United States in 12 practical steps, in the order most owners should do them. Each step links to a deeper guide, and at the end you will find guides for starting specific businesses, from cleaning and consulting to food trucks and trucking. It is general information, not legal or tax advice; rules vary by state and city.</p>
+<p>This page walks through how to start a small business in the United States in 12 practical steps, in the order most owners should do them. Each step links to a deeper guide, and at the end you will find guides for starting specific businesses, from cleaning and consulting to food trucks and trucking. It is general information, not legal or tax advice; rules vary by state and city.</p>
 
 <h2>What does it mean to start a small business?</h2>
 <p>Starting a small business means creating an organization that sells goods or services for profit, with the legal registrations, tax accounts and financial systems it needs to operate. The US Small Business Administration (SBA) generally treats most businesses with fewer than several hundred employees as small, but most new businesses start with one owner and no staff. The <a href="https://www.sba.gov/business-guide/10-steps-start-your-business">SBA's 10 steps to start your business</a> is a useful official checklist; the steps below follow a similar order with more practical detail on money and billing.</p>
@@ -204,7 +204,7 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       "How to start an online store in 2026: choose a platform, compare Shopify and Etsy fees, handle sales tax and shipping, price products and invoice B2B orders.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-dropshipping-business",
       "ecommerce-invoice-shopify-woocommerce",
@@ -246,9 +246,9 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start an online store, pick a product and test demand, choose a selling platform (your own store on Shopify, WooCommerce or Squarespace, or a marketplace like Etsy or Amazon), register your business and a sales tax permit, set up payments and shipping, price products to cover all fees, then launch with focused marketing.</p>
+<p>To start an online store, pick a product and test demand, choose a selling platform (your own store on Shopify, WooCommerce or Squarespace, or a marketplace like Etsy or Amazon), register your business and a sales tax permit, set up payments and shipping, price products to cover all fees, then launch with focused marketing.</p>
 
-<p>Starting an online store is one of the lowest-cost ways to start a product business, but fees, shipping and sales tax quietly eat margins if you do not plan for them. This guide covers platform choices and costs, the legal and tax setup, a profit-per-order example and when you need invoices as well as order receipts. For general setup steps that apply to any business, see our pillar guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a>.</p>
+<p>Starting an online store is one of the lowest-cost ways to start a product business, but fees, shipping and sales tax quietly eat margins if you do not plan for them. This post covers platform choices and costs, the legal and tax setup, a profit-per-order example and when you need invoices as well as order receipts. For general setup steps that apply to any business, see our pillar guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a>.</p>
 
 <h2>What is an online store?</h2>
 <p>An online store (or e-commerce store) is a business that sells products to customers through a website or online marketplace, takes payment online and ships or delivers the goods. It can sell physical products, digital downloads or both. Models include holding your own inventory, print on demand, dropshipping and selling handmade goods you produce yourself.</p>
@@ -389,7 +389,7 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       "How to start a car detailing business: mobile vs shop costs, equipment list, licenses, insurance, pricing per vehicle size and how to invoice detailing jobs.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "auto-repair-estimate-template",
       "how-to-start-a-car-wash-business",
@@ -400,7 +400,7 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
     faqs: [
       {
         q: "How much does it cost to start a car detailing business?",
-        a: "A basic mobile detailing setup using a vehicle you already own can start for a few thousand dollars in equipment, chemicals, insurance and registration. Adding a trailer or van with a water tank, generator and pressure washer raises the cost considerably, and leasing a shop adds rent and build-out. The figures in this guide are illustrative, so price your own list from supplier quotes and local insurance brokers.",
+        a: "A basic mobile detailing setup using a vehicle you already own can start for a few thousand dollars in equipment, chemicals, insurance and registration. Adding a trailer or van with a water tank, generator and pressure washer raises the cost considerably, and leasing a shop adds rent and build-out. The figures in this article are illustrative, so price your own list from supplier quotes and local insurance brokers.",
       },
       {
         q: "Do I need a license to start a car detailing business?",
@@ -432,9 +432,9 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a car detailing business, choose mobile or shop-based service, buy core equipment and chemicals, register the business and get a local business license, buy general liability and garagekeepers insurance, set package prices by vehicle size, then market locally and invoice every job with clear line items for add-ons.</p>
+<p>To start a car detailing business, choose mobile or shop-based service, buy core equipment and chemicals, register the business and get a local business license, buy general liability and garagekeepers insurance, set package prices by vehicle size, then market locally and invoice every job with clear line items for add-ons.</p>
 
-<p>Car detailing is a practical service business with modest startup costs, repeat customers and room to grow into high-value services like paint correction and ceramic coatings. This guide covers costs, licenses, insurance, pricing, a worked revenue example and how to invoice. For the general registration and tax steps, see our pillar guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a>.</p>
+<p>Car detailing is a practical service business with modest startup costs, repeat customers and room to grow into high-value services like paint correction and ceramic coatings. This page covers costs, licenses, insurance, pricing, a worked revenue example and how to invoice. For the general registration and tax steps, see our pillar guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a>.</p>
 
 <h2>What does a car detailing business do?</h2>
 <p>A car detailing business cleans, restores and protects vehicles beyond a standard car wash. Typical services include hand washing and drying, clay bar decontamination, polishing, waxing or sealant, interior vacuuming and shampooing, leather cleaning and conditioning, engine bay cleaning, headlight restoration, odor removal, paint correction and ceramic coating. Customers include private car owners, dealerships, fleet operators, rental companies and people preparing cars for sale.</p>
@@ -586,7 +586,7 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       "How to start a vending machine business: machine costs, finding locations, commission agreements, sales tax on vending, profit per machine and invoicing hosts.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-start-a-small-business", "sales-tax-by-state", "startup-costs"],
     faqs: [
       {
@@ -623,9 +623,9 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a vending machine business, register the business and a sales tax permit, research products and locations, buy reliable machines with card readers, sign placement agreements with location owners (often with a commission on sales), stock and restock on an efficient route, and track sales and tax per machine.</p>
+<p>To start a vending machine business, register the business and a sales tax permit, research products and locations, buy reliable machines with card readers, sign placement agreements with location owners (often with a commission on sales), stock and restock on an efficient route, and track sales and tax per machine.</p>
 
-<p>Vending is attractive because machines sell while you sleep, but profit depends almost entirely on location, product mix and how efficiently you restock. This guide covers startup costs, locations, commission agreements, sales tax on vending, profit per machine with a worked example and how to invoice location hosts. For general business setup, see our pillar guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a>.</p>
+<p>Vending is attractive because machines sell while you sleep, but profit depends almost entirely on location, product mix and how efficiently you restock. This page covers startup costs, locations, commission agreements, sales tax on vending, profit per machine with a worked example and how to invoice location hosts. For general business setup, see our pillar guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a>.</p>
 
 <h2>What is a vending machine business?</h2>
 <p>A vending machine business owns or leases machines placed in host locations such as offices, factories, gyms, apartment buildings, hotels, schools and auto shops. The operator buys products wholesale, stocks the machines, collects cash and card revenue, maintains the machines and may pay the location a commission. Common machine types include snack, soda and cold drink, combo (snack and drink), fresh food, coffee and specialty machines.</p>
@@ -778,7 +778,7 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       "How to start a trucking business in 2026: USDOT number, operating authority, BOC-3, UCR, IRP, IFTA, insurance, startup costs, cost per mile and invoicing.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "trucking-invoice-template",
       "freight-broker-invoice-template",
@@ -819,9 +819,9 @@ export const START_BUSINESS_2026_E_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a trucking business, form a business entity and get an EIN, obtain a USDOT number and interstate operating authority from FMCSA, file a BOC-3, buy the required insurance, register for UCR, IRP plates and IFTA, set up drug and alcohol testing and an ELD, then find loads and invoice with the bill of lading and rate confirmation.</p>
+<p>To start a trucking business, form a business entity and get an EIN, obtain a USDOT number and interstate operating authority from FMCSA, file a BOC-3, buy the required insurance, register for UCR, IRP plates and IFTA, set up drug and alcohol testing and an ELD, then find loads and invoice with the bill of lading and rate confirmation.</p>
 
-<p>Trucking is one of the more regulated small businesses to start, with federal registration, insurance minimums, fuel tax reporting and safety rules. It also has thin margins: the NYU Stern January 2026 industry data puts the average trucking net margin under 4%. This guide walks through the registrations in order, typical costs, a cost-per-mile example and how to invoice freight. Requirements were changing in 2026 as FMCSA moved to its new Motus registration system, so confirm each step on <a href="https://www.fmcsa.dot.gov/registration">FMCSA's registration pages</a>. For general business setup, see our guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a>.</p>
+<p>Trucking is one of the more regulated small businesses to start, with federal registration, insurance minimums, fuel tax reporting and safety rules. It also has thin margins: the NYU Stern January 2026 industry data puts the average trucking net margin under 4%. What follows walks through the registrations in order, typical costs, a cost-per-mile example and how to invoice freight. Requirements were changing in 2026 as FMCSA moved to its new Motus registration system, so confirm each step on <a href="https://www.fmcsa.dot.gov/registration">FMCSA's registration pages</a>. For general business setup, see our guide on <a href="/blog/how-to-start-a-small-business">how to start a small business</a>.</p>
 
 <h2>What is a trucking business?</h2>
 <p>A trucking business moves freight for shippers in exchange for payment. Small operators are usually owner-operators (one truck, the owner drives) or small fleets. A for-hire carrier hauls other people's goods, while a private carrier hauls its own goods. Business models include running under your own authority, leasing onto a larger carrier, specializing in a trailer type (dry van, reefer, flatbed, hotshot, box truck) and working with brokers or direct shippers.</p>

@@ -8,7 +8,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       "How to write a time and materials invoice: labor hours, materials, markup and not-to-exceed caps, with a worked example, template layout and common mistakes.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "fixed-price-vs-time-and-materials",
       "labor-and-materials-invoice",
@@ -49,9 +49,9 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A time and materials invoice bills a client for the actual hours worked at agreed hourly rates plus the actual cost of materials used, often with a stated markup. It lists labor and materials as separate lines, ties hours to dates and workers, and usually shows progress against a not-to-exceed (NTE) cap set in the contract.</p>
+<p>A time and materials invoice bills a client for the actual hours worked at agreed hourly rates plus the actual cost of materials used, often with a stated markup. It lists labor and materials as separate lines, ties hours to dates and workers, and usually shows progress against a not-to-exceed (NTE) cap set in the contract.</p>
 
-<p>Time and materials (T&amp;M) billing is common in construction, repair, IT services and consulting, anywhere the full scope is hard to know before the work starts. The client gets flexibility, and you avoid losing money when a job turns out bigger than it looked. The trade-off is that a time and materials invoice has to be detailed enough for the client to check every hour and every part. This guide covers what to include, how not-to-exceed caps work, a worked example with real numbers and the mistakes that cause disputes.</p>
+<p>Time and materials (T&amp;M) billing is common in construction, repair, IT services and consulting, anywhere the full scope is hard to know before the work starts. The client gets flexibility, and you avoid losing money when a job turns out bigger than it looked. The trade-off is that a time and materials invoice has to be detailed enough for the client to check every hour and every part. This article covers what to include, how not-to-exceed caps work, a worked example with real numbers and the mistakes that cause disputes.</p>
 
 <h2>What is a time and materials invoice?</h2>
 <p>A time and materials invoice is a bill issued under a T&amp;M contract or work order. Instead of charging one agreed price for the whole job, you charge for two things:</p>
@@ -192,7 +192,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       "How to invoice for overtime as a contractor or freelancer: when you can charge 1.5x, how it differs from employee overtime, invoice wording and an example.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["time-and-materials-invoice", "how-to-invoice-for-hourly-work", "rush-fee"],
     faqs: [
       {
@@ -229,9 +229,9 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To invoice for overtime, bill the extra hours on a separate line at the overtime rate your contract or rate sheet allows (commonly 1.5x your regular rate), show the date, hours and reason, and make sure the client approved after-hours or extended work in advance. Independent contractors have no legal right to overtime; it comes from the contract.</p>
+<p>To invoice for overtime, bill the extra hours on a separate line at the overtime rate your contract or rate sheet allows (commonly 1.5x your regular rate), show the date, hours and reason, and make sure the client approved after-hours or extended work in advance. Independent contractors have no legal right to overtime; it comes from the contract.</p>
 
-<p>Overtime billing confuses many contractors and freelancers because the word means two different things. For employees, overtime is a legal requirement under wage law. For a business invoicing a client, overtime is a pricing choice you agree on in the contract. This guide explains the difference, how to set an overtime rate, how to show it on an invoice and a worked example with real numbers.</p>
+<p>Overtime billing confuses many contractors and freelancers because the word means two different things. For employees, overtime is a legal requirement under wage law. For a business invoicing a client, overtime is a pricing choice you agree on in the contract. This article explains the difference, how to set an overtime rate, how to show it on an invoice and a worked example with real numbers.</p>
 
 <h2>What does overtime mean on an invoice?</h2>
 <p>On an invoice, overtime is a premium hourly rate for work performed outside normal hours: beyond a set number of hours per day or week, at night, on weekends or on holidays. It is usually expressed as a multiplier of your regular billing rate:</p>
@@ -369,7 +369,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       "Materials markup explained: typical percentages for contractors, the markup formula, markup vs margin, whether to disclose it and how to show it on an invoice.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "keystone-pricing",
       "furniture-maker-invoice-template",
@@ -412,9 +412,9 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Materials markup is the percentage a business adds to the cost of materials before billing the customer. The formula is selling price = cost x (1 + markup %). Contractors commonly use markups somewhere in the 10 to 50 percent range, with lower rates on expensive items, and should disclose markup when the contract bills materials separately.</p>
+<p>Materials markup is the percentage a business adds to the cost of materials before billing the customer. The formula is selling price = cost x (1 + markup %). Contractors commonly use markups somewhere in the 10 to 50 percent range, with lower rates on expensive items, and should disclose markup when the contract bills materials separately.</p>
 
-<p>Every contractor who buys parts and supplies for a job has to decide what to charge for them. Billing materials at cost means your time spent sourcing, collecting and standing behind those materials goes unpaid. Charging too much makes your quotes uncompetitive and can damage trust if the client sees the receipts. This guide explains the materials markup formula, what typical markups look like, how markup differs from margin, when to disclose it and how to show it on an invoice.</p>
+<p>Every contractor who buys parts and supplies for a job has to decide what to charge for them. Billing materials at cost means your time spent sourcing, collecting and standing behind those materials goes unpaid. Charging too much makes your quotes uncompetitive and can damage trust if the client sees the receipts. This article explains the materials markup formula, what typical markups look like, how markup differs from margin, when to disclose it and how to show it on an invoice.</p>
 
 <h2>What is materials markup?</h2>
 <p>Materials markup is the amount added to your cost of materials to arrive at the price you charge. It is usually expressed as a percentage of cost. If drywall costs you $400 and you bill $480, your markup is $80, or 20 percent.</p>
@@ -547,7 +547,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       "What to do when a customer overpaid an invoice: refund or credit, how to record it, journal entries, a sample email and mistakes that cause headaches.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["refund-invoice", "duplicate-invoice-payments", "credit-note-guide", "accounts-receivable-guide"],
     faqs: [
       {
@@ -584,9 +584,9 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> If a customer overpaid an invoice, apply the payment up to the amount due, record the excess as a customer credit (a liability, not income), tell the customer, and either refund it to the original payment method or, with their agreement, apply it to a future invoice. Keep a written record of whichever option you choose.</p>
+<p>If a customer overpaid an invoice, apply the payment up to the amount due, record the excess as a customer credit (a liability, not income), tell the customer, and either refund it to the original payment method or, with their agreement, apply it to a future invoice. Keep a written record of whichever option you choose.</p>
 
-<p>Overpayments happen more often than most small businesses expect: a client pays an invoice twice, pays the original amount after you issued a discount, adds tax that was already included, or simply types the wrong number. The money is not yours to keep, but how you handle it affects your books, your cash flow and the relationship. This guide covers the causes, the refund vs credit decision, the accounting entries and a sample email.</p>
+<p>Overpayments happen more often than most small businesses expect: a client pays an invoice twice, pays the original amount after you issued a discount, adds tax that was already included, or simply types the wrong number. The money is not yours to keep, but how you handle it affects your books, your cash flow and the relationship. What follows covers the causes, the refund vs credit decision, the accounting entries and a sample email.</p>
 
 <h2>What is a customer overpayment?</h2>
 <p>A customer overpayment is any payment received that is larger than the balance owed on an invoice or account. The excess is a <strong>credit balance</strong> in the customer's account. On your balance sheet it is a liability (you owe the customer), not revenue. It turns into revenue only when it is applied against a future sale.</p>
@@ -699,7 +699,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
 <li><strong>Marking the invoice "overpaid"</strong> and leaving it open, which confuses <a href="/blog/accounts-receivable-aging-report">aging reports</a>.</li>
 </ul>
 <p>Overpayments usually start with an unclear invoice. Showing deposits, prior payments and whether tax is included on every bill prevents many of them. See also <a href="/blog/partial-payment-invoice">partial payment invoices</a> for showing amounts already paid.</p>
-<p>This guide is general information, not accounting or legal advice. Unclaimed property and refund rules vary by state and country.</p>
+<p>The article below is general information, not accounting or legal advice. Unclaimed property and refund rules vary by state and country.</p>
 
 <h2>How to prevent overpayments</h2>
 <ul>
@@ -720,7 +720,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       "Split billing explained: how to split an invoice between multiple payers by percentage or line item, with examples, a layout and tips to avoid disputes.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["partial-payment-invoice", "invoice-numbering-system", "customer-overpayment"],
     faqs: [
       {
@@ -757,9 +757,9 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Split billing means dividing the cost of one job or purchase between two or more payers, by percentage, fixed amount or line item. The cleanest method is to issue each payer a separate invoice for their share, with its own number, that references the shared job and the full total so each party can verify the split.</p>
+<p>Split billing means dividing the cost of one job or purchase between two or more payers, by percentage, fixed amount or line item. The cleanest method is to issue each payer a separate invoice for their share, with its own number, that references the shared job and the full total so each party can verify the split.</p>
 
-<p>Split billing comes up whenever more than one person or organization is paying for the same work: business partners sharing a service, roommates splitting a repair, an employer and employee splitting training, two departments sharing a consultant, or co-owners of a property. Done well, everyone knows what they owe. Done badly, payments get mixed up, someone underpays and you end up chasing the gap. This guide covers the methods, a worked example and the terms that prevent disputes.</p>
+<p>Split billing comes up whenever more than one person or organization is paying for the same work: business partners sharing a service, roommates splitting a repair, an employer and employee splitting training, two departments sharing a consultant, or co-owners of a property. Done well, everyone knows what they owe. Done badly, payments get mixed up, someone underpays and you end up chasing the gap. This post covers the methods, a worked example and the terms that prevent disputes.</p>
 
 <h2>What is split billing?</h2>
 <p>Split billing (also called a split invoice or shared billing) is an invoicing arrangement where the total for a job is divided among multiple payers, each responsible for a defined portion. It differs from:</p>
@@ -768,7 +768,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
 <li><strong>Progress billing:</strong> one payer, billed as work reaches milestones. See <a href="/blog/progress-billing">progress billing</a>.</li>
 <li><strong>Partial payments:</strong> one payer paying part of an invoice now and part later. See <a href="/blog/partial-payment-invoice">partial payment invoices</a>.</li>
 </ul>
-<p>In healthcare and telecom the term has more specific meanings (for example, splitting between insurance plans and patients, or between business and personal phone use). This guide focuses on general business invoicing.</p>
+<p>In healthcare and telecom the term has more specific meanings (for example, splitting between insurance plans and patients, or between business and personal phone use). This article focuses on general business invoicing.</p>
 
 <h2>How can you split an invoice? Four methods</h2>
 <table>
@@ -856,7 +856,7 @@ export const INVOICING_BASICS_2026_G_POSTS: PostDraft[] = [
 <tr><td>Medical and therapy</td><td>Insurer and patient</td><td>Payer rules, copays and deductibles</td></tr>
 </tbody>
 </table>
-<p>Healthcare is the exception to most of this guide, because payer contracts and coding rules decide the split. If you bill patients directly, the <a href="/blog/medical-invoice-template">medical invoice template</a> covers patient-facing invoices.</p>
+<p>Healthcare is the exception to most of this article, because payer contracts and coding rules decide the split. If you bill patients directly, the <a href="/blog/medical-invoice-template">medical invoice template</a> covers patient-facing invoices.</p>
 
 <h2>Sample split billing agreement wording</h2>
 <p>A short paragraph in the quote or contract avoids most disputes. You can adapt this:</p>

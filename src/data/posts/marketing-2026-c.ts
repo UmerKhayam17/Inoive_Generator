@@ -8,7 +8,7 @@ export const MARKETING_2026_C_POSTS: PostDraft[] = [
       "Free photo release form template guide: the clauses to include, commercial vs editorial use, releases for minors, revocation, and how to tie consent to your invoice.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "photography-invoice-template",
@@ -44,7 +44,7 @@ export const MARKETING_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>A photo release form is a short signed document in which a person gives you permission to photograph them and use those images in specific ways, such as on your website, in ads or in social posts. If you plan to use a recognizable person's image to promote a business, product or service, you should have one on file. The form protects you against privacy and right-of-publicity claims and tells the subject exactly what they agreed to.</p>
 
-<p>Photographers, salons, gyms, contractors who show finished jobs, event planners and marketing agencies all need photo consent at some point. This guide explains what a release must contain, gives you a template structure you can copy, covers minors and property, and shows how to connect the release to your quote and invoice so the paperwork matches. It is general information, not legal advice; for high-stakes campaigns ask a lawyer in your state.</p>
+<p>Photographers, salons, gyms, contractors who show finished jobs, event planners and marketing agencies all need photo consent at some point. This page explains what a release must contain, gives you a template structure you can copy, covers minors and property, and shows how to connect the release to your quote and invoice so the paperwork matches. It is general information, not legal advice; for high-stakes campaigns ask a lawyer in your state.</p>
 
 <h2>When do you need a photo release form?</h2>
 <p>In the US there is no single federal law. Most states recognize a right of publicity or misappropriation claim: using someone's name or likeness for commercial advantage without consent. The key question is how the image will be used, not just whether someone is in the frame.</p>
@@ -146,7 +146,7 @@ Session: [Date], [location], [description, for example "Spring product shoot"]</
       "Instagram for small business in 2026: set up a business account, what to post, Reels vs carousels, getting local customers, and turning DMs into paid invoices.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "email-marketing-small-business",
       "google-business-profile",
@@ -300,7 +300,7 @@ Session: [Date], [location], [description, for example "Spring product shoot"]</
       "How much Facebook ads cost in 2026: average CPC, cost per lead and CPM benchmarks, how Meta's auction sets prices, sample small business budgets and ROI math.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-acquisition-cost",
       "marketing-agency-invoice-template",
@@ -335,7 +335,7 @@ Session: [Date], [location], [description, for example "Spring product shoot"]</
     content: `
 <p>Facebook ads cost what you decide to spend, but the price you pay per result is set by an auction. In 2026, WordStream by LocaliQ's benchmarks put the average cost per click for traffic campaigns at about $0.60 and the average cost per lead for lead campaigns at about $27, with big differences by industry. Most small businesses test with $10 to $50 a day per campaign and judge success by cost per paying customer, not cost per click.</p>
 
-<p>This guide explains how Meta prices ads, gives the latest benchmark numbers, shows sample budgets for small businesses, and walks through the math that tells you whether your ads are profitable. Facebook and Instagram ads are bought through the same Meta Ads Manager, so everything here applies to both.</p>
+<p>This post explains how Meta prices ads, gives the latest benchmark numbers, shows sample budgets for small businesses, and walks through the math that tells you whether your ads are profitable. Facebook and Instagram ads are bought through the same Meta Ads Manager, so everything here applies to both.</p>
 
 <h2>How much do Facebook ads cost in 2026? Benchmarks</h2>
 <p>The most widely cited dataset is the annual WordStream by LocaliQ Facebook ads benchmark report, summarized in <a href="https://blog.coupler.io/facebook-ads-statistics/" target="_blank" rel="noopener noreferrer">this roundup of 2026 Facebook ads statistics</a>. Averages for 2026:</p>
@@ -450,7 +450,7 @@ Session: [Date], [location], [description, for example "Spring product shoot"]</
       "Google Ads cost in 2026: average CPC $5.42 and cost per lead $66.69, figures by industry, how budgets and billing work, sample budgets and ROI math for small business.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "customer-acquisition-cost",
       "seo-pricing",
@@ -485,7 +485,7 @@ Session: [Date], [location], [description, for example "Spring product shoot"]</
     content: `
 <p>Google Ads cost depends on your industry, keywords and location, but 2026 benchmarks give a useful starting point: an average cost per click of $5.42 and an average cost per lead of $66.69 across US search campaigns. A small local business typically spends a few hundred to a few thousand dollars a month, and the only number that really matters is cost per paying customer compared with what that customer is worth.</p>
 
-<p>This guide covers the latest benchmarks by industry, how Google's auction and billing work, sample budgets, a worked profitability example, and the practical steps that lower costs. It focuses on search ads, the format most service businesses start with, with a note on Local Services Ads.</p>
+<p>This article covers the latest benchmarks by industry, how Google's auction and billing work, sample budgets, a worked profitability example, and the practical steps that lower costs. It focuses on search ads, the format most service businesses start with, with a note on Local Services Ads.</p>
 
 <h2>How much does Google Ads cost in 2026?</h2>
 <p>LocaliQ's 2026 Search Advertising Benchmarks, published with WordStream, are based on more than 13,000 US search campaigns running from April 2025 through March 2026. The all-industry averages were a 6.64% click-through rate, an 8.18% conversion rate, a $5.42 cost per click and a $66.69 cost per lead. Notably, average cost per lead fell for the first time in five years. A summary of the industry figures is in <a href="https://hawky.ai/blog/google-ads-benchmarks" target="_blank" rel="noopener noreferrer">this 2026 Google Ads benchmarks breakdown</a>.</p>
@@ -604,7 +604,7 @@ Session: [Date], [location], [description, for example "Spring product shoot"]</
       "A case study template for freelancers and agencies: the structure, interview questions, how to show results with numbers, client permission and FTC rules on claims.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freelance-portfolio",
       "testimonial-request-email",

@@ -9,7 +9,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "UAE",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "uae-vat-registration",
       "bahrain-vat-invoice-requirements",
@@ -57,9 +57,9 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A TRN number in the UAE is the 15-digit Tax Registration Number the Federal Tax Authority issues when you register for VAT on EmaraTax. Registration is mandatory above AED 375,000 of taxable supplies and imports in 12 months and voluntary from AED 187,500. Verify any TRN on the FTA website and show it on every tax invoice.</p>
+<p>A TRN number in the UAE is the 15-digit Tax Registration Number the Federal Tax Authority issues when you register for VAT on EmaraTax. Registration is mandatory above AED 375,000 of taxable supplies and imports in 12 months and voluntary from AED 187,500. Verify any TRN on the FTA website and show it on every tax invoice.</p>
 
-<p>If you sell to businesses in the Emirates, sooner or later a client will ask for your TRN, or reject an invoice because it is missing. This guide explains what the TRN number in the UAE is, who needs one, how to apply on EmaraTax, how to check a supplier's number, and exactly where it belongs on a tax invoice. A worked example shows the VAT arithmetic, and a checklist at the end helps you avoid the usual rejections.</p>
+<p>If you sell to businesses in the Emirates, sooner or later a client will ask for your TRN, or reject an invoice because it is missing. This page explains what the TRN number in the UAE is, who needs one, how to apply on EmaraTax, how to check a supplier's number, and exactly where it belongs on a tax invoice. A worked example shows the VAT arithmetic, and a checklist at the end helps you avoid the usual rejections.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Thresholds, penalties and portal screens change, so confirm the current rules on the <a href="https://tax.gov.ae/en/" target="_blank" rel="noopener noreferrer">Federal Tax Authority website</a> or with a UAE tax agent before you rely on them.</p>
 
@@ -179,7 +179,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "UAE",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "uae-freelance-permit",
       "trn-number-uae",
@@ -225,9 +225,9 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> UAE corporate tax for freelancers applies only when business turnover exceeds AED 1 million in a calendar year. You then register on EmaraTax by 31 March of the following year, pay 0% on taxable income up to AED 375,000 and 9% above it, and file within nine months of year end. Small business relief may apply through 2026.</p>
+<p>UAE corporate tax for freelancers applies only when business turnover exceeds AED 1 million in a calendar year. You then register on EmaraTax by 31 March of the following year, pay 0% on taxable income up to AED 375,000 and 9% above it, and file within nine months of year end. Small business relief may apply through 2026.</p>
 
-<p>Since Corporate Tax arrived in the UAE, freelancers have been asking the same question: does a tax designed for companies apply to someone working on a freelance permit? The short version is that most freelancers fall outside it, but successful ones can cross the line without noticing. This guide explains how UAE corporate tax for freelancers works, how to count your turnover, when to register, how the 0% and 9% bands apply, and how small business relief fits in, with a worked example and a checklist.</p>
+<p>Since Corporate Tax arrived in the UAE, freelancers have been asking the same question: does a tax designed for companies apply to someone working on a freelance permit? The short version is that most freelancers fall outside it, but successful ones can cross the line without noticing. This article explains how UAE corporate tax for freelancers works, how to count your turnover, when to register, how the 0% and 9% bands apply, and how small business relief fits in, with a worked example and a checklist.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Corporate Tax rules for natural persons are set out in Federal Decree-Law No. 47 of 2022, Cabinet Decision No. 49 of 2023 and FTA decisions that can change. Check the <a href="https://tax.gov.ae/en/taxes/corporate.tax.aspx" target="_blank" rel="noopener noreferrer">FTA Corporate Tax pages</a> or a registered tax agent before you act.</p>
 
@@ -319,7 +319,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
 <li>Keep records for the period the law requires (generally seven years)</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Testing profit instead of turnover.</strong> The AED 1 million test uses gross business turnover.</li>
 <li><strong>Ignoring foreign income.</strong> Overseas clients count for a UAE-resident freelancer.</li>
@@ -342,7 +342,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "India",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "lut-under-gst",
       "income-tax-act-2025-india",
@@ -390,9 +390,9 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> GST registration in India is required once aggregate turnover exceeds Rs 40 lakh for goods suppliers or Rs 20 lakh for service providers in most states, with lower limits in some special category states. Some businesses must register regardless of turnover. You apply free on the GST portal using form GST REG-01.</p>
+<p>GST registration in India is required once aggregate turnover exceeds Rs 40 lakh for goods suppliers or Rs 20 lakh for service providers in most states, with lower limits in some special category states. Some businesses must register regardless of turnover. You apply free on the GST portal using form GST REG-01.</p>
 
-<p>Registering for GST changes how you invoice, price and file. Once you have a GSTIN, you charge GST on taxable supplies, issue tax invoices, file returns and can claim input tax credit on purchases. This guide explains when GST registration becomes mandatory, how aggregate turnover is measured, who must register anyway, the documents you need, and the REG-01 process step by step, with a worked example, a checklist and the mistakes that slow applications down.</p>
+<p>Registering for GST changes how you invoice, price and file. Once you have a GSTIN, you charge GST on taxable supplies, issue tax invoices, file returns and can claim input tax credit on purchases. The article below explains when GST registration becomes mandatory, how aggregate turnover is measured, who must register anyway, the documents you need, and the REG-01 process step by step, with a worked example, a checklist and the mistakes that slow applications down.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Thresholds, state options and portal steps are set by GST law and notifications that change. Confirm the current position on the official <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST portal</a> or with a chartered accountant before you apply.</p>
 
@@ -503,7 +503,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "India",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["india-e-invoice-limit", "gst-invoice-guide", "delivery-challan-format"],
     faqs: [
       {
@@ -544,9 +544,9 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An e-way bill is an electronic document generated on the official GST portal before goods worth more than Rs 50,000 are moved by vehicle. Part A holds invoice and consignment details; Part B holds vehicle or transporter details. Validity is one day per 200 km for normal cargo, and IRN-registered invoices can generate one directly.</p>
+<p>An e-way bill is an electronic document generated on the official GST portal before goods worth more than Rs 50,000 are moved by vehicle. Part A holds invoice and consignment details; Part B holds vehicle or transporter details. Validity is one day per 200 km for normal cargo, and IRN-registered invoices can generate one directly.</p>
 
-<p>If you sell, ship or move goods in India, the e-way bill sits between your invoice and the truck. Without a valid one, goods can be stopped and detained at a checkpoint even when your tax invoice is perfect. This guide explains when one is required, who generates it, what Part A and Part B contain, how validity is calculated, what changed in 2025, and how it connects to e-invoicing. A worked example and a checklist follow.</p>
+<p>If you sell, ship or move goods in India, the e-way bill sits between your invoice and the truck. Without a valid one, goods can be stopped and detained at a checkpoint even when your tax invoice is perfect. The article below explains when one is required, who generates it, what Part A and Part B contain, how validity is calculated, what changed in 2025, and how it connects to e-invoicing. A worked example and a checklist follow.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. These rules sit in Rule 138 of the CGST Rules and in state notifications that change. Check the official <a href="https://ewaybillgst.gov.in/" target="_blank" rel="noopener noreferrer">e-way bill portal</a> and its advisories before you rely on any figure here.</p>
 
@@ -659,7 +659,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "Pakistan",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-filer-pakistan",
       "income-tax-return-pakistan-iris",
@@ -702,9 +702,9 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To get an NTN number in Pakistan, register free on FBR's IRIS portal or the Tax Asaan app: choose registration for an unregistered person, verify your CNIC, mobile and email, then complete Form 181. For individuals, the NTN is the 13-digit CNIC. An NTN makes you registered, not a filer; you still file returns.</p>
+<p>To get an NTN number in Pakistan, register free on FBR's IRIS portal or the Tax Asaan app: choose registration for an unregistered person, verify your CNIC, mobile and email, then complete Form 181. For individuals, the NTN is the 13-digit CNIC. An NTN makes you registered, not a filer; you still file returns.</p>
 
-<p>A National Tax Number (NTN) is the first thing a bank, client or marketplace in Pakistan asks for when money starts moving. Without one you cannot file an income tax return, you pay higher withholding tax as a non-filer, and many companies will not process your invoices. This guide explains how to get an NTN number in Pakistan online through IRIS, which documents you need, how the process differs for individuals, AOPs and companies, how to verify an NTN, and what to do after registration.</p>
+<p>A National Tax Number (NTN) is the first thing a bank, client or marketplace in Pakistan asks for when money starts moving. Without one you cannot file an income tax return, you pay higher withholding tax as a non-filer, and many companies will not process your invoices. This article explains how to get an NTN number in Pakistan online through IRIS, which documents you need, how the process differs for individuals, AOPs and companies, how to verify an NTN, and what to do after registration.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. FBR updates IRIS screens, forms and requirements regularly. Check the official <a href="https://iris.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">IRIS portal</a> and the <a href="https://www.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">FBR website</a>, or speak to a tax practitioner, for your situation.</p>
 
@@ -801,7 +801,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
 <li>Calendar reminder for the annual income tax return</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Using someone else's mobile number.</strong> Registration codes and notices go to that number; use a SIM in your own name.</li>
 <li><strong>Thinking an NTN makes you a filer.</strong> You must file the return to get on the ATL.</li>
@@ -820,7 +820,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "Pakistan",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "pra-sales-tax-on-services",
       "sales-tax-invoice-pakistan",
@@ -862,9 +862,9 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> STRN registration in Pakistan is done online through FBR's IRIS portal using Form 14(1), after you have an NTN. You upload bank, premises and utility meter details, then complete NADRA biometric verification within 30 days. Manufacturers, importers, wholesalers and Tier-1 retailers generally must register; services are taxed by provincial authorities.</p>
+<p>STRN registration in Pakistan is done online through FBR's IRIS portal using Form 14(1), after you have an NTN. You upload bank, premises and utility meter details, then complete NADRA biometric verification within 30 days. Manufacturers, importers, wholesalers and Tier-1 retailers generally must register; services are taxed by provincial authorities.</p>
 
-<p>Once your business sells goods at scale, customers will start asking for your STRN. Registered buyers need it to claim input tax, and many will not pay invoices from suppliers that are not on the sales tax Active Taxpayer List. This guide explains what an STRN is, who must register, the documents FBR asks for, the IRIS steps, NADRA biometric verification, and how provincial sales tax on services fits in. It closes with a worked example, a checklist and common mistakes.</p>
+<p>Once your business sells goods at scale, customers will start asking for your STRN. Registered buyers need it to claim input tax, and many will not pay invoices from suppliers that are not on the sales tax Active Taxpayer List. This page explains what an STRN is, who must register, the documents FBR asks for, the IRIS steps, NADRA biometric verification, and how provincial sales tax on services fits in. It closes with a worked example, a checklist and common mistakes.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Sales tax registration rules are tightened often, especially after each Finance Act. Check FBR's <a href="https://www.fbr.gov.pk/categ/register-sales-tax/51149/50848/101152" target="_blank" rel="noopener noreferrer">sales tax registration page</a> or a tax practitioner before you apply.</p>
 
@@ -961,7 +961,7 @@ export const TAX_ASIA_ME_2026_POSTS: PostDraft[] = [
 <li>Invoice template updated with your STRN, and monthly return dates in your calendar</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Charging sales tax before registration.</strong> Without an active STRN you should not charge sales tax or issue a sales tax invoice.</li>
 <li><strong>Missing the biometric deadline.</strong> Falling off the ATL can cost you registered customers.</li>

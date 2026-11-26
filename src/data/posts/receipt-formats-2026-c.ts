@@ -8,7 +8,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Membership fee receipt template for gyms, clubs and associations: required fields, joining vs renewal fees, a worked sample and nonprofit receipt rules.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["gym-membership-invoice-template", "receipt-voucher-format", "donation-receipt-template"],
     faqs: [
       {
@@ -141,7 +141,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
 <h2>Receipt, voucher or statement?</h2>
 <p>Small associations that keep manual books often record each collection with a receipt voucher in the cash book. Our guide to the <a href="/blog/receipt-voucher-format">receipt voucher format</a> shows the accounting entry behind a membership receipt. Clubs that take cash at the front desk often use a numbered <a href="/blog/receipt-book">receipt book</a> with carbon copies, so every collection is traceable even before it reaches the books. Members who prefer one document a year can receive an annual statement that lists each payment, date and reference.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>No period dates.</strong> Always print the start and end of the membership.</li>
 <li><strong>Membership number missing.</strong> It is the fastest way to find the member in your register.</li>
@@ -161,7 +161,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Delivery receipt format that works as proof of delivery: required fields, a signed sample, how to record shortages and damage, and digital POD tips.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["delivery-note-template", "goods-received-note", "delivery-challan-format"],
     faqs: [
       {
@@ -186,7 +186,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>"We never received it" is one of the most expensive sentences in business. The answer is a signed <strong>delivery receipt</strong>, sometimes called a proof of delivery or POD: a short document the receiver signs to confirm what arrived, when, and in what condition. This guide gives you a practical delivery receipt format, a filled sample including a shortage, and the rules that make a POD stand up in a dispute.</p>
+<p>"We never received it" is one of the most expensive sentences in business. The answer is a signed <strong>delivery receipt</strong>, sometimes called a proof of delivery or POD: a short document the receiver signs to confirm what arrived, when, and in what condition. The article below gives you a practical delivery receipt format, a filled sample including a shortage, and the rules that make a POD stand up in a dispute.</p>
 
 <h2>Delivery receipt vs related documents</h2>
 <p>Several documents move with goods, and they are easy to confuse:</p>
@@ -311,7 +311,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
 <h3>Logistics and freight</h3>
 <p>Freight deliveries often use the carrier's own consignment note or bill of lading as POD. A short delivery receipt referencing the consignment number is still useful for your own records; our <a href="/blog/delivery-order-format">delivery order format</a> covers the release of goods at ports and warehouses.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Signature with no printed name.</strong> A scribble cannot be traced to a person.</li>
 <li><strong>Clean signature despite damage.</strong> Always note problems before signing.</li>
@@ -332,7 +332,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Booking confirmation template for hotels, tours, venues and services: required fields, deposit and balance math, cancellation wording and a filled sample.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["hotel-booking-voucher-format", "deposit-invoice", "vacation-rental-invoice-template"],
     faqs: [
       {
@@ -491,7 +491,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
 <h3>Tours and activities</h3>
 <p>Include meeting point, what to bring, fitness or age requirements, weather policy and the operator's emergency contact. For multi-day packages, add a short day-by-day itinerary and list which meals, transfers and entry tickets are included, because those are the items customers most often assume are covered when they are not.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>No booking reference.</strong> Customers then quote names and dates, which leads to mix-ups.</li>
 <li><strong>Relative deadlines only.</strong> Always give calendar dates.</li>
@@ -512,7 +512,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Parking receipt template for car parks, valet and event parking: required fields, hourly fee math, a filled sample and when parking is a deductible expense.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["taxi-receipt-template", "reimbursable-expenses-invoice", "lost-receipt"],
     faqs: [
       {
@@ -638,7 +638,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
 <h2>Using parking receipts in expense claims</h2>
 <p>Attach the receipt to your <a href="/blog/expense-report-template">expense report</a> with the business purpose, and log the matching journey in your <a href="/blog/mileage-log-template">mileage log</a>. Contractors who pass parking costs to clients can bill them at cost, as described in our guide to the <a href="/blog/reimbursable-expenses-invoice">reimbursable expenses invoice</a>. If you went by cab instead, keep a <a href="/blog/taxi-receipt-template">taxi receipt</a>.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>No vehicle number.</strong> The receipt could belong to anyone.</li>
 <li><strong>Exit time missing.</strong> Duration and tariff cannot be checked.</li>
@@ -660,7 +660,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
       "Receipt voucher format explained: accounting cash and bank receipt vouchers, India's GST receipt voucher for advances under Rule 50, sample and entries.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["payment-voucher-format", "advance-payment-receipt", "cash-book-format"],
     faqs: [
@@ -686,7 +686,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The term <strong>receipt voucher</strong> means two related things. In everyday bookkeeping, it is the internal document that records money coming into a business and supports the cash or bank book entry. In India, it also names a statutory GST document that a registered supplier must issue when it receives an advance before raising the tax invoice. This guide covers both: a general receipt voucher format with a sample and journal entry, and the GST version with every field Rule 50 requires.</p>
+<p>The term <strong>receipt voucher</strong> means two related things. In everyday bookkeeping, it is the internal document that records money coming into a business and supports the cash or bank book entry. In India, it also names a statutory GST document that a registered supplier must issue when it receives an advance before raising the tax invoice. This page covers both: a general receipt voucher format with a sample and journal entry, and the GST version with every field Rule 50 requires.</p>
 
 <h2>Receipt voucher in accounting</h2>
 <p>Every entry in your books should be backed by a document. For money paid out, that is a <a href="/blog/payment-voucher-format">payment voucher</a>. For money received, it is a receipt voucher. Typical uses:</p>
@@ -736,7 +736,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
 
 <h2>Receipt voucher format under GST (India)</h2>
 <p>Under Section 31(3)(d) of the CGST Act, a registered person who receives an advance payment for a supply must issue a receipt voucher. The required contents are set out in Rule 50 of the CGST Rules, available in the <a href="https://cbic-gst.gov.in/pdf/CGST-Rules-updated-13092018.pdf" target="_blank" rel="noopener noreferrer">CBIC's published CGST Rules</a>.</p>
-<p>An important practical point: since a 2017 notification, GST is generally not payable on advances received for supplies of goods (except for composition dealers in some cases), so in practice GST receipt vouchers are used mainly for <strong>advances against services</strong>. Confirm the current position with a tax adviser; this guide is general information, not tax advice.</p>
+<p>An important practical point: since a 2017 notification, GST is generally not payable on advances received for supplies of goods (except for composition dealers in some cases), so in practice GST receipt vouchers are used mainly for <strong>advances against services</strong>. Confirm the current position with a tax adviser; this page is general information, not tax advice.</p>
 
 <h3>Rule 50 fields</h3>
 <ol>
@@ -827,7 +827,7 @@ export const RECEIPT_FORMATS_2026_C_POSTS: PostDraft[] = [
 <li><strong>Give the payer a copy</strong> or a separate receipt; for advances, an <a href="/blog/advance-payment-receipt">advance payment receipt</a> is a customer-friendly alternative where GST does not apply.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>No narration.</strong> A voucher that does not say which invoice it settles makes reconciliation slow.</li>
 <li><strong>Mixing cash and bank series.</strong> Keep separate numbering for each book.</li>

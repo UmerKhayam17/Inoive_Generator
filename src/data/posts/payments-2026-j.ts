@@ -8,7 +8,7 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       "Zelle limits for business accounts are set by your bank, not Zelle. See reported daily and monthly caps, how to check yours, and what to do with large invoices.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["venmo-zelle-cash-app-invoice", "zelle-vs-venmo", "how-to-accept-ach-payments"],
     faqs: [
       {
@@ -49,9 +49,9 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Zelle does not set one universal limit. Each participating bank sets its own daily and monthly sending caps, and business accounts usually get higher limits than personal ones. Reported business caps range from a few thousand dollars a day to around $15,000, but your bank's app shows the only figure that counts for your account.</p>
+<p>Zelle does not set one universal limit. Each participating bank sets its own daily and monthly sending caps, and business accounts usually get higher limits than personal ones. Reported business caps range from a few thousand dollars a day to around $15,000, but your bank's app shows the only figure that counts for your account.</p>
 
-<p>If you invoice clients and let them pay by Zelle, limits matter more than you might think. A client who owes you $7,000 cannot always send it in one go, and a new business enrollment may start with lower caps than an established one. This guide explains how Zelle limits for business work, gives reported examples from major banks, and shows how to set up your invoices so large payments still arrive on time.</p>
+<p>If you invoice clients and let them pay by Zelle, limits matter more than you might think. A client who owes you $7,000 cannot always send it in one go, and a new business enrollment may start with lower caps than an established one. This article explains how Zelle limits for business work, gives reported examples from major banks, and shows how to set up your invoices so large payments still arrive on time.</p>
 
 <h2>What is Zelle for business?</h2>
 <p>Zelle is a bank-to-bank payment network owned by Early Warning Services, a company owned by several large US banks. Money moves directly from one US bank account to another, usually within minutes, using an email address or US mobile number as the identifier. Zelle for business simply means using Zelle through a small business checking account at a bank that supports it.</p>
@@ -174,7 +174,7 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       "Tap to Pay on iPhone lets you take card payments with no reader. Compare Square, Stripe and PayPal fees, see setup steps, and learn the limits before you start.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "card-readers-for-small-business",
       "apple-pay-google-pay-business",
@@ -215,9 +215,9 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Tap to Pay on iPhone turns a compatible iPhone into a contactless card terminal. Customers tap a card, phone or watch on your iPhone, and a payment app such as Square, Stripe or PayPal processes the sale. There is no reader to buy; you pay the provider's in-person processing fee, typically around 2.3% to 2.7% plus a few cents.</p>
+<p>Tap to Pay on iPhone turns a compatible iPhone into a contactless card terminal. Customers tap a card, phone or watch on your iPhone, and a payment app such as Square, Stripe or PayPal processes the sale. There is no reader to buy; you pay the provider's in-person processing fee, typically around 2.3% to 2.7% plus a few cents.</p>
 
-<p>For mobile service businesses, market stalls and anyone who invoices on site, Tap to Pay on iPhone removes the need to carry extra hardware. This guide covers how it works, what you need, how fees compare across the main providers as of October 2026, step-by-step setup, and the limits worth knowing before you rely on it.</p>
+<p>For mobile service businesses, market stalls and anyone who invoices on site, Tap to Pay on iPhone removes the need to carry extra hardware. This article covers how it works, what you need, how fees compare across the main providers as of October 2026, step-by-step setup, and the limits worth knowing before you rely on it.</p>
 
 <h2>What is Tap to Pay on iPhone?</h2>
 <p>Tap to Pay on iPhone is an Apple feature that uses the phone's built-in NFC chip to read contactless payments. Apple provides the technology; a payment service provider supplies the app, the merchant account and the processing. The customer sees a payment screen on your iPhone and taps their card or device near the top of the phone.</p>
@@ -349,7 +349,7 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       "When should you hand unpaid invoices to a collection agency? Typical contingency fees, the FDCPA basics, how to choose an agency and what to try first.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-collections",
       "small-claims-court-unpaid-invoice",
@@ -390,9 +390,9 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A collection agency for unpaid invoices is a third party that pursues an overdue balance for you, usually on contingency, keeping a share of what it recovers. Use one when an invoice is 90 or more days late, your own reminders and a final notice have failed, and the amount is worth giving up a meaningful percentage to recover.</p>
+<p>A collection agency for unpaid invoices is a third party that pursues an overdue balance for you, usually on contingency, keeping a share of what it recovers. Use one when an invoice is 90 or more days late, your own reminders and a final notice have failed, and the amount is worth giving up a meaningful percentage to recover.</p>
 
-<p>Hiring a collector is a big step. It usually ends the client relationship and costs a fee you will feel. But for a business with real money stuck in old invoices, it can be the most practical way to recover something without going to court yourself. This guide covers how collection agencies work, typical fees, the FDCPA basics, when to use one, and the steps to take first.</p>
+<p>Hiring a collector is a big step. It usually ends the client relationship and costs a fee you will feel. But for a business with real money stuck in old invoices, it can be the most practical way to recover something without going to court yourself. This article covers how collection agencies work, typical fees, the FDCPA basics, when to use one, and the steps to take first.</p>
 
 <h2>What is a collection agency?</h2>
 <p>A collection agency is a company that recovers overdue debts for creditors. For small businesses, there are two main types:</p>
@@ -519,7 +519,7 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       "How long can you chase an unpaid invoice? See statute of limitations ranges by US state, the UK six-year rule, when the clock starts and what restarts it.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "small-claims-court-unpaid-invoice",
       "collection-agency-for-unpaid-invoices",
@@ -560,9 +560,9 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The statute of limitations on unpaid invoices is the deadline to file a lawsuit to collect. In the US it is set by each state and usually runs 3 to 10 years for written contracts and 2 to 6 years for oral agreements, often starting on the due date. In England and Wales it is generally six years.</p>
+<p>The statute of limitations on unpaid invoices is the deadline to file a lawsuit to collect. In the US it is set by each state and usually runs 3 to 10 years for written contracts and 2 to 6 years for oral agreements, often starting on the due date. In England and Wales it is generally six years.</p>
 
-<p>Most businesses never need to know this number, because invoices get paid or written off long before the deadline. But if a client owes you a significant amount and keeps stalling, the statute of limitations decides how long you have before the law stops helping you. This guide explains how limitation periods work for unpaid invoices, gives examples by US state and for the UK, shows when the clock starts and restarts, and lists the steps to protect your claim.</p>
+<p>Most businesses never need to know this number, because invoices get paid or written off long before the deadline. But if a client owes you a significant amount and keeps stalling, the statute of limitations decides how long you have before the law stops helping you. This post explains how limitation periods work for unpaid invoices, gives examples by US state and for the UK, shows when the clock starts and restarts, and lists the steps to protect your claim.</p>
 <p><em>This is general information, not legal advice. Limitation periods change and depend on facts; check the current statute in your jurisdiction or ask a lawyer.</em></p>
 
 <h2>What is a statute of limitations for an unpaid invoice?</h2>
@@ -658,7 +658,7 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
 <h2>Records to keep while the clock runs</h2>
 <p>If you ever need to sue, the court will want proof of the agreement, the work, the amount and the missed due date. Keep these together in one folder per client: the signed contract or accepted quote, every invoice and statement, delivery or completion proof, change orders, all correspondence about payment, and a ledger of payments received. A PDF copy of each invoice, saved on the day you issue it, is far more convincing than a document recreated years later.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Assuming the longest period applies.</strong> If the claim is classified as oral or as a sale of goods, your deadline may be shorter than you expect.</li>
 <li><strong>Counting from the invoice date instead of the due date</strong>, or the other way round, without checking the rule.</li>
@@ -679,7 +679,7 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       "SWIFT code vs IBAN explained: what each identifies, formats by country, which you need for US, UK and EU payments, and a sample invoice payment block.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bank-details-on-invoice",
       "how-long-does-a-wire-transfer-take",
@@ -720,9 +720,9 @@ export const PAYMENTS_2026_J_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A SWIFT code (also called a BIC) identifies a bank in an international transfer. An IBAN identifies an individual bank account, including the country and bank. For international payments, put both on your invoice where your country uses IBANs; US businesses have no IBAN and give a SWIFT code, routing number and account number instead.</p>
+<p>A SWIFT code (also called a BIC) identifies a bank in an international transfer. An IBAN identifies an individual bank account, including the country and bank. For international payments, put both on your invoice where your country uses IBANs; US businesses have no IBAN and give a SWIFT code, routing number and account number instead.</p>
 
-<p>If you invoice clients in other countries, the payment section of your invoice is where most delays start. A missing SWIFT code, an IBAN with a typo, or the wrong details for the currency can hold up a payment for days. This guide explains SWIFT code vs IBAN in plain terms, shows the formats, tells you what to include for common countries, and gives you a sample invoice payment block you can copy.</p>
+<p>If you invoice clients in other countries, the payment section of your invoice is where most delays start. A missing SWIFT code, an IBAN with a typo, or the wrong details for the currency can hold up a payment for days. This article explains SWIFT code vs IBAN in plain terms, shows the formats, tells you what to include for common countries, and gives you a sample invoice payment block you can copy.</p>
 
 <h2>What is a SWIFT code?</h2>
 <p>A SWIFT code, or BIC (Business Identifier Code), is an 8 or 11 character code defined by ISO 9362 that identifies a financial institution in the Swift network, which banks use to send payment messages internationally. Swift explains the structure on its <a href="https://www.swift.com/standards/data-standards/bic-business-identifier-code" target="_blank" rel="noopener">BIC standards page</a>.</p>

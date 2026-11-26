@@ -8,7 +8,7 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       "Form 1065 explained: who files the partnership tax return, the March 15, 2027 due date, Schedule K-1s, the $260 per partner late penalty and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["business-exit-strategy", "partnership-vs-llc", "how-to-file-taxes-as-an-llc", "business-tax-deadlines-2027"],
     faqs: [
@@ -50,9 +50,9 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Form 1065 is the US Return of Partnership Income, an annual information return that partnerships and multi-member LLCs file with the IRS. It reports the business's income and deductions, and gives each partner a Schedule K-1 showing their share. For calendar-year 2026, it is due March 15, 2027, or September 15, 2027 with a Form 7004 extension.</p>
+<p>Form 1065 is the US Return of Partnership Income, an annual information return that partnerships and multi-member LLCs file with the IRS. It reports the business's income and deductions, and gives each partner a Schedule K-1 showing their share. For calendar-year 2026, it is due March 15, 2027, or September 15, 2027 with a Form 7004 extension.</p>
 
-<p>If you run a business with one or more co-owners and have not elected corporate tax treatment, Form 1065 is your business tax return. The partnership itself usually pays no federal income tax, but missing or filing the return late triggers a penalty per partner, per month, that adds up quickly even when there is no tax due. This guide explains who files Form 1065, the 2026 deadlines and penalties, the key schedules, how Schedule K-1 works, and a worked example with real numbers.</p>
+<p>If you run a business with one or more co-owners and have not elected corporate tax treatment, Form 1065 is your business tax return. The partnership itself usually pays no federal income tax, but missing or filing the return late triggers a penalty per partner, per month, that adds up quickly even when there is no tax due. What follows explains who files Form 1065, the 2026 deadlines and penalties, the key schedules, how Schedule K-1 works, and a worked example with real numbers.</p>
 <p><em>This is general information, not tax or legal advice. Confirm details with the current IRS instructions or a tax professional.</em></p>
 
 <h2>What Is Form 1065?</h2>
@@ -181,7 +181,7 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       "Form W-2 for 2026: the February 1, 2027 deadline, the 10-return e-file rule, every box explained, new tips and overtime codes (TP, TT) and penalty amounts.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["form-w-4", "employer-payroll-taxes", "form-941", "w2-vs-1099"],
     faqs: [
@@ -223,9 +223,9 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Form W-2, Wage and Tax Statement, reports each employee's annual wages and the taxes withheld. Employers must give it to employees and file it with the Social Security Administration by January 31, which is February 1, 2027 for 2026 wages. You must e-file if you file 10 or more information returns in total. The 2026 form adds codes for tips and overtime.</p>
+<p>Form W-2, Wage and Tax Statement, reports each employee's annual wages and the taxes withheld. Employers must give it to employees and file it with the Social Security Administration by January 31, which is February 1, 2027 for 2026 wages. You must e-file if you file 10 or more information returns in total. The 2026 form adds codes for tips and overtime.</p>
 
-<p>If you have even one employee, you file W-2s every January. The form looks simple, but the boxes follow specific rules, the deadline has no automatic extension, and the penalties are per form. For 2026 wages there are also new reporting requirements because of the One Big Beautiful Bill Act's tips and overtime deductions. This guide explains how to fill out Form W-2 box by box, the 2026 changes, deadlines, e-file rules, penalties and a worked example.</p>
+<p>If you have even one employee, you file W-2s every January. The form looks simple, but the boxes follow specific rules, the deadline has no automatic extension, and the penalties are per form. For 2026 wages there are also new reporting requirements because of the One Big Beautiful Bill Act's tips and overtime deductions. What follows explains how to fill out Form W-2 box by box, the 2026 changes, deadlines, e-file rules, penalties and a worked example.</p>
 <p><em>This is general information, not tax advice. Check the IRS General Instructions for Forms W-2 and W-3 for your situation.</em></p>
 
 <h2>What Is a W-2 Form?</h2>
@@ -360,7 +360,7 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       "Form 941 explained: 2026 quarterly due dates, monthly vs semiweekly deposit schedules, line-by-line steps, a worked example and the penalties to avoid.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["employer-payroll-taxes", "form-w-2", "how-to-do-payroll-yourself"],
     faqs: [
@@ -398,9 +398,9 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Form 941, Employer's Quarterly Federal Tax Return, reports the federal income tax you withheld from employees plus both the employee and employer shares of Social Security and Medicare tax. It is due April 30, July 31, October 31 and January 31. You deposit the taxes during the quarter on a monthly or semiweekly schedule based on a lookback period.</p>
+<p>Form 941, Employer's Quarterly Federal Tax Return, reports the federal income tax you withheld from employees plus both the employee and employer shares of Social Security and Medicare tax. It is due April 30, July 31, October 31 and January 31. You deposit the taxes during the quarter on a monthly or semiweekly schedule based on a lookback period.</p>
 
-<p>Form 941 is the payroll return most US employers file four times a year. It connects what you withheld from paychecks, what you deposited with the IRS, and what you will later report on employees' W-2s. Getting it wrong usually means penalties for late deposits rather than late filing, so understanding the deposit schedule is as important as filling in the form. This guide covers who files Form 941, the 2026 due dates, deposit rules, a line-by-line walkthrough, a worked example and the most common mistakes.</p>
+<p>Form 941 is the payroll return most US employers file four times a year. It connects what you withheld from paychecks, what you deposited with the IRS, and what you will later report on employees' W-2s. Getting it wrong usually means penalties for late deposits rather than late filing, so understanding the deposit schedule is as important as filling in the form. The article below covers who files Form 941, the 2026 due dates, deposit rules, a line-by-line walkthrough, a worked example and the most common mistakes.</p>
 <p><em>This is general information, not tax advice. Check the current IRS Form 941 instructions and Publication 15.</em></p>
 
 <h2>What Is Form 941?</h2>
@@ -535,7 +535,7 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       "Form I-9 for employers in 2026: the current 01/20/25 edition, Section 1 and 2 deadlines, acceptable documents, E-Verify, remote checks and retention rules.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["offer-letter-template", "hiring-your-first-employee", "form-w-2", "w2-vs-1099"],
     faqs: [
@@ -573,9 +573,9 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Form I-9, Employment Eligibility Verification, is the USCIS form every US employer must complete for each new employee to confirm identity and authorization to work. The employee completes Section 1 by the first day of work, and the employer examines documents and completes Section 2 within three business days. Employers keep, not file, the form.</p>
+<p>Form I-9, Employment Eligibility Verification, is the USCIS form every US employer must complete for each new employee to confirm identity and authorization to work. The employee completes Section 1 by the first day of work, and the employer examines documents and completes Section 2 within three business days. Employers keep, not file, the form.</p>
 
-<p>Form I-9 is the first compliance form most employers handle, often on the same day as the W-4. It is not a tax form and it never goes to the IRS, but mistakes carry fines per form and can lead to discrimination claims if handled inconsistently. This guide explains what Form I-9 is, which edition to use in 2026, the step-by-step process for employers, acceptable documents, E-Verify, remote verification, retention rules and the mistakes that cause the most trouble.</p>
+<p>Form I-9 is the first compliance form most employers handle, often on the same day as the W-4. It is not a tax form and it never goes to the IRS, but mistakes carry fines per form and can lead to discrimination claims if handled inconsistently. This article explains what Form I-9 is, which edition to use in 2026, the step-by-step process for employers, acceptable documents, E-Verify, remote verification, retention rules and the mistakes that cause the most trouble.</p>
 <p><em>This is general information, not legal advice. Follow the current USCIS instructions and the M-274 Handbook for Employers.</em></p>
 
 <h2>What Is Form I-9?</h2>
@@ -706,7 +706,7 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       "YouTuber taxes explained: AdSense and sponsorship income, 1099 forms, self-employment tax, gifted products, deductions and a worked example for 2026 creators.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "tiktok-creator-taxes",
@@ -749,9 +749,9 @@ export const US_TAX_2026_H_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> YouTuber taxes work like any self-employed business: AdSense revenue, sponsorships, affiliate commissions, memberships, merch and products received for content are taxable income. Most creators report it on Schedule C, pay income tax plus 15.3% self-employment tax on net profit, make quarterly estimated payments, and deduct business expenses such as equipment, software and editors.</p>
+<p>YouTuber taxes work like any self-employed business: AdSense revenue, sponsorships, affiliate commissions, memberships, merch and products received for content are taxable income. Most creators report it on Schedule C, pay income tax plus 15.3% self-employment tax on net profit, make quarterly estimated payments, and deduct business expenses such as equipment, software and editors.</p>
 
-<p>Many creators find out about taxes the hard way: a channel takes off, money arrives from Google and brands with no tax withheld, and in April a large bill appears. Creator income is just business income, but it comes from many sources, some reported on 1099 forms and some not, and gifted products add an extra complication. This guide explains YouTube taxes and content creator taxes for 2026: what income is taxable, which forms you will see, self-employment tax, deductions, a worked example and the mistakes to avoid.</p>
+<p>Many creators find out about taxes the hard way: a channel takes off, money arrives from Google and brands with no tax withheld, and in April a large bill appears. Creator income is just business income, but it comes from many sources, some reported on 1099 forms and some not, and gifted products add an extra complication. This post explains YouTube taxes and content creator taxes for 2026: what income is taxable, which forms you will see, self-employment tax, deductions, a worked example and the mistakes to avoid.</p>
 <p><em>This is general information, not tax advice. Creator situations vary widely, so check with a tax professional.</em></p>
 
 <h2>What Counts as Taxable Income for YouTubers?</h2>

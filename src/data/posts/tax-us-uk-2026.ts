@@ -8,7 +8,7 @@ export const TAX_US_UK_2026_POSTS: PostDraft[] = [
       "The 1099 threshold for 2026 is $2,000 for Form 1099-NEC and most 1099-MISC boxes. See what changed, the exceptions, backup withholding and a worked example.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-file-1099-nec",
@@ -61,11 +61,11 @@ export const TAX_US_UK_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The 1099 threshold for 2026 is $2,000. For payments made on or after January 1, 2026, you only have to file Form 1099-NEC, and most Form 1099-MISC categories such as rents, when you pay one person $2,000 or more in the year. It replaces the $600 rule in place since 1954 and will be indexed for inflation from 2027.</p>
+<p>The 1099 threshold for 2026 is $2,000. For payments made on or after January 1, 2026, you only have to file Form 1099-NEC, and most Form 1099-MISC categories such as rents, when you pay one person $2,000 or more in the year. It replaces the $600 rule in place since 1954 and will be indexed for inflation from 2027.</p>
 
 <p>If you hire freelancers or independent contractors, the new 1099 threshold for 2026 means fewer forms to file each January. If you are the freelancer, it means some smaller clients will no longer send you a 1099 at all. Your income is still taxable either way, which is why clean invoices from a tool like our <a href="/invoice-generator/usa">free US invoice generator</a> matter more than ever.</p>
 
-<p>This guide covers exactly what changed under the One Big Beautiful Bill Act (P.L. 119-21), which payments still use the old figures, how backup withholding fits in, and a worked example you can copy for your own vendor list.</p>
+<p>The article below covers exactly what changed under the One Big Beautiful Bill Act (P.L. 119-21), which payments still use the old figures, how backup withholding fits in, and a worked example you can copy for your own vendor list.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. IRS thresholds, boxes and deadlines change, and the right treatment depends on your facts. Check the current <a href="https://www.irs.gov/instructions/i1099mec" target="_blank" rel="noopener noreferrer">IRS Instructions for Forms 1099-MISC and 1099-NEC</a> or ask a qualified tax professional before acting.</p>
 
@@ -176,7 +176,7 @@ export const TAX_US_UK_2026_POSTS: PostDraft[] = [
       "1099-NEC vs 1099-MISC vs 1099-K explained: who files each form, 2026 thresholds, what goes in each box and how to avoid double reporting, with an example.",
     category: "comparisons",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "irs-cp2000-notice",
@@ -229,7 +229,7 @@ export const TAX_US_UK_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the 1099-NEC vs 1099-MISC choice, use Form 1099-NEC for contractor fees of $2,000 or more paid directly, and Form 1099-MISC for rents, prizes, royalties and attorney settlement proceeds. Form 1099-K is filed by payment processors and apps, not by you, for card and app payments above $20,000 and 200 transactions.</p>
+<p>In the 1099-NEC vs 1099-MISC choice, use Form 1099-NEC for contractor fees of $2,000 or more paid directly, and Form 1099-MISC for rents, prizes, royalties and attorney settlement proceeds. Form 1099-K is filed by payment processors and apps, not by you, for card and app payments above $20,000 and 200 transactions.</p>
 
 <p>All three are information returns: they tell the IRS that money changed hands. The confusion comes from who files each one and which payments belong where. Get it wrong and a freelancer can end up with the same income reported twice. This comparison sorts it out with a side-by-side table, the 2026 thresholds and a worked example. If you are invoicing as a contractor, our <a href="/invoice-generator/usa">US invoice generator</a> gives you clean records to match against whatever forms arrive.</p>
 
@@ -346,7 +346,7 @@ export const TAX_US_UK_2026_POSTS: PostDraft[] = [
       "No tax on tips for self-employed workers: who qualifies, the $25,000 cap, net income limit, service charge vs tip rules and how to show tips on invoices.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "nail-technician-invoice-template",
@@ -398,9 +398,9 @@ export const TAX_US_UK_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The no tax on tips deduction lets eligible employees and self-employed workers deduct up to $25,000 of qualified tips a year from federal taxable income for 2025 through 2028. Self-employed people must work in a listed tipped occupation, and the deduction cannot exceed net income from that business. Mandatory service charges do not count.</p>
+<p>The no tax on tips deduction lets eligible employees and self-employed workers deduct up to $25,000 of qualified tips a year from federal taxable income for 2025 through 2028. Self-employed people must work in a listed tipped occupation, and the deduction cannot exceed net income from that business. Mandatory service charges do not count.</p>
 
-<p>If you are a gig worker, mobile stylist, personal trainer or rideshare driver who gets tips, this deduction can cut your federal income tax bill. But the self-employed rules are stricter than the headlines suggest, and how you bill matters: a "service charge" on your invoice and a tip the customer chooses are treated very differently. This guide explains the rules and shows how to set up invoices, for example in our <a href="/invoice-generator/usa">free US invoice generator</a>, so your tips are clearly documented.</p>
+<p>If you are a gig worker, mobile stylist, personal trainer or rideshare driver who gets tips, this deduction can cut your federal income tax bill. But the self-employed rules are stricter than the headlines suggest, and how you bill matters: a "service charge" on your invoice and a tip the customer chooses are treated very differently. This article explains the rules and shows how to set up invoices, for example in our <a href="/invoice-generator/usa">free US invoice generator</a>, so your tips are clearly documented.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. The deduction is new, the IRS is still issuing guidance, and eligibility depends on your occupation and facts. Read the IRS overview, <a href="https://www.irs.gov/newsroom/what-the-no-tax-on-tips-deduction-means-for-you" target="_blank" rel="noopener noreferrer">What the No Tax on Tips deduction means for you</a>, and speak to a tax professional before you file.</p>
 
@@ -526,7 +526,7 @@ export const TAX_US_UK_2026_POSTS: PostDraft[] = [
       "Making Tax Digital for Income Tax explained for sole traders and landlords: £50,000, £30,000 and £20,000 thresholds, quarterly updates, software and deadlines.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Kingdom",
     related: [
       "how-to-register-as-self-employed-uk",
@@ -578,9 +578,9 @@ export const TAX_US_UK_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Making Tax Digital for Income Tax requires sole traders and landlords to keep digital records and send quarterly updates to HMRC using compatible software. It started on 6 April 2026 for those with qualifying income over £50,000 in 2024-25, extends to over £30,000 from April 2027 and over £20,000 from April 2028.</p>
+<p>Making Tax Digital for Income Tax requires sole traders and landlords to keep digital records and send quarterly updates to HMRC using compatible software. It started on 6 April 2026 for those with qualifying income over £50,000 in 2024-25, extends to over £30,000 from April 2027 and over £20,000 from April 2028.</p>
 
-<p>Making Tax Digital for Income Tax, often shortened to MTD ITSA (Income Tax Self Assessment), is the biggest change to how self-employed people in the UK report income since Self Assessment began. If you invoice clients as a sole trader, you now need your income recorded in software, not just in a folder of PDFs. This guide explains who is in scope, how the £50,000 threshold is calculated, what you send and when, and where invoices made with our <a href="/invoice-generator/uk">UK invoice generator</a> fit into your digital records.</p>
+<p>Making Tax Digital for Income Tax, often shortened to MTD ITSA (Income Tax Self Assessment), is the biggest change to how self-employed people in the UK report income since Self Assessment began. If you invoice clients as a sole trader, you now need your income recorded in software, not just in a folder of PDFs. This article explains who is in scope, how the £50,000 threshold is calculated, what you send and when, and where invoices made with our <a href="/invoice-generator/uk">UK invoice generator</a> fit into your digital records.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. HMRC is still refining the rules, penalties and software requirements. Check the official guidance on <a href="https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax" target="_blank" rel="noopener noreferrer">checking if you are eligible for Making Tax Digital for Income Tax</a>, or speak to an accountant before relying on any date here.</p>
 

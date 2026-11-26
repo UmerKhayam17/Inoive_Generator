@@ -8,7 +8,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
       "How to add a tariff surcharge on invoice: line item wording, contract clauses, calculation, sales tax questions and worked examples for small businesses.",
     category: "invoicing-basics",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-raise-prices", "itemized-invoice", "invoice-terms-and-conditions"],
     faqs: [
       {
@@ -47,7 +47,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>tariff surcharge on invoice</strong> is a separate line that passes some or all of the import duty you paid on to your customer. To add one properly, you need a contract or quote that allows it, a calculation based on the duty you actually paid, a clear label, and a plan to remove or refund it if the tariff changes.</p>
 
-<p>Tariffs have moved a lot since 2025, and many small importers, distributors and makers have had to decide whether to absorb the cost, raise prices or bill it separately. This guide covers the separate-line option: when a tariff surcharge on invoice makes sense, how to work out the figure, what to write in your terms, and how to show it on an invoice your customer will accept. It is general information, not legal or tax advice, so check with a qualified adviser before changing contracts.</p>
+<p>Tariffs have moved a lot since 2025, and many small importers, distributors and makers have had to decide whether to absorb the cost, raise prices or bill it separately. This article covers the separate-line option: when a tariff surcharge on invoice makes sense, how to work out the figure, what to write in your terms, and how to show it on an invoice your customer will accept. It is general information, not legal or tax advice, so check with a qualified adviser before changing contracts.</p>
 
 <h2>What is a tariff surcharge?</h2>
 
@@ -191,7 +191,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
 
 <p>Do not confuse tariff surcharges with card surcharges. Card surcharges, which pass on card processing fees, have their own rules on caps and disclosure. Our guide to <a href="/blog/credit-card-surcharge-rules">credit card surcharge rules</a> covers those separately.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>What to avoid</h2>
 
 <ul>
 <li>Applying a tariff percentage to the full sale price instead of the customs value of the imported parts.</li>
@@ -215,7 +215,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United States",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "commercial-invoice-template",
       "hs-code-on-commercial-invoice",
@@ -262,7 +262,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
     content: `
 <p>The US <strong>de minimis exemption</strong> let shipments worth $800 or less enter duty free with little paperwork. It is no longer available for most imports: it was suspended for all countries from August 29, 2025, the suspension survived the 2026 Supreme Court tariff ruling, and Congress has repealed it for commercial shipments from July 1, 2027.</p>
 
-<p>For small e-commerce sellers, importers and anyone shipping parcels to US customers, this is one of the biggest trade changes in years. Low-value parcels now generally need a customs entry, accurate classification and payment of applicable duties. This guide explains what happened, where things stand as of October 2026, and what to do now. It is general information based on CBP and Federal Register sources at the time of writing; rules in this area change often, so check CBP's latest guidance and speak to a licensed customs broker or adviser before making decisions.</p>
+<p>For small e-commerce sellers, importers and anyone shipping parcels to US customers, this is one of the biggest trade changes in years. Low-value parcels now generally need a customs entry, accurate classification and payment of applicable duties. This post explains what happened, where things stand as of October 2026, and what to do now. It is general information based on CBP and Federal Register sources at the time of writing; rules in this area change often, so check CBP's latest guidance and speak to a licensed customs broker or adviser before making decisions.</p>
 
 <h2>What was the de minimis exemption (Section 321)?</h2>
 
@@ -391,7 +391,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
       "How to raise prices with confidence: when to do it, how much, how to tell customers, plus a free price increase letter template for tariffs and rising costs.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "price-increase-letter",
       "freelancer-burnout",
@@ -441,7 +441,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
     content: `
 <p>To learn <strong>how to raise prices</strong> without losing good customers, follow five steps: calculate the price you actually need, choose an effective date, give written notice, explain the reason briefly without apologizing, and update your quotes and invoices. Most customers accept a fair, well-explained increase, especially when costs like tariffs and wages have clearly risen.</p>
 
-<p>Raising prices is one of the most uncomfortable tasks for small business owners and freelancers, so many put it off until margins are already thin. Learning how to raise prices well protects your profit and your customer relationships at the same time. This guide covers when and how much to raise, how to communicate it, how to handle pushback and, at the end, a price increase letter template you can copy. If your costs have jumped because of tariffs or inflation, you will also find advice on whether a surcharge or a permanent increase makes more sense.</p>
+<p>Raising prices is one of the most uncomfortable tasks for small business owners and freelancers, so many put it off until margins are already thin. Learning how to raise prices well protects your profit and your customer relationships at the same time. The article below covers when and how much to raise, how to communicate it, how to handle pushback and, at the end, a price increase letter template you can copy. If your costs have jumped because of tariffs or inflation, you will also find advice on whether a surcharge or a permanent increase makes more sense.</p>
 
 <h2>Signs it is time to raise prices</h2>
 
@@ -609,7 +609,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "United States",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["llc-vs-sole-proprietorship", "how-to-get-an-ein", "s-corp-vs-llc"],
     faqs: [
       {
@@ -648,7 +648,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
     content: `
 <p><strong>BOI reporting</strong> is no longer required for companies created in the United States. FinCEN's final rule, effective August 14, 2026, permanently exempts domestic companies and US persons from beneficial ownership information reporting under the Corporate Transparency Act. Only certain foreign companies registered to do business in a US state must still file, and only for non-US owners.</p>
 
-<p>If you set up an LLC or corporation in the last few years, you probably heard that you had to file a BOI report or face steep penalties. Then deadlines moved, courts intervened and the rules changed again. This guide explains where BOI reporting stands in 2026, who still has to file, what happened to reports already submitted, and what small business owners should do now. It is general information based on FinCEN and Treasury sources at the time of writing, not legal advice. Check FinCEN's BOI page and a qualified adviser for your situation.</p>
+<p>If you set up an LLC or corporation in the last few years, you probably heard that you had to file a BOI report or face steep penalties. Then deadlines moved, courts intervened and the rules changed again. The article below explains where BOI reporting stands in 2026, who still has to file, what happened to reports already submitted, and what small business owners should do now. It is general information based on FinCEN and Treasury sources at the time of writing, not legal advice. Check FinCEN's BOI page and a qualified adviser for your situation.</p>
 
 <h2>What BOI reporting is</h2>
 
@@ -785,7 +785,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
     category: "payments",
     jurisdiction: "United States",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-write-a-check",
       "ach-vs-wire-transfer",
@@ -829,7 +829,7 @@ export const TRADE_TARIFFS_2026_POSTS: PostDraft[] = [
     content: `
 <p>The federal <strong>paper checks phase out</strong> began on September 30, 2025. Under Executive Order 14247, the US Treasury stopped issuing paper checks for most federal payments, including vendor payments, benefits and tax refunds, with limited exceptions. Businesses paid by federal agencies should receive electronic payments, and payments to the government are moving online too.</p>
 
-<p>If you sell to a federal agency, receive tax refunds, or pay federal taxes and fees, this change affects how money moves in and out of your business. This guide explains what the executive order says, what has happened since, what businesses on both sides of federal payments should do, and the best alternatives to checks for your own customers and suppliers. It reflects official IRS, Treasury and Federal Register sources at the time of writing. Rules are still being finalized, so check official guidance or a qualified adviser for your situation.</p>
+<p>If you sell to a federal agency, receive tax refunds, or pay federal taxes and fees, this change affects how money moves in and out of your business. This article explains what the executive order says, what has happened since, what businesses on both sides of federal payments should do, and the best alternatives to checks for your own customers and suppliers. It reflects official IRS, Treasury and Federal Register sources at the time of writing. Rules are still being finalized, so check official guidance or a qualified adviser for your situation.</p>
 
 <h2>The paper checks phase out: what Executive Order 14247 says</h2>
 

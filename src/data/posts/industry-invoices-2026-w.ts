@@ -8,7 +8,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
       "A real estate agent invoice template for commissions, splits, referral fees and leasing fees, with required fields, a worked sample and US and UK notes.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "real-estate-commission-invoice",
@@ -44,7 +44,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
     content: `
 <p>A real estate agent invoice template is a billing document that states what the agent or brokerage earned on a sale, purchase or lease, how the figure was calculated, and who must pay it. The core of the invoice is simple: the property, the price, the commission rate or flat fee, and the amount due. What makes real estate billing different is who is allowed to send the invoice, how splits are shown, and when the money actually moves.</p>
 
-<p>This guide covers the fields every agent invoice needs, a filled-in sample with the math, the main invoice types agents use (closing commission, broker split, referral fee and leasing fee) and the mistakes that hold up payment at closing.</p>
+<p>This article covers the fields every agent invoice needs, a filled-in sample with the math, the main invoice types agents use (closing commission, broker split, referral fee and leasing fee) and the mistakes that hold up payment at closing.</p>
 
 <h2>Who invoices whom in a real estate deal</h2>
 
@@ -157,7 +157,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
 
 <p>In the UAE, brokers usually charge a percentage of the sale price (2% is common) or of the annual rent, and a VAT-registered broker adds 5% VAT. In India and Pakistan, brokerage invoices typically show a percentage of the deal value and, where registered, the applicable GST or provincial sales tax on services.</p>
 
-<h2>How to create a real estate agent invoice step by step</h2>
+<h2>Filling in a real estate agent invoice, step by step</h2>
 
 <ol>
 <li><strong>Pull the agreement.</strong> Copy the commission rate, flat fee or referral percentage exactly as written, with the agreement date.</li>
@@ -169,7 +169,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
 <li><strong>Download as PDF and send</strong> to the right party: the escrow officer for commissions, the brokerage accounts team for splits.</li>
 </ol>
 
-<h2>Common mistakes on real estate invoices</h2>
+<h2>Real estate invoicing mistakes to avoid</h2>
 
 <ul>
 <li><strong>Invoicing the client in the agent's own name</strong> when state law requires payment to the broker.</li>
@@ -195,7 +195,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
       "An event venue invoice template for weddings, galas and corporate events: venue fee, food and beverage minimum, service charge, deposits and a worked sample.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "venue-hire-invoice-template",
       "event-planner-invoice-template",
@@ -230,7 +230,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
     content: `
 <p>A wedding for 120 guests at a full-service venue can easily produce an invoice with a dozen lines: venue rental, a per-person dinner package, bar package, service charge, tax, two deposits and an overtime hour. An event venue invoice template keeps those lines in a fixed order so the client can see what they bought, what they already paid and what is left to pay.</p>
 
-<p>This guide is for venues that sell the space together with catering, bar and staff: banquet halls, hotels, wineries, barns and event centers. If you only rent out a room and the client brings everything else, the simpler <a href="/blog/venue-hire-invoice-template">venue hire invoice template</a> is a better fit.</p>
+<p>This page is for venues that sell the space together with catering, bar and staff: banquet halls, hotels, wineries, barns and event centers. If you only rent out a room and the client brings everything else, the simpler <a href="/blog/venue-hire-invoice-template">venue hire invoice template</a> is a better fit.</p>
 
 <h2>What an event venue invoice needs</h2>
 
@@ -365,7 +365,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
 <li>Due date and payment methods are clear.</li>
 </ol>
 
-<h2>Common mistakes on venue invoices</h2>
+<h2>Common venue invoice mistakes</h2>
 
 <ul>
 <li><strong>Billing on the estimated guest count</strong> instead of the final guaranteed count.</li>
@@ -391,7 +391,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
       "A venue hire invoice template for halls, studios and meeting rooms: hourly and day rates, damage deposits, cleaning fees, UK VAT on room hire and a sample.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "event-venue-invoice-template",
@@ -568,7 +568,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
 
 <p>Breaking these rules is the usual reason for deposit deductions, so it helps that the hirer saw them before paying.</p>
 
-<h2>Common venue hire invoicing mistakes</h2>
+<h2>Venue hire invoicing mistakes to avoid</h2>
 
 <ul>
 <li><strong>Not including setup time</strong> in the hire period, then arguing about it on the day.</li>
@@ -589,7 +589,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
       "AMC invoice format for annual maintenance contracts in India: required GST fields, SAC code, advance and quarterly billing, a filled sample and common errors.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "service-report-template",
@@ -625,7 +625,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
     content: `
 <p>An AMC invoice format is the layout a maintenance provider uses to bill a customer under an annual maintenance contract: the contract details, the period covered, the equipment, the fee and the GST. In India it is one of the most common service invoices, used for air conditioners, computers and printers, CCTV systems, lifts, diesel generators, RO water plants and medical equipment.</p>
 
-<p>Because the AMC runs for a year and is often billed in instalments, the invoice has to do two jobs: meet GST tax invoice rules, and make it obvious which part of the contract is being paid. This guide covers both, with a worked sample.</p>
+<p>Because the AMC runs for a year and is often billed in instalments, the invoice has to do two jobs: meet GST tax invoice rules, and make it obvious which part of the contract is being paid. The article below covers both, with a worked sample.</p>
 
 <h2>Types of annual maintenance contracts</h2>
 
@@ -779,7 +779,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
       "A job sheet template for repair shops and technicians: intake details, fault reported, work done, parts, labour, signatures and a filled sample you can copy.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "service-report-template",
       "work-order-template",
@@ -814,7 +814,7 @@ export const INDUSTRY_INVOICES_2026_W_POSTS: PostDraft[] = [
     content: `
 <p>Every repair business needs a way to track a job from the moment the customer hands over a phone, laptop, bicycle, appliance or car to the moment they collect it. A job sheet template is that tracking document. It records what came in, what was wrong, what you did, what parts you used and how long it took, and the customer signs it at both ends. When the job is done, the job sheet becomes your invoice draft.</p>
 
-<p>This guide explains each section of a repair job sheet, gives a filled-in sample, and shows how to turn it into an invoice without retyping everything.</p>
+<p>The article below explains each section of a repair job sheet, gives a filled-in sample, and shows how to turn it into an invoice without retyping everything.</p>
 
 <h2>Why repair shops use job sheets</h2>
 

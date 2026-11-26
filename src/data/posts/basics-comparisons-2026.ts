@@ -8,7 +8,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       "Due upon receipt means an invoice is payable as soon as the client gets it. Learn what it means, when to use it, the risks and wording that gets you paid.",
     category: "invoicing-basics",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["net-7-payment-terms", "invoice-payment-terms", "invoice-due-date", "net-60-net-90-payment-terms"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Due upon receipt means the invoice must be paid as soon as the customer receives it, with no credit period such as 15 or 30 days. It suits small jobs, consumers and new clients, but it does not guarantee instant payment, so pair it with a printed due date and easy payment options.</p>
+<p>Due upon receipt means the invoice must be paid as soon as the customer receives it, with no credit period such as 15 or 30 days. It suits small jobs, consumers and new clients, but it does not guarantee instant payment, so pair it with a printed due date and easy payment options.</p>
 
-<p>This is one of the most common payment terms on small business invoices, and one of the most misunderstood. Some customers read it as "pay today," others as "pay soon," and some large companies ignore it and pay on their usual monthly cycle anyway. This guide explains what the term actually means, how it compares with Net 15 and Net 30, when it helps your cash flow and when it backfires, and exactly how to word it on an invoice. For the full menu of terms, see our overview of <a href="/blog/invoice-payment-terms">invoice payment terms</a>; this article stays focused on due upon receipt.</p>
+<p>This is one of the most common payment terms on small business invoices, and one of the most misunderstood. Some customers read it as "pay today," others as "pay soon," and some large companies ignore it and pay on their usual monthly cycle anyway. The article below explains what the term actually means, how it compares with Net 15 and Net 30, when it helps your cash flow and when it backfires, and exactly how to word it on an invoice. For the full menu of terms, see our overview of <a href="/blog/invoice-payment-terms">invoice payment terms</a>; this article stays focused on due upon receipt.</p>
 
 <h2>What does due upon receipt mean?</h2>
 <p>The term (also written "due on receipt" or "payable upon receipt") means the invoice balance is payable immediately, on the day the customer receives the invoice. There is no grace period. It is the opposite of a credit term such as Net 30, where the customer is allowed 30 days from the invoice date to pay.</p>
@@ -172,7 +172,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       "Learn how to show a discount on an invoice: line-item vs invoice-level, percentage vs fixed, tax before or after discount, with worked examples and wording.",
     category: "invoicing-basics",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-calculate-invoice-total", "customer-loyalty-program-ideas", "early-payment-discount", "itemized-invoice", "sales-tax-on-invoices-us"],
     faqs: [
       {
@@ -209,9 +209,9 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To show a discount on an invoice, list items at their regular price, then add a clearly labeled discount line, either under a specific item or below the subtotal. Show the reduction as a negative amount, calculate tax on the discounted total in most cases, and state why the discount was given.</p>
+<p>To show a discount on an invoice, list items at their regular price, then add a clearly labeled discount line, either under a specific item or below the subtotal. Show the reduction as a negative amount, calculate tax on the discounted total in most cases, and state why the discount was given.</p>
 
-<p>Discounts are easy to give and surprisingly easy to show badly. A discount that is hidden inside a lower rate, calculated after tax when it should be before, or added to an invoice that was already sent creates confusion for the customer and for your bookkeeping. This guide covers the main ways to put a discount on an invoice, how tax interacts with it, worked examples with the arithmetic shown, and the wording to use. If you are offering a reward for paying quickly, the mechanics are different; see our separate guide to the <a href="/blog/early-payment-discount">early payment discount</a>.</p>
+<p>Discounts are easy to give and surprisingly easy to show badly. A discount that is hidden inside a lower rate, calculated after tax when it should be before, or added to an invoice that was already sent creates confusion for the customer and for your bookkeeping. What follows covers the main ways to put a discount on an invoice, how tax interacts with it, worked examples with the arithmetic shown, and the wording to use. If you are offering a reward for paying quickly, the mechanics are different; see our separate guide to the <a href="/blog/early-payment-discount">early payment discount</a>.</p>
 
 <h2>Why show a discount on an invoice at all?</h2>
 <p>You could simply charge a lower price and say nothing. Showing the discount explicitly is usually better for four reasons:</p>
@@ -338,7 +338,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       "Does an invoice need a signature? See US, UK, EU, India and Pakistan rules, when an invoice signature helps, and how e-signatures and digital signing work.",
     category: "invoicing-basics",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["what-is-an-invoice", "gst-invoice-guide", "e-invoice-vs-pdf-invoice"],
     faqs: [
       {
@@ -375,9 +375,9 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In most countries an invoice does not need a signature to be valid. US, UK and general EU VAT rules list no signature requirement. Some regimes differ: India's GST rules require a signature or digital signature on tax invoices, except electronic ones issued under its IT Act. An invoice signature can still help as evidence.</p>
+<p>In most countries an invoice does not need a signature to be valid. US, UK and general EU VAT rules list no signature requirement. Some regimes differ: India's GST rules require a signature or digital signature on tax invoices, except electronic ones issued under its IT Act. An invoice signature can still help as evidence.</p>
 
-<p>Whether to sign an invoice is a common question for freelancers and small businesses, especially those working with international clients or customers whose accounts payable teams ask for "a signed invoice." The answer depends on where you are, what kind of invoice you issue and what your customer requires. This guide covers the general rule, country-by-country details, the difference between e-signatures and digital signatures, and practical advice on when an invoice signature is worth adding. It is general information, not legal advice; check local rules for your situation.</p>
+<p>Whether to sign an invoice is a common question for freelancers and small businesses, especially those working with international clients or customers whose accounts payable teams ask for "a signed invoice." The answer depends on where you are, what kind of invoice you issue and what your customer requires. This post covers the general rule, country-by-country details, the difference between e-signatures and digital signatures, and practical advice on when an invoice signature is worth adding. It is general information, not legal advice; check local rules for your situation.</p>
 
 <h2>Does an invoice need a signature? The general rule</h2>
 <p>An invoice is a commercial document that records a sale and requests payment. Its legal and tax value comes from its contents: who is selling, who is buying, what was supplied, when, for how much and with what tax. Most invoicing laws list these required details, and most of those lists do not include a signature. Our guide to <a href="/blog/what-is-an-invoice">what an invoice is</a> covers the standard elements.</p>
@@ -489,7 +489,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       "Free order form template guide: the fields every order form needs, a worked example with totals, how it differs from a purchase order and invoice, and tips.",
     category: "invoicing-basics",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "stationery-shop-bill-format",
       "bakery-invoice-template",
@@ -532,9 +532,9 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An order form template is a reusable document customers fill in to request products or services. A good one captures the customer's details, an order number and date, each item with quantity and price, tax, shipping and total, delivery and payment details, and terms for cancellations and returns, so orders arrive complete and easy to invoice.</p>
+<p>An order form template is a reusable document customers fill in to request products or services. A good one captures the customer's details, an order number and date, each item with quantity and price, tax, shipping and total, delivery and payment details, and terms for cancellations and returns, so orders arrive complete and easy to invoice.</p>
 
-<p>Whether you sell handmade products, wholesale stock, catering, printing or services, orders that arrive by text message or a vague email cause most of the mistakes that show up later on invoices: wrong quantities, missing delivery addresses, disputed prices. A simple order form fixes that by asking for the same information every time. This guide lists the fields to include, shows a worked example with totals, explains how an order form fits next to purchase orders and invoices, and covers best practices for paper, PDF and online versions.</p>
+<p>Whether you sell handmade products, wholesale stock, catering, printing or services, orders that arrive by text message or a vague email cause most of the mistakes that show up later on invoices: wrong quantities, missing delivery addresses, disputed prices. A simple order form fixes that by asking for the same information every time. This article lists the fields to include, shows a worked example with totals, explains how an order form fits next to purchase orders and invoices, and covers best practices for paper, PDF and online versions.</p>
 
 <h2>What is an order form?</h2>
 <p>An order form is a structured request to buy. The customer, or your staff on the customer's behalf, completes it with what they want, how many, where it should go and how they will pay. You then confirm the order, fulfill it and bill for it. It sits at the very start of the sales paperwork:</p>
@@ -691,7 +691,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       "Invoice vs sales order explained: who issues each, when, what they contain and how they fit with purchase orders, plus a comparison table and worked example.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["sales-order-template", "invoice-vs-purchase-order", "order-form-template", "proforma-invoice-guide"],
     faqs: [
       {
@@ -728,9 +728,9 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the invoice vs sales order comparison, both documents come from the seller, but at different stages. A sales order confirms an accepted customer order before delivery and guides fulfillment. An invoice comes after delivery, or at an agreed billing point, and requests payment. The sales order is a commitment; the invoice records a completed sale.</p>
+<p>In the invoice vs sales order comparison, both documents come from the seller, but at different stages. A sales order confirms an accepted customer order before delivery and guides fulfillment. An invoice comes after delivery, or at an agreed billing point, and requests payment. The sales order is a commitment; the invoice records a completed sale.</p>
 
-<p>If you sell physical products, hold stock, or receive purchase orders from business customers, you will meet both documents, and the invoice vs sales order distinction starts to matter. They often list the same items and prices, so it is easy to treat them as interchangeable. They are not. Confusing them can lead to customers paying from the wrong document, revenue recorded too early or orders shipped without anyone noticing they were never billed. This guide explains what each document is, compares them side by side, shows how they connect with purchase orders and walks through a worked example.</p>
+<p>If you sell physical products, hold stock, or receive purchase orders from business customers, you will meet both documents, and the invoice vs sales order distinction starts to matter. They often list the same items and prices, so it is easy to treat them as interchangeable. They are not. Confusing them can lead to customers paying from the wrong document, revenue recorded too early or orders shipped without anyone noticing they were never billed. This article explains what each document is, compares them side by side, shows how they connect with purchase orders and walks through a worked example.</p>
 
 <h2>What is a sales order?</h2>
 <p>A sales order (SO) is an internal and customer-facing document a seller creates when it accepts an order. It confirms what the seller will supply, in what quantities, at what prices, and when and where it will deliver. It usually carries a sales order number and, if the customer sent one, the customer's purchase order number.</p>
@@ -885,7 +885,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       "Tax invoice vs retail invoice explained for India and Pakistan: who issues each, input tax credit, GST bill of supply, B2C rules and a worked example.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "mobile-shop-bill-format",
       "cash-memo-format",
@@ -928,9 +928,9 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the tax invoice vs retail invoice comparison, a tax invoice shows tax separately with the seller's and business buyer's registration numbers, so the buyer can claim input tax credit. A retail invoice is a simpler bill for consumers or unregistered buyers. In India the retail invoice belongs to the pre-GST VAT era; GST uses tax invoices and bills of supply.</p>
+<p>In the tax invoice vs retail invoice comparison, a tax invoice shows tax separately with the seller's and business buyer's registration numbers, so the buyer can claim input tax credit. A retail invoice is a simpler bill for consumers or unregistered buyers. In India the retail invoice belongs to the pre-GST VAT era; GST uses tax invoices and bills of supply.</p>
 
-<p>Shop owners, wholesalers and freelancers in South Asia hear both terms constantly. Customers ask for "a proper tax invoice," accountants ask whether a purchase was on a retail bill, and software offers both formats. The terms come from older VAT laws and have shifted meaning under India's GST and Pakistan's sales tax rules. This guide explains what each document is, how they differ, where the GST bill of supply fits, and how to choose the right one. It is general information; tax rules change, so confirm details with a tax adviser or the official source.</p>
+<p>Shop owners, wholesalers and freelancers in South Asia hear both terms constantly. Customers ask for "a proper tax invoice," accountants ask whether a purchase was on a retail bill, and software offers both formats. The terms come from older VAT laws and have shifted meaning under India's GST and Pakistan's sales tax rules. The article below explains what each document is, how they differ, where the GST bill of supply fits, and how to choose the right one. It is general information; tax rules change, so confirm details with a tax adviser or the official source.</p>
 
 <h2>What is a tax invoice?</h2>
 <p>A tax invoice is an invoice issued by a tax-registered seller that meets the legal requirements for the tax system. It typically shows:</p>
@@ -1039,7 +1039,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       "Bill of lading vs commercial invoice: who issues each, what they prove, how customs and banks use them, and how to keep both documents consistent when shipping.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "waybill-vs-bill-of-lading",
       "freight-invoice",
@@ -1082,7 +1082,7 @@ export const BASICS_COMPARISONS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the bill of lading vs commercial invoice comparison, the commercial invoice is the seller's record of the sale, used for payment and to value goods for customs. The bill of lading is issued by the carrier as a receipt for the goods, evidence of the contract of carriage and, if negotiable, a document of title that controls who collects the cargo.</p>
+<p>In the bill of lading vs commercial invoice comparison, the commercial invoice is the seller's record of the sale, used for payment and to value goods for customs. The bill of lading is issued by the carrier as a receipt for the goods, evidence of the contract of carriage and, if negotiable, a document of title that controls who collects the cargo.</p>
 
 <p>Anyone shipping goods across borders will handle both documents, often in the same email from a freight forwarder. They describe the same goods, so they look similar, but they come from different parties, prove different things and are checked by different people. Getting the difference wrong, or letting the two drift out of line, is a common cause of customs delays and rejected letter of credit presentations. This bill of lading vs commercial invoice guide explains both documents, compares them side by side, shows a worked example of how the figures should agree, and gives a checklist for keeping them consistent.</p>
 

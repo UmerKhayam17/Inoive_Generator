@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "Use this free contractor invoice template guide to bill labor, materials, permits and deposits correctly, with a worked example and a checklist for 2026.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "construction-quotation-format",
       "excavation-invoice-template",
@@ -60,9 +60,9 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A contractor invoice template is a ready-made layout for billing construction, renovation or repair work. It should show your business and license details, the client and job site, a unique invoice number and due date, separate lines for labor, materials, subcontractors and permits, any tax, deposits already paid, and the balance due. Fill it in, download it as a PDF, and send it as soon as the work or milestone is complete.</p>
+<p>A contractor invoice template is a ready-made layout for billing construction, renovation or repair work. It should show your business and license details, the client and job site, a unique invoice number and due date, separate lines for labor, materials, subcontractors and permits, any tax, deposits already paid, and the balance due. Fill it in, download it as a PDF, and send it as soon as the work or milestone is complete.</p>
 
-<p>This guide covers what belongs on a contractor invoice, how pricing usually works in the trades, how to handle deposits and change orders, and a fully worked example you can copy. You can build the invoice in minutes with our <a href="/invoice-generator">free invoice generator</a>, no sign-up, no watermark. For large multi-month projects with progress billing and retainage, also read our <a href="/blog/construction-invoice-guide">construction invoice guide</a>.</p>
+<p>The article below covers what belongs on a contractor invoice, how pricing usually works in the trades, how to handle deposits and change orders, and a fully worked example you can copy. You can build the invoice in minutes with our <a href="/invoice-generator">free invoice generator</a>, no sign-up, no watermark. For large multi-month projects with progress billing and retainage, also read our <a href="/blog/construction-invoice-guide">construction invoice guide</a>.</p>
 
 <h2>What a contractor invoice template must include</h2>
 <p>Homeowners, property managers and general contractors all pay faster when the invoice answers every question before they ask it. A solid contractor invoice template has these fields:</p>
@@ -155,7 +155,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 
 <p>Specialist trades have their own line items. See our <a href="/blog/roofing-invoice-template">roofing</a> and <a href="/blog/painting-invoice-template">painting</a> invoice guides for worked examples.</p>
 
-<h2>Create your contractor invoice now</h2>
+<h2>Make your contractor invoice now</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, pick the Corporate template or browse all <a href="/invoice-templates">invoice templates</a>, add your labor, materials and deposits, and download a professional contractor invoice as a PDF in a few minutes.</p>
 `,
   },
@@ -166,7 +166,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "A free photography invoice template guide: bill sessions, editing, prints, usage licenses and retainers correctly, with a wedding example and pricing tips.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "photography-quotation-template",
       "model-invoice-template",
@@ -219,11 +219,11 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A photography invoice template is a billing layout built for photographers that lists the session or coverage fee, editing, prints and albums, usage licenses, travel and any retainer already paid. It should also show the shoot date, your payment terms and the balance due. Fill it in, export it as a PDF and send it to the client according to the schedule in your contract.</p>
+<p>A photography invoice template is a billing layout built for photographers that lists the session or coverage fee, editing, prints and albums, usage licenses, travel and any retainer already paid. It should also show the shoot date, your payment terms and the balance due. Fill it in, export it as a PDF and send it to the client according to the schedule in your contract.</p>
 
-<p>This guide explains what to put on a photography invoice, how photographers typically price weddings, portraits and commercial shoots, how to handle retainers and licensing, and a worked wedding example with correct totals. You can create the invoice directly in our <a href="/invoice-generator">free invoice generator</a> and download a branded PDF without signing up.</p>
+<p>The article below explains what to put on a photography invoice, how photographers typically price weddings, portraits and commercial shoots, how to handle retainers and licensing, and a worked wedding example with correct totals. You can create the invoice directly in our <a href="/invoice-generator">free invoice generator</a> and download a branded PDF without signing up.</p>
 
-<h2>What to include on a photography invoice template</h2>
+<h2>Fields every photography invoice needs</h2>
 <p>Photography clients range from couples booking a wedding to marketing managers commissioning product shots. Both need the same core information:</p>
 <ul>
 <li>Your studio or trading name, logo, email, phone and website.</li>
@@ -309,7 +309,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li>Download the PDF and send it with a short, friendly email.</li>
 </ol>
 
-<h2>Common photography invoicing mistakes</h2>
+<h2>Where photography invoices go wrong</h2>
 <ul>
 <li><strong>Delivering the full gallery before the balance is paid.</strong> Tie final delivery to payment in your contract.</li>
 <li><strong>Vague license wording.</strong> "Unlimited use" can mean very different things to you and the client.</li>
@@ -318,7 +318,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 </ul>
 <p>Photographers who also sell retouching or design work may find our <a href="/blog/graphic-design-invoice-template">graphic design invoice template</a> guide useful for structuring revision rounds.</p>
 
-<h2>Create your photography invoice now</h2>
+<h2>Build your photography invoice in minutes</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Elegant template or browse all <a href="/invoice-templates">invoice templates</a>, list your coverage, products and licenses, deduct your retainer and download a polished photography invoice as a PDF today.</p>
 `,
   },
@@ -329,7 +329,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "Get a free cleaning invoice template guide for residential and commercial cleaning: per-visit, hourly and square-foot pricing, add-ons and a worked example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cleaning-quote-template",
       "janitorial-invoice-template",
@@ -383,11 +383,11 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A cleaning invoice template is a billing layout for house cleaning, janitorial and commercial cleaning businesses. It should list each visit or service with its date, the pricing basis (per visit, per hour or per square foot), any add-ons or supplies, tax where it applies and the total due. Most cleaners send one invoice per visit for homes and one monthly invoice for commercial clients.</p>
+<p>A cleaning invoice template is a billing layout for house cleaning, janitorial and commercial cleaning businesses. It should list each visit or service with its date, the pricing basis (per visit, per hour or per square foot), any add-ons or supplies, tax where it applies and the total due. Most cleaners send one invoice per visit for homes and one monthly invoice for commercial clients.</p>
 
 <p>Below we cover what to include on a cleaning invoice, the pricing models cleaning businesses use, how to bill recurring clients, and a worked commercial example with correct totals. You can fill in every field and download a PDF using our <a href="/invoice-generator">free invoice generator</a>, which saves your business details in your browser so the next invoice takes even less time.</p>
 
-<h2>What to include on a cleaning invoice template</h2>
+<h2>What belongs on a cleaning invoice</h2>
 <ul>
 <li><strong>Your business details:</strong> name, logo, phone, email and, if you have one, your business license or insurance reference. Many commercial clients ask for proof of insurance.</li>
 <li><strong>Client details:</strong> the client's name, billing address and the service address if different.</li>
@@ -450,7 +450,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <p>One-off cleans carry more uncertainty than routine visits, so quote and invoice them differently. Quote on square footage or estimated hours, state what is included (inside cabinets, baseboards, appliances, windows), and say how you will bill if the job takes longer than expected. Post-construction cleans in particular can involve fine dust, paint overspray and debris removal that take several passes.</p>
 <p>On the invoice, describe the scope precisely, such as "Move-out deep clean, 2-bed apartment, unit 4B, including inside appliances and cabinets". Property managers often forward these invoices to landlords or tenants, so clear wording helps everyone. If you need a deposit before a large one-off clean, take it in advance and deduct it on the final invoice.</p>
 
-<h2>How to create a cleaning invoice step by step</h2>
+<h2>Step by step: writing a cleaning invoice</h2>
 <ol>
 <li>Open the invoice generator and choose a fresh, simple layout: the <a href="/invoice-templates/emerald">Emerald invoice template</a> suits cleaning brands well.</li>
 <li>Add your business name, logo and contact details.</li>
@@ -472,7 +472,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 
 <p>Offer exterior work too? The <a href="/blog/pressure-washing-invoice-template">pressure washing invoice template</a> covers per-square-foot pricing and add-ons.</p>
 
-<h2>Create your cleaning invoice now</h2>
+<h2>Build your cleaning invoice in minutes</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, pick the Emerald template or browse all <a href="/invoice-templates">invoice templates</a>, add your visits and extras, and download a professional cleaning invoice as a PDF in minutes.</p>
 `,
   },
@@ -483,7 +483,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "A free consulting invoice template guide for hourly, day-rate, project and retainer work, with expense billing rules and a fully worked consultant example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "speaker-invoice-template",
       "life-coach-invoice-template",
@@ -534,9 +534,9 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A consulting invoice template is a professional billing layout for consultants and advisers. It should show your business details, the client's legal name and PO or engagement reference, a unique invoice number and due date, itemized fees (hours, days, milestones or retainer), reimbursable expenses on separate lines, any tax and the total due. Send it on the schedule set in your engagement letter, usually monthly or at each milestone.</p>
+<p>A consulting invoice template is a professional billing layout for consultants and advisers. It should show your business details, the client's legal name and PO or engagement reference, a unique invoice number and due date, itemized fees (hours, days, milestones or retainer), reimbursable expenses on separate lines, any tax and the total due. Send it on the schedule set in your engagement letter, usually monthly or at each milestone.</p>
 
-<p>This guide covers how consultants structure fees, what a consulting invoice should contain, how to bill expenses without disputes, and a worked example that mixes day rates, hourly calls, a milestone fee and travel. You can produce the finished PDF in our <a href="/invoice-generator">free invoice generator</a> in a few minutes, with no account needed.</p>
+<p>This post covers how consultants structure fees, what a consulting invoice should contain, how to bill expenses without disputes, and a worked example that mixes day rates, hourly calls, a milestone fee and travel. You can produce the finished PDF in our <a href="/invoice-generator">free invoice generator</a> in a few minutes, with no account needed.</p>
 
 <h2>What belongs on a consulting invoice template</h2>
 <p>Consulting clients are usually companies with formal accounts payable processes, so the invoice has to pass a checklist before it is paid. Include:</p>
@@ -597,7 +597,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <p>A good time log lists the date, the activity, the hours and, for larger teams, who did the work. Keep entries specific: "Stakeholder interviews, sales leadership (4 sessions)" is useful; "Meetings" is not. Round consistently (for example to the nearest quarter hour) and say so in your engagement letter. If you agreed a cap or budget, show how much of it has been used so far, such as "Hours billed to date: 46 of 60 approved". That one line prevents the most awkward conversation in consulting: discovering at month three that the budget ran out at month two.</p>
 <p>For fixed-fee and milestone work, the supporting detail is evidence that the milestone was reached: a short note with the date the draft report was delivered or the workshop was held. Attach it as a separate page or include it in the invoice notes. Either way, the goal is the same: an approver should be able to say yes without picking up the phone.</p>
 
-<h2>How to create a consulting invoice step by step</h2>
+<h2>Step by step: writing a consulting invoice</h2>
 <ol>
 <li>Choose a restrained, businesslike layout. The <a href="/invoice-templates/corporate">Corporate invoice template</a> and <a href="/invoice-templates/slate">Slate invoice template</a> both suit consulting clients.</li>
 <li>Add your firm details, logo and tax ID.</li>
@@ -612,7 +612,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <p>Cross-border consulting raises currency, tax and banking questions. Agree the invoice currency in advance, state who pays transfer fees, and include full international bank details. In the UK and EU, business-to-business services may fall under reverse-charge rules, which change what you must print on the invoice. Our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a> covers the practicalities, and the <a href="/invoice-generator/uk">UK invoice generator</a> includes GBP and VAT number fields if you consult from the UK.</p>
 <p>If you work alone and bill US companies, they will usually ask for a W-9 before paying you. The <a href="/blog/independent-contractor-invoice">independent contractor invoice</a> guide explains what US clients expect from solo consultants.</p>
 
-<h2>Common consulting invoice mistakes</h2>
+<h2>Consulting billing errors that delay payment</h2>
 <ul>
 <li><strong>Billing the wrong legal entity.</strong> Large groups often have several companies; use the one in your contract.</li>
 <li><strong>Vague descriptions.</strong> "Consulting services, October" makes the sponsor re-justify your fee internally.</li>
@@ -621,7 +621,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li><strong>No follow-up plan.</strong> Diary a reminder for the due date and use proven <a href="/blog/payment-reminder-emails">payment reminder emails</a> if it passes.</li>
 </ul>
 
-<h2>Create your consulting invoice now</h2>
+<h2>Build your consulting invoice in minutes</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Corporate or Slate template, add your fees and expenses, and download a polished consulting invoice as a PDF ready for your client's accounts payable team.</p>
 `,
   },
@@ -632,7 +632,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "Free graphic design invoice template guide: bill concepts, revision rounds, usage rights, stock assets and deposits, with a branding project worked example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "motion-graphics-invoice-template",
       "graphic-design-pricing",
@@ -684,11 +684,11 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A graphic design invoice template is a billing layout for designers and studios that lists each deliverable (such as logo concepts, brand guidelines or social assets) along with included and extra revision rounds, stock or font licenses, the deposit already paid and the balance due. It should also state when usage rights transfer. Send it at each agreed milestone or when final files are ready for handover.</p>
+<p>A graphic design invoice template is a billing layout for designers and studios that lists each deliverable (such as logo concepts, brand guidelines or social assets) along with included and extra revision rounds, stock or font licenses, the deposit already paid and the balance due. It should also state when usage rights transfer. Send it at each agreed milestone or when final files are ready for handover.</p>
 
-<p>In this guide you will learn what to put on a graphic design invoice, how designers price projects, how to handle deposits, revisions and rights, and you will see a worked branding example with correct totals. You can build your own in our <a href="/invoice-generator">free invoice generator</a> and download a branded PDF that looks as good as your portfolio.</p>
+<p>In this article you will learn what to put on a graphic design invoice, how designers price projects, how to handle deposits, revisions and rights, and you will see a worked branding example with correct totals. You can build your own in our <a href="/invoice-generator">free invoice generator</a> and download a branded PDF that looks as good as your portfolio.</p>
 
-<h2>What to include on a graphic design invoice template</h2>
+<h2>Fields every graphic design invoice needs</h2>
 <ul>
 <li><strong>Your details:</strong> name or studio name, logo, email, website or portfolio link, and any tax ID.</li>
 <li><strong>Client details:</strong> company name, contact person, billing address and AP email if they have one.</li>
@@ -765,7 +765,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <p>Clients often assume they own everything once the work is delivered. Your contract decides what they actually receive: full copyright assignment, an exclusive license, or a limited license for named uses. Make the invoice consistent with it by adding a line in the notes such as "On payment in full, client receives full ownership of the final logo files. Unused concepts remain the property of the designer."</p>
 <p>Many designers deliver low-resolution or watermarked previews for approval and release final source files once the invoice is paid. That is common practice and fair to both sides, provided it is stated in your agreement up front. If you need help with the contract side, see our <a href="/blog/freelance-contract-template">freelance contract template</a> overview.</p>
 
-<h2>Create your graphic design invoice now</h2>
+<h2>Start your graphic design invoice</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Creative or Agency template, list your deliverables and extras, deduct your deposit and download a professional graphic design invoice in minutes. You can also browse all <a href="/invoice-templates">invoice templates</a> to find one that matches your brand. For general freelance billing advice, read <a href="/blog/freelancer-invoice-guide">the freelancer's invoice guide</a>.</p>
 `,
   },
@@ -776,7 +776,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "Free plumbing invoice template guide for plumbers: service call fees, flat-rate vs hourly pricing, parts, permits and emergency rates, plus a worked example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "plumbing-estimate-template",
       "septic-pumping-invoice-template",
@@ -827,11 +827,11 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A plumbing invoice template is a billing layout for plumbers that records the service call fee, a description of the problem and fix, labor time or flat-rate task prices, parts used, permit fees, any emergency surcharge, tax where it applies and the total due. Most residential plumbing invoices are issued and paid on the day of the job, so the template should be quick to complete on site.</p>
+<p>A plumbing invoice template is a billing layout for plumbers that records the service call fee, a description of the problem and fix, labor time or flat-rate task prices, parts used, permit fees, any emergency surcharge, tax where it applies and the total due. Most residential plumbing invoices are issued and paid on the day of the job, so the template should be quick to complete on site.</p>
 
-<p>This guide explains what to include on a plumbing invoice, how plumbers price service calls and installations, how to handle parts, permits and after-hours work, and walks through a water heater replacement invoice with correct totals. You can create and send one from your phone using our <a href="/invoice-generator">free invoice generator</a> before you leave the driveway.</p>
+<p>This article explains what to include on a plumbing invoice, how plumbers price service calls and installations, how to handle parts, permits and after-hours work, and walks through a water heater replacement invoice with correct totals. You can create and send one from your phone using our <a href="/invoice-generator">free invoice generator</a> before you leave the driveway.</p>
 
-<h2>What to include on a plumbing invoice template</h2>
+<h2>What belongs on a plumbing invoice</h2>
 <ul>
 <li><strong>Business details:</strong> company name, logo, phone, email and your plumbing license number where your state or city requires it on paperwork.</li>
 <li><strong>Customer and site:</strong> customer name, billing address and the service address if different (common for landlords).</li>
@@ -910,7 +910,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 </ul>
 <p>Plumbers who also work on heating systems can compare billing practices in our <a href="/blog/hvac-invoice-template">HVAC invoice template</a> guide, and those working as subcontractors on renovations should read the <a href="/blog/contractor-invoice-template">contractor invoice template</a> guide.</p>
 
-<h2>Create your plumbing invoice now</h2>
+<h2>Start your plumbing invoice</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Blue template or browse all <a href="/invoice-templates">invoice templates</a>, add your service call, labor and parts, and download a professional plumbing invoice in minutes.</p>
 `,
   },
@@ -921,7 +921,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "Free electrician invoice template guide: bill electrical labor, materials, permits and inspections correctly, with a panel upgrade example and pricing tips.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "electrical-estimate-template",
       "ev-charger-installation-invoice-template",
@@ -973,11 +973,11 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An electrician invoice template (also called an electrical invoice template) is a billing layout for electrical contractors that lists the job description, labor by worker type, materials such as breakers, wire and devices, permit and inspection fees, any service call fee, tax where it applies, deposits already paid and the balance due. It should also show your license number where required and a clear due date.</p>
+<p>An electrician invoice template (also called an electrical invoice template) is a billing layout for electrical contractors that lists the job description, labor by worker type, materials such as breakers, wire and devices, permit and inspection fees, any service call fee, tax where it applies, deposits already paid and the balance due. It should also show your license number where required and a clear due date.</p>
 
-<p>This guide explains what to include on an electrical invoice, how electricians price service calls and projects, how to handle materials, permits and deposits, and walks through a 200-amp panel upgrade invoice with correct totals. You can create the finished PDF in our <a href="/invoice-generator">free invoice generator</a> straight from the job site.</p>
+<p>This article explains what to include on an electrical invoice, how electricians price service calls and projects, how to handle materials, permits and deposits, and walks through a 200-amp panel upgrade invoice with correct totals. You can create the finished PDF in our <a href="/invoice-generator">free invoice generator</a> straight from the job site.</p>
 
-<h2>What to include on an electrician invoice template</h2>
+<h2>What to include on an electrician invoice</h2>
 <ul>
 <li><strong>Your business details:</strong> company name, logo, address, phone, email and your electrical contractor license number.</li>
 <li><strong>Customer and job site:</strong> the customer's name and billing address, plus the job address if different.</li>
@@ -1034,7 +1034,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <p>A <strong>project invoice</strong> covers larger work such as a rewire, a basement finish, an EV charger circuit or a generator install. It usually follows a written quote, often includes a deposit, and may be split into stages such as rough-in and final. Reference the quote number, list approved change orders separately, and attach the passed inspection where relevant. For commercial clients, include their PO number and send the invoice to their accounts payable address rather than the site contact.</p>
 <p>Keeping one numbering series for both types makes your records simpler, even if the layouts look a little different.</p>
 
-<h2>How to create an electrical invoice step by step</h2>
+<h2>Filling in an electrical invoice, step by step</h2>
 <ol>
 <li>Open the generator and choose a strong, legible layout: the <a href="/invoice-templates/bold">Bold invoice template</a> works well for trades businesses.</li>
 <li>Add your company name, logo, license number and contact details.</li>
@@ -1045,7 +1045,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li>Add your warranty, payment methods and <a href="/blog/invoice-payment-terms">payment terms</a>, then download and send the PDF.</li>
 </ol>
 
-<h2>Common electrician invoice mistakes</h2>
+<h2>Electrician billing errors that delay payment</h2>
 <ul>
 <li><strong>"Electrical work: $2,900" as the only line.</strong> Itemize materials and labor so the customer can see value.</li>
 <li><strong>Forgetting the permit.</strong> If you paid it, bill it, and say so in the quote.</li>
@@ -1058,7 +1058,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <h2>Electrical work alongside other trades</h2>
 <p>Electricians often work next to other trades on renovations, so it helps to know how they bill. If you subcontract to a general contractor, they will pass your invoice into their own. The <a href="/blog/contractor-invoice-template">contractor invoice template</a> guide shows how. If you install controls or circuits for heating and cooling equipment, compare with the <a href="/blog/hvac-invoice-template">HVAC invoice template</a>. Once you have been paid, send a receipt if the customer asks for one; our <a href="/blog/payment-receipt-template">payment receipt template</a> guide explains what it should show.</p>
 
-<h2>Create your electrician invoice now</h2>
+<h2>Build your electrician invoice in minutes</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, pick the Bold template or browse all <a href="/invoice-templates">invoice templates</a>, add your materials, labor and permit fees, and download a professional electrical invoice as a PDF in minutes.</p>
 `,
   },
@@ -1069,7 +1069,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "Free landscaping invoice template guide for lawn care and landscape installs: per-visit, seasonal and project pricing, materials, plus two worked examples.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "landscaping-estimate-template",
       "lawn-care-invoice-template",
@@ -1123,11 +1123,11 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A landscaping invoice template is a billing layout for lawn care and landscaping businesses that lists visit dates or project scope, crew labor, materials such as mulch, plants, soil and sod, equipment and disposal fees, tax where it applies and the total due. Maintenance clients are usually billed per visit or monthly, while installations are billed with a deposit up front and a final invoice on completion.</p>
+<p>A landscaping invoice template is a billing layout for lawn care and landscaping businesses that lists visit dates or project scope, crew labor, materials such as mulch, plants, soil and sod, equipment and disposal fees, tax where it applies and the total due. Maintenance clients are usually billed per visit or monthly, while installations are billed with a deposit up front and a final invoice on completion.</p>
 
-<p>This guide covers what to include on a landscaping invoice, how landscapers price maintenance and installation work, how to bill materials, and two worked examples: a monthly maintenance invoice and a spring planting project. You can create either one in our <a href="/invoice-generator">free invoice generator</a> and send it the same day the work is finished.</p>
+<p>This article covers what to include on a landscaping invoice, how landscapers price maintenance and installation work, how to bill materials, and two worked examples: a monthly maintenance invoice and a spring planting project. You can create either one in our <a href="/invoice-generator">free invoice generator</a> and send it the same day the work is finished.</p>
 
-<h2>What to include on a landscaping invoice template</h2>
+<h2>Fields every landscaping invoice needs</h2>
 <ul>
 <li><strong>Business details:</strong> company name, logo, phone, email and any license or pesticide applicator certification your state requires for the services you provide.</li>
 <li><strong>Client and property:</strong> the client's name and billing address, plus the property address if different, essential for HOAs and property managers with many sites.</li>
@@ -1190,7 +1190,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 </ul>
 <p>For a fixed seasonal contract, a clear line reads something like "Grounds maintenance, October 2026, month 7 of 8 per contract LC-2026-09". Listing the visits performed underneath, even at a zero amount, gives the client evidence that the service was delivered and protects you if a board member asks why the grass looked long one week. Irrigation start-up and winterization, snow removal and holiday lighting are usually invoiced separately from the base contract.</p>
 
-<h2>How to create a landscaping invoice step by step</h2>
+<h2>Filling in a landscaping invoice, step by step</h2>
 <ol>
 <li>Open the generator and choose a fresh, natural-looking layout such as the <a href="/invoice-templates/emerald">Emerald invoice template</a>.</li>
 <li>Add your business details and logo; they will be saved in your browser for next time.</li>
@@ -1211,7 +1211,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 </ul>
 <p>Cleaning companies run a very similar recurring model; compare notes in our <a href="/blog/cleaning-service-invoice-template">cleaning invoice template</a> guide. For broader advice on running billing as a small business, see the <a href="/blog/small-business-invoice-guide">small business invoicing guide</a>.</p>
 
-<h2>Create your landscaping invoice now</h2>
+<h2>Start your landscaping invoice</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Emerald template or browse all <a href="/invoice-templates">invoice templates</a>, add your visits, materials and labor, and download a professional landscaping invoice as a PDF in minutes.</p>
 `,
   },
@@ -1222,7 +1222,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       "Free handyman invoice template guide: bill hourly and flat-rate jobs, trip charges, minimums and materials correctly, with a multi-task worked example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "garage-door-repair-invoice-template",
       "junk-removal-invoice-template",
@@ -1274,11 +1274,11 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A handyman invoice template is a simple billing layout for odd jobs and small repairs. It should list each task with either hours worked or a flat price, any trip charge or minimum fee, materials on separate lines, tax where it applies and the total due. Because most handyman jobs are small and done in one visit, the invoice is usually issued and paid on the same day.</p>
+<p>A handyman invoice template is a simple billing layout for odd jobs and small repairs. It should list each task with either hours worked or a flat price, any trip charge or minimum fee, materials on separate lines, tax where it applies and the total due. Because most handyman jobs are small and done in one visit, the invoice is usually issued and paid on the same day.</p>
 
 <p>Below you will find what to put on a handyman invoice, the common ways handymen price their work, how to bill materials and minimums fairly, and a worked example of a multi-task visit with correct totals. Use our <a href="/invoice-generator">free invoice generator</a> to fill it in on your phone and send a PDF before you pack up your tools.</p>
 
-<h2>What to include on a handyman invoice template</h2>
+<h2>What belongs on a handyman invoice</h2>
 <ul>
 <li><strong>Your details:</strong> name or business name, logo, phone and email, and any license or registration number your state requires.</li>
 <li><strong>Customer details:</strong> name and address of the customer, and the job address if different.</li>
@@ -1325,7 +1325,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 </tbody></table>
 <p>Check the maths: 4 × $25 = $100; 2.5 × $70 = $175; 4 × $32 = $128; the lines add up to $614.80. Materials total $128 + $46.80 = $174.80, and 7% of that is $12.236, rounded to $12.24. The total is $627.04.</p>
 
-<h2>How to create a handyman invoice step by step</h2>
+<h2>Filling in a handyman invoice, step by step</h2>
 <ol>
 <li>Open the generator on your phone and choose a clean layout: the <a href="/invoice-templates/minimal">Minimal invoice template</a> reads well on small screens. Our guide on <a href="/blog/how-to-make-an-invoice-on-your-phone">how to make an invoice on your phone</a> has more tips.</li>
 <li>Check your saved business details.</li>
@@ -1360,7 +1360,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li><strong>Reusing invoice numbers.</strong> Keep one continuous series. Our list of <a href="/blog/common-invoice-mistakes">common invoice mistakes</a> explains why.</li>
 </ul>
 
-<h2>Create your handyman invoice now</h2>
+<h2>Start your handyman invoice</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Minimal template or browse all <a href="/invoice-templates">invoice templates</a>, list your tasks, materials and trip charge, and download a professional handyman invoice in minutes.</p>
 `,
   },

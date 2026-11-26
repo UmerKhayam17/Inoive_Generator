@@ -8,7 +8,7 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       "AI accounting software explained: which features save time, where the AI still gets things wrong, and a practical checklist for choosing a platform in 2026.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["ai-bookkeeping", "ai-invoicing-automation", "xero-vs-quickbooks"],
     faqs: [
       {
@@ -33,7 +33,7 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       },
       {
         q: "Do I need AI accounting software if I only send a few invoices a month?",
-        a: "Probably not yet. If you send a handful of invoices and have a few dozen bank transactions a month, a free invoice generator plus a simple spreadsheet or entry-level accounting plan may be enough. AI features earn their cost when volume is high enough that categorizing and matching takes hours, not minutes. Do the time arithmetic in this guide before upgrading.",
+        a: "Probably not yet. If you send a handful of invoices and have a few dozen bank transactions a month, a free invoice generator plus a simple spreadsheet or entry-level accounting plan may be enough. AI features earn their cost when volume is high enough that categorizing and matching takes hours, not minutes. Do the time arithmetic in this article before upgrading.",
       },
       {
         q: "What is the difference between AI accounting software and an AI agent?",
@@ -45,9 +45,9 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI accounting software is a bookkeeping and accounting system that uses machine learning and language models to categorize transactions, read receipts and bills, suggest reconciliation matches, flag anomalies and answer questions about your numbers. It saves time on repetitive data work, but it still needs a human to review entries, make tax decisions and own the final accounts.</p>
+<p>AI accounting software is a bookkeeping and accounting system that uses machine learning and language models to categorize transactions, read receipts and bills, suggest reconciliation matches, flag anomalies and answer questions about your numbers. It saves time on repetitive data work, but it still needs a human to review entries, make tax decisions and own the final accounts.</p>
 
-<p>Almost every accounting platform now advertises AI. Some of that is genuinely useful automation; some is a chat window placed on top of the same software. This guide explains the feature categories you will see, what each one is good and bad at, how to test a product on your own data, and how to decide whether the upgrade is worth paying for. We describe capabilities rather than ranking vendors, because features and pricing change quickly. If you only need to bill a client today, the <a href="/invoice-generator">free invoice generator</a> creates a PDF invoice in your browser without an account or any AI.</p>
+<p>Almost every accounting platform now advertises AI. Some of that is genuinely useful automation; some is a chat window placed on top of the same software. This page explains the feature categories you will see, what each one is good and bad at, how to test a product on your own data, and how to decide whether the upgrade is worth paying for. We describe capabilities rather than ranking vendors, because features and pricing change quickly. If you only need to bill a client today, the <a href="/invoice-generator">free invoice generator</a> creates a PDF invoice in your browser without an account or any AI.</p>
 
 <h2>What AI accounting software actually does</h2>
 <p>Under the marketing, an accounting system does the same jobs it always has: it holds a chart of accounts, records transactions in a <a href="/blog/general-ledger">general ledger</a>, reconciles bank accounts, tracks what customers owe and what you owe suppliers, and produces a profit and loss statement and a balance sheet. The "AI" part sits on top of that core and tries to reduce the typing and checking.</p>
@@ -158,7 +158,7 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       "AI bookkeeping for small business: what bank feed categorization, receipt capture and reconciliation suggestions really automate, and what still needs review.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["bookkeeping-basics", "ai-accounting-software", "bank-reconciliation"],
     faqs: [
       {
@@ -195,9 +195,9 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI bookkeeping uses software that learns from your past entries to categorize bank transactions, read receipts and bills, suggest reconciliation matches and flag duplicates. In 2026 it reliably cuts routine data entry for small businesses, but a person still has to review suggestions, clear exceptions, reconcile accounts and make tax decisions.</p>
+<p>AI bookkeeping uses software that learns from your past entries to categorize bank transactions, read receipts and bills, suggest reconciliation matches and flag duplicates. In 2026 it reliably cuts routine data entry for small businesses, but a person still has to review suggestions, clear exceptions, reconcile accounts and make tax decisions.</p>
 
-<p>Bookkeeping is the part of running a business that most owners would happily hand to a machine. AI is now good enough to take a real share of it, but not all of it. This guide walks through each bookkeeping task, shows which parts are automated and which still need your judgment, and gives a weekly routine, a worked time calculation and a checklist. If you are new to the basics, start with our <a href="/blog/bookkeeping-basics">bookkeeping basics guide</a> and come back.</p>
+<p>Bookkeeping is the part of running a business that most owners would happily hand to a machine. AI is now good enough to take a real share of it, but not all of it. This post walks through each bookkeeping task, shows which parts are automated and which still need your judgment, and gives a weekly routine, a worked time calculation and a checklist. If you are new to the basics, start with our <a href="/blog/bookkeeping-basics">bookkeeping basics guide</a> and come back.</p>
 
 <h2>What AI bookkeeping automates in 2026</h2>
 <p>Most AI bookkeeping happens inside accounting software you may already use. Four tasks account for most of the time saved.</p>
@@ -314,7 +314,7 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       "AI cash flow forecasting explained: how models predict receipts and payments, when the forecast is reliable, and simple checks to test it on your own numbers.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cash-flow-forecast", "ai-accounting-software", "days-sales-outstanding"],
     faqs: [
       {
@@ -351,9 +351,9 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI cash flow forecasting uses your bank history, open invoices, unpaid bills and recurring costs to predict when cash will come in and go out, often customer by customer. It is most reliable for the next few weeks in a stable business with clean books, and least reliable after big changes. Always compare it with actual results.</p>
+<p>AI cash flow forecasting uses your bank history, open invoices, unpaid bills and recurring costs to predict when cash will come in and go out, often customer by customer. It is most reliable for the next few weeks in a stable business with clean books, and least reliable after big changes. Always compare it with actual results.</p>
 
-<p>A cash flow forecast tells you whether you can pay next month's bills, and when you might need to borrow or chase payments harder. Building one by hand takes time, so automated forecasting is one of the most promoted AI features in accounting software. This guide explains how the models work, how to test whether a forecast deserves your trust, and where human judgment still beats the algorithm. If you want to build a forecast yourself first, our <a href="/blog/cash-flow-forecast">13-week cash flow forecast template</a> walks through the method step by step; this article does not repeat it.</p>
+<p>A cash flow forecast tells you whether you can pay next month's bills, and when you might need to borrow or chase payments harder. Building one by hand takes time, so automated forecasting is one of the most promoted AI features in accounting software. This article explains how the models work, how to test whether a forecast deserves your trust, and where human judgment still beats the algorithm. If you want to build a forecast yourself first, our <a href="/blog/cash-flow-forecast">13-week cash flow forecast template</a> walks through the method step by step; this article does not repeat it.</p>
 
 <h2>How AI cash flow forecasting works</h2>
 <p>Most tools follow the same basic process, whatever they call it.</p>
@@ -473,7 +473,7 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       "AI agents in accounts receivable explained: how they handle collections, cash application and disputes, what to automate first and the controls you need.",
     category: "business-finance",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "agentic-payments",
       "cash-application",
@@ -515,9 +515,9 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI agents in accounts receivable are software assistants that work through collections and cash application with limited human input: prioritizing overdue invoices, sending tailored reminders, reading customer replies, matching payments to invoices and routing disputes. They can save hours on routine follow-up, but need approval limits, activity logs and human handling of disputes and key accounts.</p>
+<p>AI agents in accounts receivable are software assistants that work through collections and cash application with limited human input: prioritizing overdue invoices, sending tailored reminders, reading customer replies, matching payments to invoices and routing disputes. They can save hours on routine follow-up, but need approval limits, activity logs and human handling of disputes and key accounts.</p>
 
-<p>Accounts receivable (AR) is where a lot of small-business time goes: chasing late invoices, working out what a payment was for and answering "can you resend that invoice?" emails. AI agents promise to take much of that work away. This guide explains what AI agents in accounts receivable actually do, how they differ from the reminder schedules you may already use, what to automate first, the controls to put in place and how to judge whether the result is worth it. For a wider view of AI across billing, see our overview of <a href="/blog/ai-invoicing-automation">AI invoicing automation</a>; this article focuses on what happens after an invoice is sent.</p>
+<p>Accounts receivable (AR) is where a lot of small-business time goes: chasing late invoices, working out what a payment was for and answering "can you resend that invoice?" emails. AI agents promise to take much of that work away. This article explains what AI agents in accounts receivable actually do, how they differ from the reminder schedules you may already use, what to automate first, the controls to put in place and how to judge whether the result is worth it. For a wider view of AI across billing, see our overview of <a href="/blog/ai-invoicing-automation">AI invoicing automation</a>; this article focuses on what happens after an invoice is sent.</p>
 
 <h2>How AI agents in accounts receivable differ from reminders</h2>
 <p>Automation in receivables is not new. Invoicing software has long sent reminders on a fixed schedule. The difference with an agent is that it decides the next step from the situation rather than following a single script.</p>
@@ -638,7 +638,7 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       "AI vs accountant: which bookkeeping, tax and advisory tasks AI can handle in 2026, which still need a qualified professional, and how to split the work well.",
     category: "comparisons",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["fractional-cfo", "ai-accounting-software", "ai-bookkeeping", "ai-tax-preparation"],
     faqs: [
       {
@@ -675,7 +675,7 @@ export const AI_FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the AI vs accountant question, AI wins on speed for routine data work: categorizing transactions, reading receipts, matching payments and drafting reports. An accountant still wins on judgment, tax planning, interpreting rules for your facts, representation before tax authorities and accountability. Most small businesses in 2026 get the best result by using both.</p>
+<p>In the AI vs accountant question, AI wins on speed for routine data work: categorizing transactions, reading receipts, matching payments and drafting reports. An accountant still wins on judgment, tax planning, interpreting rules for your facts, representation before tax authorities and accountability. Most small businesses in 2026 get the best result by using both.</p>
 
 <p>Headlines swing between "AI will replace accountants" and "AI is just hype". Neither helps you decide whether to keep paying your accountant or how much of the bookkeeping to hand to software. This comparison breaks accounting work into specific tasks, shows which ones AI handles well today and which it does not, works through the cost arithmetic and gives a practical way to divide the work. It is general information, not tax or legal advice.</p>
 

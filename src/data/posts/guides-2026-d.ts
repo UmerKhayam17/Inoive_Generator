@@ -8,7 +8,7 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       "LLC invoice guide: show your full legal LLC name, EIN, address and terms, get paid into the business account, and copy a sample LLC invoice with real totals.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-invoice-as-a-sole-proprietor", "how-to-start-an-llc", "tax-id-on-invoice"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An LLC invoice is a bill issued in the name of your limited liability company, not in your personal name. It should show the full legal LLC name (including LLC), business address, EIN or other tax ID, a unique invoice number, dates, itemized charges, totals, payment terms and payment details for a bank account held by the LLC.</p>
+<p>An LLC invoice is a bill issued in the name of your limited liability company, not in your personal name. It should show the full legal LLC name (including LLC), business address, EIN or other tax ID, a unique invoice number, dates, itemized charges, totals, payment terms and payment details for a bank account held by the LLC.</p>
 
-<p>Forming an LLC changes who is doing business with your clients. Before, it was you. Now it is the company. Your invoices are one of the clearest places that change shows up, and getting them right helps with bookkeeping, taxes and the liability protection you formed the LLC to get. This guide covers what to put on an LLC invoice, a worked example with totals, step-by-step instructions, and the mistakes that most often trip up new LLC owners.</p>
+<p>Forming an LLC changes who is doing business with your clients. Before, it was you. Now it is the company. Your invoices are one of the clearest places that change shows up, and getting them right helps with bookkeeping, taxes and the liability protection you formed the LLC to get. The article below covers what to put on an LLC invoice, a worked example with totals, step-by-step instructions, and the mistakes that most often trip up new LLC owners.</p>
 
 <h2>What is an LLC invoice?</h2>
 <p>An LLC invoice is a request for payment issued by a limited liability company to a customer for goods or services. Legally, it is the same kind of document any business sends. The difference is the seller: the LLC, a separate legal entity registered with a state, rather than an individual.</p>
@@ -174,7 +174,7 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       "Amazon invoice guide for sellers and buyers: what Amazon Business customers expect, VAT Calculation Service vs uploading your own PDF invoices, plus a sample.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-an-amazon-fba-business",
       "ecommerce-invoice-shopify-woocommerce",
@@ -216,9 +216,9 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An Amazon invoice is the billing document for an order sold on Amazon. Buyers download it from Your Orders. Third-party sellers either let Amazon generate VAT invoices through the VAT Calculation Service (UK and EU) or create their own PDF invoices and upload them for each shipment, which matters most for Amazon Business customers who reclaim VAT.</p>
+<p>An Amazon invoice is the billing document for an order sold on Amazon. Buyers download it from Your Orders. Third-party sellers either let Amazon generate VAT invoices through the VAT Calculation Service (UK and EU) or create their own PDF invoices and upload them for each shipment, which matters most for Amazon Business customers who reclaim VAT.</p>
 
-<p>People searching for an Amazon invoice are usually in one of two situations. Either you bought something and need an invoice for expenses or VAT, or you sell on Amazon and need to know what invoices you owe your customers. This guide covers both, with a focus on sellers: what an Amazon seller invoice must contain, when Amazon creates it for you, how uploads work, and a sample invoice you can copy.</p>
+<p>People searching for an Amazon invoice are usually in one of two situations. Either you bought something and need an invoice for expenses or VAT, or you sell on Amazon and need to know what invoices you owe your customers. The article below covers both, with a focus on sellers: what an Amazon seller invoice must contain, when Amazon creates it for you, how uploads work, and a sample invoice you can copy.</p>
 
 <h2>What is an Amazon seller invoice?</h2>
 <p>An Amazon seller invoice is the invoice a seller issues to the buyer for goods sold through an Amazon marketplace. When Amazon itself is the seller (items sold by Amazon), Amazon issues the invoice. When a third-party seller is the seller of record, the invoice obligation sits with that seller, even if Amazon fulfills the order (FBA).</p>
@@ -332,7 +332,7 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       "Etsy invoice guide: when Etsy receipts are enough, how to bill custom and wholesale orders the right way, how sales tax collected by Etsy works, plus a sample.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["amazon-business-invoice", "invoice-vs-receipt", "sales-tax-on-invoices-us"],
     faqs: [
       {
@@ -369,9 +369,9 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An Etsy invoice is usually not needed, because Etsy issues an order receipt for every checkout and collects US sales tax for you. Sellers create their own invoice only for off-Etsy sales or when a business buyer needs a paid invoice with your business details. Custom orders arranged on Etsy should be billed through a reserved listing, not an outside invoice.</p>
+<p>An Etsy invoice is usually not needed, because Etsy issues an order receipt for every checkout and collects US sales tax for you. Sellers create their own invoice only for off-Etsy sales or when a business buyer needs a paid invoice with your business details. Custom orders arranged on Etsy should be billed through a reserved listing, not an outside invoice.</p>
 
-<p>Etsy sellers often ask how to send an invoice for a custom order, a bulk order or a corporate gift. The answer depends on where the sale started. This guide explains what Etsy already provides, when you should create your own invoice, how Etsy's sales tax collection affects your paperwork, and how to stay inside Etsy's rules. It ends with a sample paid invoice and a checklist.</p>
+<p>Etsy sellers often ask how to send an invoice for a custom order, a bulk order or a corporate gift. The answer depends on where the sale started. The article below explains what Etsy already provides, when you should create your own invoice, how Etsy's sales tax collection affects your paperwork, and how to stay inside Etsy's rules. It ends with a sample paid invoice and a checklist.</p>
 
 <h2>What is an Etsy invoice?</h2>
 <p>Strictly, Etsy does not issue invoices to buyers before payment. Buyers pay at checkout and receive an <strong>order receipt</strong>, which shows the items, quantities, item price, shipping, sales tax collected, discounts and total. Sellers see the same order in Shop Manager and can print a receipt or packing slip.</p>
@@ -496,7 +496,7 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       "Mileage invoice guide: how to bill clients for miles driven, using the 2026 IRS rate of 72.5 or 76 cents as a benchmark, with a sample invoice and mileage log.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "irs-mileage-rate-2026",
       "reimbursable-expenses-invoice",
@@ -537,9 +537,9 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A mileage invoice bills a client for the miles you drove on their job, calculated as billable miles × your agreed rate per mile and shown as its own line item. Many US businesses use the IRS business rate as a benchmark: 72.5 cents per mile for January to June 2026 and 76 cents from July 1, 2026.</p>
+<p>A mileage invoice bills a client for the miles you drove on their job, calculated as billable miles × your agreed rate per mile and shown as its own line item. Many US businesses use the IRS business rate as a benchmark: 72.5 cents per mile for January to June 2026 and 76 cents from July 1, 2026.</p>
 
-<p>Driving to clients costs real money in fuel, wear and insurance. If your quotes do not cover it, a mileage line on the invoice is the cleanest way to recover it. This guide explains how mileage billing works, which rate to use, a worked example with a sample invoice, how to keep the log that backs it up, and the mistakes that cause disputes.</p>
+<p>Driving to clients costs real money in fuel, wear and insurance. If your quotes do not cover it, a mileage line on the invoice is the cleanest way to recover it. The article below explains how mileage billing works, which rate to use, a worked example with a sample invoice, how to keep the log that backs it up, and the mistakes that cause disputes.</p>
 
 <h2>What is a mileage invoice?</h2>
 <p>A mileage invoice is either a full invoice for travel costs alone (for example, a courier or a mobile notary billing per mile) or, more often, a normal service invoice with a mileage line added. The line shows the number of billable miles, the rate per mile and the total. It may also reference the trip dates and destinations.</p>
@@ -653,7 +653,7 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       "How to add a logo to an invoice: the best file format (PNG or SVG), pixel size for screen and print, where to place it, and steps for Word, Excel and Docs.",
     category: "guides",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-header-and-footer",
       "professional-invoice-design-tips",
@@ -694,9 +694,9 @@ export const GUIDES_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To add a logo to an invoice, upload a PNG with a transparent background (or an SVG where supported), about 600 to 1,000 pixels wide and under 200 KB, into your invoice tool's logo field or the template header. Place it top-left, sized roughly 1 to 2 inches tall, next to your business name and contact details.</p>
+<p>To add a logo to an invoice, upload a PNG with a transparent background (or an SVG where supported), about 600 to 1,000 pixels wide and under 200 KB, into your invoice tool's logo field or the template header. Place it top-left, sized roughly 1 to 2 inches tall, next to your business name and contact details.</p>
 
-<p>A logo is the quickest way to make an invoice look like it came from an established business. It also helps clients spot your invoice among dozens of others. But a pixelated, oversized or badly placed logo has the opposite effect. This guide covers the right file format, size and placement, step-by-step instructions for invoice generators, Word, Google Docs and Excel, a sample header layout, and the mistakes to avoid.</p>
+<p>A logo is the quickest way to make an invoice look like it came from an established business. It also helps clients spot your invoice among dozens of others. But a pixelated, oversized or badly placed logo has the opposite effect. This article covers the right file format, size and placement, step-by-step instructions for invoice generators, Word, Google Docs and Excel, a sample header layout, and the mistakes to avoid.</p>
 
 <h2>Why add a logo to your invoice?</h2>
 <ul>

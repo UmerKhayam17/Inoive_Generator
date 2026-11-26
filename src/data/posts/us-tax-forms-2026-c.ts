@@ -8,7 +8,7 @@ export const US_TAX_FORMS_2026_C_POSTS: PostDraft[] = [
       "Form 1099-DA explained: what crypto brokers report, cost basis rules from 2026, stablecoin and NFT thresholds, and how to match it to Form 8949 and invoices.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-accept-crypto-payments",
@@ -44,7 +44,7 @@ export const US_TAX_FORMS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>Form 1099-DA is the information return that US crypto exchanges and other digital asset brokers use to report your sales and exchanges of digital assets to the IRS. The first forms covered 2025 sales and showed gross proceeds only; for sales from 2026 onward, brokers must also report cost basis for assets you bought in that account after 2025. If you sell, swap or spend crypto through a custodial platform, expect a Form 1099-DA and plan to reconcile it with your own records.</p>
 
-<p>For freelancers and small businesses that take crypto from clients, the form matters twice: once when you receive crypto as income, which the 1099-DA does not report, and again when you sell it, which it does. This guide explains who files the form, what each box means, the stablecoin and NFT thresholds, and how to carry the numbers to Form 8949 without double-counting income. It is general information, not tax advice; check your situation with a tax professional.</p>
+<p>For freelancers and small businesses that take crypto from clients, the form matters twice: once when you receive crypto as income, which the 1099-DA does not report, and again when you sell it, which it does. What follows explains who files the form, what each box means, the stablecoin and NFT thresholds, and how to carry the numbers to Form 8949 without double-counting income. It is general information, not tax advice; check your situation with a tax professional.</p>
 
 <h2>What is Form 1099-DA?</h2>
 <p>Form 1099-DA, Digital Asset Proceeds From Broker Transactions, was created by Treasury regulations that apply the broker reporting rules long used for stocks (Form 1099-B) to digital assets. Under the <a href="https://www.irs.gov/instructions/i1099da" target="_blank" rel="noopener noreferrer">IRS instructions for Form 1099-DA</a>, a broker reports sales it effects for customers, which includes disposing of a digital asset for cash, for another digital asset, for a stored-value card, or as payment for broker services.</p>
@@ -150,7 +150,7 @@ export const US_TAX_FORMS_2026_C_POSTS: PostDraft[] = [
       "Form 8949 guide: which box to check (A-L), how to fill columns (a)-(h), adjustment codes, crypto and stock examples, and when you can skip it for Schedule D.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-accept-crypto-payments",
@@ -186,7 +186,7 @@ export const US_TAX_FORMS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>Form 8949 is where you list each sale or exchange of a capital asset, such as stock, crypto, collectibles or investment property, before the totals flow to Schedule D. Each row shows what you sold, when you bought and sold it, the proceeds, your cost basis, any adjustment and the resulting gain or loss. The hardest part is not the arithmetic but picking the right checkbox and adjustment code, especially now that digital assets have their own boxes.</p>
 
-<p>Self-employed people meet this form more often than they expect: selling crypto received from clients, cashing out stock grants from a former job, or selling an investment property. This guide walks through the 2025 version of the form, which is used for returns filed in 2026, with worked examples and the mistakes that trigger IRS notices. It is general information, not tax advice, so confirm details for your own return with a tax professional.</p>
+<p>Self-employed people meet this form more often than they expect: selling crypto received from clients, cashing out stock grants from a former job, or selling an investment property. This article walks through the 2025 version of the form, which is used for returns filed in 2026, with worked examples and the mistakes that trigger IRS notices. It is general information, not tax advice, so confirm details for your own return with a tax professional.</p>
 
 <h2>What Form 8949 is for</h2>
 <p>Form 8949, Sales and Other Dispositions of Capital Assets, reconciles the amounts brokers report on Forms 1099-B and 1099-DA with what you report on your return. According to the <a href="https://irs.gov/instructions/i8949" target="_blank" rel="noopener noreferrer">IRS Form 8949 instructions</a>, individuals use it for capital asset sales reported on Forms 1099-B, 1099-DA or 1099-K, sales not reported on any form, nonbusiness bad debts, worthless securities and qualified opportunity fund items. Form 8949 is completed before Schedule D, and Schedule D then applies the capital gain tax rates.</p>
@@ -295,7 +295,7 @@ export const US_TAX_FORMS_2026_C_POSTS: PostDraft[] = [
       "Schedule SE line by line: how to figure self-employment tax, the 92.35% step, 2026 and 2027 wage bases, W-2 wage offsets, and the half-SE-tax deduction.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "self-employment-tax",
@@ -439,7 +439,7 @@ export const US_TAX_FORMS_2026_C_POSTS: PostDraft[] = [
       "Form 8829 guide for the home office deduction: who files it, business-use percentage, direct vs indirect costs, depreciation, carryovers and an example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "home-office-deduction",
@@ -583,7 +583,7 @@ export const US_TAX_FORMS_2026_C_POSTS: PostDraft[] = [
       "Form 4562 explained: who must file, Section 179 and 100% bonus depreciation for 2025-2026, MACRS, listed property, amortization, and a worked example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "section-179-vs-bonus-depreciation",

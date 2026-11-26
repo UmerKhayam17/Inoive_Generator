@@ -8,7 +8,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
       "Free SWOT analysis template for small business: how to fill each quadrant, a worked example for a service company, TOWS strategies and mistakes to avoid.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-plan-template",
       "financial-ratios-small-business",
@@ -39,7 +39,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
     content: `
 <p>A SWOT analysis template is a simple four-box grid that lists a business's Strengths, Weaknesses, Opportunities and Threats. Strengths and weaknesses are internal, things you control; opportunities and threats come from outside. Filled in honestly and with numbers behind each point, a SWOT shows a small business owner where to focus next quarter, what to fix before applying for a loan and which risks deserve a plan.</p>
 
-<p>This guide gives you a SWOT analysis template, prompts for each quadrant, a worked example for a small service business using real-looking figures, a TOWS step that turns findings into strategies, and the mistakes that make most SWOTs useless.</p>
+<p>This article gives you a SWOT analysis template, prompts for each quadrant, a worked example for a small service business using real-looking figures, a TOWS step that turns findings into strategies, and the mistakes that make most SWOTs useless.</p>
 
 <h2>SWOT analysis template</h2>
 <table><thead><tr><th></th><th>Helpful</th><th>Harmful</th></tr></thead><tbody>
@@ -177,7 +177,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
       "SOP template and step-by-step guide to writing standard operating procedures for a small business, with formats, a filled-in invoicing SOP example and tips.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-processing",
       "client-onboarding-checklist",
@@ -342,7 +342,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
       "Business continuity plan template for small business: risk assessment, impact analysis, recovery steps, cash flow protection and a worked example to adapt.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-insurance",
       "cash-flow-forecast",
@@ -377,7 +377,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
     content: `
 <p>A business continuity plan is a written playbook for keeping your most critical operations running, or restarting them fast, when something goes wrong: a fire, flood, ransomware attack, extended power outage, supplier failure or the sudden absence of the owner. For a small business, a good plan fits in 10 to 20 pages, names who does what in the first hours and days, and protects the thing that kills most businesses after a disaster: running out of cash.</p>
 
-<p>The stakes are real. A FEMA emergency management course on the <a href="https://emilms.fema.gov/is_0111a/groups/23.html" target="_blank" rel="noopener noreferrer">effects of disasters on small businesses</a> states that almost half (43%) of small businesses affected by a disaster never reopen, and an additional 29% close within two years. This guide gives you a business continuity plan template, walks through a risk assessment and business impact analysis, and shows a worked example for a small service firm.</p>
+<p>The stakes are real. A FEMA emergency management course on the <a href="https://emilms.fema.gov/is_0111a/groups/23.html" target="_blank" rel="noopener noreferrer">effects of disasters on small businesses</a> states that almost half (43%) of small businesses affected by a disaster never reopen, and an additional 29% close within two years. The article below gives you a business continuity plan template, walks through a risk assessment and business impact analysis, and shows a worked example for a small service firm.</p>
 
 <h2>What a business continuity plan includes</h2>
 <table><thead><tr><th>Section</th><th>What it covers</th></tr></thead><tbody>
@@ -499,7 +499,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
       "How to sell a small business step by step: valuation, preparing financials, finding buyers, LOI, due diligence, taxes, closing and a realistic timeline.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-value-a-small-business",
@@ -535,7 +535,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
     content: `
 <p>Selling a small business usually takes six to twelve months from listing to closing, plus preparation time before that. The core steps are: get a realistic valuation, clean up three years of financials, decide between a broker and a private sale, market the business confidentially, negotiate a letter of intent, survive due diligence, agree the tax structure and close. Owners who prepare for a year or more before listing typically get more money and fewer surprises.</p>
 
-<p>This guide walks through how to sell a business step by step, with a realistic timeline, the tax decisions that change what you keep, a worked example and the mistakes that kill deals. It is general information, not legal or tax advice; a business attorney and a CPA should be on your team before you sign anything.</p>
+<p>The article below walks through how to sell a business step by step, with a realistic timeline, the tax decisions that change what you keep, a worked example and the mistakes that kill deals. It is general information, not legal or tax advice; a business attorney and a CPA should be on your team before you sign anything.</p>
 
 <h2>How to sell a business: timeline at a glance</h2>
 <table><thead><tr><th>Stage</th><th>Typical duration</th><th>Key outputs</th></tr></thead><tbody>
@@ -652,7 +652,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
       "Business exit strategy options for small business owners: sale, family succession, management buyout, ESOP, merger or liquidation, with taxes and a timeline.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-value-a-small-business",
       "solo-401k-vs-sep-ira",
@@ -687,7 +687,7 @@ export const BUSINESS_PLANNING_2026_POSTS: PostDraft[] = [
     content: `
 <p>A business exit strategy is your plan for leaving the company you built and turning it into money, retirement income or a legacy. The main options for small business owners are a sale to an outside buyer, a family succession, a management or employee buyout, an employee stock ownership plan (ESOP), a merger, or an orderly liquidation. The right exit strategy depends on how much you need, when you want to leave, who could take over and how much the business depends on you.</p>
 
-<p>This guide compares the exit options, explains the tax and financing angles, gives you a three-to-five-year exit planning timeline and works through an example. It is general information, not legal or tax advice; exits involve large sums, so build a team that includes a CPA, an attorney and, often, a financial planner.</p>
+<p>The article below compares the exit options, explains the tax and financing angles, gives you a three-to-five-year exit planning timeline and works through an example. It is general information, not legal or tax advice; exits involve large sums, so build a team that includes a CPA, an attorney and, often, a financial planner.</p>
 
 <h2>Why every owner needs an exit strategy</h2>
 <p>Every owner exits eventually, by choice or not. Illness, a partner's death, burnout or a market shift can force a sudden exit, and owners without a plan often sell at a discount or close. Planning early also improves the business itself: a company that can run without its owner, with clean books and recurring revenue, is worth more whether you sell next year or never.</p>

@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
       "How to start a meal prep business: licensing and commercial kitchens, pricing per meal, food costs, subscriptions, delivery and invoicing, with a profit example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-catering-business",
       "how-to-calculate-profit-margin",
@@ -43,7 +43,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
     content: `
 <p>To start a meal prep business, you need a licensed kitchen, the right health permits, a tight menu priced from real food costs, and a simple system for weekly orders, delivery and billing. Most fresh meal prep cannot legally be made in a home kitchen, so the first big decision is where you will cook. The second is how to price meals so that ingredients, packaging, labor and delivery still leave a profit.</p>
 
-<p>This guide walks through the legal setup, kitchen options, pricing, subscriptions, delivery and how to invoice corporate and gym clients, with a worked profit example.</p>
+<p>This article walks through the legal setup, kitchen options, pricing, subscriptions, delivery and how to invoice corporate and gym clients, with a worked profit example.</p>
 
 <h2>Is a meal prep business profitable?</h2>
 <p>It can be, because meal prep combines the predictability of subscriptions with batch cooking efficiency: you cook a fixed menu in volume on set days, which cuts waste compared with a restaurant. The risks are thin margins on cheap meals, ingredient price swings, delivery costs and the labor of portioning and packaging. Profitable operators keep menus short, order ingredients against confirmed orders and charge enough for delivery.</p>
@@ -159,7 +159,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
 <li>Use your <a href="/blog/customer-lifetime-value">customer lifetime value</a> to decide how much a new subscriber is worth.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Cooking at home</strong> without the right permit.</li>
 <li><strong>A menu that is too big</strong>, multiplying ingredients and waste.</li>
@@ -179,7 +179,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
       "How to start a coffee shop in 2026: realistic startup costs, permits, equipment, menu pricing, cost of goods, staffing and a monthly profit example to plan with.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "startup-costs",
       "break-even-point",
@@ -214,7 +214,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
     content: `
 <p>Starting a coffee shop takes a carefully chosen location, a realistic startup budget, permits, solid equipment and prices that cover rent and labor, not just beans and milk. Most independent shops succeed or fail on volume per hour and average ticket, so plan the numbers before you fall in love with a space.</p>
 
-<p>Here we cover realistic startup costs, the licensing process, menu pricing, staffing, a monthly profit and loss example, and extra revenue streams like catering and wholesale that run on invoices.</p>
+<p>This page covers realistic startup costs, the licensing process, menu pricing, staffing, a monthly profit and loss example, and extra revenue streams like catering and wholesale that run on invoices.</p>
 
 <h2>How much does it cost to start a coffee shop?</h2>
 <p>Published estimates for a sit-down shop commonly range from about $80,000 to $300,000. Toast's guide to <a href="https://pos.toasttab.com/blog/on-the-line/how-much-does-it-cost-to-open-a-coffee-shop" target="_blank" rel="noopener noreferrer">how much it costs to open a coffee shop</a> breaks down the main buckets, and Barista Life's <a href="https://baristalife.co/blogs/blog/coffee-shop-industry-statistics-2026" target="_blank" rel="noopener noreferrer">2026 coffee shop statistics</a> note that there is no official government series for coffee shop startup costs, so these are industry estimates. The table below is an illustrative budget for a small shop in a second-generation cafe space.</p>
@@ -338,7 +338,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
       "How to start a coffee cart business: cart costs, health permits and commissary rules, event pricing, daily sales math and how to invoice events and corporate clients.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-food-truck-business",
       "deposit-invoice",
@@ -473,7 +473,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
 <h2>Invoicing events and corporate clients</h2>
 <p>Event and office clients need a quote, a deposit invoice and a final invoice. Include the event date, location, hours, drink cap, overage rates, travel, sales tax where applicable and cancellation terms. Corporate clients often require a W-9 and net 30 terms. You can create each invoice in our <a href="/invoice-generator">invoice generator</a> and track balances in an <a href="/blog/invoice-tracker-spreadsheet">invoice tracker spreadsheet</a>.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Buying a cart before checking local specs.</strong></li>
 <li><strong>Underpowered generator</strong> that trips during a rush.</li>
@@ -496,7 +496,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
       "How to start a real estate photography business in 2026: gear, FAA drone rules, pricing packages, licensing photos to agents, workflow and invoicing brokerages.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-photography-business",
       "photography-pricing-guide",
@@ -531,7 +531,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
     content: `
 <p>A real estate photography business sells fast, consistent listing photos to agents who need every property to look its best online. To start one, you need a wide-angle camera kit, solid editing skills, an FAA Part 107 certificate if you fly drones, clear package pricing and a reliable delivery and billing process. Turnaround speed and consistency win repeat agents more than artistic flair.</p>
 
-<p>This guide covers gear, drone rules, pricing packages, licensing your images, workflow and how to invoice agents and brokerages so you are not waiting until closing to get paid.</p>
+<p>This article covers gear, drone rules, pricing packages, licensing your images, workflow and how to invoice agents and brokerages so you are not waiting until closing to get paid.</p>
 
 <h2>Is real estate photography a good business?</h2>
 <p>It has attractive traits: repeat clients (agents list many homes a year), short shoots, and add-ons that raise the average order. The challenges are seasonality, price competition and the volume of editing. Building relationships with productive agents and offering a quick, dependable service is the core of the model. For general photography setup advice, see <a href="/blog/how-to-start-a-photography-business">how to start a photography business</a>.</p>
@@ -633,7 +633,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
 </ul>
 <p>A <a href="/blog/photography-invoice-template">photography invoice template</a> covers the layout, and if you add aerial work for other clients, see the <a href="/blog/drone-services-invoice-template">drone services invoice template</a>.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Crooked verticals and blown-out windows</strong>, the fastest way to lose agents.</li>
 <li><strong>Slow delivery</strong>; next-day is often expected.</li>
@@ -655,7 +655,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
       "Run a Turo host business in 2026: earnings plans and host share, real costs per car, insurance, 1099-K rules, depreciation and taxes, with a per-car profit example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "car-rental-invoice-template",
@@ -691,7 +691,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
     content: `
 <p>A Turo host business rents cars to guests through Turo's marketplace, and it can produce solid profit per car when you price well, keep utilization high and control costs. But revenue is only the start: Turo keeps a share, and you pay for financing, depreciation, insurance gaps, cleaning, maintenance and taxes. Treat each car like a small business unit with its own profit and loss, and the numbers become clear quickly.</p>
 
-<p>This guide explains Turo's current US earnings plans, real costs per car, a worked profit example, taxes including the 1099-K and depreciation rules, and how to bill off-platform costs correctly.</p>
+<p>The article below explains Turo's current US earnings plans, real costs per car, a worked profit example, taxes including the 1099-K and depreciation rules, and how to bill off-platform costs correctly.</p>
 
 <h2>How Turo host earnings work in 2026</h2>
 <p>You set a daily price; guests pay that price plus Turo's fees; you receive a host share based on your earnings plan. Turo's <a href="https://help.turo.com/en_us/earnings-plans-in-brief-us-hosts-ryy_U4gE9.md" target="_blank" rel="noopener noreferrer">US earnings plans summary</a> lists three plans:</p>
@@ -778,7 +778,7 @@ export const START_BUSINESS_2026_J_POSTS: PostDraft[] = [
 <h2>Billing guests and partners off-platform</h2>
 <p>Guest charges for trips, fuel, tolls, cleaning and damage should go through Turo's reimbursement and claims process, which keeps you within its policies. Invoices come in when you work off-platform with businesses: corporate rentals arranged directly where allowed, vehicle supply to another operator, or charging a co-host or partner for their share of costs. Use a clear rental invoice with the vehicle, dates, daily rate, mileage, fees and any deposit; our <a href="/blog/car-rental-invoice-template">car rental invoice template</a> shows the layout, and you can create one in our <a href="/invoice-generator">invoice generator</a>. Check local rental taxes, since some states and cities tax car rentals and car sharing.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Ignoring depreciation</strong> and counting cash flow as profit.</li>
 <li><strong>Listing a financed car</strong> without checking loan and insurance terms.</li>

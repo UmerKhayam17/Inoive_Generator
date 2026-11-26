@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "How to start a cleaning business in 2026: choose a niche, register, get insured and bonded, buy supplies, set prices and invoice clients, with a worked budget.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-small-business",
       "cleaning-service-invoice-template",
@@ -51,11 +51,11 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a cleaning business, pick a niche (homes, offices or specialty cleaning), register the business and get any local license, buy general liability insurance and a janitorial bond, put together a basic supply kit, set clear per-visit prices, and invoice every job with payment terms. Most solo cleaners can launch in a few weeks for a modest budget.</p>
+<p>To start a cleaning business, pick a niche (homes, offices or specialty cleaning), register the business and get any local license, buy general liability insurance and a janitorial bond, put together a basic supply kit, set clear per-visit prices, and invoice every job with payment terms. Most solo cleaners can launch in a few weeks for a modest budget.</p>
 
 <p>Learning how to start a cleaning business is mostly about getting a few practical things right before your first paid clean: the right paperwork, sensible insurance, prices that cover your time and travel, and a simple way to bill. You do not need an office or expensive equipment. You do need a routine that makes clients book again. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> creates a professional invoice in a couple of minutes.</p>
 
-<p>This guide walks through each step, includes a worked startup budget and first-month income example, and links to the templates and tax guides you will need along the way. It is written mainly for US readers, with notes for the UK and other countries where the rules differ. It is general information, not legal or tax advice.</p>
+<p>This article walks through each step, includes a worked startup budget and first-month income example, and links to the templates and tax guides you will need along the way. It is written mainly for US readers, with notes for the UK and other countries where the rules differ. It is general information, not legal or tax advice.</p>
 
 <h2>How to Start a Cleaning Business: Is It Worth It in 2026?</h2>
 
@@ -228,7 +228,7 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "How to start a lawn care business in 2026: equipment, licenses, insurance, pricing per cut and invoicing, plus a worked first-season profit example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "landscaping-invoice-template",
       "llc-vs-sole-proprietorship",
@@ -270,11 +270,11 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a lawn care business, decide which services you will offer, register the business and get any local license, buy commercial-grade mowing equipment and a trailer, get general liability and auto insurance, price each lawn per cut, build a tight weekly route, and invoice clients per visit or monthly. Pesticide spraying needs a separate state license.</p>
+<p>To start a lawn care business, decide which services you will offer, register the business and get any local license, buy commercial-grade mowing equipment and a trailer, get general liability and auto insurance, price each lawn per cut, build a tight weekly route, and invoice clients per visit or monthly. Pesticide spraying needs a separate state license.</p>
 
 <p>If you are working out how to start a lawn care business, the good news is that the model is simple: mow, trim, edge and blow the same lawns every week through the growing season, then add seasonal services to stay busy. The hard parts are equipment costs, route planning and getting paid without chasing. When it is time to bill, our free <a href="/invoice-generator">invoice generator</a> makes per-cut or monthly invoices quickly.</p>
 
-<p>This guide covers services, licensing, equipment, pricing, a worked first-season forecast, marketing and billing. It is written mainly for US readers. It is general information, not legal or tax advice.</p>
+<p>The article below covers services, licensing, equipment, pricing, a worked first-season forecast, marketing and billing. It is written mainly for US readers. It is general information, not legal or tax advice.</p>
 
 <h2>How to Start a Lawn Care Business: Is It a Good Idea?</h2>
 
@@ -435,7 +435,7 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "How to start a handyman business in 2026: license limits, insurance, tools, pricing, estimates and invoicing, plus a worked job quote you can copy.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "handyman-invoice-template",
       "estimate-template",
@@ -477,11 +477,11 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a handyman business, check your state's license limits for minor work, register the business and get a local license, buy general liability insurance, assemble a core tool kit, set an hourly rate with a minimum charge, give written estimates, and invoice each job with labor and materials shown separately. Refer licensed trade work out.</p>
+<p>To start a handyman business, check your state's license limits for minor work, register the business and get a local license, buy general liability insurance, assemble a core tool kit, set an hourly rate with a minimum charge, give written estimates, and invoice each job with labor and materials shown separately. Refer licensed trade work out.</p>
 
 <p>Anyone who is good with tools has probably wondered how to start a handyman business. Demand is constant: homeowners, landlords and small businesses all have lists of repairs too small for a contractor. What separates a successful handyman business from a busy hobby is staying within the law, pricing properly and billing every job. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> creates a clean labor and materials invoice in minutes.</p>
 
-<p>This guide covers licensing, insurance, tools, pricing, a worked job quote, finding clients and invoicing. It focuses on US rules, which vary a lot by state. It is general information, not legal advice; always confirm with your state contractor licensing board.</p>
+<p>This article covers licensing, insurance, tools, pricing, a worked job quote, finding clients and invoicing. It focuses on US rules, which vary a lot by state. It is general information, not legal advice; always confirm with your state contractor licensing board.</p>
 
 <h2>How to Start a Handyman Business: Is It Worth It?</h2>
 
@@ -629,7 +629,7 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "How to start a pressure washing business in 2026: equipment, wastewater rules, insurance, pricing per square foot and invoicing, with a worked quote.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "pressure-washing-invoice-template",
       "estimate-template",
@@ -671,11 +671,11 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a pressure washing business, register the business and get a local license, check your city's wastewater and storm drain rules, buy a reliable pressure washer with a surface cleaner and a soft-wash setup, get general liability insurance, price jobs by square foot or by package with a minimum charge, and invoice on completion with before and after photos.</p>
+<p>To start a pressure washing business, register the business and get a local license, check your city's wastewater and storm drain rules, buy a reliable pressure washer with a surface cleaner and a soft-wash setup, get general liability insurance, price jobs by square foot or by package with a minimum charge, and invoice on completion with before and after photos.</p>
 
 <p>Learning how to start a pressure washing business appeals to many people because results are visible, startup costs are moderate and margins can be strong. A dirty driveway turned bright in an hour sells the next job by itself. The business still needs the basics: the right equipment, protection from damage claims, a pricing method and a reliable way to get paid. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> builds a professional invoice in minutes.</p>
 
-<p>This guide covers services, equipment, regulations, insurance, pricing, a worked job quote, marketing and invoicing. It is written mainly for US readers. It is general information, not legal advice.</p>
+<p>What follows covers services, equipment, regulations, insurance, pricing, a worked job quote, marketing and invoicing. It is written mainly for US readers. It is general information, not legal advice.</p>
 
 <h2>How to Start a Pressure Washing Business: Is It Worth It?</h2>
 
@@ -830,7 +830,7 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       "How to start a photography business in 2026: pick a niche, register, insure gear, use contracts, price packages and invoice deposits, with a worked example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "photography-invoice-template",
       "freelance-contract-template",
@@ -872,11 +872,11 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a photography business, choose a niche, register the business and get any local license and sales tax permit, insure your equipment and liability, use a written contract for every booking, build packages with clear pricing, take a deposit when clients book, and invoice the balance with payment terms. Drone work also needs an FAA Part 107 certificate.</p>
+<p>To start a photography business, choose a niche, register the business and get any local license and sales tax permit, insure your equipment and liability, use a written contract for every booking, build packages with clear pricing, take a deposit when clients book, and invoice the balance with payment terms. Drone work also needs an FAA Part 107 certificate.</p>
 
 <p>Many talented photographers struggle not with the camera but with the business: pricing, paperwork, contracts and getting paid. Learning how to start a photography business properly turns a passion into an income you can rely on. When you are ready to send your first deposit invoice, our free <a href="/invoice-generator">invoice generator</a> produces a professional PDF in a couple of minutes.</p>
 
-<p>This guide covers choosing a niche, registration, insurance, equipment, contracts, pricing, a worked wedding example, marketing and invoicing. It is written mainly for US readers. It is general information, not legal or tax advice.</p>
+<p>This article covers choosing a niche, registration, insurance, equipment, contracts, pricing, a worked wedding example, marketing and invoicing. It is written mainly for US readers. It is general information, not legal or tax advice.</p>
 
 <h2>How to Start a Photography Business: Is It Worth It?</h2>
 
@@ -965,7 +965,7 @@ export const START_BUSINESS_2026_B_POSTS: PostDraft[] = [
 
 <h3>Outside the US</h3>
 
-<p>In the UK, self-employed photographers register for Self Assessment with HMRC once trading income passes £1,000 in a tax year, and drone flights need registration with the Civil Aviation Authority. The pricing, contract and deposit principles in this guide apply wherever you work.</p>
+<p>In the UK, self-employed photographers register for Self Assessment with HMRC once trading income passes £1,000 in a tax year, and drone flights need registration with the Civil Aviation Authority. The pricing, contract and deposit principles in this page apply wherever you work.</p>
 
 <h2>Worked Example: Pricing and Invoicing a Wedding</h2>
 

@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       "Garage door repair invoice template with service call fee, springs, openers and parts lines, labor, warranty wording and a worked example you can copy free.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["service-call-fee", "handyman-invoice-template", "labor-and-materials-invoice"],
     faqs: [
       {
@@ -45,11 +45,11 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A garage door repair invoice template bills a service visit for a residential or commercial door. It lists the service call or diagnostic fee, each part with model or size (springs, cables, rollers, openers), labor, any emergency surcharge, warranty terms for labor and parts, sales tax if your state requires it, and the total due on completion.</p>
+<p>A garage door repair invoice template bills a service visit for a residential or commercial door. It lists the service call or diagnostic fee, each part with model or size (springs, cables, rollers, openers), labor, any emergency surcharge, warranty terms for labor and parts, sales tax if your state requires it, and the total due on completion.</p>
 
-<p>Garage door repair is a high-trust, fast-turnaround service. The customer has a door stuck open or a car trapped inside, you fix it in an hour or two, and you want to be paid before you drive away. That makes the invoice a big part of the customer experience. This guide gives you a garage door repair invoice template, explains how to price service calls, springs and openers, shows a worked example, and covers warranty wording that prevents disputes.</p>
+<p>Garage door repair is a high-trust, fast-turnaround service. The customer has a door stuck open or a car trapped inside, you fix it in an hour or two, and you want to be paid before you drive away. That makes the invoice a big part of the customer experience. The article below gives you a garage door repair invoice template, explains how to price service calls, springs and openers, shows a worked example, and covers warranty wording that prevents disputes.</p>
 
-<h2>What is a garage door repair invoice?</h2>
+<h2>How a garage door repair invoice works</h2>
 <p>A garage door repair invoice is the bill a garage door technician or company gives the customer after a service call, repair, installation or tune-up. It records what was wrong, what was replaced, the labor involved and the warranty you provide. It doubles as a service record: when the same door needs work later, the invoice tells the next technician which springs and opener are installed.</p>
 <p>Garage door work sits between a home service and a construction trade. Small repairs are billed like a <a href="/blog/handyman-invoice-template">handyman invoice</a>, while full door replacements look more like a contractor job with a deposit. Our <a href="/blog/contractor-invoice-template">contractor invoice template</a> covers the larger project style.</p>
 
@@ -105,7 +105,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 <p>Warranty note on this invoice: "Labor warranted for 1 year. Springs carry the manufacturer's warranty. Warranty excludes damage from vehicle impact, misuse or repairs by others." The tax line assumes a state that taxes parts but not repair labor on this kind of job; your state may tax both or neither, so check before copying it. The <a href="/tools/sales-tax-calculator">sales tax calculator</a> can help with the math.</p>
 <p>Notice the spring description includes wire size, inside diameter, length and wind direction. That level of detail lets anyone order the right replacement later and supports a warranty claim if a spring fails early.</p>
 
-<h2>How to create a garage door repair invoice step by step</h2>
+<h2>Step by step: writing a garage door repair invoice</h2>
 <ol>
 <li><strong>Record the door details.</strong> Size, material, spring type and count, opener model.</li>
 <li><strong>Write the diagnosis.</strong> One or two plain sentences on what was wrong.</li>
@@ -142,7 +142,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 <h2>Commercial garage door invoices</h2>
 <p>Commercial work for warehouses, retail units and property managers needs a few extra fields: the customer's work order or PO number, the door number or location (for example dock door 4), technician names and hours if billed hourly, and net terms such as <a href="/blog/net-30-payment-terms">net 30</a>. Many commercial customers sign preventive maintenance agreements billed monthly or quarterly; our <a href="/blog/recurring-invoices-guide">recurring invoices guide</a> explains how to set that up. Commercial accounts may also require a certificate of insurance and a W-9 before paying your first invoice.</p>
 
-<h2>Common garage door invoicing mistakes</h2>
+<h2>Where garage door invoices go wrong</h2>
 <ul>
 <li><strong>Surprise service call fees.</strong> Always disclose the trip fee when booking.</li>
 <li><strong>Vague parts lines.</strong> "Springs, $290" does not support a warranty claim. Add specifications.</li>
@@ -163,7 +163,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       "Subcontractor invoice template for billing a general contractor: pay applications, retainage, lien waivers and change orders, with a worked example to copy.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["pay-when-paid-vs-pay-if-paid", "retainage-invoice", "aia-g702-g703-billing", "lien-waiver"],
     faqs: [
       {
@@ -204,11 +204,11 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A construction subcontractor invoice template bills the general contractor (GC) for your share of a project. It shows the subcontract amount, approved change orders, work completed this period and to date, retainage withheld, previous payments and the current amount due, and it is usually submitted with a lien waiver by the GC's monthly cutoff.</p>
+<p>A construction subcontractor invoice template bills the general contractor (GC) for your share of a project. It shows the subcontract amount, approved change orders, work completed this period and to date, retainage withheld, previous payments and the current amount due, and it is usually submitted with a lien waiver by the GC's monthly cutoff.</p>
 
-<p>Billing a general contractor is very different from billing a homeowner. Your invoice joins dozens of others in the GC's monthly pay application to the owner or lender, and if yours is late, incomplete or missing a waiver, it waits another month. This guide explains how a subcontractor invoice template works, walks through retainage and lien waivers, shows a complete worked example, and lists the mistakes that hold up subcontractor payments.</p>
+<p>Billing a general contractor is very different from billing a homeowner. Your invoice joins dozens of others in the GC's monthly pay application to the owner or lender, and if yours is late, incomplete or missing a waiver, it waits another month. This article explains how a subcontractor invoice template works, walks through retainage and lien waivers, shows a complete worked example, and lists the mistakes that hold up subcontractor payments.</p>
 
-<h2>What is a subcontractor invoice?</h2>
+<h2>Subcontractor invoices explained</h2>
 <p>A subcontractor invoice is a request for payment from a trade contractor (electrical, plumbing, HVAC, drywall, framing, concrete, roofing, painting and so on) to the contractor that hired it, usually the GC. On small jobs it may be a simple itemized invoice. On commercial and larger residential projects it is a progress billing document, often called a pay application or pay app, that follows the GC's format.</p>
 <p>If you are new to construction billing, our <a href="/blog/construction-invoice-guide">construction invoice guide</a> covers the overall flow, and the <a href="/blog/progress-billing">progress billing</a> guide explains how percent-complete invoicing works.</p>
 
@@ -283,7 +283,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 </tbody></table>
 <p>Some states, including California, Texas and others, require specific statutory waiver forms. Read our full guide to the <a href="/blog/lien-waiver">lien waiver</a>, and understand your <a href="/blog/mechanics-lien">mechanics lien</a> rights and deadlines, including any preliminary notice you must send at the start of the job to preserve them.</p>
 
-<h2>How to create a subcontractor invoice step by step</h2>
+<h2>Step by step: writing a subcontractor invoice</h2>
 <ol>
 <li><strong>Check the subcontract.</strong> Confirm the billing cutoff, format, retainage rate and required attachments.</li>
 <li><strong>Update the schedule of values.</strong> Enter honest percent complete per line. Overbilling damages trust and can backfire at close-out.</li>
@@ -309,7 +309,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 <h3>Simple invoices for small subcontract jobs</h3>
 <p>Not every subcontract needs a full pay application. Small residential builders often accept a standard itemized invoice for a one-week job, such as a drywall hang and finish or a single-family plumbing rough-in. In that case, list the job address, lot number, the builder's PO, the phase of work, quantities and rates, and the total. Even on simple invoices, show the builder's job number and attach a conditional waiver if the builder's lender requires one.</p>
 
-<h2>Common subcontractor invoicing mistakes</h2>
+<h2>Subcontractor billing errors that delay payment</h2>
 <ul>
 <li><strong>Missing the cutoff.</strong> A late pay app can delay payment by a full month.</li>
 <li><strong>Billing unapproved change orders.</strong> GCs reject them and may hold the whole invoice. Get signed change orders first; see our guide to <a href="/blog/scope-creep-change-order">change orders</a>.</li>
@@ -334,7 +334,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       "Janitorial invoice template for commercial cleaning contracts: monthly billing, extra services, supplies and consumables, with an example and sales tax notes.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cleaning-service-invoice-template",
       "recurring-invoices-guide",
@@ -375,9 +375,9 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A janitorial invoice template bills commercial cleaning work, usually as a fixed monthly contract amount for the service period, plus separately listed extra services (floor care, carpet extraction, window cleaning), consumables such as paper products and liners, any sales tax your state requires, and net payment terms such as net 30.</p>
+<p>A janitorial invoice template bills commercial cleaning work, usually as a fixed monthly contract amount for the service period, plus separately listed extra services (floor care, carpet extraction, window cleaning), consumables such as paper products and liners, any sales tax your state requires, and net payment terms such as net 30.</p>
 
-<p>Commercial cleaning is a recurring, contract-based business. You clean the same buildings on the same schedule, so your invoices should be predictable, consistent and easy for a client's accounts payable team to approve. This guide covers how to build a janitorial invoice template, how to bill monthly contracts, extras and supplies, a worked example for an office building, and the common mistakes that slow payment.</p>
+<p>Commercial cleaning is a recurring, contract-based business. You clean the same buildings on the same schedule, so your invoices should be predictable, consistent and easy for a client's accounts payable team to approve. This article covers how to build a janitorial invoice template, how to bill monthly contracts, extras and supplies, a worked example for an office building, and the common mistakes that slow payment.</p>
 
 <h2>What is a janitorial invoice?</h2>
 <p>A janitorial invoice is a bill from a commercial cleaning company to a business client, such as an office, medical clinic, school, retail store, warehouse or property manager, for routine cleaning and maintenance services. It differs from a residential <a href="/blog/cleaning-service-invoice-template">cleaning service invoice</a> in a few ways: contracts run monthly or annually, terms are net rather than due on receipt, invoices often go to an AP department, and supplies and extra services are tracked separately.</p>
@@ -460,7 +460,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 <h2>Sales tax on janitorial invoices</h2>
 <p>Sales tax treatment of janitorial services varies by state. Some states tax building cleaning as a service. Texas, for example, includes building and grounds cleaning and janitorial services in its definition of taxable real property services (Texas Tax Code section 151.0048; see the <a href="https://comptroller.texas.gov/taxes/publications/94-111.php">Texas Comptroller's guidance</a>). Many other states do not tax cleaning services but do tax tangible products you resell, such as paper goods. Check our guide to <a href="/blog/sales-tax-on-services-by-state">sales tax on services by state</a>, keep <a href="/blog/sales-tax-exemption-certificate">exemption certificates</a> from schools, nonprofits and government clients, and use the <a href="/tools/sales-tax-calculator">sales tax calculator</a> when you add tax. This is general information, not tax advice.</p>
 
-<h2>Common janitorial invoicing mistakes</h2>
+<h2>Janitorial invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No service period.</strong> AP teams need to know which month they are paying for.</li>
 <li><strong>Missing PO or cost center.</strong> The invoice gets stuck in approval.</li>
@@ -484,7 +484,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       "Airbnb cleaning invoice template for turnover cleaners: per-booking pricing, linens and laundry, restocking, extra fees and a weekly host billing example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "vacation-rental-invoice-template",
       "cleaning-service-invoice-template",
@@ -525,9 +525,9 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An Airbnb cleaning invoice template bills a host or property manager for turnover cleans between guests. It lists each clean by date and property with a flat per-turnover price, add-ons such as laundry, linen sets and restocking, any extra-mess or same-day charges, the billing period and the total, usually invoiced weekly or twice a month.</p>
+<p>An Airbnb cleaning invoice template bills a host or property manager for turnover cleans between guests. It lists each clean by date and property with a flat per-turnover price, add-ons such as laundry, linen sets and restocking, any extra-mess or same-day charges, the billing period and the total, usually invoiced weekly or twice a month.</p>
 
-<p>Short-term rental cleaning is fast, deadline-driven work: checkout at 11, check-in at 3, and the home must be spotless in between. Cleaners juggle multiple hosts and properties, and invoicing every single turnover separately quickly becomes a chore. This guide shows how to build an Airbnb cleaning invoice template, how to price turnovers and extras, how batch billing works, and how the platform's cleaning fee relates to what you charge.</p>
+<p>Short-term rental cleaning is fast, deadline-driven work: checkout at 11, check-in at 3, and the home must be spotless in between. Cleaners juggle multiple hosts and properties, and invoicing every single turnover separately quickly becomes a chore. What follows shows how to build an Airbnb cleaning invoice template, how to price turnovers and extras, how batch billing works, and how the platform's cleaning fee relates to what you charge.</p>
 
 <h2>What is an Airbnb cleaning invoice?</h2>
 <p>An Airbnb cleaning invoice is the bill a turnover cleaner or cleaning company sends to the host (or a property manager acting for the host) for cleaning a short-term rental between bookings. It is a business-to-business invoice: Airbnb does not pay cleaners directly, and the guest never sees your invoice. The same template works for Vrbo, Booking.com and direct-booking properties.</p>
@@ -605,7 +605,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 <p>A one-page agreement prevents most billing disputes with hosts. Include your price per property, what a standard turnover includes, how laundry and supplies are handled, extra-mess and pet rates, same-day and cancellation fees, how you report damage, the billing cycle and how you get paid. A simple <a href="/blog/price-list-template">price list</a> attached to the agreement makes it easy for the host to see what each add-on costs. If the host wants automatic payment, our guide to <a href="/blog/recurring-payments-small-business">recurring payments for small businesses</a> explains common options.</p>
 <p>Review your prices at least once a year. Supplies, fuel and labor costs change, and most hosts expect occasional increases as long as you give notice before peak season rather than in the middle of it.</p>
 
-<h2>How to create an Airbnb cleaning invoice step by step</h2>
+<h2>Filling in an Airbnb cleaning invoice, step by step</h2>
 <ol>
 <li><strong>Agree on terms with the host.</strong> Prices per property, add-ons, supply arrangements, billing frequency and payment method. A short <a href="/blog/service-agreement-template">service agreement</a> avoids misunderstandings.</li>
 <li><strong>Log every turnover.</strong> Date, property, extras and any issues, ideally the same day.</li>
@@ -616,7 +616,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 <li><strong>Send and get paid.</strong> Offer ACH, card or a payment app with business features; see our guide to <a href="/blog/how-to-accept-ach-payments">accepting ACH payments</a>.</li>
 </ol>
 
-<h2>Common Airbnb cleaning invoice mistakes</h2>
+<h2>Airbnb cleaning billing errors that delay payment</h2>
 <ul>
 <li><strong>No property name on each line.</strong> Hosts with several listings cannot match your charges to bookings.</li>
 <li><strong>Unannounced extra charges.</strong> Send photos and a quick message the same day you find a heavy mess.</li>
@@ -639,7 +639,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       "Freight broker invoice template with load details, rate confirmations, accessorials like detention and lumper fees, quick pay tips and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["freight-quote-template", "freight-invoice", "trucking-invoice-template", "invoice-factoring"],
     faqs: [
       {
@@ -676,11 +676,11 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A freight broker invoice template bills a shipper for a brokered load. It lists the load or PRO number, shipper PO, pickup and delivery locations and dates, equipment and commodity, the agreed linehaul rate, fuel surcharge, approved accessorials such as detention or lumper fees, the total and payment terms, with the proof of delivery attached.</p>
+<p>A freight broker invoice template bills a shipper for a brokered load. It lists the load or PRO number, shipper PO, pickup and delivery locations and dates, equipment and commodity, the agreed linehaul rate, fuel surcharge, approved accessorials such as detention or lumper fees, the total and payment terms, with the proof of delivery attached.</p>
 
-<p>Freight brokerage lives on paperwork. A load can be delivered perfectly and still go unpaid for weeks because the bill of lading signature is missing or a detention charge was not pre-approved. This guide explains how a freight broker invoice template works on both sides (broker to shipper, carrier to broker), what to include, how to bill accessorials, a worked example, and how quick pay and factoring affect cash flow.</p>
+<p>Freight brokerage lives on paperwork. A load can be delivered perfectly and still go unpaid for weeks because the bill of lading signature is missing or a detention charge was not pre-approved. This article explains how a freight broker invoice template works on both sides (broker to shipper, carrier to broker), what to include, how to bill accessorials, a worked example, and how quick pay and factoring affect cash flow.</p>
 
-<h2>What is a freight broker invoice?</h2>
+<h2>What a freight broker invoice covers</h2>
 <p>A freight broker invoice is the bill a licensed property broker sends a shipper for arranging transportation of a load with a motor carrier. The broker does not haul the freight; it matches the shipper's load with a carrier, negotiates the rate, tracks the shipment and handles billing. The broker invoices the shipper at the shipper rate and pays the carrier at the carrier rate. The difference, sometimes called the spread or margin, is the broker's gross revenue.</p>
 <p>There are two invoices on every brokered load:</p>
 <table><thead><tr><th></th><th>Shipper invoice</th><th>Carrier invoice</th></tr></thead><tbody>
@@ -744,7 +744,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 </tbody></table>
 <p>Attachments: signed BOL/POD, lumper receipt. Remittance: ACH to the account on the broker's W-9 and remittance letter on file. In this example, the carrier's rate confirmation showed $1,700 all-in linehaul with fuel, $50 per hour detention and lumper reimbursed at cost, so the carrier is owed $1,700 + $125 + $185 = $2,010. The broker's gross margin on the load is $2,526.50 minus $2,010.00, or $516.50 (about 20%). The margin figures are illustrative, not industry benchmarks.</p>
 
-<h2>How to create a freight broker invoice step by step</h2>
+<h2>Filling in a freight broker invoice, step by step</h2>
 <ol>
 <li><strong>Confirm delivery and collect the POD</strong> with a clean receiver signature.</li>
 <li><strong>Verify accessorials</strong> against the shipper agreement and approvals.</li>
@@ -777,7 +777,7 @@ export const INDUSTRY_POSTS_R: PostDraft[] = [
 <h2>Licensing, bonds and recordkeeping</h2>
 <p>To arrange freight for compensation in interstate commerce in the US, a broker needs FMCSA broker operating authority (an MC number) and must maintain $75,000 in financial security through a BMC-84 surety bond or BMC-85 trust fund. Under FMCSA's financial responsibility rules effective January 16, 2026, sureties and trustees must report drawdowns below the required amount promptly, and authority can be suspended if security falls short. Federal regulations at 49 CFR 371.3 also require brokers to keep a record of each transaction for three years, and parties to the transaction have the right to review it. See <a href="https://www.fmcsa.dot.gov/">FMCSA</a> for current requirements. This is general information, not legal advice.</p>
 
-<h2>Common freight broker invoicing mistakes</h2>
+<h2>Freight broker billing errors that delay payment</h2>
 <ul>
 <li><strong>Invoicing without a POD.</strong> Most shippers will hold payment until they get it.</li>
 <li><strong>Unapproved accessorials.</strong> Detention without timely notice is a common dispute.</li>

@@ -9,7 +9,7 @@ export const TAX_COUNTRIES_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "Canada",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-register-for-gst-hst-canada",
       "invoice-requirements-by-country",
@@ -55,9 +55,9 @@ export const TAX_COUNTRIES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Canada GST/HST invoice requirements depend on the invoice total. Under $100, show your name, the date and the total. From $100, add your GST/HST registration number and the tax charged. At $500 or more, add the buyer's name, payment terms and a description of each supply. The provincial rate depends on where the supply is made.</p>
+<p>Canada GST/HST invoice requirements depend on the invoice total. Under $100, show your name, the date and the total. From $100, add your GST/HST registration number and the tax charged. At $500 or more, add the buyer's name, payment terms and a description of each supply. The provincial rate depends on where the supply is made.</p>
 
-<p>Canada does not publish a single prescribed invoice template. Instead, the Canada Revenue Agency (CRA) sets out the information a registered buyer needs to claim input tax credits (ITCs) for the GST or HST they paid. If your invoice is missing those details, your customer may lose the credit, and that is usually when an accounts payable team sends your invoice back. This guide walks through the GST/HST invoice requirements tier by tier, explains which rate to charge in each province, and shows a worked example you can copy into our free <a href="/invoice-generator">online invoice generator</a>.</p>
+<p>Canada does not publish a single prescribed invoice template. Instead, the Canada Revenue Agency (CRA) sets out the information a registered buyer needs to claim input tax credits (ITCs) for the GST or HST they paid. If your invoice is missing those details, your customer may lose the credit, and that is usually when an accounts payable team sends your invoice back. The article below walks through the GST/HST invoice requirements tier by tier, explains which rate to charge in each province, and shows a worked example you can copy into our free <a href="/invoice-generator">online invoice generator</a>.</p>
 
 <p>For a side-by-side view of Canada and other countries, see our <a href="/blog/invoice-requirements-by-country">invoice requirements by country</a> guide. This article is general information, not tax advice. Rules and rates change, so confirm the details with the CRA or a Canadian accountant before relying on them.</p>
 
@@ -182,7 +182,7 @@ export const TAX_COUNTRIES_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "Singapore",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "vietnam-e-invoice",
       "gst-invoice-guide",
@@ -228,11 +228,11 @@ export const TAX_COUNTRIES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A Singapore GST tax invoice must show the words "Tax Invoice", your name, address and GST registration number, an invoice number and date, the customer's details, a description, the amount before GST, the 9% GST and the total. For totals of S$1,000 or less, a simplified tax invoice is allowed.</p>
+<p>A Singapore GST tax invoice must show the words "Tax Invoice", your name, address and GST registration number, an invoice number and date, the customer's details, a description, the amount before GST, the 9% GST and the total. For totals of S$1,000 or less, a simplified tax invoice is allowed.</p>
 
 <p>Singapore's Goods and Services Tax (GST) is administered by the Inland Revenue Authority of Singapore (IRAS). For GST-registered businesses, the tax invoice is the key document: it is how you show the GST you charged, and it is what your GST-registered customers rely on to claim input tax. A missing GST registration number or an unclear GST amount can delay payment or cause a claim to be disallowed.</p>
 
-<p>This guide covers who issues a Singapore GST tax invoice, the full and simplified formats, receipts, foreign currency invoices, a worked example, and the InvoiceNow e-invoicing rollout. For a comparison with other countries, see our <a href="/blog/invoice-requirements-by-country">invoice requirements by country</a> overview. This is general information, not tax advice; confirm the details with IRAS or a qualified tax adviser.</p>
+<p>The article below covers who issues a Singapore GST tax invoice, the full and simplified formats, receipts, foreign currency invoices, a worked example, and the InvoiceNow e-invoicing rollout. For a comparison with other countries, see our <a href="/blog/invoice-requirements-by-country">invoice requirements by country</a> overview. This is general information, not tax advice; confirm the details with IRAS or a qualified tax adviser.</p>
 
 <h2>GST in Singapore at a glance</h2>
 <ul>
@@ -364,7 +364,7 @@ export const TAX_COUNTRIES_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "South Africa",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["vat-invoice-guide", "tax-invoice-guide", "zero-rated-vs-exempt-vat"],
     faqs: [
       {
@@ -405,11 +405,11 @@ export const TAX_COUNTRIES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A South Africa VAT invoice, called a tax invoice, must be issued within 21 days. Above R5,000 you need a full tax invoice with both parties' details, VAT numbers, quantities and the 15% VAT. At R5,000 or less an abridged tax invoice is enough, and below R50 none is required.</p>
+<p>A South Africa VAT invoice, called a tax invoice, must be issued within 21 days. Above R5,000 you need a full tax invoice with both parties' details, VAT numbers, quantities and the 15% VAT. At R5,000 or less an abridged tax invoice is enough, and below R50 none is required.</p>
 
 <p>South Africa's VAT system is run by the South African Revenue Service (SARS). The VAT Act sets out exactly what a tax invoice must contain, and SARS takes those rules seriously: a buyer cannot deduct input tax without a valid tax invoice, and SARS commonly disallows claims backed by invoices with missing details. Getting the format right protects your customers' claims and keeps your own records audit-ready.</p>
 
-<p>This guide covers the full and abridged formats, the thresholds, registration, a sample South Africa VAT invoice with the arithmetic, credit and debit notes, and the country's e-invoicing plans. For other countries, see our <a href="/blog/invoice-requirements-by-country">invoice requirements by country</a> guide. This is general information, not tax advice; confirm the details with SARS or a registered tax practitioner.</p>
+<p>What follows covers the full and abridged formats, the thresholds, registration, a sample South Africa VAT invoice with the arithmetic, credit and debit notes, and the country's e-invoicing plans. For other countries, see our <a href="/blog/invoice-requirements-by-country">invoice requirements by country</a> guide. This is general information, not tax advice; confirm the details with SARS or a registered tax practitioner.</p>
 
 <h2>VAT in South Africa: the basics for 2026</h2>
 <ul>
@@ -526,7 +526,7 @@ export const TAX_COUNTRIES_2026_POSTS: PostDraft[] = [
     category: "tax-compliance",
     jurisdiction: "New Zealand",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "australia-tax-invoice-requirements",
       "gst-invoice-guide",
@@ -571,11 +571,11 @@ export const TAX_COUNTRIES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> New Zealand GST invoice rules changed on April 1, 2023, when "taxable supply information" replaced tax invoices. For supplies over $200, give your name, GST number, date, description, amount and GST. Over $1,000, also identify the buyer. GST is 15%, and supplies of $200 or less need no TSI.</p>
+<p>New Zealand GST invoice rules changed on April 1, 2023, when "taxable supply information" replaced tax invoices. For supplies over $200, give your name, GST number, date, description, amount and GST. Over $1,000, also identify the buyer. GST is 15%, and supplies of $200 or less need no TSI.</p>
 
 <p>For decades, New Zealand businesses issued tax invoices with a fixed list of details. The April 2023 GST reforms, often called the GST invoicing and record-keeping changes, replaced that system with a more flexible concept: taxable supply information, or TSI. The goal was to let businesses meet their obligations using whatever records they already keep, including electronic records, rather than one prescribed document.</p>
 
-<p>In practice, a well-designed New Zealand GST invoice still does the job, and many businesses never changed their templates. But the terms, thresholds and corrections process are now different, and older guides are out of date. This guide covers the TSI tiers, a worked example, buyer-created TSI, supply correction information and e-invoicing. For a regional comparison, our guide to <a href="/blog/australia-tax-invoice-requirements">Australian tax invoice requirements</a> covers the neighboring system. This is general information, not tax advice; confirm the details with Inland Revenue or a tax adviser.</p>
+<p>In practice, a well-designed New Zealand GST invoice still does the job, and many businesses never changed their templates. But the terms, thresholds and corrections process are now different, and older guides are out of date. This article covers the TSI tiers, a worked example, buyer-created TSI, supply correction information and e-invoicing. For a regional comparison, our guide to <a href="/blog/australia-tax-invoice-requirements">Australian tax invoice requirements</a> covers the neighboring system. This is general information, not tax advice; confirm the details with Inland Revenue or a tax adviser.</p>
 
 <h2>GST in New Zealand at a glance</h2>
 <ul>

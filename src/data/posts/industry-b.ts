@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Use a free rent invoice template to bill tenants clearly for rent, utilities, parking and late fees, with a worked example, prorated rent maths and tips.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "rent-agreement-format",
       "vacation-rental-invoice-template",
@@ -61,9 +61,9 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A rent invoice template is a reusable layout landlords use to bill tenants for rent and related charges. It should show the landlord and tenant names, the property address, the rental period, the rent amount, any extra charges such as utilities or parking, the due date and how to pay. Send it on the same day each month so tenants know exactly what they owe and when.</p>
+<p>A rent invoice template is a reusable layout landlords use to bill tenants for rent and related charges. It should show the landlord and tenant names, the property address, the rental period, the rent amount, any extra charges such as utilities or parking, the due date and how to pay. Send it on the same day each month so tenants know exactly what they owe and when.</p>
 
-<p>This guide covers what to put on a rent invoice, the line items landlords commonly bill, a worked example with prorated rent, and how to handle late fees, deposits and commercial tenants. You can build one in a few minutes with our <a href="/invoice-generator">free invoice generator</a>, then reuse it every month.</p>
+<p>This post covers what to put on a rent invoice, the line items landlords commonly bill, a worked example with prorated rent, and how to handle late fees, deposits and commercial tenants. You can build one in a few minutes with our <a href="/invoice-generator">free invoice generator</a>, then reuse it every month.</p>
 
 <h2>What is a rent invoice and when do landlords use one?</h2>
 <p>A rent invoice is a request for payment of rent for a specific period, usually a calendar month. The lease is the contract; the invoice is the monthly bill that puts the contract into numbers. For a single flat with fixed rent and no extras, some landlords skip invoices entirely. As soon as anything varies (utilities passed through to the tenant, a parking space, a one-off repair charge, a late fee), an invoice removes guesswork.</p>
@@ -76,7 +76,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 <li><strong>Tenants who need proof of housing costs</strong>, for example for benefits, employers or visa applications.</li>
 </ul>
 
-<h2>What to include on a rent invoice template</h2>
+<h2>What a rent invoice should include</h2>
 <p>A good rent invoice template has the same core fields as any invoice, plus a few that are specific to property. Our guide on <a href="/blog/how-to-create-an-invoice">how to create an invoice</a> explains the general fields in more depth.</p>
 <table><thead><tr><th>Field</th><th>What to enter</th><th>Why it matters</th></tr></thead><tbody>
 <tr><td>Landlord or managing agent</td><td>Legal name, address, email, phone</td><td>Tells the tenant who is owed the money</td></tr>
@@ -154,7 +154,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 <li><strong>Follow up quickly and politely.</strong> A short reminder the day after rent is late resolves most missed payments before they become a problem.</li>
 </ul>
 
-<h2>Create your rent invoice now</h2>
+<h2>Make your rent invoice now</h2>
 <p>A clear rent invoice template saves you time each month and gives tenants no reason to query what they owe. Open the generator with <a href="/invoice-generator/usa">US presets</a> or start from the uncluttered <a href="/invoice-templates/minimal">Minimal template</a>, add your property and tenant details, list rent and any extras, and download a PDF ready to send.</p>
 `,
   },
@@ -165,7 +165,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Free medical invoice template guide for private and self-pay practices: required fields, CPT and superbill details, privacy tips and a worked patient example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "pharmacy-bill-format",
       "superbill-template",
@@ -217,9 +217,9 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A medical invoice template is a billing layout that private practices, clinics and independent practitioners use to charge patients directly for care. It should show the practice and provider details, the patient and account number, dates of service, each service with a clear description (and procedure code if used), the fee, any payments or adjustments, the balance due and how to pay. It is for direct patient billing, not a replacement for insurance claim forms.</p>
+<p>A medical invoice template is a billing layout that private practices, clinics and independent practitioners use to charge patients directly for care. It should show the practice and provider details, the patient and account number, dates of service, each service with a clear description (and procedure code if used), the fee, any payments or adjustments, the balance due and how to pay. It is for direct patient billing, not a replacement for insurance claim forms.</p>
 
-<p>This guide explains what belongs on a medical invoice, the typical line items in private practice, how superbills differ, privacy and pricing rules to be aware of, and a worked example. You can build a clean, professional patient invoice with our <a href="/invoice-generator">free invoice generator</a> and download it as a PDF.</p>
+<p>This article explains what belongs on a medical invoice, the typical line items in private practice, how superbills differ, privacy and pricing rules to be aware of, and a worked example. You can build a clean, professional patient invoice with our <a href="/invoice-generator">free invoice generator</a> and download it as a PDF.</p>
 
 <h2>When practices use a medical invoice template</h2>
 <p>Most insured care in the US is billed to insurers through standardized claim forms and electronic transactions. A medical invoice template is for everything else: the situations where the practice bills a person or organization directly:</p>
@@ -232,7 +232,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 <li><strong>Independent practitioners</strong>: therapists, physiotherapists, chiropractors, dietitians, locum doctors and private nurses.</li>
 </ul>
 
-<h2>What to include on a medical invoice</h2>
+<h2>Fields every medical invoice needs</h2>
 <p>A medical billing invoice needs the standard invoice fields plus some healthcare-specific details. If you are new to invoicing, start with our <a href="/blog/what-is-an-invoice">guide to what an invoice is</a>.</p>
 <table><thead><tr><th>Field</th><th>Details</th></tr></thead><tbody>
 <tr><td>Practice details</td><td>Practice name, address, phone, billing contact, tax ID</td></tr>
@@ -311,7 +311,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 <li><strong>Follow up kindly.</strong> Medical bills can be stressful. A courteous reminder, and an offer of a payment plan where appropriate, works better than a stern letter. See our <a href="/blog/payment-reminder-emails">payment reminder email templates</a>.</li>
 </ol>
 
-<h2>Create your medical invoice now</h2>
+<h2>Make your medical invoice now</h2>
 <p>A well-structured medical invoice template makes patient billing faster and clearer for everyone. Open the generator with <a href="/invoice-generator/usa">US presets</a>, choose a calm, readable layout such as the <a href="/invoice-templates/minimal">Minimal template</a>, add your practice details and services, and download a PDF ready to send securely.</p>
 `,
   },
@@ -322,7 +322,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Free legal invoice template guide for attorneys and law firms: hourly increments, flat fees, retainers, disbursements and a worked example with correct maths.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-law-firm",
       "private-investigator-invoice-template",
@@ -374,9 +374,9 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A legal invoice template is a billing layout attorneys and law firms use to charge clients for legal work. It should identify the firm, the client and the matter, list each time entry with date, timekeeper, task description, hours and rate, show expenses and disbursements separately, apply any retainer or trust funds, and state the balance due and payment terms. Clear, detailed entries are what get legal bills approved without challenge.</p>
+<p>A legal invoice template is a billing layout attorneys and law firms use to charge clients for legal work. It should identify the firm, the client and the matter, list each time entry with date, timekeeper, task description, hours and rate, show expenses and disbursements separately, apply any retainer or trust funds, and state the balance due and payment terms. Clear, detailed entries are what get legal bills approved without challenge.</p>
 
-<p>This guide covers the common legal billing models, what to include on an attorney invoice, how to handle retainers and disbursements, a worked example, and notes on e-billing and tax. You can create a professional legal invoice with our <a href="/invoice-generator">free invoice generator</a> and export it as a PDF.</p>
+<p>What follows covers the common legal billing models, what to include on an attorney invoice, how to handle retainers and disbursements, a worked example, and notes on e-billing and tax. You can create a professional legal invoice with our <a href="/invoice-generator">free invoice generator</a> and export it as a PDF.</p>
 
 <h2>How legal billing works: the main fee models</h2>
 <p>Legal invoices look different depending on how the engagement is priced. Your engagement letter should set the model, rates and billing frequency before any work starts.</p>
@@ -389,7 +389,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 </tbody></table>
 <p>Hourly billing produces the most detailed invoices. If you are new to time-based invoicing, our guide on <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a> covers the basics.</p>
 
-<h2>What to include on a legal invoice template</h2>
+<h2>What belongs on a legal invoice</h2>
 <ul>
 <li><strong>Firm details:</strong> firm name, address, phone, billing email and tax ID.</li>
 <li><strong>Client details:</strong> the legal entity or individual responsible for payment, billing address and any client reference or <a href="/blog/po-number-on-invoice">PO number</a> their legal department requires.</li>
@@ -455,7 +455,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 <li><strong>Handle queries quickly.</strong> If a client challenges an entry, respond with detail rather than defensiveness; our guide to resolving an <a href="/blog/invoice-dispute">invoice dispute</a> explains a fair process, and adjustments should be made with a <a href="/blog/credit-note-guide">credit note</a> rather than by editing the issued invoice.</li>
 </ul>
 
-<h2>Create your legal invoice now</h2>
+<h2>Build your legal invoice in minutes</h2>
 <p>A detailed legal invoice template helps clients understand your fees and pay promptly. Open the generator with <a href="/invoice-generator/usa">US presets</a>, choose the understated <a href="/invoice-templates/classic">Classic template</a>, enter your matter details and time entries, and download a polished PDF invoice.</p>
 `,
   },
@@ -466,7 +466,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Free trucking invoice template guide: line haul, fuel surcharge, detention and lumper fees, BOL and rate confirmation details, plus a worked freight example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "transport-quotation-format",
       "how-to-start-a-trucking-business",
@@ -518,15 +518,15 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A trucking invoice template is a freight billing layout carriers and owner-operators use to charge brokers or shippers for a completed load. It should include your company name with MC and USDOT numbers, the broker or shipper, the load or reference number from the rate confirmation, pickup and delivery details, the line haul rate, fuel surcharge and any accessorials such as detention or lumper fees, the total due and remit-to details. Send it with the signed bill of lading as soon as the load delivers.</p>
+<p>A trucking invoice template is a freight billing layout carriers and owner-operators use to charge brokers or shippers for a completed load. It should include your company name with MC and USDOT numbers, the broker or shipper, the load or reference number from the rate confirmation, pickup and delivery details, the line haul rate, fuel surcharge and any accessorials such as detention or lumper fees, the total due and remit-to details. Send it with the signed bill of lading as soon as the load delivers.</p>
 
-<p>This guide covers the fields brokers look for, common freight charges, the paperwork to attach, a worked example and ways to get paid faster. You can build a clean freight invoice with our <a href="/invoice-generator">free invoice generator</a> in a few minutes from the cab or the office.</p>
+<p>This post covers the fields brokers look for, common freight charges, the paperwork to attach, a worked example and ways to get paid faster. You can build a clean freight invoice with our <a href="/invoice-generator">free invoice generator</a> in a few minutes from the cab or the office.</p>
 
 <h2>How trucking billing works</h2>
 <p>Freight billing is document-driven. Before the truck moves, the broker or shipper issues a <strong>rate confirmation</strong> (often called a rate con) setting the agreed price and terms for the load. At pickup, the shipper signs a <strong>bill of lading (BOL)</strong> describing the freight. At delivery, the receiver signs the BOL or a separate <strong>proof of delivery (POD)</strong>. Your invoice turns those documents into a bill.</p>
 <p>Because brokers process hundreds of invoices, they match each one against the rate con and POD. If the load number, rate or accessorials don't match exactly, the invoice is held, which is the main reason carriers wait longer than their terms. Treat the load number the way an office supplier treats a <a href="/blog/po-number-on-invoice">PO number on an invoice</a>: it must be on the document, and it must be right.</p>
 
-<h2>What to include on a trucking invoice template</h2>
+<h2>What belongs on a trucking invoice</h2>
 <table><thead><tr><th>Field</th><th>What to enter</th></tr></thead><tbody>
 <tr><td>Carrier details</td><td>Legal name, address, phone, email, MC number, USDOT number, tax ID</td></tr>
 <tr><td>Bill to</td><td>Broker or shipper legal name and billing address or email from the rate con</td></tr>
@@ -604,7 +604,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 
 <p>Household moves follow different rules from freight. See the <a href="/blog/moving-company-invoice-template">moving company invoice template</a> for estimates, crews and packing materials.</p>
 
-<h2>Create your trucking invoice now</h2>
+<h2>Build your trucking invoice in minutes</h2>
 <p>A clear trucking invoice template that mirrors the rate con gets loads paid without back-and-forth. Open the generator with <a href="/invoice-generator/usa">US presets</a>, pick a bold, high-contrast layout such as the <a href="/invoice-templates/slate">Slate template</a>, enter the load details and charges, and send your PDF with the signed BOL the same day.</p>
 `,
   },
@@ -615,7 +615,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Free auto repair invoice template guide for mechanics and shops: parts, labor, shop supplies, sales tax and consumer rules, with a worked brake job example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "auto-parts-invoice-template",
       "boat-repair-invoice-template",
@@ -668,11 +668,11 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An auto repair invoice template is a billing layout mechanics and repair shops use to charge customers for vehicle work. It should list the shop and customer details, the vehicle's year, make, model, VIN and mileage, the customer's concern and the work performed, each part with part number and price, labor hours and rate, any shop fees, sales tax and the total due. Keeping parts and labor on separate lines makes tax correct and the bill easy to trust.</p>
+<p>An auto repair invoice template is a billing layout mechanics and repair shops use to charge customers for vehicle work. It should list the shop and customer details, the vehicle's year, make, model, VIN and mileage, the customer's concern and the work performed, each part with part number and price, labor hours and rate, any shop fees, sales tax and the total due. Keeping parts and labor on separate lines makes tax correct and the bill easy to trust.</p>
 
-<p>This guide explains the fields every repair invoice needs, how parts and labor pricing works, state consumer rules to be aware of, a worked brake-job example and tips to avoid disputes at pickup. You can create a professional mechanic invoice with our <a href="/invoice-generator">free invoice generator</a> and print or email it in minutes.</p>
+<p>The article below explains the fields every repair invoice needs, how parts and labor pricing works, state consumer rules to be aware of, a worked brake-job example and tips to avoid disputes at pickup. You can create a professional mechanic invoice with our <a href="/invoice-generator">free invoice generator</a> and print or email it in minutes.</p>
 
-<h2>What to include on an auto repair invoice template</h2>
+<h2>What to include on an auto repair invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Shop details</td><td>Business name, address, phone, email, tax ID, and any state repair dealer registration number</td></tr>
 <tr><td>Customer</td><td>Name, phone, email, address</td></tr>
@@ -763,7 +763,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 
 <p>For cosmetic work rather than repairs, see the <a href="/blog/car-detailing-invoice-template">car detailing invoice template</a>.</p>
 
-<h2>Create your auto repair invoice now</h2>
+<h2>Build your auto repair invoice in minutes</h2>
 <p>A clear auto repair invoice template shows customers exactly what they paid for and keeps your shop's records in order. Open the generator with <a href="/invoice-generator/usa">US presets</a>, choose the strong, readable <a href="/invoice-templates/bold">Bold template</a>, add your parts and labor lines, and download a PDF ready to print at the counter.</p>
 `,
   },
@@ -774,7 +774,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Free web development invoice template guide: bill fixed-price milestones, hourly work, change requests, hosting and licenses, with a worked invoice example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-a-freelance-web-developer",
       "web-design-pricing",
@@ -827,9 +827,9 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A web development invoice template is a billing layout developers and agencies use to charge for building and maintaining websites and web apps. It should show the project name, the billing basis (milestone, hours or retainer), a clear description of what was delivered, any approved change requests, pass-through costs such as hosting or plugin licenses, tax where applicable, the total and payment terms. Linking each invoice to a milestone or approved estimate is what keeps payments on schedule.</p>
+<p>A web development invoice template is a billing layout developers and agencies use to charge for building and maintaining websites and web apps. It should show the project name, the billing basis (milestone, hours or retainer), a clear description of what was delivered, any approved change requests, pass-through costs such as hosting or plugin licenses, tax where applicable, the total and payment terms. Linking each invoice to a milestone or approved estimate is what keeps payments on schedule.</p>
 
-<p>This guide covers the common billing models for web development, what to include on the invoice, how to bill change requests and third-party costs, a worked milestone invoice, and tips for international clients. You can produce a professional developer invoice in minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This post covers the common billing models for web development, what to include on the invoice, how to bill change requests and third-party costs, a worked milestone invoice, and tips for international clients. You can produce a professional developer invoice in minutes with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Web development billing models compared</h2>
 <table><thead><tr><th>Model</th><th>How you invoice</th><th>Best for</th><th>Watch out for</th></tr></thead><tbody>
@@ -840,7 +840,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 </tbody></table>
 <p>Many projects combine models: a fixed-price build invoiced in milestones, hourly billing for anything outside scope, and a retainer after launch. Our guides to <a href="/blog/milestone-payments">milestone payments</a> and <a href="/blog/retainer-invoice">retainer invoices</a> cover each model in depth.</p>
 
-<h2>What to include on a web development invoice template</h2>
+<h2>What a web development invoice should include</h2>
 <ul>
 <li><strong>Your details:</strong> name or business name, address, email, tax ID or VAT number if registered.</li>
 <li><strong>Client details:</strong> the legal entity that signed the contract, billing address and any PO or project code.</li>
@@ -908,7 +908,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 <li><strong>Send time logs with hourly invoices</strong> so clients can see exactly where the hours went; our guide on <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a> shows how to present them.</li>
 </ol>
 
-<h2>Create your web development invoice now</h2>
+<h2>Build your web development invoice in minutes</h2>
 <p>A clear web development invoice template ties every payment to a milestone or approved piece of work, so clients pay without debate. Open the generator with <a href="/invoice-generator/uk">UK presets</a> or <a href="/invoice-generator/usa">US presets</a>, pick the clean, tech-friendly <a href="/invoice-templates/startup">Startup template</a>, add your milestone and extras, and download your PDF.</p>
 `,
   },
@@ -919,7 +919,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Free tutoring invoice template guide for private tutors: bill sessions, packages and cancellations, invoice parents clearly, plus a worked monthly example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "teacher-invoice-template",
       "music-lesson-invoice-template",
@@ -971,9 +971,9 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A tutoring invoice template is a simple billing layout private tutors use to charge parents or adult students for lessons. It should show your name and contact details, the person paying, the student's name, the billing period, each session with date, subject, length and rate, any materials or cancellation fees, discounts, the total and how and when to pay. Most tutors send one invoice per student each month.</p>
+<p>A tutoring invoice template is a simple billing layout private tutors use to charge parents or adult students for lessons. It should show your name and contact details, the person paying, the student's name, the billing period, each session with date, subject, length and rate, any materials or cancellation fees, discounts, the total and how and when to pay. Most tutors send one invoice per student each month.</p>
 
-<p>This guide covers how tutoring billing usually works, what to put on the invoice, how to handle packages, cancellations and discounts, a worked monthly example and tax basics for tutors. You can make a friendly, professional tutor invoice with our <a href="/invoice-generator">free invoice generator</a> in a couple of minutes.</p>
+<p>This page covers how tutoring billing usually works, what to put on the invoice, how to handle packages, cancellations and discounts, a worked monthly example and tax basics for tutors. You can make a friendly, professional tutor invoice with our <a href="/invoice-generator">free invoice generator</a> in a couple of minutes.</p>
 
 <h2>How tutoring billing works</h2>
 <p>Tutors usually choose one of four billing patterns. The right one depends on how regular your students are and how much admin you want to do.</p>
@@ -985,7 +985,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 </tbody></table>
 <p>Whichever pattern you use, send invoices on a predictable schedule. Our <a href="/blog/recurring-invoices-guide">recurring invoices guide</a> explains how to set up a routine you don't have to think about. If you charge by the hour, the principles in <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a> apply too.</p>
 
-<h2>What to include on a tutoring invoice template</h2>
+<h2>Fields every tutoring invoice needs</h2>
 <ul>
 <li><strong>Your details:</strong> name or business name, email, phone and, if registered, your tax ID.</li>
 <li><strong>Bill to:</strong> the parent or guardian who pays (not the child), with their email and address.</li>
@@ -1063,7 +1063,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 
 <p>Running regular childcare rather than lessons? The <a href="/blog/daycare-invoice-template">daycare invoice template</a> covers weekly tuition and the details parents need for tax purposes.</p>
 
-<h2>Create your tutoring invoice now</h2>
+<h2>Create your tutoring invoice</h2>
 <p>A clear tutoring invoice template saves you admin and gives families no reason to delay payment. Open the generator with <a href="/invoice-generator/usa">US presets</a>, choose the clean <a href="/invoice-templates/ocean">Ocean template</a>, add your sessions and extras, and download a PDF to send to parents today.</p>
 `,
   },
@@ -1074,7 +1074,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Free catering invoice template guide: bill per-person menus, staffing, rentals, service charges, deposits and sales tax, with a worked wedding catering example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "catering-quotation-format",
       "bartending-invoice-template",
@@ -1128,9 +1128,9 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A catering invoice template is a billing layout caterers use to charge clients for food and event services. It should show the event details and guaranteed guest count, menu items priced per person or per item, staffing hours, equipment and linen rentals, any service charge, sales tax, deposits already received, the balance due and the due date. Because most catering is billed in stages, the invoice should always make clear what has been paid and what remains.</p>
+<p>A catering invoice template is a billing layout caterers use to charge clients for food and event services. It should show the event details and guaranteed guest count, menu items priced per person or per item, staffing hours, equipment and linen rentals, any service charge, sales tax, deposits already received, the balance due and the due date. Because most catering is billed in stages, the invoice should always make clear what has been paid and what remains.</p>
 
-<p>This guide covers how catering billing works from quote to final invoice, what to include, typical line items, a worked wedding example with deposit and tax, and how service charges and tax are commonly handled. You can create a polished catering invoice with our <a href="/invoice-generator">free invoice generator</a> and download it as a PDF.</p>
+<p>This article covers how catering billing works from quote to final invoice, what to include, typical line items, a worked wedding example with deposit and tax, and how service charges and tax are commonly handled. You can create a polished catering invoice with our <a href="/invoice-generator">free invoice generator</a> and download it as a PDF.</p>
 
 <h2>How catering billing works</h2>
 <p>Catering is rarely a single invoice. A typical event goes through several documents:</p>
@@ -1143,7 +1143,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 </ol>
 <p>Our <a href="/blog/deposit-invoice">deposit invoice</a> guide explains how to bill the first stage, and how to show deposits on the final bill.</p>
 
-<h2>What to include on a catering invoice template</h2>
+<h2>What belongs on a catering invoice</h2>
 <table><thead><tr><th>Section</th><th>What to show</th></tr></thead><tbody>
 <tr><td>Your business</td><td>Name, address, phone, email, tax or sales tax permit number where applicable</td></tr>
 <tr><td>Client</td><td>Name or company, billing address, contact on the day</td></tr>
@@ -1221,7 +1221,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 
 <p>If you plan the whole event rather than just the food, the <a href="/blog/event-planner-invoice-template">event planner invoice template</a> covers retainers and vendor pass-through costs.</p>
 
-<h2>Create your catering invoice now</h2>
+<h2>Build your catering invoice in minutes</h2>
 <p>A detailed catering invoice template keeps deposits, guest counts and tax clear from booking to the last plate. Open the generator with <a href="/invoice-generator/usa">US presets</a>, choose the warm <a href="/invoice-templates/sunset">Sunset template</a>, add your menu, staffing and payments, and download a PDF ready to send.</p>
 `,
   },
@@ -1232,7 +1232,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       "Free HVAC invoice template guide: bill service calls, diagnostics, parts, refrigerant, installs and maintenance plans, with a worked AC repair invoice example.",
     category: "industry-invoices",
     date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "service-report-template",
       "service-call-fee",
@@ -1284,9 +1284,9 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An HVAC invoice template is a billing layout heating, ventilation and air conditioning contractors use to charge for service calls, repairs, installations and maintenance. It should include your business and license details, the service address, the equipment's make, model and serial number, the problem found and work performed, labor, parts, refrigerant type and quantity, any fees and discounts, tax, the total and warranty information. Detailed equipment and refrigerant lines make the invoice useful long after it is paid.</p>
+<p>An HVAC invoice template is a billing layout heating, ventilation and air conditioning contractors use to charge for service calls, repairs, installations and maintenance. It should include your business and license details, the service address, the equipment's make, model and serial number, the problem found and work performed, labor, parts, refrigerant type and quantity, any fees and discounts, tax, the total and warranty information. Detailed equipment and refrigerant lines make the invoice useful long after it is paid.</p>
 
-<p>This guide covers HVAC pricing models, the fields to include, typical line items, a worked emergency repair example, installation and maintenance plan billing, and compliance notes. You can create a professional HVAC service invoice with our <a href="/invoice-generator">free invoice generator</a> and send it from the job site.</p>
+<p>The article below covers HVAC pricing models, the fields to include, typical line items, a worked emergency repair example, installation and maintenance plan billing, and compliance notes. You can create a professional HVAC service invoice with our <a href="/invoice-generator">free invoice generator</a> and send it from the job site.</p>
 
 <h2>How HVAC pricing works</h2>
 <table><thead><tr><th>Pricing model</th><th>How it is billed</th><th>Best for</th></tr></thead><tbody>
@@ -1298,7 +1298,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 </tbody></table>
 <p>Whichever model you use, give the customer the price before the work. A written estimate for larger jobs protects both sides. See <a href="/blog/invoice-vs-estimate">invoice vs estimate</a> for how the two documents fit together.</p>
 
-<h2>What to include on an HVAC invoice template</h2>
+<h2>What to include on an HVAC invoice</h2>
 <ul>
 <li><strong>Business details:</strong> company name, address, phone, email, contractor license number where required, tax ID.</li>
 <li><strong>Customer and site:</strong> billing name and address, and the service address if different (common with landlords and property managers).</li>
@@ -1377,7 +1377,7 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 </ul>
 <p>The structure of an HVAC invoice is close to other trades; our <a href="/blog/plumbing-invoice-template">plumbing invoice template</a> and <a href="/blog/electrician-invoice-template">electrician invoice template</a> guides cover overlapping details. A clean, technical layout such as the <a href="/invoice-templates/blue">Blue template</a> works well for service businesses.</p>
 
-<h2>Create your HVAC invoice now</h2>
+<h2>Create your HVAC invoice</h2>
 <p>A thorough HVAC invoice template records the equipment, parts and refrigerant on every job and gets you paid at the door. Open the generator with <a href="/invoice-generator/usa">US presets</a>, pick the fresh <a href="/invoice-templates/emerald">Emerald template</a>, add your service details and download a PDF for your customer.</p>
 `,
   },

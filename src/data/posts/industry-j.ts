@@ -5,10 +5,10 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
     slug: "nanny-invoice-template",
     title: "Nanny Invoice Template: Hours, Overtime and Household Tax",
     description:
-      "Use this nanny invoice template to bill hours, overtime and reimbursements clearly, and learn when a nanny is a household employee with 2026 tax thresholds.",
+      "With this nanny invoice template you can bill hours, overtime and reimbursements clearly, and learn when a nanny is a household employee with 2026 tax thresholds.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "daycare-invoice-template",
       "w2-vs-1099",
@@ -54,13 +54,13 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A nanny invoice template lists the family's name, each date worked with start and finish times, total regular and overtime hours, the hourly rate, any guaranteed hours, reimbursed expenses, the total due and how to pay. If the family controls how the work is done, the nanny is usually a household employee, so the invoice works as an hours record for payroll.</p>
+<p>A nanny invoice template lists the family's name, each date worked with start and finish times, total regular and overtime hours, the hourly rate, any guaranteed hours, reimbursed expenses, the total due and how to pay. If the family controls how the work is done, the nanny is usually a household employee, so the invoice works as an hours record for payroll.</p>
 
 <p>Childcare billing feels personal, which is exactly why it needs to be clear. Parents are busy, shifts change at short notice and small amounts such as a museum ticket or a late finish add up over a month. A tidy nanny invoice template, built in a <a href="/invoice-generator">free invoice generator</a>, gives both sides one record of hours, rates and extras, so nobody has to rely on memory or text messages.</p>
 
-<p>This guide covers what to put on a nanny or babysitting invoice, how rates and overtime work, the 2026 household employee rules every family should know, a worked example with real numbers, and the mistakes that cause friction between nannies and the families they work for.</p>
+<p>This article covers what to put on a nanny or babysitting invoice, how rates and overtime work, the 2026 household employee rules every family should know, a worked example with real numbers, and the mistakes that cause friction between nannies and the families they work for.</p>
 
-<h2>What a nanny invoice template should include</h2>
+<h2>Fields every nanny invoice needs</h2>
 <p>A nanny invoice template should let a parent check the week in under a minute. Include these details:</p>
 <ul>
 <li><strong>Your details:</strong> full name, phone, email and, if you are self-employed, your business name.</li>
@@ -176,10 +176,10 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
     slug: "massage-therapy-invoice-template",
     title: "Massage Therapy Invoice Template: Receipts, HSA and Packages",
     description:
-      "Use this massage therapy invoice template to bill sessions, packages and add-ons, and give clients receipts that work for HSA or FSA claims. Sample included.",
+      "With this massage therapy invoice template you can bill sessions, packages and add-ons, and give clients receipts that work for HSA or FSA claims. Sample included.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "chiropractic-invoice-template",
       "personal-trainer-invoice-template",
@@ -226,11 +226,11 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A massage therapy invoice shows your business name, licence number and credentials, the client's name, the session date, the type and length of massage, the fee, add-ons, package credits or discounts, the amount paid and the method. For HSA or FSA clients, use clinical wording, list the treatment dates, and keep tips on a separate line.</p>
+<p>A massage therapy invoice shows your business name, licence number and credentials, the client's name, the session date, the type and length of massage, the fee, add-ons, package credits or discounts, the amount paid and the method. For HSA or FSA clients, use clinical wording, list the treatment dates, and keep tips on a separate line.</p>
 
 <p>Most massage clients pay at the front desk and leave, so billing seems simple. The trouble starts later: a client asks for a receipt for their health savings account, a corporate client needs an invoice for chair massage, or someone disputes how many package sessions they have left. A clear massage therapy invoice, built in a <a href="/invoice-generator">free invoice generator</a>, solves all three with the same template.</p>
 
-<p>This guide covers what to put on a massage invoice or receipt, how HSA and FSA reimbursement works, pricing models and typical 2026 rates, packages and gift certificates, a worked example with real numbers, and the mistakes that cost therapists money and goodwill.</p>
+<p>The article below covers what to put on a massage invoice or receipt, how HSA and FSA reimbursement works, pricing models and typical 2026 rates, packages and gift certificates, a worked example with real numbers, and the mistakes that cost therapists money and goodwill.</p>
 
 <h2>What a massage therapy invoice should include</h2>
 <p>Whether you call it an LMT invoice, a massage receipt or a bill, the essentials are the same:</p>
@@ -325,7 +325,7 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
 </ul>
 <p>Taking a deposit for event bookings protects you from last-minute cancellations. The <a href="/blog/personal-trainer-invoice-template">personal trainer invoice template</a> guide covers similar session and package billing if you also offer fitness services.</p>
 
-<h2>Common massage invoice mistakes</h2>
+<h2>Massage invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Spa wording on medical receipts.</strong> Relaxation package language makes HSA claims harder.</li>
 <li><strong>Missing licence number.</strong> Administrators and insurers often need proof of licensing.</li>
@@ -345,7 +345,7 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
       "Use this superbill template to give patients the CPT and ICD-10 codes, NPI and payment details insurers need for out-of-network reimbursement, with an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "lab-test-bill-format",
@@ -395,11 +395,11 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A superbill template is an itemised receipt for self-pay patients that lists the provider's name, NPI and tax ID, the patient's details, each date of service, place of service, CPT procedure codes, ICD-10-CM diagnosis codes, fees, amount paid and a signature. The patient sends it to their insurer to claim out-of-network reimbursement.</p>
+<p>A superbill template is an itemised receipt for self-pay patients that lists the provider's name, NPI and tax ID, the patient's details, each date of service, place of service, CPT procedure codes, ICD-10-CM diagnosis codes, fees, amount paid and a signature. The patient sends it to their insurer to claim out-of-network reimbursement.</p>
 
 <p>Therapists, psychiatrists, dietitians, physical therapists and other private-pay clinicians use superbills every month. Patients pay you directly, then ask their insurer to pay some of it back. The superbill is the document that makes that possible, and a missing code or identifier is enough to get the claim returned. Like any <a href="/blog/medical-invoice-template">medical invoice template</a>, it needs to be accurate, consistent and easy to read.</p>
 
-<p>This guide covers every field a superbill needs, the codes most often used, how out-of-network reimbursement works, the No Surprises Act rules for self-pay patients, a worked example with real arithmetic, and how to produce a clean superbill PDF in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article covers every field a superbill needs, the codes most often used, how out-of-network reimbursement works, the No Surprises Act rules for self-pay patients, a worked example with real arithmetic, and how to produce a clean superbill PDF in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is a superbill and who uses one?</h2>
 <p>A superbill is a detailed receipt, not a claim. When a provider is in network, they bill the insurer directly on a CMS-1500 or electronic claim. When a provider is out of network or does not accept insurance, the patient pays in full and then claims from their own plan. The insurer needs proof of what was done, why, by whom and what was paid. That is the superbill.</p>
@@ -541,10 +541,10 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
     slug: "junk-removal-invoice-template",
     title: "Junk Removal Invoice Template: Truckload Pricing and Dump Fees",
     description:
-      "Use this junk removal invoice template to bill by truckload, pass through dump fees and item surcharges, and get paid on the spot. Includes 2026 pricing ranges.",
+      "With this junk removal invoice template you can bill by truckload, pass through dump fees and item surcharges, and get paid on the spot. Includes 2026 pricing ranges.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-junk-removal-business",
       "moving-company-invoice-template",
@@ -591,11 +591,11 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A junk removal invoice lists the client and job address, the load size or volume removed, surcharges for items with special disposal costs such as mattresses, tyres and refrigerators, labour extras for stairs or demolition, dump fees if passed through, tax where it applies, the total and the amount paid. Price by truck volume and get approval before loading extra.</p>
+<p>A junk removal invoice lists the client and job address, the load size or volume removed, surcharges for items with special disposal costs such as mattresses, tyres and refrigerators, labour extras for stairs or demolition, dump fees if passed through, tax where it applies, the total and the amount paid. Price by truck volume and get approval before loading extra.</p>
 
 <p>Junk removal is fast, physical work, and most jobs are quoted and paid on the same visit. That speed is exactly why the paperwork gets skipped. A clear junk removal invoice, made in a <a href="/invoice-generator">free invoice generator</a> before you leave the driveway, records what you took, what the client agreed to and what they paid, which protects you if anyone asks questions later.</p>
 
-<p>This guide covers what to include on a junk removal invoice, the main pricing models with 2026 ranges, how to handle dump fees and item surcharges, the rules for appliances, a worked example with real numbers, and the mistakes that cost haulers money.</p>
+<p>The article below covers what to include on a junk removal invoice, the main pricing models with 2026 ranges, how to handle dump fees and item surcharges, the rules for appliances, a worked example with real numbers, and the mistakes that cost haulers money.</p>
 
 <h2>What a junk removal invoice should include</h2>
 <p>A junk removal invoice should explain the price in a glance. Include:</p>
@@ -693,7 +693,7 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
 </ul>
 <p>Combine several jobs into a monthly <a href="/blog/statement-of-account">statement of account</a> if a manager prefers one payment run.</p>
 
-<h2>Common junk removal invoice mistakes</h2>
+<h2>Junk removal invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>One-line pricing.</strong> Junk removal, $480 invites a dispute. Show the load and each surcharge.</li>
 <li><strong>Price changes after loading.</strong> Always get approval before you add volume or items.</li>
@@ -703,7 +703,7 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
 <li><strong>Ignoring appliance rules.</strong> Handle refrigerant items through proper channels and keep records.</li>
 </ul>
 
-<h2>Create your junk removal invoice</h2>
+<h2>Make your junk removal invoice now</h2>
 <p>A junk removal invoice should match how you priced the job: the load size, each special item, any labour extras and disposal, less any deposit. Keep it itemised, get approval before you add volume, and issue it before you leave the site. Build your next junk removal invoice in the <a href="/invoice-generator">free invoice generator</a> and download a PDF in under two minutes.</p>
 `,
   },
@@ -711,10 +711,10 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
     slug: "towing-invoice-template",
     title: "Towing Invoice Template: Hook-Up, Mileage and Storage Fees",
     description:
-      "Use this towing invoice template to bill hook-up, per-mile, winching and storage fees clearly, with 2026 rate examples, a tow truck receipt sample and tips.",
+      "With this towing invoice template you can bill hook-up, per-mile, winching and storage fees clearly, with 2026 rate examples, a tow truck receipt sample and tips.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "auto-repair-invoice-template",
       "trucking-invoice-template",
@@ -760,13 +760,13 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A towing invoice template lists the vehicle (make, model, plate and VIN), pickup and drop-off locations, dispatch time, the hook-up fee, loaded miles and per-mile rate, extras such as winching, dollies or after-hours fees, storage days and daily rate, tax where it applies, the total and payment details. Add motor club or police reference numbers when relevant.</p>
+<p>A towing invoice template lists the vehicle (make, model, plate and VIN), pickup and drop-off locations, dispatch time, the hook-up fee, loaded miles and per-mile rate, extras such as winching, dollies or after-hours fees, storage days and daily rate, tax where it applies, the total and payment details. Add motor club or police reference numbers when relevant.</p>
 
 <p>Towing is billed under pressure: a stranded driver, a dark roadside, a motor club dispatcher on the phone. That makes it easy to scribble a number on a ticket and move on. A proper towing invoice template, filled in using a <a href="/invoice-generator">free invoice generator</a>, gives the customer a clear tow truck receipt for their insurer and gives you a record that stands up if the charges are questioned.</p>
 
-<p>This guide covers what to include on a towing invoice, how towing rates and storage fees work in 2026, regulated non-consent tows, motor club billing, a worked example with real arithmetic, and the mistakes that lead to disputes.</p>
+<p>This article covers what to include on a towing invoice, how towing rates and storage fees work in 2026, regulated non-consent tows, motor club billing, a worked example with real arithmetic, and the mistakes that lead to disputes.</p>
 
-<h2>What a towing invoice template should include</h2>
+<h2>What a towing invoice should include</h2>
 <p>A towing invoice must identify the vehicle, the route and every charge. Include:</p>
 <ul>
 <li><strong>Company details:</strong> name, address, phone, logo, and any state towing licence, USDOT number or city permit that applies.</li>
@@ -877,7 +877,7 @@ export const INDUSTRY_POSTS_J: PostDraft[] = [
 <li><strong>No reference numbers.</strong> Motor clubs and insurers often will not pay without them.</li>
 </ul>
 
-<h2>Create your towing invoice</h2>
+<h2>Make your towing invoice now</h2>
 <p>A towing invoice template should record the vehicle, the route and every charge in a way a customer, motor club or insurer can check line by line. List the hook-up fee, loaded miles, extras and storage days, stay within any regulated caps, and keep photos on file. Build your next towing invoice in the <a href="/invoice-generator">free invoice generator</a> and hand over a clean PDF tow truck receipt before the customer drives away.</p>
 `,
   },

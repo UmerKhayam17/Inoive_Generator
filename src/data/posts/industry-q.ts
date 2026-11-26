@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       "Free lawn care invoice template with per-visit and seasonal contract examples, mowing and fertilizing line items, recurring billing tips and sales tax notes.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sprinkler-irrigation-invoice-template",
       "landscaping-invoice-template",
@@ -54,11 +54,11 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A lawn care invoice template is a ready-made bill for mowing and yard services that lists your business details, the customer and property address, each visit date, services such as mowing, edging, fertilizing or leaf cleanup, the rate per visit or per month, materials, any sales tax, the total and the due date.</p>
+<p>A lawn care invoice template is a ready-made bill for mowing and yard services that lists your business details, the customer and property address, each visit date, services such as mowing, edging, fertilizing or leaf cleanup, the rate per visit or per month, materials, any sales tax, the total and the due date.</p>
 
-<p>Lawn care billing looks simple until you have 60 customers on different schedules. Some pay per mow, some pay a flat monthly amount, some prepay the season, and the property manager down the road wants one invoice for nine addresses. This guide gives you a lawn care invoice template you can copy, explains how to bill per visit versus seasonal contracts, shows a fully worked example, and lists the mistakes that cause late or disputed payments.</p>
+<p>Lawn care billing looks simple until you have 60 customers on different schedules. Some pay per mow, some pay a flat monthly amount, some prepay the season, and the property manager down the road wants one invoice for nine addresses. The article below gives you a lawn care invoice template you can copy, explains how to bill per visit versus seasonal contracts, shows a fully worked example, and lists the mistakes that cause late or disputed payments.</p>
 
-<h2>What is a lawn care invoice?</h2>
+<h2>What a lawn care invoice covers</h2>
 <p>A lawn care invoice is the document you send a customer to request payment for yard maintenance work. It is a record for both sides: the customer sees exactly what was done and when, and you have a numbered record for your bookkeeping, taxes and any later dispute. It is different from an estimate (the price you quote before the work) and a receipt (the proof that payment arrived). If you are new to the basics, our guide on <a href="/blog/how-to-write-an-invoice">how to write an invoice</a> covers the standard fields every invoice needs.</p>
 <p>Lawn care invoices have a few industry-specific needs that a generic template misses:</p>
 <ul>
@@ -122,7 +122,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
 <h3>Seasonal contract installment example</h3>
 <p>A seasonal program priced at $1,680 for March through October (32 weekly mows plus four fertilizer rounds) can be billed in eight equal installments of $210. Each monthly invoice shows "Seasonal lawn program 2026, installment 6 of 8, $210.00" plus any extras, such as a $90 aeration add-on. Some businesses instead spread the same total over 12 months at $140, which keeps customers paying through winter. Either way, state the total contract value on every invoice so the customer always knows where they stand.</p>
 
-<h2>How to create a lawn care invoice step by step</h2>
+<h2>Filling in a lawn care invoice, step by step</h2>
 <ol>
 <li><strong>Open your template.</strong> Start from a saved lawn care layout or our <a href="/invoice-templates">invoice templates</a>.</li>
 <li><strong>Add the invoice number and dates.</strong> Use the next number in your sequence, today's date and a due date that matches your terms.</li>
@@ -138,7 +138,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
 <p>Sales tax on lawn care depends entirely on the state, and sometimes on whether materials are separately stated. Many states do not tax routine mowing, but some tax lawn and landscaping services broadly. Texas, for example, treats landscaping and lawn care as taxable real property services, with exceptions explained in the Texas Comptroller's <a href="https://comptroller.texas.gov/taxes/publications/94-112.php">landscaping and lawn care publication</a>. Other states tax only the materials, such as mulch or plants, that you sell to the customer.</p>
 <p>Before you add tax to your lawn care invoice, check your state revenue department and our overview of <a href="/blog/sales-tax-on-services-by-state">sales tax on services by state</a>. Commercial customers may give you an exemption certificate, which you should keep on file. This is general information, not tax advice; confirm your obligations with your state or a tax professional.</p>
 
-<h2>Common lawn care invoicing mistakes</h2>
+<h2>Common lawn care invoice mistakes</h2>
 <ul>
 <li><strong>No visit dates.</strong> "October mowing, $220" invites the question "how many times did you come?" List the dates.</li>
 <li><strong>Billing the tenant instead of the owner.</strong> Confirm who pays before the first invoice, especially on rentals.</li>
@@ -173,7 +173,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       "Tile installation invoice template with per square foot labor, materials, prep and demo lines, deposits and a worked bathroom example you can copy today.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["flooring-invoice-template", "labor-and-materials-invoice", "deposit-invoice"],
     faqs: [
       {
@@ -210,11 +210,11 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A tile installation invoice lists the tiled areas and square footage, labor per square foot, prep and demolition work, materials such as tile, thinset, grout and backer board, trim priced per linear foot, any deposit already paid, sales tax where required and the balance due.</p>
+<p>A tile installation invoice lists the tiled areas and square footage, labor per square foot, prep and demolition work, materials such as tile, thinset, grout and backer board, trim priced per linear foot, any deposit already paid, sales tax where required and the balance due.</p>
 
-<p>Tile jobs have a lot of moving parts: removal of old flooring, subfloor prep, waterproofing, the tile itself, setting materials, trim and grout. If your invoice lumps all of that into one line, customers will question it. This guide gives you a tile installation invoice template, a worked example for a bathroom job, and tips for deposits and change orders so you get paid without arguments.</p>
+<p>Tile jobs have a lot of moving parts: removal of old flooring, subfloor prep, waterproofing, the tile itself, setting materials, trim and grout. If your invoice lumps all of that into one line, customers will question it. The article below gives you a tile installation invoice template, a worked example for a bathroom job, and tips for deposits and change orders so you get paid without arguments.</p>
 
-<h2>What is a tile installation invoice?</h2>
+<h2>Tile installation invoices explained</h2>
 <p>A tile installation invoice is the bill a tile setter or flooring contractor sends after completing, or reaching a milestone on, a tile job. It documents the areas tiled, the method of pricing (usually per square foot), materials supplied and payments received. It also serves as your record for bookkeeping and taxes. If you also install hardwood, vinyl or carpet, our <a href="/blog/flooring-invoice-template">flooring invoice template</a> covers those materials.</p>
 <p>A good tile invoice follows the same structure as your estimate. If the customer approved an estimate with five line items, the invoice should show the same five lines plus any approved changes. See our <a href="/blog/estimate-template">estimate template</a> for the quoting side.</p>
 
@@ -328,7 +328,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       "Masonry invoice template for brick, stone and concrete block work, with labor and materials lines, change orders, a worked example and tips to get paid faster.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "chimney-sweep-invoice-template",
       "concrete-invoice-template",
@@ -370,11 +370,11 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A masonry invoice template is a bill for brick, stone, concrete block or repair work that lists the job site, each scope item with quantity and unit price (per brick, per square foot or per job), materials such as mortar, ties and lintels, approved change orders, deposits received, any tax and the balance due.</p>
+<p>A masonry invoice template is a bill for brick, stone, concrete block or repair work that lists the job site, each scope item with quantity and unit price (per brick, per square foot or per job), materials such as mortar, ties and lintels, approved change orders, deposits received, any tax and the balance due.</p>
 
-<p>Masonry jobs are material heavy and often change once walls are opened or footings are dug. A clear invoice shows the customer what they bought, how it was measured, and what changed along the way. This guide covers what to include on a masonry invoice template, how to price brick, block and stone work, a worked example with change orders, and the mistakes that delay payment.</p>
+<p>Masonry jobs are material heavy and often change once walls are opened or footings are dug. A clear invoice shows the customer what they bought, how it was measured, and what changed along the way. This article covers what to include on a masonry invoice template, how to price brick, block and stone work, a worked example with change orders, and the mistakes that delay payment.</p>
 
-<h2>What is a masonry invoice?</h2>
+<h2>Masonry invoices explained</h2>
 <p>A masonry invoice is the payment request a mason or masonry contractor sends for building or repairing structures in brick, natural or manufactured stone, concrete masonry units (CMU, often called cinder block) and related work such as chimneys, retaining walls, steps, pavers, veneer and repointing. It documents scope, quantities and payments so the customer can pay with confidence and you have a clear record for bookkeeping and any lien or dispute later.</p>
 <p>Masonry overlaps with concrete work. If you pour slabs, footings or driveways, our <a href="/blog/concrete-invoice-template">concrete invoice template</a> covers yardage and finishing. For an overview of how construction billing works in general, start with the <a href="/blog/construction-invoice-guide">construction invoice guide</a>.</p>
 
@@ -469,7 +469,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
 <li>State payment methods, late fee terms and your workmanship warranty.</li>
 </ol>
 
-<h2>Common masonry invoicing mistakes</h2>
+<h2>Where masonry invoices go wrong</h2>
 <ul>
 <li><strong>Not measuring the finished work.</strong> Bill on measured quantities, not estimates, when your contract is unit-priced.</li>
 <li><strong>Verbal change orders.</strong> If it is not written, it is hard to collect.</li>
@@ -492,7 +492,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       "Excavation invoice template with equipment hourly rates, operator time, hauling by load or cubic yard, mobilization fees and a worked example. Free to use.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "demolition-invoice-template",
       "construction-invoice-guide",
@@ -534,11 +534,11 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An excavation invoice template bills digging, grading and hauling work. It typically lists mobilization, equipment hours with or without an operator, labor, excavation or fill by the cubic yard, hauling by load, dump fees, materials such as gravel, any approved extras like rock removal, payments received and the balance due.</p>
+<p>An excavation invoice template bills digging, grading and hauling work. It typically lists mobilization, equipment hours with or without an operator, labor, excavation or fill by the cubic yard, hauling by load, dump fees, materials such as gravel, any approved extras like rock removal, payments received and the balance due.</p>
 
-<p>Excavation costs are driven by machine time, trucking and what is under the ground. That makes clear invoicing essential: customers need to see how many hours each machine ran, how many loads left the site and why the rock clause kicked in. This guide gives you an excavation invoice template, explains hourly versus unit pricing, walks through a worked example, and covers mistakes that lead to disputes.</p>
+<p>Excavation costs are driven by machine time, trucking and what is under the ground. That makes clear invoicing essential: customers need to see how many hours each machine ran, how many loads left the site and why the rock clause kicked in. This article gives you an excavation invoice template, explains hourly versus unit pricing, walks through a worked example, and covers mistakes that lead to disputes.</p>
 
-<h2>What is an excavation invoice?</h2>
+<h2>How an excavation invoice works</h2>
 <p>An excavation invoice is a bill from an excavation or site work contractor for earthmoving services: digging foundations and basements, trenching for utilities, grading, land clearing, septic installs, ponds, driveways and hauling. It records equipment usage, labor, materials and disposal, and it is your evidence if a payment dispute arises or you need to file a <a href="/blog/mechanics-lien">mechanics lien</a>.</p>
 <p>Excavation is often one part of a larger project. If you work for a builder, your invoice may need to follow their pay application format; see the <a href="/blog/construction-subcontractor-invoice-template">construction subcontractor invoice template</a>. For homeowners and small commercial customers, a detailed line-item invoice like the one below is usually enough.</p>
 
@@ -614,7 +614,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
 <li><strong>Apply payments, tax and terms.</strong> Subtract deposits, add tax if required and state the due date.</li>
 </ol>
 
-<h2>Common excavation invoicing mistakes</h2>
+<h2>Where excavation invoices go wrong</h2>
 <ul>
 <li><strong>Billing extras without approval.</strong> Rock, dewatering and unsuitable soil are classic disputes. Get written approval first.</li>
 <li><strong>No hour documentation.</strong> Keep daily logs; customers will question round numbers.</li>
@@ -654,7 +654,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       "Remodeling invoice template for kitchen and bath projects with progress billing, allowances, change orders and a worked example to keep payments on schedule.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "water-damage-restoration-invoice-template",
       "progress-billing",
@@ -700,11 +700,11 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A remodeling invoice template is a progress billing document for kitchen, bath and home renovation projects. It shows the original contract amount, approved change orders, allowance adjustments, work completed by phase or milestone, payments received to date, any retainage and the amount due on this invoice.</p>
+<p>A remodeling invoice template is a progress billing document for kitchen, bath and home renovation projects. It shows the original contract amount, approved change orders, allowance adjustments, work completed by phase or milestone, payments received to date, any retainage and the amount due on this invoice.</p>
 
-<p>Remodels run for weeks or months, involve dozens of decisions and almost always change along the way. A single invoice at the end does not work for you or the homeowner. This guide explains how to structure a remodeling invoice template around progress billing, how to show allowances and change orders without confusion, and how to lay out a complete kitchen remodel invoice with real numbers.</p>
+<p>Remodels run for weeks or months, involve dozens of decisions and almost always change along the way. A single invoice at the end does not work for you or the homeowner. This post explains how to structure a remodeling invoice template around progress billing, how to show allowances and change orders without confusion, and how to lay out a complete kitchen remodel invoice with real numbers.</p>
 
-<h2>What is a remodeling invoice?</h2>
+<h2>How a remodeling invoice works</h2>
 <p>A remodeling invoice is a payment request from a remodeling or renovation contractor for work on an existing home or building. Unlike a one-visit service invoice, a remodeling invoice is usually one of a series. Each invoice reports progress against the contract, accounts for changes and allowances, and requests the next payment. The structure is similar to commercial <a href="/blog/progress-billing">progress billing</a>, simplified for homeowners.</p>
 <p>If you are newer to construction billing, the <a href="/blog/construction-invoice-guide">construction invoice guide</a> and our <a href="/blog/contractor-invoice-template">contractor invoice template</a> explain the basics this article builds on.</p>
 
@@ -787,7 +787,7 @@ export const INDUSTRY_POSTS_Q: PostDraft[] = [
 <li>Send the invoice and schedule a reminder for the due date.</li>
 </ol>
 
-<h2>Common remodeling invoicing mistakes</h2>
+<h2>Where remodeling invoices go wrong</h2>
 <ul>
 <li><strong>Billing ahead of the work.</strong> Front-loaded payment schedules erode trust and may break state rules.</li>
 <li><strong>Verbal change orders.</strong> Homeowners remember conversations differently. Get signatures.</li>

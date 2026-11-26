@@ -8,7 +8,7 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       "How to register for GST/HST in Canada: the $30,000 small supplier test, when you must register, the online steps, filing periods and what changes on invoices.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Canada",
     related: [
       "canada-gst-hst-invoice-requirements",
@@ -50,9 +50,9 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To register for GST/HST in Canada, apply to the Canada Revenue Agency online through Business Registration Online, by phone, or with Form RC1. You receive a 9-digit business number with an RT program account. Registration is mandatory once your worldwide taxable supplies pass $30,000 in a single calendar quarter or over four consecutive quarters, and voluntary below that.</p>
+<p>To register for GST/HST in Canada, apply to the Canada Revenue Agency online through Business Registration Online, by phone, or with Form RC1. You receive a 9-digit business number with an RT program account. Registration is mandatory once your worldwide taxable supplies pass $30,000 in a single calendar quarter or over four consecutive quarters, and voluntary below that.</p>
 
-<p>Knowing when and how to register for GST/HST is one of the first tax questions for any new Canadian business, freelancer or online seller. Register too late and you can owe tax you never collected. Register early without understanding the rules and you take on filing obligations you did not plan for. This guide walks through the small supplier test, the registration steps, what you need to have ready, filing periods, and the changes you make to your invoices afterward.</p>
+<p>Knowing when and how to register for GST/HST is one of the first tax questions for any new Canadian business, freelancer or online seller. Register too late and you can owe tax you never collected. Register early without understanding the rules and you take on filing obligations you did not plan for. This article walks through the small supplier test, the registration steps, what you need to have ready, filing periods, and the changes you make to your invoices afterward.</p>
 
 <p><em>This is general information, not tax or legal advice. Confirm your situation with the CRA or a qualified accountant.</em></p>
 
@@ -190,7 +190,7 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       "Self employed tax in Canada explained: 2026 CPP rates and maximums, how to report on Form T2125, deadlines, quarterly instalments and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Canada",
     related: [
       "how-to-register-for-gst-hst-canada",
@@ -232,9 +232,9 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Self-employed tax in Canada means reporting business income on Form T2125 with your T1 return, paying federal and provincial income tax on the net profit, and paying both halves of CPP. For 2026 that is 11.9% on net earnings between $3,500 and $74,600, plus 8% CPP2 up to $85,000. Returns are due June 15 and balances April 30.</p>
+<p>Self-employed tax in Canada means reporting business income on Form T2125 with your T1 return, paying federal and provincial income tax on the net profit, and paying both halves of CPP. For 2026 that is 11.9% on net earnings between $3,500 and $74,600, plus 8% CPP2 up to $85,000. Returns are due June 15 and balances April 30.</p>
 
-<p>When you work for yourself in Canada, nobody withholds tax from your income. That freedom comes with three jobs: tracking your profit, paying the Canada Pension Plan (CPP) contributions an employer would normally share, and paying tax on time, often through quarterly instalments. This guide explains how self employed tax in Canada works for sole proprietors and freelancers, using the 2026 CPP figures published by the government, with a full worked example.</p>
+<p>When you work for yourself in Canada, nobody withholds tax from your income. That freedom comes with three jobs: tracking your profit, paying the Canada Pension Plan (CPP) contributions an employer would normally share, and paying tax on time, often through quarterly instalments. This article explains how self employed tax in Canada works for sole proprietors and freelancers, using the 2026 CPP figures published by the government, with a full worked example.</p>
 
 <p><em>This is general information, not tax advice. Quebec residents contribute to the QPP instead of CPP and file a separate provincial return; confirm details with the CRA, Revenu Québec or an accountant.</em></p>
 
@@ -369,7 +369,7 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       "How to get an ABN in Australia: who is entitled, the free online application, what you need, and why invoices without an ABN can face 47% withholding.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Australia",
     related: [
       "australia-gst-registration",
@@ -411,9 +411,9 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To get an ABN, apply free online through the Australian Business Register at abr.gov.au, or through a registered tax agent. You must be carrying on, or starting to carry on, an enterprise in Australia. You need your tax file number, personal and business details and your business activity. Most online applications get an ABN immediately.</p>
+<p>To get an ABN, apply free online through the Australian Business Register at abr.gov.au, or through a registered tax agent. You must be carrying on, or starting to carry on, an enterprise in Australia. You need your tax file number, personal and business details and your business activity. Most online applications get an ABN immediately.</p>
 
-<p>An Australian Business Number (ABN) is the starting point for working for yourself in Australia. You need it to invoice clients properly, register for GST, and register a business name, and without it customers may have to withhold almost half of your payment. This guide explains how to get an ABN step by step, who is entitled, what to put on your invoices, and how no-ABN withholding works.</p>
+<p>An Australian Business Number (ABN) is the starting point for working for yourself in Australia. You need it to invoice clients properly, register for GST, and register a business name, and without it customers may have to withhold almost half of your payment. This post explains how to get an ABN step by step, who is entitled, what to put on your invoices, and how no-ABN withholding works.</p>
 
 <p><em>This is general information, not tax or legal advice. Check the ABR and ATO websites or a registered tax agent for your situation.</em></p>
 
@@ -548,7 +548,7 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       "GST registration in Australia: the $75,000 turnover test, who must register, how to apply, BAS lodgment dates, tax invoices and a worked GST example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Australia",
     related: ["how-to-get-an-abn", "australia-tax-invoice-requirements", "sales-tax-vs-vat-vs-gst"],
     faqs: [
@@ -586,9 +586,9 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> GST registration in Australia is required within 21 days once your business's GST turnover reaches $75,000 or more ($150,000 for non-profits), or is projected to, and immediately for taxi and ride-sourcing drivers. You need an ABN first, then register through the ABR, Online services for business or a tax agent. Registered businesses charge 10% GST and lodge a BAS.</p>
+<p>GST registration in Australia is required within 21 days once your business's GST turnover reaches $75,000 or more ($150,000 for non-profits), or is projected to, and immediately for taxi and ride-sourcing drivers. You need an ABN first, then register through the ABR, Online services for business or a tax agent. Registered businesses charge 10% GST and lodge a BAS.</p>
 
-<p>For most small businesses in Australia, GST registration is the moment the tax side of the business gets real: prices may change, invoices become tax invoices, and the business activity statement (BAS) arrives every quarter. This guide explains the $75,000 threshold, how to work out GST turnover, the registration steps, BAS lodgment dates, the cash versus accrual choice, and what your invoices need to show, with a worked example.</p>
+<p>For most small businesses in Australia, GST registration is the moment the tax side of the business gets real: prices may change, invoices become tax invoices, and the business activity statement (BAS) arrives every quarter. The article below explains the $75,000 threshold, how to work out GST turnover, the registration steps, BAS lodgment dates, the cash versus accrual choice, and what your invoices need to show, with a worked example.</p>
 
 <p><em>This is general information, not tax advice. Rules and dates are from the ATO as of October 2026; confirm them with the ATO or a registered tax or BAS agent.</em></p>
 
@@ -725,7 +725,7 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       "GST late fee rules for GSTR-3B and GSTR-1: Rs 50 and Rs 20 per day, turnover-based caps, 18% interest, GSTR-9 fees, worked examples and how to pay.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: ["gst-return-filing-india", "gstr-1-vs-gstr-3b", "gst-registration-india"],
     faqs: [
@@ -763,15 +763,15 @@ export const TAX_GLOBAL_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The GST late fee for filing GSTR-3B or GSTR-1 after the due date is Rs 50 per day (Rs 25 CGST plus Rs 25 SGST), or Rs 20 per day for nil returns. It is capped at Rs 500 for nil returns and Rs 2,000, Rs 5,000 or Rs 10,000 for others depending on turnover. Late tax payment also attracts 18% annual interest.</p>
+<p>The GST late fee for filing GSTR-3B or GSTR-1 after the due date is Rs 50 per day (Rs 25 CGST plus Rs 25 SGST), or Rs 20 per day for nil returns. It is capped at Rs 500 for nil returns and Rs 2,000, Rs 5,000 or Rs 10,000 for others depending on turnover. Late tax payment also attracts 18% annual interest.</p>
 
-<p>Missing a GST return deadline in India costs money in two ways: a fixed GST late fee for every day the return is late, and interest on any tax paid late. The amounts look small per day, but they add up across months and returns, and they must be paid in cash. This guide explains the late fee for GSTR-3B, GSTR-1 and GSTR-9, how the turnover-based caps work, how interest is calculated, and how to avoid both, with worked examples.</p>
+<p>Missing a GST return deadline in India costs money in two ways: a fixed GST late fee for every day the return is late, and interest on any tax paid late. The amounts look small per day, but they add up across months and returns, and they must be paid in cash. What follows explains the late fee for GSTR-3B, GSTR-1 and GSTR-9, how the turnover-based caps work, how interest is calculated, and how to avoid both, with worked examples.</p>
 
 <p><em>This is general information, not legal or tax advice. Fee notifications change; confirm current amounts on the GST portal or CBIC website, or with a chartered accountant.</em></p>
 
 <h2>What is the GST late fee?</h2>
 <p>The late fee is a charge under Section 47 of the Central Goods and Services Tax (CGST) Act, 2017, levied when a registered person files a return after its due date. The Act sets a higher statutory fee, but the government has reduced it by notification. For GSTR-3B, Notification No. 19/2021-Central Tax (and for GSTR-1, Notification No. 20/2021-Central Tax), both dated 1 June 2021, set the current per-day rates and caps from the June 2021 tax period onward.</p>
-<p>The fee is charged equally under CGST and SGST (or UTGST), so every amount in this guide is the combined total, half under each head. The GST portal calculates it automatically when you file late; you cannot file the return until it is paid.</p>
+<p>The fee is charged equally under CGST and SGST (or UTGST), so every amount in this article is the combined total, half under each head. The GST portal calculates it automatically when you file late; you cannot file the return until it is paid.</p>
 
 <h3>Late fee vs interest vs penalty</h3>
 <table>

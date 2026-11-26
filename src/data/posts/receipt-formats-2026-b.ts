@@ -8,7 +8,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
       "A tuition fee receipt format with every field schools, tutors and coaching centres need, a filled sample, fee breakdown math and tax-claim tips for parents.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["admission-fee-receipt", "school-fee-voucher-format", "tutoring-invoice-template"],
     faqs: [
       {
@@ -37,7 +37,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A parent pays a term's fees at the school office, and a week later their employer, a scholarship body or the tax office asks for proof. The document that settles it is a <strong>tuition fee receipt</strong>: a numbered acknowledgement, issued after payment, that shows who paid, for which student, for which period and how much of the amount was tuition. This guide gives you a complete tuition fee receipt format, a filled sample with the math, and the mistakes that make receipts useless when they are needed most.</p>
+<p>A parent pays a term's fees at the school office, and a week later their employer, a scholarship body or the tax office asks for proof. The document that settles it is a <strong>tuition fee receipt</strong>: a numbered acknowledgement, issued after payment, that shows who paid, for which student, for which period and how much of the amount was tuition. This post gives you a complete tuition fee receipt format, a filled sample with the math, and the mistakes that make receipts useless when they are needed most.</p>
 
 <p>The same format works for schools, colleges, coaching centres, music teachers and home tutors. Only the level of detail changes.</p>
 
@@ -178,7 +178,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
       "Admission fee receipt format for schools, colleges and academies: required fields, refundable vs non-refundable charges, a filled sample and common mistakes.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["tuition-fee-receipt", "school-fee-voucher-format", "security-deposit-receipt"],
     faqs: [
       {
@@ -332,7 +332,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
 <h2>Admission fee vs tuition fee for tax and reimbursement</h2>
 <p>Tax relief and employer schemes usually apply to tuition rather than one-time admission charges. In India, for example, the Section 80C deduction under the old regime covers tuition fees only and excludes development fees and donations. Showing the admission fee separately protects the parent's tuition claim. This is general information, not tax advice.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Combining all charges into one total.</strong> It makes refunds and tax claims impossible to calculate.</li>
 <li><strong>Not marking refundability.</strong> This is the root of most admission disputes.</li>
@@ -361,7 +361,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
       "Doctor consultation receipt format for clinics and private practices: required fields, a filled sample, HSA/FSA and insurance needs, and mistakes to avoid.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["medical-invoice-template", "lab-test-bill-format", "hospital-bill-format"],
     faqs: [
       {
@@ -386,7 +386,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Most patients only think about the <strong>doctor consultation receipt</strong> when an employer, insurer or health savings account rejects a claim because the paperwork is incomplete. A proper receipt is short, but it must show who treated the patient, when, what the service was and how much was paid. This guide gives clinics and private practitioners a ready doctor consultation receipt format, a filled sample, and the extra details that reimbursement schemes ask for.</p>
+<p>Most patients only think about the <strong>doctor consultation receipt</strong> when an employer, insurer or health savings account rejects a claim because the paperwork is incomplete. A proper receipt is short, but it must show who treated the patient, when, what the service was and how much was paid. The article below gives clinics and private practitioners a ready doctor consultation receipt format, a filled sample, and the extra details that reimbursement schemes ask for.</p>
 
 <h2>Why a consultation receipt matters</h2>
 <p>A consultation receipt serves three audiences at once:</p>
@@ -502,7 +502,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
 </tbody>
 </table>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>No registration number.</strong> Insurers and employers often reject receipts they cannot verify.</li>
 <li><strong>Handwritten totals with no breakdown.</strong> Itemise consultation and procedures.</li>
@@ -521,7 +521,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
       "A taxi receipt template for drivers and operators: required fields, a sample fare breakdown, IRS and expense-claim rules, and why receipts must be genuine.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["parking-receipt-template", "expense-report-template", "fuel-bill-format"],
     faqs: [
       {
@@ -680,7 +680,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
       "Fuel bill format for petrol pumps, fleets and expense claims: required fields, litre-rate math, a filled sample, UK, India and US rules and fraud red flags.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["taxi-receipt-template", "mileage-log-template", "receipt-scanning-apps"],
     faqs: [
       {
@@ -705,7 +705,7 @@ export const RECEIPT_FORMATS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A <strong>fuel bill format</strong> has a simple job: prove that a specific quantity of fuel, at a specific price, went into a specific vehicle at a specific time. Fuel stations print it automatically, fleet managers use it to control costs, and employees attach it to mileage or fuel allowance claims. This guide sets out the fields a complete petrol or diesel receipt should have, works through the litre and rate math, and explains how fuel bills are treated for tax in the UK, India and the US.</p>
+<p>A <strong>fuel bill format</strong> has a simple job: prove that a specific quantity of fuel, at a specific price, went into a specific vehicle at a specific time. Fuel stations print it automatically, fleet managers use it to control costs, and employees attach it to mileage or fuel allowance claims. This article sets out the fields a complete petrol or diesel receipt should have, works through the litre and rate math, and explains how fuel bills are treated for tax in the UK, India and the US.</p>
 
 <p>Because "fuel bill" searches often come from people wanting to create receipts, a clear rule first: only the seller, or a business recording its own genuine fuel issues, should produce a fuel bill. Making one for fuel that was never bought is fraud.</p>
 

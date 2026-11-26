@@ -8,7 +8,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
       "Pay by bank explained for small businesses: how open banking and account-to-account payments work in the UK, EU and US, fees versus cards, and invoice setup.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "best-payment-methods-for-small-business",
       "add-payment-link-to-invoice",
@@ -52,7 +52,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p><strong>Pay by bank</strong> lets a customer pay you directly from their bank account through a secure, pre-filled payment request that they approve in their own banking app. There are no card numbers involved, settlement is often instant, and fees are usually lower than card processing. It is built on open banking in the UK and EU and on ACH and instant rails in the US.</p>
 
-<p>If you send invoices to clients who already settle by bank transfer, pay by bank is the natural upgrade: the same money movement, but without the typos, missing references and "which account do I pay?" emails. This guide explains how it works in each region, what it costs compared with cards, and how to add it to your invoices without changing how you bill.</p>
+<p>If you send invoices to clients who already settle by bank transfer, pay by bank is the natural upgrade: the same money movement, but without the typos, missing references and "which account do I pay?" emails. The article below explains how it works in each region, what it costs compared with cards, and how to add it to your invoices without changing how you bill.</p>
 
 <h2>What is pay by bank?</h2>
 
@@ -214,7 +214,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
       "Agentic payments explained: how AI agents pay with Visa Intelligent Commerce and Mastercard Agent Pay, what changes for B2B invoicing, and the risks to manage.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["ai-agents-accounts-receivable", "ai-fraud-detection-payments", "invoice-scams"],
     faqs: [
       {
@@ -253,7 +253,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p><strong>Agentic payments</strong> are payments that an AI agent starts on behalf of a person or business, within limits that the human sets. Visa Intelligent Commerce and Mastercard Agent Pay are the best-known programmes. For small businesses, the near-term impact is less about robots shopping and more about client software reading, approving and paying your invoices.</p>
 
-<p>This guide explains what agentic payments are, how the main programmes work, what agentic commerce means for B2B invoicing, and the risks you should plan for. One note up front: our own invoice generator has no AI features. It builds invoices in your browser from what you type. We cover this topic because your clients' systems are changing, and your invoices need to work with them.</p>
+<p>This post explains what agentic payments are, how the main programmes work, what agentic commerce means for B2B invoicing, and the risks you should plan for. One note up front: our own invoice generator has no AI features. It builds invoices in your browser from what you type. We cover this topic because your clients' systems are changing, and your invoices need to work with them.</p>
 
 <h2>What are agentic payments?</h2>
 
@@ -403,7 +403,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
       "Wero in 2026: where the European Payments Initiative wallet works, the e-commerce rollout by country, the iDEAL migration, and what it means for businesses.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["pay-by-bank", "sepa-direct-debit", "invoice-international-clients"],
     faqs: [
       {
@@ -442,7 +442,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p><strong>Wero</strong> is the digital wallet from the European Payments Initiative (EPI). It moves money instantly between European bank accounts and is becoming a checkout option for online shops. In 2026 it works for person-to-person payments in Germany, France and Belgium, has launched online payments in Germany and Belgium, is rolling out in France, and is replacing iDEAL in the Netherlands.</p>
 
-<p>If you sell to customers in the euro area, or invoice European clients, EPI's wallet is worth understanding. This guide covers what it is, where it works, how the e-commerce rollout has gone, what it means for small businesses and freelancers, and how it fits alongside SEPA transfers and your invoices.</p>
+<p>If you sell to customers in the euro area, or invoice European clients, EPI's wallet is worth understanding. What follows covers what it is, where it works, how the e-commerce rollout has gone, what it means for small businesses and freelancers, and how it fits alongside SEPA transfers and your invoices.</p>
 
 <h2>What is Wero?</h2>
 
@@ -597,7 +597,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
       "ISO 20022 explained for small businesses: the SWIFT migration, structured addresses and remittance data, and what to update on your invoices and bank details.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["bank-details-on-invoice", "invoice-international-clients", "remittance-advice"],
     faqs: [
       {
@@ -636,7 +636,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p><strong>ISO 20022</strong> is the global standard for payment messages between banks. It replaces free-text fields with structured data for names, addresses and invoice references. For small businesses, the practical change is simple: give complete, structured addresses and clean invoice references on your invoices and bank details, so payments are not delayed or rejected.</p>
 
-<p>You do not need to read message schemas or buy new software. You need to know what banks now expect, what changed with SWIFT in November 2025, where the structured address deadline stands in 2026, and which details to fix on your invoices. This guide covers all four.</p>
+<p>You do not need to read message schemas or buy new software. You need to know what banks now expect, what changed with SWIFT in November 2025, where the structured address deadline stands in 2026, and which details to fix on your invoices. This page covers all four.</p>
 
 <h2>What is ISO 20022?</h2>
 
@@ -775,7 +775,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
 
 <p>A client pays three of your invoices in one transfer: INV-2026-101 for 1,200 euro, INV-2026-104 for 850 euro and INV-2026-107 for 2,450 euro, a total of 4,500 euro. With only a free-text reference, you might see "INV 101 104 107" or just the client's name, and you would have to work out the split. With structured remittance data, or a separate remittance advice, each invoice number and amount arrives clearly. Either way, you can record each invoice as paid in full in minutes instead of chasing the client for a breakdown.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Mistakes that cause problems</h2>
 
 <ul>
 <li>Writing "UK" in a country field that expects a code (the ISO code is GB).</li>
@@ -797,7 +797,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
       "Nacha 2026 rules explained: phase 1 and phase 2 ACH fraud monitoring dates, who is covered, the PAYROLL and PURCHASE descriptions, and what businesses must do.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "ach-return-codes",
@@ -843,7 +843,7 @@ export const PAYMENTS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>The <strong>Nacha 2026 rules</strong> require banks and businesses that send ACH payments to have risk-based processes to spot payments that are unauthorized or made under false pretenses, such as business email compromise. Phase 1 took effect on March 20, 2026 for large originators and all ODFIs. Phase 2, effective June 19, 2026, covers everyone else, including small businesses that originate ACH.</p>
 
-<p>If you run payroll by direct deposit, pay suppliers through your bank's ACH service, or collect payments by ACH debit, these rules apply to you. This guide explains the dates, who is affected, what "risk-based monitoring" means in practice, and the simple steps that keep your business compliant and harder to defraud. It is general information, not legal advice; check details with your bank or a qualified adviser.</p>
+<p>If you run payroll by direct deposit, pay suppliers through your bank's ACH service, or collect payments by ACH debit, these rules apply to you. This article explains the dates, who is affected, what "risk-based monitoring" means in practice, and the simple steps that keep your business compliant and harder to defraud. It is general information, not legal advice; check details with your bank or a qualified adviser.</p>
 
 <h2>What changed in the Nacha 2026 rules</h2>
 

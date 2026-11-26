@@ -8,7 +8,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
       "Pro forma financial statements explained: build a projected income statement, balance sheet and cash flow for a loan or expansion, with an example.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["business-plan-template", "profit-and-loss-statement", "cash-flow-statement"],
     faqs: [
       {
@@ -39,7 +39,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Pro forma financial statements are projected or adjusted versions of your income statement, balance sheet and cash flow statement, built on clearly stated assumptions. You prepare them to show what your business will look like after something changes: a new loan, a second location, a big hire, or simply the next three years of growth. Banks, SBA lenders and investors ask for them because they show not only whether the plan is profitable, but whether it generates enough cash to pay its debts.</p>
 
-<p>This guide covers the two kinds of pro forma statements, the assumptions that matter most, a simple template structure, and a worked example of a bakery planning a second location. It also explains the difference from a pro forma invoice, which trips up many first-time borrowers.</p>
+<p>This article covers the two kinds of pro forma statements, the assumptions that matter most, a simple template structure, and a worked example of a bakery planning a second location. It also explains the difference from a pro forma invoice, which trips up many first-time borrowers.</p>
 
 <h2>Two kinds of pro forma financial statements</h2>
 <table><thead><tr><th>Type</th><th>What it shows</th><th>Typical use</th></tr></thead><tbody>
@@ -136,7 +136,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
       "Operating cash flow formula explained: indirect and direct methods, worked examples, OCF ratios, and why profitable small businesses still run short of cash.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cash-flow-statement", "working-capital", "days-sales-outstanding"],
     faqs: [
       {
@@ -167,7 +167,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Operating cash flow (OCF) is the cash your business generates from its normal day-to-day activities: selling, delivering, collecting from customers and paying suppliers, staff, interest and taxes. The usual formula starts with net income, adds back non-cash expenses like depreciation, and adjusts for changes in receivables, inventory and payables. It is the clearest test of whether profit is turning into money in the bank.</p>
 
-<p>Many small businesses discover the gap between profit and cash the hard way: the profit and loss statement looks good, yet there is not enough cash to pay suppliers. This guide explains the operating cash flow formula, works through both the indirect and direct methods with the same example, and shows the ratios lenders use, plus practical ways to improve OCF through invoicing and collections.</p>
+<p>Many small businesses discover the gap between profit and cash the hard way: the profit and loss statement looks good, yet there is not enough cash to pay suppliers. This article explains the operating cash flow formula, works through both the indirect and direct methods with the same example, and shows the ratios lenders use, plus practical ways to improve OCF through invoicing and collections.</p>
 
 <h2>Operating cash flow formula: indirect method</h2>
 <p><strong>Operating cash flow = Net income + Non-cash expenses - Increase in current operating assets + Increase in current operating liabilities</strong></p>
@@ -286,7 +286,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
       "Free cash flow formula explained with examples: FCF from operating cash flow, levered vs unlevered FCF, FCF margin, and how owners can use it to plan.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["capex-vs-opex", "cash-flow-statement", "ebitda"],
     faqs: [
       {
@@ -317,7 +317,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Free cash flow (FCF) is the cash a business has left after paying its operating costs and investing in the equipment, vehicles and property it needs. The basic formula is operating cash flow minus capital expenditures. It is the money genuinely available to repay loans, pay owners, build a cash reserve or fund growth, which is why lenders, buyers and investors watch it more closely than profit.</p>
 
-<p>This guide explains the main free cash flow formulas, works through an example for a small service business, shows the difference between levered and unlevered FCF, and covers how small business owners can use FCF to decide how much to draw, borrow or invest.</p>
+<p>What follows explains the main free cash flow formulas, works through an example for a small service business, shows the difference between levered and unlevered FCF, and covers how small business owners can use FCF to decide how much to draw, borrow or invest.</p>
 
 <h2>Free cash flow formulas</h2>
 <table><thead><tr><th>Version</th><th>Formula</th><th>Used for</th></tr></thead><tbody>
@@ -422,7 +422,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
       "Audit trail in accounting explained: which records to keep, IRS retention periods, how to trace a sale from invoice to bank, and digital audit trail tips.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-long-to-keep-invoices", "invoice-audit-preparation", "invoice-numbering-system"],
     faqs: [
       {
@@ -453,7 +453,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>An audit trail is the documented path that connects every number in your financial statements to the real-world transaction behind it: the quote, invoice, receipt, bank record and journal entry, plus who recorded each one and when. If an accountant, lender or IRS examiner picks any figure, a good audit trail lets you trace it back to source documents in minutes. It also makes errors and fraud much harder to hide.</p>
 
-<p>This guide explains what an audit trail is made of, which records to keep and for how long, how to trace a sale and a purchase from start to finish, and how to keep a clean digital trail when you work with cloud software and scanned receipts. This is general information, not tax or legal advice; your accountant can confirm requirements for your business.</p>
+<p>What follows explains what an audit trail is made of, which records to keep and for how long, how to trace a sale and a purchase from start to finish, and how to keep a clean digital trail when you work with cloud software and scanned receipts. This is general information, not tax or legal advice; your accountant can confirm requirements for your business.</p>
 
 <h2>What an audit trail is made of</h2>
 <p>Every complete audit trail has four layers:</p>
@@ -570,7 +570,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
       "Internal controls for small business: the five COSO components, practical controls for cash, invoicing, payables and payroll, plus a monthly checklist.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["bank-reconciliation", "invoice-approval-workflow", "three-way-match"],
     faqs: [
       {
@@ -601,7 +601,7 @@ export const FINANCIAL_STATEMENTS_2026_POSTS: PostDraft[] = [
     content: `
 <p>Internal controls are the everyday checks that keep a business's money safe and its numbers accurate: who can approve a payment, who reconciles the bank account, how invoices are numbered, and who reviews the results. For a small business, good internal controls do not mean bureaucracy. A handful of well-chosen controls, many of them taking minutes a month, prevent most errors and make fraud far harder to commit or hide.</p>
 
-<p>This guide explains the five components of internal control in plain language, lists practical controls for cash, invoicing, payables and payroll, and gives a monthly checklist for owners. It draws on the latest fraud data so you can focus where losses actually happen.</p>
+<p>This page explains the five components of internal control in plain language, lists practical controls for cash, invoicing, payables and payroll, and gives a monthly checklist for owners. It draws on the latest fraud data so you can focus where losses actually happen.</p>
 
 <h2>Why internal controls matter: what the 2026 fraud data shows</h2>
 <p>The Association of Certified Fraud Examiners' <a href="https://www.acfe.com/report-to-the-nations.aspx" target="_blank" rel="noopener noreferrer">Occupational Fraud 2026: A Report to the Nations</a> analyzed 2,402 cases from 143 countries. Coverage of the study reports a median loss of $104,000 per case, an estimated 5% of revenue lost to fraud each year, a typical duration of about 12 months before detection, and 43% of frauds detected through tips. Asset misappropriation, such as stealing cash, billing schemes and fake expense claims, remains the most common type. Small organizations continue to suffer some of the highest median losses relative to their size, and they typically have fewer anti-fraud controls in place.</p>

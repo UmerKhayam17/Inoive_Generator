@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       "Free data entry invoice template: bill per record, per page or by the hour, set accuracy terms, and copy a worked example with realistic line items and totals.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "virtual-assistant-invoice-template",
       "transcription-invoice-template",
@@ -49,11 +49,11 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A data entry invoice template is an invoice for data entry clerks and virtual assistants that bills work by record, page, field or hour, lists each batch with its date and count, states the accuracy standard and correction terms, adds any rush or cleanup fees, and shows the total due with payment terms.</p>
+<p>A data entry invoice template is an invoice for data entry clerks and virtual assistants that bills work by record, page, field or hour, lists each batch with its date and count, states the accuracy standard and correction terms, adds any rush or cleanup fees, and shows the total due with payment terms.</p>
 
-<p>Data entry is easy to underprice and easy to dispute. Clients often think of it as quick typing, while the reality includes reading poor scans, checking duplicates, formatting and validating. A clear data entry invoice shows the volume you processed, how it was priced and what quality the client can expect. This guide covers how to price data entry, what your invoice should include, a worked example and the mistakes that cause disputes.</p>
+<p>Data entry is easy to underprice and easy to dispute. Clients often think of it as quick typing, while the reality includes reading poor scans, checking duplicates, formatting and validating. A clear data entry invoice shows the volume you processed, how it was priced and what quality the client can expect. This article covers how to price data entry, what your invoice should include, a worked example and the mistakes that cause disputes.</p>
 
-<h2>What is a data entry invoice?</h2>
+<h2>Data entry invoices explained</h2>
 <p>A data entry invoice is a bill from a freelancer, <a href="/blog/virtual-assistant-invoice-template">virtual assistant</a> or small agency to a client for entering, updating or cleaning data. Typical jobs include entering paper forms into a CRM, typing receipts into accounting software, building product catalogs, updating spreadsheets from PDFs and cleaning duplicate contact lists. Like any <a href="/blog/freelance-invoice-template">freelance invoice</a>, it requests payment and creates a record, but it also needs to prove the volume of work.</p>
 
 <h2>How to price data entry: per record, per page or per hour</h2>
@@ -69,7 +69,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
 <h3>How to convert an hourly rate into a per-record rate</h3>
 <p>Time a sample batch. If you enter 40 records of a given type per hour and want to earn $24 per hour, your per-record price is $24 divided by 40, or $0.60. Add a small buffer for checking and formatting, for example rounding up to $0.65. Rerun the test whenever the client changes the form or source quality, because a new layout can change your speed a lot.</p>
 
-<h2>What to include on a data entry invoice template</h2>
+<h2>What belongs on a data entry invoice</h2>
 <ul>
 <li><strong>Your details:</strong> name or business, email, address, tax ID if registered.</li>
 <li><strong>Client details:</strong> company, contact and billing email.</li>
@@ -149,7 +149,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       "Transcription invoice template priced per audio minute, with rush fees, verbatim and timestamp add-ons, a worked example with totals and mistakes to avoid.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "data-entry-invoice-template",
       "translation-invoice-template",
@@ -190,11 +190,11 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A transcription invoice template is an invoice for transcriptionists that lists each audio or video file with its length, bills by the audio minute at your base rate, adds surcharges for rush turnaround, difficult audio, full verbatim, extra speakers or timestamps, and shows the total and payment terms. Per audio minute is the standard billing unit.</p>
+<p>A transcription invoice template is an invoice for transcriptionists that lists each audio or video file with its length, bills by the audio minute at your base rate, adds surcharges for rush turnaround, difficult audio, full verbatim, extra speakers or timestamps, and shows the total and payment terms. Per audio minute is the standard billing unit.</p>
 
-<p>Transcription invoices look simple, but small details cause most of the follow-up questions: how minutes were rounded, why one file cost more than another, and what the rush fee was. A good template answers those questions on the page. This guide covers per-minute pricing, common surcharges, what to include on the invoice, a worked example and mistakes to avoid.</p>
+<p>Transcription invoices look simple, but small details cause most of the follow-up questions: how minutes were rounded, why one file cost more than another, and what the rush fee was. A good template answers those questions on the page. This article covers per-minute pricing, common surcharges, what to include on the invoice, a worked example and mistakes to avoid.</p>
 
-<h2>What is a transcription invoice?</h2>
+<h2>Transcription invoices explained</h2>
 <p>A transcription invoice is a payment request from a transcriptionist or transcription service to a client for converting recorded speech into text. Clients include podcasters, researchers, journalists, law firms, market research agencies and businesses recording meetings. It works like a <a href="/blog/translation-invoice-template">translation invoice</a> in that the unit of work is measurable, but the unit here is audio time rather than words.</p>
 
 <h2>How transcription pricing works</h2>
@@ -211,7 +211,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
 </tbody></table>
 <p>Publish these tiers on a simple <a href="/blog/price-list-template">price list</a> so clients can pick what they need when they order, rather than discovering surcharges on the invoice.</p>
 
-<h2>What to include on a transcription invoice template</h2>
+<h2>What a transcription invoice should include</h2>
 <ul>
 <li>Your name or business, contact details and tax ID if registered</li>
 <li>Client name, organization, billing contact and any PO or project number</li>
@@ -268,7 +268,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
 </ol>
 <p>For example, if your ratio on clear audio is 4 and you want $30 per hour, your base rate is 4 x ($30 / 60) = $2.00 per audio minute. If difficult files run at a ratio of 6, the same target needs $3.00 per minute, which is why a difficult audio surcharge of $1.00 per minute makes sense. Revisit your rates each year, and compare them with what you charge for related work like <a href="/blog/translation-rates">translation</a>, since many linguists offer both. If you are building a language services business, our guide on <a href="/blog/how-to-become-a-freelance-translator">how to become a freelance translator</a> covers finding agency clients.</p>
 
-<h2>Common transcription invoice mistakes</h2>
+<h2>Transcription billing errors that delay payment</h2>
 <ul>
 <li><strong>Billing typing time instead of audio time.</strong> Clients expect audio minutes; keep your effort in your rate.</li>
 <li><strong>Surprise surcharges.</strong> Flag difficult audio when you receive the file, not on the invoice.</li>
@@ -291,7 +291,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       "Influencer invoice template for brand deals: list sponsored posts, deliverables, usage rights and exclusivity, plus an FTC disclosure note and worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "youtube-sponsorship-invoice-template",
       "ugc-creator-invoice",
@@ -333,9 +333,9 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An influencer invoice template is an invoice for content creators that bills a brand or agency for sponsored content: each deliverable (posts, reels, stories, videos), the campaign and posting dates, usage rights and whitelisting, exclusivity, any deposit received and the balance due. It should also reference the agreed disclosure requirements and payment terms.</p>
+<p>An influencer invoice template is an invoice for content creators that bills a brand or agency for sponsored content: each deliverable (posts, reels, stories, videos), the campaign and posting dates, usage rights and whitelisting, exclusivity, any deposit received and the balance due. It should also reference the agreed disclosure requirements and payment terms.</p>
 
-<p>Brand deals often start in direct messages and end in an accounts payable inbox. Somewhere in between, the details get fuzzy: how many stories, how long the brand can reuse the video, whether you agreed not to work with competitors. Your invoice is where those details are written down one last time before payment. This guide explains what an influencer invoice includes, how to price the parts of a deal, a full example invoice and mistakes that delay payment.</p>
+<p>Brand deals often start in direct messages and end in an accounts payable inbox. Somewhere in between, the details get fuzzy: how many stories, how long the brand can reuse the video, whether you agreed not to work with competitors. Your invoice is where those details are written down one last time before payment. This article explains what an influencer invoice includes, how to price the parts of a deal, a full example invoice and mistakes that delay payment.</p>
 
 <h2>What is an influencer invoice?</h2>
 <p>An influencer invoice is a bill from a creator to a brand, agency or talent platform for sponsored content published on the creator's channels. It differs from a <a href="/blog/ugc-creator-invoice">UGC creator invoice</a>, where you make content for the brand to post, and from a <a href="/blog/social-media-manager-invoice-template">social media manager invoice</a>, where you run the brand's accounts. Influencer deals combine three things: the content, your audience and the rights to reuse that content.</p>
@@ -404,7 +404,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
 </tbody></table>
 <p>If an agency's contract says it pays only after the brand pays it, ask for a long-stop date, such as 60 days after posting, so your payment cannot drift indefinitely. Long terms are increasingly common with large brands; our guide on <a href="/blog/net-60-net-90-payment-terms">net 60 and net 90 payment terms</a> explains how to negotiate them or price them in. If a payment is very late, a polite escalation sequence usually works better than public complaints.</p>
 
-<h2>Common influencer invoice mistakes</h2>
+<h2>Where influencer invoices go wrong</h2>
 <ul>
 <li><strong>One line for the whole deal.</strong> "Campaign, $3,450" invites questions; itemize deliverables and rights.</li>
 <li><strong>Undated usage.</strong> Without start and end dates, usage can quietly become permanent.</li>
@@ -428,7 +428,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       "Model invoice template for freelance and agency-booked models: day and half-day rates, usage fees, overtime, travel and agency commission, with an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "photography-invoice-template",
       "influencer-invoice-template",
@@ -469,9 +469,9 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A model invoice template is an invoice for fashion, commercial and fitness models that bills the shoot at a day or half-day rate, adds usage fees for where and how long the images will be used, lists overtime, fittings, travel and expenses, and, for agency-booked jobs, shows the agency commission and the net amount. Freelance models invoice clients directly.</p>
+<p>A model invoice template is an invoice for fashion, commercial and fitness models that bills the shoot at a day or half-day rate, adds usage fees for where and how long the images will be used, lists overtime, fittings, travel and expenses, and, for agency-booked jobs, shows the agency commission and the net amount. Freelance models invoice clients directly.</p>
 
-<p>Modeling fees are made of more parts than most clients expect. The rate for the time on set is only one piece; the usage of the images, overtime, fittings and travel all add up. If you book work yourself, your invoice needs to show each part. If you work with an agency, you need to understand how the agency's invoice, its commission and your payout fit together. This guide covers both, with a worked example and common mistakes.</p>
+<p>Modeling fees are made of more parts than most clients expect. The rate for the time on set is only one piece; the usage of the images, overtime, fittings and travel all add up. If you book work yourself, your invoice needs to show each part. If you work with an agency, you need to understand how the agency's invoice, its commission and your payout fit together. This article covers both, with a worked example and common mistakes.</p>
 
 <h2>What is a model invoice?</h2>
 <p>A model invoice is a payment request for modeling services: photo shoots, video and commercial shoots, runway shows, fittings, showroom work and promotional events. Freelance models send it directly to clients such as brands, photographers and production companies. Agency-represented models usually do not invoice clients; the agency bills the client and pays the model after deducting commission. Models working with a <a href="/blog/photography-invoice-template">photographer</a> or <a href="/blog/makeup-artist-invoice-template">makeup artist</a> on the same shoot each bill separately unless a producer collects everything.</p>
@@ -485,7 +485,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
 </tbody></table>
 <p>In New York, the Fashion Workers Act, which took effect June 19, 2025, caps model management company commissions at 20% of the model's compensation, bars most deductions beyond the agreed commission and advanced items, and requires payment to models within 45 days of the job. Other states and countries have different rules. The <a href="https://dol.ny.gov/fashion-workers-act">New York State Department of Labor</a> publishes guidance. This is general information, not legal advice.</p>
 
-<h2>What to include on a model invoice template</h2>
+<h2>What to include on a model invoice</h2>
 <ul>
 <li><strong>Your details:</strong> legal name or business name, contact info, tax ID if registered.</li>
 <li><strong>Client details:</strong> brand or production company, producer, billing contact, PO or job number.</li>
@@ -516,7 +516,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
 <h3>The same job booked through an agency</h3>
 <p>If an agency had booked the same work with total model fees of $2,425 (excluding mileage), and its contract took a 20% commission from the model, the model's statement would show $2,425 less $485 commission, or $1,940, plus reimbursed expenses. The agency might also bill the client a separate service fee on top; that is between the agency and client and should not reduce the model's pay.</p>
 
-<h2>How to create a model invoice step by step</h2>
+<h2>Step by step: writing a model invoice</h2>
 <ol>
 <li><strong>Confirm the booking in writing:</strong> date, hours, rate, usage, overtime rate, fittings, travel and cancellation terms.</li>
 <li><strong>Record call and wrap times</strong> on the day, ideally confirmed by the producer before you leave.</li>
@@ -547,7 +547,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
 </ul>
 <p>Our guide on <a href="/blog/how-to-bill-for-travel-time">how to bill for travel time</a> explains common rates and wording, and the <a href="/blog/mileage-invoice">mileage invoice guide</a> covers local driving. Keep a simple log of call times, wrap times and expenses on your phone during each job; it makes the invoice quick to build and easy to defend if a producer questions overtime.</p>
 
-<h2>Common model invoice mistakes</h2>
+<h2>Where model invoices go wrong</h2>
 <ul>
 <li><strong>No usage terms.</strong> Without them, clients may treat images as unlimited.</li>
 <li><strong>Unrecorded overtime.</strong> Get wrap time confirmed on the day.</li>
@@ -570,7 +570,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       "Art commission invoice template for artists: take deposits, bill sketch approvals, add shipping and state copyright terms, with a worked example and checklist.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "jewelry-invoice-template",
       "illustrator-invoice-template",
@@ -612,14 +612,14 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An art commission invoice template is an invoice for artists creating custom work for a client. It describes the piece (size, medium, subject), splits payment into a deposit and later stages such as sketch approval and completion, lists extras like revisions, framing and shipping, and states copyright and usage terms, refund rules and the balance due.</p>
+<p>An art commission invoice template is an invoice for artists creating custom work for a client. It describes the piece (size, medium, subject), splits payment into a deposit and later stages such as sketch approval and completion, lists extras like revisions, framing and shipping, and states copyright and usage terms, refund rules and the balance due.</p>
 
-<p>Commissions are personal, and that is exactly why money can get awkward. A client describes a dream portrait, pays a deposit, then asks for a third round of changes and wants it shipped overseas next week. A clear art commission invoice sets the stages, the extras and the rights in writing, so you can keep the relationship friendly while getting paid fairly. This guide covers what to include, a worked example, steps to follow and common mistakes.</p>
+<p>Commissions are personal, and that is exactly why money can get awkward. A client describes a dream portrait, pays a deposit, then asks for a third round of changes and wants it shipped overseas next week. A clear art commission invoice sets the stages, the extras and the rights in writing, so you can keep the relationship friendly while getting paid fairly. This page covers what to include, a worked example, steps to follow and common mistakes.</p>
 
-<h2>What is an art commission invoice?</h2>
+<h2>Art commission invoices explained</h2>
 <p>An art commission invoice is a payment request from an artist to a person or business that ordered a custom artwork: a painted portrait, a pet portrait, a digital character illustration, a mural, a sculpture or a tattoo design. It is closely related to an <a href="/blog/illustrator-invoice-template">illustrator invoice</a>, but commissions from individuals usually involve smaller budgets, more emotional stakes, physical shipping and simpler rights (personal use) rather than commercial licensing.</p>
 
-<h2>What to include on an art commission invoice template</h2>
+<h2>What to include on an art commission invoice</h2>
 <table><thead><tr><th>Field</th><th>What to write</th></tr></thead><tbody>
 <tr><td>Artist details</td><td>Name or studio, email, website or shop, address, tax ID if registered</td></tr>
 <tr><td>Client details</td><td>Name, email, shipping address</td></tr>
@@ -692,7 +692,7 @@ export const INDUSTRY_POSTS_T: PostDraft[] = [
 <li><strong>Shipping before final payment</strong> to a new client.</li>
 </ul>
 
-<h2>Art commission invoice checklist</h2>
+<h2>Before you send: art commission invoice checks</h2>
 <ul>
 <li>Artwork described by subject, size and medium</li>
 <li>Payment stage and earlier payments credited</li>

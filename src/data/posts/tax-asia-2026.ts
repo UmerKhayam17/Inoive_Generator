@@ -8,7 +8,7 @@ export const TAX_ASIA_2026_POSTS: PostDraft[] = [
       "ZATCA Phase 2 Wave 25 readiness checklist: who is in scope at SAR 187,500, the 1 February 2027 deadline, Fatoora onboarding steps and common integration errors.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Saudi Arabia",
     related: ["zatca-e-invoicing-guide", "qr-code-on-invoice", "arabic-english-invoice"],
     faqs: [
@@ -54,7 +54,7 @@ export const TAX_ASIA_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> ZATCA Phase 2 Wave 25 covers VAT-registered businesses in Saudi Arabia whose VAT-taxable revenue exceeded SAR 187,500 in any of 2022, 2023, 2024 or 2025. They must integrate their e-invoicing solution with ZATCA's Fatoora platform by 1 February 2027. That leaves roughly 14 weeks from late October 2026 to choose a compliant system, onboard every invoicing unit and test.</p>
+<p>ZATCA Phase 2 Wave 25 covers VAT-registered businesses in Saudi Arabia whose VAT-taxable revenue exceeded SAR 187,500 in any of 2022, 2023, 2024 or 2025. They must integrate their e-invoicing solution with ZATCA's Fatoora platform by 1 February 2027. That leaves roughly 14 weeks from late October 2026 to choose a compliant system, onboard every invoicing unit and test.</p>
 
 <p>Wave 25 is the widest ZATCA Phase 2 wave so far. The threshold halves Wave 24's SAR 375,000, and for the first time 2025 revenue counts. This post is a practical readiness checklist for Wave 25 specifically. If you need the background first (Phase 1 vs Phase 2, standard vs simplified invoices, invoice fields), read our full <a href="/blog/zatca-e-invoicing-guide">ZATCA e-invoicing guide</a> and come back.</p>
 
@@ -171,7 +171,7 @@ export const TAX_ASIA_2026_POSTS: PostDraft[] = [
       "New GST rates under GST 2.0 explained: the 5%, 18% and 40% slabs from 22 September 2025, what moved, the rate-change rules for invoices and a worked example.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: ["gst-invoice-guide", "gst-invoice-management-system", "india-e-invoice-limit"],
     faqs: [
@@ -217,9 +217,9 @@ export const TAX_ASIA_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The new GST rates under GST 2.0 took effect on 22 September 2025. India moved to two main slabs, 5% and 18%, plus a special 40% rate for luxury and "sin" goods, with essentials at nil. The 12% and 28% slabs were folded into these. Your GST invoice format stays the same, but you must update HSN rates and apply the rate-change rules correctly.</p>
+<p>The new GST rates under GST 2.0 took effect on 22 September 2025. India moved to two main slabs, 5% and 18%, plus a special 40% rate for luxury and "sin" goods, with essentials at nil. The 12% and 28% slabs were folded into these. Your GST invoice format stays the same, but you must update HSN rates and apply the rate-change rules correctly.</p>
 
-<p>GST 2.0 is the biggest change to India's GST rates since GST began in 2017. If you issue GST invoices, the practical questions are simple: which rate applies to each item now, what to do with invoices that straddle the change date, and whether anything on the invoice itself must change. This guide answers those. For field-by-field invoice rules, see our <a href="/blog/gst-invoice-guide">GST invoice guide</a>.</p>
+<p>GST 2.0 is the biggest change to India's GST rates since GST began in 2017. If you issue GST invoices, the practical questions are simple: which rate applies to each item now, what to do with invoices that straddle the change date, and whether anything on the invoice itself must change. This post answers those. For field-by-field invoice rules, see our <a href="/blog/gst-invoice-guide">GST invoice guide</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Rates are fixed by CBIC notifications for each HSN or SAC code, and the GST Council can revise them. Check the official <a href="https://gstcouncil.gov.in/" target="_blank" rel="noopener noreferrer">GST Council</a> site and the <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST portal</a>, or ask a chartered accountant, before setting a rate in your billing software.</p>
 
@@ -341,7 +341,7 @@ export const TAX_ASIA_2026_POSTS: PostDraft[] = [
       "The GST Invoice Management System explained: how to accept, reject or keep pending invoices on the GST portal, how IMS feeds GSTR-2B and GSTR-3B, with examples.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "input-tax-credit-gst",
@@ -392,9 +392,9 @@ export const TAX_ASIA_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The invoice management system (IMS) on the GST portal lets you, as a buyer, accept, reject or keep pending each invoice your suppliers report. Accepted records flow into GSTR-2B as eligible input tax credit (ITC), rejected ones are excluded, pending ones wait for a later period, and untouched records are deemed accepted. GSTR-2B then feeds your GSTR-3B.</p>
+<p>The invoice management system (IMS) on the GST portal lets you, as a buyer, accept, reject or keep pending each invoice your suppliers report. Accepted records flow into GSTR-2B as eligible input tax credit (ITC), rejected ones are excluded, pending ones wait for a later period, and untouched records are deemed accepted. GSTR-2B then feeds your GSTR-3B.</p>
 
-<p>Before IMS, a buyer's only real tool against a wrong supplier invoice was to ignore it in GSTR-3B and hope the reconciliation held up. The invoice management system in GST gives buyers a formal way to respond to each record, and gives suppliers visibility of what was rejected and why. This guide explains how IMS works, the three actions, how it affects GSTR-2B and GSTR-3B, and the October 2025 changes. For the invoice fields themselves, see our <a href="/blog/gst-invoice-guide">GST invoice guide</a>.</p>
+<p>Before IMS, a buyer's only real tool against a wrong supplier invoice was to ignore it in GSTR-3B and hope the reconciliation held up. The invoice management system in GST gives buyers a formal way to respond to each record, and gives suppliers visibility of what was rejected and why. This post explains how IMS works, the three actions, how it affects GSTR-2B and GSTR-3B, and the October 2025 changes. For the invoice fields themselves, see our <a href="/blog/gst-invoice-guide">GST invoice guide</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. GSTN updates IMS functionality through advisories on the <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer">GST portal</a>, and some rules have changed since launch. Check the latest advisory or ask a chartered accountant before relying on any date or time limit here.</p>
 
@@ -501,7 +501,7 @@ export const TAX_ASIA_2026_POSTS: PostDraft[] = [
       "Finance Act 2026 Pakistan for invoicing: mandatory FBR e-invoicing, blacklisting, fake invoice penalties, input tax risks, retail price items and section 99B.",
     category: "tax-compliance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "srb-sales-tax-on-services",
@@ -552,9 +552,9 @@ export const TAX_ASIA_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The Finance Act 2026 Pakistan, effective 1 July 2026, tightens sales tax invoicing. All sales tax registered persons must integrate with FBR's e-invoicing system, and FBR can deregister or blacklist those who do not. Reported anti-fraud measures add a public register of fake invoice issuers, loss of input tax on their invoices and penalties up to the invoice value.</p>
+<p>The Finance Act 2026 Pakistan, effective 1 July 2026, tightens sales tax invoicing. All sales tax registered persons must integrate with FBR's e-invoicing system, and FBR can deregister or blacklist those who do not. Reported anti-fraud measures add a public register of fake invoice issuers, loss of input tax on their invoices and penalties up to the invoice value.</p>
 
-<p>For most registered businesses, the Finance Act 2026 does not change what a sales tax invoice looks like. It changes the consequences of getting invoicing wrong: not integrating, issuing a fake invoice, or claiming input tax from the wrong supplier. This guide pulls together the invoicing-related changes from Budget 2026-27 and what to do about each. For the fields a sales tax invoice must show, see our <a href="/blog/sales-tax-invoice-pakistan">sales tax invoice guide for Pakistan</a>, and for the mechanics of integration, our <a href="/blog/fbr-e-invoicing-pakistan">FBR e-invoicing guide</a>.</p>
+<p>For most registered businesses, the Finance Act 2026 does not change what a sales tax invoice looks like. It changes the consequences of getting invoicing wrong: not integrating, issuing a fake invoice, or claiming input tax from the wrong supplier. The article below pulls together the invoicing-related changes from Budget 2026-27 and what to do about each. For the fields a sales tax invoice must show, see our <a href="/blog/sales-tax-invoice-pakistan">sales tax invoice guide for Pakistan</a>, and for the mechanics of integration, our <a href="/blog/fbr-e-invoicing-pakistan">FBR e-invoicing guide</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Several measures below come from professional firm summaries and press reports of the Finance Bill and Act, not from our own reading of the gazetted text. Confirm every point on the <a href="https://www.fbr.gov.pk/" target="_blank" rel="noopener noreferrer">FBR website</a> or with a tax practitioner before acting.</p>
 

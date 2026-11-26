@@ -8,7 +8,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
       "Digital marketing quotation format with a filled sample: setup fees, monthly SEO, ads management fee, social and content lines, ad spend and term.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "marketing-agency-invoice-template",
       "web-design-quotation-template",
@@ -181,7 +181,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
       "Security services quotation format with a worked sample: monthly guard hours, charge rates, holiday premiums, patrols, key holding, VAT and licensing.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "security-services-invoice-template",
@@ -211,7 +211,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A security services quotation tells a client what protection they will get, how many guard hours it takes and what each hour costs. Clients usually compare several bids, so the security services quotation format matters: when hours, rates and premiums are laid out clearly, the client can see why your price differs from the cheapest bid instead of assuming you are expensive. This guide covers the fields to include, how to calculate monthly hours, a worked sample, and the terms that matter most in guarding contracts.</p>
+<p>A security services quotation tells a client what protection they will get, how many guard hours it takes and what each hour costs. Clients usually compare several bids, so the security services quotation format matters: when hours, rates and premiums are laid out clearly, the client can see why your price differs from the cheapest bid instead of assuming you are expensive. The article below covers the fields to include, how to calculate monthly hours, a worked sample, and the terms that matter most in guarding contracts.</p>
 
 <h2>What to include in a security services quotation</h2>
 
@@ -318,7 +318,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
   <li><strong>Send as a PDF</strong> and offer a call to walk through the schedule.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
   <li><strong>Quoting 720 hours for a 24/7 post.</strong> Using 30 days a month underbills about 10 hours a month per post compared with the 730-hour average.</li>
   <li><strong>No public holiday premium.</strong> You will still have to pay staff extra on those days.</li>
@@ -339,7 +339,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
       "Comparative statement of quotations format with a worked 3-vendor example: landed cost, GST, freight, compliance checks, L1 selection and approvals.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "request-for-quotation-format",
@@ -369,7 +369,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>When three suppliers quote for the same purchase, someone has to line their offers up and show which one gives the best value. That document is the comparative statement of quotations: a side-by-side table of prices, taxes, freight, delivery and terms, ending in a recommendation that a manager or purchase committee signs. This guide gives you a comparative statement format, a worked example with three vendors, and the rules that make the comparison fair.</p>
+<p>When three suppliers quote for the same purchase, someone has to line their offers up and show which one gives the best value. That document is the comparative statement of quotations: a side-by-side table of prices, taxes, freight, delivery and terms, ending in a recommendation that a manager or purchase committee signs. This article gives you a comparative statement format, a worked example with three vendors, and the rules that make the comparison fair.</p>
 
 <h2>When a comparative statement is used</h2>
 <ul>
@@ -485,7 +485,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
 <h3>Government purchases in India</h3>
 <p>Central government offices follow the purchase methods in the <a href="https://www.startupindia.gov.in/content/dam/invest-india/Templates/public/General%20Financial%20Rules%20for%20GeM.pdf" target="_blank" rel="noopener noreferrer">General Financial Rules 2017</a> and later amendments, with value-based procedures such as purchase committees and limited tenders, and many items must be bought through GeM. Value limits have been revised over time, so check the current office memorandums your department follows. This is general information, not legal advice.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
   <li><strong>Comparing unit prices only.</strong> Always compare total landed cost.</li>
   <li><strong>Ranking non-compliant offers.</strong> Exclude them first, with the reason written down.</li>
@@ -506,7 +506,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
       "Sales order template with a filled sample: SO number, customer PO, ship-to, items, discounts, tax and delivery date, plus how it differs from an invoice.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-vs-sales-order",
       "order-confirmation-email-template",
@@ -671,7 +671,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
   <li><strong>Exports:</strong> Incoterm, port of loading and destination, currency and packing details.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
   <li><strong>Leaving out the customer PO number.</strong> Many buyers will not pay an invoice that does not match their PO.</li>
   <li><strong>Prices that differ from the quotation</strong> without explanation.</li>
@@ -690,7 +690,7 @@ export const QUOTATIONS_2026_F_POSTS: PostDraft[] = [
       "Order confirmation email templates for online shops, B2B purchase orders, services, custom orders and delays, with subject lines and UK and US rules.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "payment-confirmation-email",
       "sales-order-template",
@@ -845,7 +845,7 @@ Tax: [amount]<br>
 <p>The FTC's <a href="https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule" target="_blank" rel="noopener noreferrer">mail, internet or telephone order merchandise rule</a> requires sellers to have a reasonable basis for any shipping time they state (or ship within 30 days if no time is stated) and to notify customers of delays with the option to cancel. Template 5 is written with that in mind. State consumer laws can add further requirements.</p>
 <p>This section is general information, not legal advice.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
   <li><strong>Sending from a no-reply address</strong> with no other way to get in touch.</li>
   <li><strong>Leaving out the total or delivery charge,</strong> which leads to "I was charged more than I expected".</li>

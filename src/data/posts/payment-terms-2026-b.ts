@@ -8,7 +8,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
       "Freelance payment terms that get you paid: deposits, Net 7 to Net 30, milestones, late fees and kill fees, with copy-ready wording and a sample invoice.",
     category: "freelancing",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["freelance-contract-template", "net-15-payment-terms", "freelance-invoice-template"],
     faqs: [
       {
@@ -39,7 +39,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>Freelance payment terms are the rules for when and how a client pays you: how much is due upfront, how long they have to pay each invoice, what happens if they pay late and what you are owed if the project is cancelled. Good terms are agreed before work starts, written into your contract and repeated on every invoice. For most freelancers, that means a deposit, a short payment window such as Net 7 or Net 15, and a clear late fee.</p>
 
-<p>This guide explains which payment terms suit which kinds of freelance work, gives copy-ready wording for invoices and contracts, shows a filled-in sample invoice and lists the mistakes that leave freelancers chasing money.</p>
+<p>This article explains which payment terms suit which kinds of freelance work, gives copy-ready wording for invoices and contracts, shows a filled-in sample invoice and lists the mistakes that leave freelancers chasing money.</p>
 
 <h2>The building blocks of freelance payment terms</h2>
 <p>Every set of terms answers the same questions. Decide each one deliberately rather than leaving it to the client.</p>
@@ -116,7 +116,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Make paying easy.</strong> A payment link on the invoice removes excuses.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>No written terms.</strong> Verbal agreements are hard to prove and easy to "forget".</li>
 <li><strong>One big invoice at the end.</strong> It maximises your risk on every project.</li>
@@ -160,7 +160,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
       "How to check a supplier invoice before paying: a 12-point checklist covering the PO match, prices, tax, duplicates and bank-detail fraud, with a worked example.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["three-way-match", "invoice-checklist", "goods-received-note"],
     faqs: [
       {
@@ -191,7 +191,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>Before paying a supplier invoice, you should confirm three things: the supplier is genuine, you actually ordered and received what is being billed, and the amount and bank details are correct. Skipping these checks is how businesses pay for goods that never arrived, pay the same invoice twice or send money to a fraudster's account. A short, consistent checklist catches nearly all of these problems in a couple of minutes per invoice.</p>
 
-<p>This guide gives you a 12-point checklist, shows how to match an invoice against a purchase order and delivery record, walks through a worked example with errors, and explains what to do when something does not add up.</p>
+<p>This post gives you a 12-point checklist, shows how to match an invoice against a purchase order and delivery record, walks through a worked example with errors, and explains what to do when something does not add up.</p>
 
 <h2>The 12-point supplier invoice checklist</h2>
 <table><thead><tr><th>#</th><th>Check</th><th>What you are looking for</th></tr></thead><tbody>
@@ -274,7 +274,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
 <h2>Building this into your accounts payable process</h2>
 <p>For a very small business, the owner may do every check. As you grow, separate the roles: one person orders, another confirms receipt, and a third approves payment. Set an approval limit above which a second signature is required. Our guides to the <a href="/blog/accounts-payable-process">accounts payable process</a> and <a href="/blog/invoice-approval-workflow">invoice approval workflow</a> show how to structure this without slowing payments down.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li>Paying from a supplier statement instead of individual invoices</li>
 <li>Approving invoices without confirming the goods arrived</li>
@@ -310,7 +310,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
       "A rate card template for freelancers and agencies: what to include, a filled-in sample, pricing for packages and add-ons, terms, and how to keep it current.",
     category: "freelancing",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["price-list-template", "how-to-price-your-services", "how-to-set-freelance-rates"],
     faqs: [
       {
@@ -463,7 +463,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
       "Build a salon service price list or spa menu: layout, sample prices for hair, nails and treatments, add-ons, deposits and policies, plus mistakes to avoid.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["salon-invoice-template", "rate-card-template", "price-list-template"],
     faqs: [
       {
@@ -490,7 +490,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>A salon service price list (often called a service menu) tells clients what you offer, how long each service takes and what it costs, so there are no surprises at the till. The best salon and spa menus group services into clear categories, explain what changes a price, list add-ons separately and print the booking policies right alongside the prices. Done well, a menu also sells: it nudges clients toward treatments and add-ons they did not know you offered.</p>
 
-<p>This guide shows how to lay out a salon price list, gives sample menus for hair, nails and spa treatments, explains how to work out prices, and covers the policies and mistakes that matter.</p>
+<p>This article shows how to lay out a salon price list, gives sample menus for hair, nails and spa treatments, explains how to work out prices, and covers the policies and mistakes that matter.</p>
 
 <h2>What to include on a salon service menu</h2>
 <ul>
@@ -579,7 +579,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
 <h2>Turning the menu into receipts and invoices</h2>
 <p>Use the same service names on receipts and invoices as on your menu, so clients can see exactly what they paid for. For bridal parties, corporate bookings and events, send an itemised invoice showing each service, the deposit already paid and the balance. Our <a href="/blog/salon-invoice-template">salon invoice template</a> shows the layout. If you sell memberships, issue a <a href="/blog/membership-fee-receipt">membership fee receipt</a> for each payment.</p>
 
-<h2>Common mistakes</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Too many "from" prices</strong> with no explanation of what increases them.</li>
 <li><strong>Outdated menus</strong> left on the website after a price rise.</li>
@@ -621,7 +621,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
       "The best invoice apps for iPhone and Android in 2026 compared: free vs paid options, payment features, offline use and which type suits your business.",
     category: "comparisons",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-make-an-invoice-on-your-phone", "online-invoicing", "best-free-invoicing-software"],
     faqs: [
       {
@@ -646,7 +646,7 @@ export const PAYMENT_TERMS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The best invoice app is the one that matches how you work: a solo freelancer sending three invoices a month needs something very different from a plumber who quotes on site and takes card payments in the driveway. Rather than crown a single winner, this guide groups the main invoice apps for iPhone and Android by type, explains what each type does well, and gives you a checklist to choose in ten minutes.</p>
+<p>The best invoice app is the one that matches how you work: a solo freelancer sending three invoices a month needs something very different from a plumber who quotes on site and takes card payments in the driveway. Rather than crown a single winner, this article groups the main invoice apps for iPhone and Android by type, explains what each type does well, and gives you a checklist to choose in ten minutes.</p>
 
 <p>We cover free invoicing apps, accounting apps with mobile invoicing, payment-first apps, field service apps and browser-based tools that need no install at all. Features and prices change often, so treat this as a map and check each provider's current pricing page before you commit.</p>
 

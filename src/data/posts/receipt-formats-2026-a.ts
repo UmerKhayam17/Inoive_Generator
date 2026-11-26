@@ -8,7 +8,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
       "Sales receipt template guide: the fields every receipt needs, a filled sample with sales tax worked out, how it differs from an invoice, and mistakes to avoid.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cash-receipt-template",
       "payment-receipt-template",
@@ -179,7 +179,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
       "Cash receipt template for handwritten and printable use: required fields, amount in words, a filled example, how to void and how to reconcile cash each day.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "sales-receipt-template",
       "receipt-book",
@@ -210,7 +210,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>Cash leaves no bank statement behind, so the receipt is often the only proof that money changed hands. A cash receipt template gives that proof a consistent shape: a receipt number, the date, who paid, the amount in figures and in words, what it was for, and the signature of the person who took the money. Whether you write it on a carbon pad or print it from a computer, those six fields are what make it hold up later.</p>
 
-<p>This guide covers both handwritten and printable formats, with a filled-in example, the steps for writing one correctly, and how to reconcile your cash receipts at the end of each day.</p>
+<p>This post covers both handwritten and printable formats, with a filled-in example, the steps for writing one correctly, and how to reconcile your cash receipts at the end of each day.</p>
 
 <h2>Cash receipt template: required fields</h2>
 
@@ -362,7 +362,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
       "Receipt book guide for small businesses: duplicate vs triplicate books, paper vs digital receipts compared, how to fill and store them, and when to switch.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cash-receipt-template",
       "receipt-scanning-apps",
@@ -391,7 +391,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Most small businesses start with a paper receipt book from a stationery shop: numbered pages, carbon copies, a pen. Many later move to digital receipts sent from a phone or laptop. Both are valid. The right choice depends on where you take payment, how many receipts you write, and how much time you want to spend on bookkeeping. This guide compares the two honestly, then shows how to run whichever you choose properly.</p>
+<p>Most small businesses start with a paper receipt book from a stationery shop: numbered pages, carbon copies, a pen. Many later move to digital receipts sent from a phone or laptop. Both are valid. The right choice depends on where you take payment, how many receipts you write, and how much time you want to spend on bookkeeping. The article below compares the two honestly, then shows how to run whichever you choose properly.</p>
 
 <h2>What a receipt book is and how it works</h2>
 
@@ -543,7 +543,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
       "Advance payment receipt template: what to include, refund and adjustment wording, a filled sample, India GST receipt voucher rules and how to account for it.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "deposit-invoice",
       "cash-in-advance-payment-terms",
@@ -574,7 +574,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A customer has paid 30% upfront for a custom order and wants proof. An advance payment receipt is that proof: a numbered document that says how much was paid, when, for which order, and how the money will be treated when the final bill comes. The key difference from an ordinary receipt is the wording about adjustment and refunds, which is where most disputes over advances start.</p>
 
-<p>This guide covers the fields, sample wording, a filled-in example, India's GST receipt voucher rules, and how the advance flows through to your final invoice and your books.</p>
+<p>What follows covers the fields, sample wording, a filled-in example, India's GST receipt voucher rules, and how the advance flows through to your final invoice and your books.</p>
 
 <h2>When you need an advance payment receipt</h2>
 
@@ -715,7 +715,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
       "Security deposit receipt template for landlords and rental businesses: required fields, a filled sample, US and UK deposit rules, and returns with deductions.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "rent-receipt-template",
@@ -747,7 +747,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
     content: `
 <p>A security deposit receipt is written proof that a tenant or rental customer has handed over money to be held against damage or unpaid charges, and that it will be returned under stated conditions. A good security deposit receipt template records who paid, how much, when, for which property or item, and what happens to the money at the end. In some places, giving one is a legal requirement, not just good practice.</p>
 
-<p>This guide covers the fields, a filled-in sample, a summary of US and UK rules, equipment rental deposits, and how to document deductions when the deposit is returned.</p>
+<p>What follows covers the fields, a filled-in sample, a summary of US and UK rules, equipment rental deposits, and how to document deductions when the deposit is returned.</p>
 
 <h2>Security deposit receipt: fields to include</h2>
 
@@ -850,7 +850,7 @@ export const RECEIPT_FORMATS_2026_A_POSTS: PostDraft[] = [
 
 <p>Landlords outside the US and UK use the same layout with local adjustments. In India, rental deposits are often several months' rent, so the receipt should state the number of months it represents, such as "Security deposit equal to three months' rent, ₹1,50,000". In the UAE, write the amount in dirhams and reference the tenancy contract number. Whatever the market, keep the figures, words and purpose statement consistent with the signed agreement.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 
 <ul>
 <li>Calling a deposit "last month's rent" on one document and "security" on another.</li>

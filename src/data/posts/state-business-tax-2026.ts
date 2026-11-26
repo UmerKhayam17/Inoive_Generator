@@ -8,7 +8,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
       "Texas franchise tax explained: the $2.65 million no-tax-due threshold for 2026-2027 reports, rates, margin options, the May 15 deadline and what small LLCs file.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["llc-annual-report", "how-to-start-an-llc", "sales-tax-by-state"],
     faqs: [
@@ -40,7 +40,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>The Texas franchise tax is an annual privilege tax on most businesses with liability protection, such as LLCs and corporations, that are formed in or doing business in Texas. For reports due in 2026 and 2027, entities with annualized total revenue of $2.65 million or less owe no tax, but they still must file an information report by May 15. Above that threshold, tax is generally 0.75% of taxable margin, or 0.375% for retailers and wholesalers.</p>
 
-<p>Texas has no personal income tax, so the franchise tax is often the only state-level business tax a small LLC deals with besides sales tax. This guide explains who must file, the no-tax-due threshold, the four ways to compute margin, a worked example, deadlines, penalties and how to keep the filing painless. It is general information, not tax advice; check the Comptroller's current instructions or a Texas CPA for your situation.</p>
+<p>Texas has no personal income tax, so the franchise tax is often the only state-level business tax a small LLC deals with besides sales tax. This article explains who must file, the no-tax-due threshold, the four ways to compute margin, a worked example, deadlines, penalties and how to keep the filing painless. It is general information, not tax advice; check the Comptroller's current instructions or a Texas CPA for your situation.</p>
 
 <h2>Who must file the Texas franchise tax report?</h2>
 <table><thead><tr><th>Entity type</th><th>Subject to franchise tax?</th></tr></thead><tbody>
@@ -138,7 +138,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
 </ul>
 <p>A forfeited entity also cannot get a <a href="/blog/certificate-of-good-standing">certificate of good standing</a> (in Texas, a certificate of account status), which banks, landlords and buyers often request.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Assuming "no tax due" means "no filing."</strong> The PIR or OIR is still required every year.</li>
 <li><strong>Forgetting single-member LLCs.</strong> Disregarded for IRS purposes, but taxable entities in Texas.</li>
@@ -159,7 +159,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
       "Delaware franchise tax explained: authorized shares vs assumed par value capital method, why startups get huge bills, March 1 and June 1 deadlines and penalties.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["llc-vs-corporation", "registered-agent", "llc-annual-report"],
     faqs: [
@@ -191,7 +191,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>Delaware franchise tax is an annual tax every Delaware corporation pays for the privilege of being incorporated there, whether or not it does business in the state. It can be calculated two ways, the Authorized Shares method or the Assumed Par Value Capital method, and you pay whichever is lower. For many startups the difference is dramatic: tens of thousands of dollars under the default method versus about $400 under the alternative.</p>
 
-<p>This guide walks through both Delaware franchise tax calculation methods with a worked example, explains the deadlines for corporations and LLCs, and lists the penalties and common mistakes. It is general information, not legal or tax advice; confirm your calculation with the Delaware Division of Corporations or a professional.</p>
+<p>What follows walks through both Delaware franchise tax calculation methods with a worked example, explains the deadlines for corporations and LLCs, and lists the penalties and common mistakes. It is general information, not legal or tax advice; confirm your calculation with the Delaware Division of Corporations or a professional.</p>
 
 <h2>Who pays Delaware franchise tax?</h2>
 <table><thead><tr><th>Entity</th><th>What it pays</th><th>Due</th><th>Annual report?</th></tr></thead><tbody>
@@ -283,7 +283,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
 <li><strong>Loss of good standing</strong> and, eventually, a void charter. Investors, banks and acquirers routinely ask for a certificate of good standing, which you cannot get with unpaid tax.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Paying the scary default bill.</strong> Always enter issued shares and gross assets so the system can compute APVC.</li>
 <li><strong>Leaving gross assets blank.</strong> Without it, the calculation falls back to Authorized Shares.</li>
@@ -304,7 +304,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
       "California LLC tax explained: the $800 annual tax, when it is due, the first-year rules, the gross receipts LLC fee tiers, forms 3522, 3536 and 568, and how to stop it.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["llc-tax-rate", "how-to-dissolve-an-llc", "llc-annual-report"],
     faqs: [
@@ -336,7 +336,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>Every LLC organized in, registered in or doing business in California owes an $800 annual tax to the Franchise Tax Board, even if it earned nothing. On top of that, LLCs with $250,000 or more of California income pay an LLC fee that ranges from $900 to $11,790. The first payment is due by the 15th day of the 4th month after formation, and the tax keeps coming every year until the LLC is formally cancelled.</p>
 
-<p>This guide explains how the California LLC tax and fee work in 2026, the forms and deadlines, a worked example, how S corporation status changes things, and how to stop the tax when you close. It is general information, not tax advice; the Franchise Tax Board's <a href="https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html" target="_blank" rel="noopener noreferrer">LLC page</a> and a California CPA are the final word.</p>
+<p>This article explains how the California LLC tax and fee work in 2026, the forms and deadlines, a worked example, how S corporation status changes things, and how to stop the tax when you close. It is general information, not tax advice; the Franchise Tax Board's <a href="https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html" target="_blank" rel="noopener noreferrer">LLC page</a> and a California CPA are the final word.</p>
 
 <h2>The $800 annual tax: who pays and when</h2>
 <p>The annual tax applies to every LLC that is:</p>
@@ -424,7 +424,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
 </ol>
 <p>Our guide on <a href="/blog/how-to-dissolve-an-llc">how to dissolve an LLC</a> covers the general steps.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Assuming the first-year exemption still applies.</strong> It ended after 2023.</li>
 <li><strong>Abandoning an LLC instead of cancelling it.</strong> The tax, penalties and interest keep accruing, and the FTB can suspend the LLC.</li>
@@ -444,7 +444,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
       "California Statement of Information guide: who files, the 90-day initial deadline, annual vs biennial schedule, $20 and $25 fees, $250 penalty and how to file online.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["llc-annual-report", "registered-agent", "how-to-start-an-llc"],
     faqs: [
@@ -476,7 +476,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>The California Statement of Information is a short public filing that keeps the Secretary of State's records current: your addresses, officers or managers, and agent for service of process. Every California corporation and LLC, including out-of-state entities registered in California, files one within 90 days of formation, then every year for corporations and every two years for LLCs. The state fee is $20 for an LLC and $25 for a corporation; missing it can cost a $250 penalty and, eventually, suspension.</p>
 
-<p>This guide explains who must file, how the filing window works, fees, penalties, the 2026 change to online access, and the mistakes that get businesses suspended. It is general information, not legal advice; the <a href="https://www.sos.ca.gov/business-programs/business-entities/statements" target="_blank" rel="noopener noreferrer">California Secretary of State's Statements of Information page</a> is the official source.</p>
+<p>This post explains who must file, how the filing window works, fees, penalties, the 2026 change to online access, and the mistakes that get businesses suspended. It is general information, not legal advice; the <a href="https://www.sos.ca.gov/business-programs/business-entities/statements" target="_blank" rel="noopener noreferrer">California Secretary of State's Statements of Information page</a> is the official source.</p>
 
 <h2>Who files a California Statement of Information?</h2>
 <table><thead><tr><th>Entity</th><th>Form</th><th>Frequency</th><th>State fee</th></tr></thead><tbody>
@@ -558,7 +558,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
 <h2>Watch out for solicitation mailers</h2>
 <p>Every year, California businesses receive official-looking letters titled something like "Statement of Information Filing Notice," asking for $200 or more. They come from private companies, not the state. They are legal if they disclose that, but you pay far more than the $20 or $25 state fee for the same filing. Check the sender, and file directly through bizfile Online or through the registered agent you actually hired.</p>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Missing the initial 90-day filing</strong> because formation services sometimes do not include it.</li>
 <li><strong>Assuming LLCs file annually or corporations biennially.</strong> It is the reverse: corporations every year, LLCs every two years.</li>
@@ -579,7 +579,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
       "New York LLC publication requirement explained: the 120-day deadline, six weeks in two newspapers, typical costs by county, the $50 Certificate of Publication and suspension.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["how-to-start-an-llc", "llc-operating-agreement", "registered-agent"],
     faqs: [
@@ -611,7 +611,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
     content: `
 <p>New York requires every newly formed LLC to publish a notice of its formation in two newspapers, one weekly and one daily, for six consecutive weeks, then file a Certificate of Publication with the Department of State within 120 days. The filing fee is $50, but newspaper costs drive the total, ranging from a few hundred dollars upstate to well over $1,000 in Manhattan. Skip it and your LLC's authority to do business is suspended until you comply.</p>
 
-<p>This guide covers how the New York LLC publication requirement works, what it costs, the step-by-step process, a sample timeline, and what to do if you missed the deadline. It is general information, not legal advice; for unusual situations, consult a New York business attorney.</p>
+<p>This page covers how the New York LLC publication requirement works, what it costs, the step-by-step process, a sample timeline, and what to do if you missed the deadline. It is general information, not legal advice; for unusual situations, consult a New York business attorney.</p>
 
 <h2>What the law requires</h2>
 <p>Section 206 of the New York Limited Liability Company Law requires that within 120 days after the articles of organization take effect, the LLC publish a notice of its formation, or a copy of its articles, in two newspapers designated by the county clerk of the county where the LLC's office is located. One newspaper must be weekly and one daily, and the notice must run once a week for six successive weeks. After publication, the LLC files a Certificate of Publication, with the newspapers' affidavits of publication, with the Department of State. A summary from Wolters Kluwer on <a href="https://www.wolterskluwer.com/en/expert-insights/new-yorks-llc-publication-requirement-what-you-need-to-know" target="_blank" rel="noopener noreferrer">New York's LLC publication requirement</a> walks through the same rules.</p>
@@ -689,7 +689,7 @@ export const STATE_BUSINESS_TAX_2026_POSTS: PostDraft[] = [
 </ul>
 <p>So the fix is the same as compliance: publish, collect affidavits, file. There is no separate late fee from the Department of State beyond the normal $50, though a status that shows as suspended can block a <a href="/blog/certificate-of-good-standing">certificate of good standing</a> request.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Waiting too long to start.</strong> Six weeks of publication plus affidavit turnaround eats most of the 120 days.</li>
 <li><strong>Using non-designated newspapers.</strong> Only the county clerk's designated papers count.</li>

@@ -8,7 +8,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
       "Business name ideas and a practical method to choose one: 7 naming styles, examples by industry, a scoring matrix, legal checks and mistakes to avoid.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-small-business",
       "what-is-a-dba",
@@ -43,7 +43,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
     content: `
 <p>The best business names are easy to say, easy to spell, tell customers something about you, and are legally available in your state and industry. Generating business name ideas is the fun part; the real work is filtering them down with a simple scoring method and a few availability checks before you print a single card or invoice.</p>
 
-<p>This guide gives you seven naming styles to brainstorm from, examples by industry, a scoring matrix you can copy, a worked example, and the mistakes that force businesses to rename a year in. It is written for small businesses, freelancers and solo founders who need a name that works on a storefront, a website and the top of an invoice.</p>
+<p>The article below gives you seven naming styles to brainstorm from, examples by industry, a scoring matrix you can copy, a worked example, and the mistakes that force businesses to rename a year in. It is written for small businesses, freelancers and solo founders who need a name that works on a storefront, a website and the top of an invoice.</p>
 
 <h2>What makes a good business name?</h2>
 <p>Before brainstorming, agree on what "good" means. A name that works usually passes these tests:</p>
@@ -166,7 +166,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
       "Run a business name search the right way: state registry, DBA records, USPTO trademarks, common-law use, domains and handles, plus what to do if it's taken.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["what-is-a-dba", "how-to-start-an-llc", "registered-agent"],
     faqs: [
@@ -198,7 +198,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
     content: `
 <p>A proper business name search checks five places: your state's business entity registry, local DBA records, the federal trademark database, real-world use online, and domain and social handle availability. A name has to clear all five before it is safe to register, put on a sign, or print on your invoices. Checking only one, usually the state registry, is the most common reason small businesses are forced to rename later.</p>
 
-<p>This guide walks through each check, explains what "available" actually means at each level, and covers what to do when your favorite name is already taken. It is general information, not legal advice; for a name that is central to a significant investment, a trademark attorney's clearance search is worth the cost.</p>
+<p>This post walks through each check, explains what "available" actually means at each level, and covers what to do when your favorite name is already taken. It is general information, not legal advice; for a name that is central to a significant investment, a trademark attorney's clearance search is worth the cost.</p>
 
 <h2>Why one search is not enough</h2>
 <p>Different systems protect business names in different ways, and they do not talk to each other.</p>
@@ -286,7 +286,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
 <li><strong>Go back to brainstorming.</strong> Our list of <a href="/blog/business-name-ideas">business name ideas and naming styles</a> can restart the process quickly.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li>Searching only the exact name, not the core word and sound-alikes.</li>
 <li>Assuming an LLC filing equals trademark protection.</li>
@@ -308,7 +308,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
       "How to buy a domain name for your business: choosing the name and extension, registrar costs after the Nov 2026 .com price rise, privacy, renewals and buying taken domains.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["how-to-start-a-small-business", "startup-costs", "what-is-a-dba"],
     faqs: [
       {
@@ -339,7 +339,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
     content: `
 <p>To buy a domain name, pick a short, easy-to-spell name, check its availability at an ICANN-accredited registrar, register it for one or more years, and turn on auto-renew and privacy protection. For most businesses the whole process takes about fifteen minutes and costs roughly the price of a lunch, though the decisions you make about the name and the account matter for years.</p>
 
-<p>This guide covers how to choose a domain, what it really costs in 2026 (including the November 2026 .com wholesale increase), a step-by-step purchase walkthrough, how to buy a domain someone else already owns, and the mistakes that cause businesses to lose their domains.</p>
+<p>The article below covers how to choose a domain, what it really costs in 2026 (including the November 2026 .com wholesale increase), a step-by-step purchase walkthrough, how to buy a domain someone else already owns, and the mistakes that cause businesses to lose their domains.</p>
 
 <h2>What you are actually buying</h2>
 <p>You do not own a domain outright. You register the right to use it for a set term, from one to ten years, through a registrar. The registrar records you as the registrant with the registry that runs the extension (Verisign runs .com and .net). As long as you renew, the domain stays yours.</p>
@@ -464,7 +464,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
       "What to put on a business card: essential and optional details, layout examples for 6 professions, size and print specs, QR codes and common mistakes to avoid.",
     category: "design-templates",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "letterhead-template",
       "how-to-add-logo-to-invoice",
@@ -644,7 +644,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
       "Mission statement examples for small businesses: 20+ samples by industry, well-known company examples, a fill-in formula, mission vs vision, and how to write yours.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-plan-template",
       "how-to-start-a-small-business",
@@ -679,7 +679,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
     content: `
 <p>A strong mission statement tells people, in one plain sentence, what your business does, who it serves and why it matters. The mission statement examples below show that the best ones are specific and honest rather than grand: "We help independent restaurants keep accurate books so owners can focus on food and guests" is more useful than "We deliver innovative financial solutions."</p>
 
-<p>This guide includes a simple formula, more than 20 small business mission statement examples by industry, a few well-known company examples, a comparison of mission, vision and values, and a worked example of turning a vague draft into a usable statement.</p>
+<p>This article includes a simple formula, more than 20 small business mission statement examples by industry, a few well-known company examples, a comparison of mission, vision and values, and a worked example of turning a vague draft into a usable statement.</p>
 
 <h2>What a mission statement is (and is not)</h2>
 <p>A mission statement is a short description of your business's purpose today. It guides decisions, helps you explain the business to employees, lenders and customers, and gives your marketing a consistent core. It is not a slogan, a list of products, or a promise to be the best in the world.</p>
@@ -786,7 +786,7 @@ export const BUSINESS_NAMING_2026_POSTS: PostDraft[] = [
 <p>Revised: <em>"We keep the books and payroll for Chicago restaurants and cafes accurate and on time, so owners can focus on food, staff and guests."</em></p>
 <p>Twenty-three words, specific, and immediately useful. It also tells her which leads to decline: a large manufacturer is not her customer.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Writing for investors instead of people.</strong> Plain language works for everyone.</li>
 <li><strong>Listing products.</strong> Products change; purpose lasts longer.</li>

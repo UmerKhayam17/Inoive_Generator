@@ -8,7 +8,7 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       "Sales tax by state for 2026: every state base rate in one table, average local rates, the 5 states with no sales tax, and how to find the rate for an invoice.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["sales-tax-nexus", "how-to-calculate-sales-tax", "sales-tax-on-invoices-us"],
     faqs: [
@@ -50,9 +50,9 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> State sales tax rates in 2026 range from 0% in Alaska, Delaware, Montana, New Hampshire and Oregon to 7.25% in California. Indiana, Mississippi, Rhode Island and Tennessee follow at 7%. These are state-level base rates only: most states add county, city and district taxes on top, so the rate you charge depends on the sale's location.</p>
+<p>State sales tax rates in 2026 range from 0% in Alaska, Delaware, Montana, New Hampshire and Oregon to 7.25% in California. Indiana, Mississippi, Rhode Island and Tennessee follow at 7%. These are state-level base rates only: most states add county, city and district taxes on top, so the rate you charge depends on the sale's location.</p>
 
-<p>If you sell goods or taxable services in the US, you need the right rate on every invoice. This guide lists sales tax by state for 2026 in one table, explains why the state base rate is only the starting point, shows how to find the exact combined rate for an address, and walks through a worked invoice example. Rates come from a single source, the Tax Foundation's 2026 midyear table (rates as of July 1, 2026), and the Tax Foundation reports no state base rate changes between January and July 2026. This is general information, not tax advice; confirm rates with each state's revenue department.</p>
+<p>If you sell goods or taxable services in the US, you need the right rate on every invoice. The article below lists sales tax by state for 2026 in one table, explains why the state base rate is only the starting point, shows how to find the exact combined rate for an address, and walks through a worked invoice example. Rates come from a single source, the Tax Foundation's 2026 midyear table (rates as of July 1, 2026), and the Tax Foundation reports no state base rate changes between January and July 2026. This is general information, not tax advice; confirm rates with each state's revenue department.</p>
 
 <h2>What is state sales tax?</h2>
 <p>Sales tax is a tax on retail sales of goods and some services, collected by the seller from the buyer and paid to the state. Forty-five states and the District of Columbia levy a statewide sales tax. The state sets a base rate and a tax base (what is taxable), and in 38 states local governments add their own rates. The seller is responsible for charging the right rate, filing returns and paying the tax over. Use tax is the matching tax a buyer owes when the seller did not collect sales tax on a taxable purchase. For the bigger picture, see our <a href="/blog/sales-tax-on-invoices-us">guide to sales tax on US invoices</a>.</p>
@@ -187,7 +187,7 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       "Are services taxable? See which states tax services broadly, which tax only some, Washington's 2025 expansion, common taxable services and how to invoice them.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "photo-booth-invoice-template",
@@ -234,9 +234,9 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Are services taxable? In most states, most services, including professional, consulting and personal services, are not subject to sales tax. Hawaii, New Mexico, South Dakota and West Virginia tax services broadly, and Washington expanded its sales tax to many business services from October 1, 2025. Other states tax only listed services, such as repairs or cleaning.</p>
+<p>Are services taxable? In most states, most services, including professional, consulting and personal services, are not subject to sales tax. Hawaii, New Mexico, South Dakota and West Virginia tax services broadly, and Washington expanded its sales tax to many business services from October 1, 2025. Other states tax only listed services, such as repairs or cleaning.</p>
 
-<p>For service businesses, sales tax is often an afterthought until a client asks why it is on an invoice or an auditor asks why it is not. The answer depends on the state, the exact service and sometimes the customer. This guide explains how states approach services, lists the broad-base states, covers commonly taxed services, shows an invoice that mixes taxable and exempt lines, and gives a checklist for staying compliant. It is general information as of October 2026, not tax advice.</p>
+<p>For service businesses, sales tax is often an afterthought until a client asks why it is on an invoice or an auditor asks why it is not. The answer depends on the state, the exact service and sometimes the customer. This article explains how states approach services, lists the broad-base states, covers commonly taxed services, shows an invoice that mixes taxable and exempt lines, and gives a checklist for staying compliant. It is general information as of October 2026, not tax advice.</p>
 
 <h2>Are services subject to sales tax? The basic rule</h2>
 <p>State sales taxes traditionally apply to tangible personal property: things you can touch. Services are taxable only when a state's law specifically includes them. That gives three broad models:</p>
@@ -340,7 +340,7 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       "Is shipping taxable? How states treat sales tax on shipping and handling, why separately stating delivery charges matters, and an invoice example with math.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["shipping-and-handling-charges-invoice", "sales-tax-by-state", "how-to-calculate-sales-tax", "freight-invoice"],
     faqs: [
@@ -378,9 +378,9 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Is shipping taxable? It depends on the state. Roughly half of states tax shipping charges when the items shipped are taxable, while others exempt delivery charges that are separately stated on the invoice and reflect actual cost. Handling fees are taxable in more states than pure shipping. Shipping on exempt goods is usually not taxable.</p>
+<p>Is shipping taxable? It depends on the state. Roughly half of states tax shipping charges when the items shipped are taxable, while others exempt delivery charges that are separately stated on the invoice and reflect actual cost. Handling fees are taxable in more states than pure shipping. Shipping on exempt goods is usually not taxable.</p>
 
-<p>Online sellers, wholesalers and makers all face the same invoicing question: should the sales tax calculation include the shipping line? Get it wrong and you either overcharge customers or pay the shortfall yourself in an audit. This guide explains the main state approaches to sales tax on shipping, the role of separate statement, how handling fees differ, how to treat mixed shipments, and how to lay out an invoice. It is general information as of October 2026, not tax advice.</p>
+<p>Online sellers, wholesalers and makers all face the same invoicing question: should the sales tax calculation include the shipping line? Get it wrong and you either overcharge customers or pay the shortfall yourself in an audit. This post explains the main state approaches to sales tax on shipping, the role of separate statement, how handling fees differ, how to treat mixed shipments, and how to lay out an invoice. It is general information as of October 2026, not tax advice.</p>
 
 <h2>What counts as a shipping or delivery charge?</h2>
 <p>Most states define delivery charges broadly: transportation, shipping, postage, handling, crating and packing charged by the seller to deliver goods to the buyer. The Streamlined Sales and Use Tax Agreement, adopted by about two dozen states, uses this wide definition and lets member states decide whether to exclude delivery charges, or just postage, from the taxable sales price. That is why two states with similar rules on products can treat the same shipping line differently.</p>
@@ -466,7 +466,7 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       "How much to set aside for taxes if you are self-employed: the 25-30% rule, a 2026 worked example with real brackets and SE tax, and how to pay quarterly.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "quarterly-estimated-taxes-freelancers",
@@ -508,9 +508,9 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Most self-employed people should set aside 25% to 30% of net profit for taxes. That covers 15.3% self-employment tax on most of your profit plus federal income tax at typical rates, with some room for state tax. High earners or people in high-tax states may need 35% or more; people with low profits may need less.</p>
+<p>Most self-employed people should set aside 25% to 30% of net profit for taxes. That covers 15.3% self-employment tax on most of your profit plus federal income tax at typical rates, with some room for state tax. High earners or people in high-tax states may need 35% or more; people with low profits may need less.</p>
 
-<p>When you work for yourself, no employer withholds tax from your pay. Every dollar a client pays you is pre-tax, and the bill arrives later, in quarterly estimates and at filing time. The answer to how much to set aside for taxes when self-employed depends on your profit, filing status, deductions and state. This guide explains the rule of thumb, shows exactly where the money goes using 2026 federal figures, works through a real example, and gives a simple system so you are never caught short. It is general information, not tax advice.</p>
+<p>When you work for yourself, no employer withholds tax from your pay. Every dollar a client pays you is pre-tax, and the bill arrives later, in quarterly estimates and at filing time. The answer to how much to set aside for taxes when self-employed depends on your profit, filing status, deductions and state. This page explains the rule of thumb, shows exactly where the money goes using 2026 federal figures, works through a real example, and gives a simple system so you are never caught short. It is general information, not tax advice.</p>
 
 <h2>What taxes do self-employed people pay?</h2>
 <table><thead><tr><th>Tax</th><th>Rate (2026)</th><th>Applies to</th></tr></thead><tbody>
@@ -602,7 +602,7 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       "What is the LLC tax rate? There is no single rate: compare pass-through, S corp and 21% C corp taxation with a 2026 worked example on $120,000 of profit.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["california-llc-800-tax", "how-to-file-taxes-as-an-llc", "s-corp-vs-llc", "s-corp-election-form-2553"],
     faqs: [
@@ -640,9 +640,9 @@ export const US_TAX_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> There is no single LLC tax rate. By default, LLC profits pass through to the owners, who pay their personal income tax rate (10% to 37% federally) plus 15.3% self-employment tax. An LLC can elect S corporation taxation to cut self-employment tax, or C corporation taxation at a flat 21% federal rate, plus tax on dividends.</p>
+<p>There is no single LLC tax rate. By default, LLC profits pass through to the owners, who pay their personal income tax rate (10% to 37% federally) plus 15.3% self-employment tax. An LLC can elect S corporation taxation to cut self-employment tax, or C corporation taxation at a flat 21% federal rate, plus tax on dividends.</p>
 
-<p>A limited liability company is a state law entity. The IRS does not have an "LLC" tax category, so it taxes an LLC as a sole proprietorship, partnership, S corporation or C corporation depending on how many owners it has and what it elects. That flexibility is why "what is the LLC tax rate?" has several answers. This guide explains each option, compares the effective rates on the same profit, covers state taxes, and lists the mistakes owners make. It is general information as of October 2026, not tax advice.</p>
+<p>A limited liability company is a state law entity. The IRS does not have an "LLC" tax category, so it taxes an LLC as a sole proprietorship, partnership, S corporation or C corporation depending on how many owners it has and what it elects. That flexibility is why "what is the LLC tax rate?" has several answers. The article below explains each option, compares the effective rates on the same profit, covers state taxes, and lists the mistakes owners make. It is general information as of October 2026, not tax advice.</p>
 
 <h2>How is an LLC taxed? The four options</h2>
 <table><thead><tr><th>Tax classification</th><th>Who it applies to</th><th>Federal return</th><th>How profit is taxed</th></tr></thead><tbody>

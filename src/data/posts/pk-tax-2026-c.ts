@@ -8,7 +8,7 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       "How to become filer in Pakistan in 2026: get an NTN on IRIS, file your return, join the Active Taxpayer List, and see what filer vs non-filer status costs you.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "secp-company-registration",
@@ -56,8 +56,8 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become filer in Pakistan, register on FBR's IRIS portal to get an NTN, file your income tax return (and wealth statement, for individuals) for the latest tax year, and check that your name appears on the Active Taxpayer List. File by the due date to avoid the section 182A surcharge that late filers pay to join the list.</p>
-<p>Knowing how to become filer in Pakistan is one of the cheapest ways a freelancer or small business can cut tax. Clients, banks and registrars all check the Active Taxpayer List (ATL), and non-filers usually have tax deducted at roughly double the filer rate. This guide walks through the steps on IRIS, the filer vs non-filer gap with real numbers, the 2026 deadlines and surcharge, and what to put on your invoices once you are active. If you bill clients, you can create a professional invoice with your NTN in minutes using our free <a href="/invoice-generator">online invoice generator</a>.</p>
+<p>To become filer in Pakistan, register on FBR's IRIS portal to get an NTN, file your income tax return (and wealth statement, for individuals) for the latest tax year, and check that your name appears on the Active Taxpayer List. File by the due date to avoid the section 182A surcharge that late filers pay to join the list.</p>
+<p>Knowing how to become filer in Pakistan is one of the cheapest ways a freelancer or small business can cut tax. Clients, banks and registrars all check the Active Taxpayer List (ATL), and non-filers usually have tax deducted at roughly double the filer rate. This page walks through the steps on IRIS, the filer vs non-filer gap with real numbers, the 2026 deadlines and surcharge, and what to put on your invoices once you are active. If you bill clients, you can create a professional invoice with your NTN in minutes using our free <a href="/invoice-generator">online invoice generator</a>.</p>
 <p><strong>Important:</strong> This is general information, not tax advice. Rates and rules come from FBR publications and reporting on the Finance Act 2026; confirm anything significant with FBR or a qualified tax practitioner.</p>
 
 <h2>What does "filer" mean in Pakistan?</h2>
@@ -161,7 +161,7 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       "PSEB registration for freelancers in 2026: Rs 1,000 fee, required documents, step-by-step portal process, renewal, and how it cuts tax on IT exports to 0.25%.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "freelancer-tax-pakistan-2026",
@@ -204,8 +204,8 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> PSEB registration for freelancers is done online on PSEB's TechDestination portal using a personal NTN, CNIC and a personal bank account certificate. The new registration fee is Rs 1,000 and annual renewal is Rs 2,000. Registered IT exporters pay 0.25% tax on export proceeds received through banks, instead of 1%.</p>
-<p>PSEB registration for freelancers is one of the simplest tax savings available to Pakistani developers, designers, writers and other IT-enabled service providers. It takes minutes to apply, and the lower rate on foreign remittances usually pays back the fee within weeks. This guide covers who should register, the documents and fees, the step-by-step portal process, renewal, a worked example of the savings, and what your invoices should show. To bill clients abroad, you can use our free <a href="/invoice-generator">invoice generator</a> with multi-currency support.</p>
+<p>PSEB registration for freelancers is done online on PSEB's TechDestination portal using a personal NTN, CNIC and a personal bank account certificate. The new registration fee is Rs 1,000 and annual renewal is Rs 2,000. Registered IT exporters pay 0.25% tax on export proceeds received through banks, instead of 1%.</p>
+<p>PSEB registration for freelancers is one of the simplest tax savings available to Pakistani developers, designers, writers and other IT-enabled service providers. It takes minutes to apply, and the lower rate on foreign remittances usually pays back the fee within weeks. This article covers who should register, the documents and fees, the step-by-step portal process, renewal, a worked example of the savings, and what your invoices should show. To bill clients abroad, you can use our free <a href="/invoice-generator">invoice generator</a> with multi-currency support.</p>
 <p><strong>Important:</strong> This is general information, not tax advice. Fees and documents come from PSEB's official portal as of October 2026; tax rates depend on FBR rules and your bank's treatment. Confirm with your bank or a tax practitioner.</p>
 
 <h2>What is PSEB and why freelancers register</h2>
@@ -334,7 +334,7 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       "PRA sales tax on services in Punjab for 2026-27: 16% standard rate, new 8% reduced rates, free PRA registration on e-PRA, return dates and invoice rules.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "strn-registration-pakistan",
@@ -377,8 +377,8 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> PRA sales tax on services is Punjab's provincial sales tax, collected by the Punjab Revenue Authority. The standard rate is 16%, with reduced rates (many now 8%) for listed services. Every person providing taxable services in Punjab must register on the e-PRA portal, for free, and file a monthly return.</p>
-<p>If you run an agency, consultancy, salon, restaurant or other service business in Lahore, Faisalabad, Rawalpindi or anywhere else in Punjab, PRA sales tax on services is likely part of your monthly routine. Since the Punjab Finance Act 2026 took effect, several reduced rates have gone up and input tax rules have tightened. This guide covers who must register, current rates, the registration and return process, invoice requirements and a worked example. You can prepare compliant invoices with our free <a href="/invoice-generator">invoice generator</a>, which lets you add tax lines and registration numbers.</p>
+<p>PRA sales tax on services is Punjab's provincial sales tax, collected by the Punjab Revenue Authority. The standard rate is 16%, with reduced rates (many now 8%) for listed services. Every person providing taxable services in Punjab must register on the e-PRA portal, for free, and file a monthly return.</p>
+<p>If you run an agency, consultancy, salon, restaurant or other service business in Lahore, Faisalabad, Rawalpindi or anywhere else in Punjab, PRA sales tax on services is likely part of your monthly routine. Since the Punjab Finance Act 2026 took effect, several reduced rates have gone up and input tax rules have tightened. This post covers who must register, current rates, the registration and return process, invoice requirements and a worked example. You can prepare compliant invoices with our free <a href="/invoice-generator">invoice generator</a>, which lets you add tax lines and registration numbers.</p>
 <p><strong>Important:</strong> This is general information, not tax advice. Figures come from PRA's published FAQs and tax calendar and KPMG's 2026 summary of provincial tax laws. Confirm your category and rate with PRA or a tax practitioner.</p>
 
 <h2>What is PRA sales tax on services?</h2>
@@ -502,7 +502,7 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       "SRB sales tax on services in Sindh for 2026-27: the 15% standard rate, Finance Act 2026 changes, SRB registration steps, monthly returns and invoice rules.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "sales-tax-invoice-pakistan",
@@ -545,8 +545,8 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> SRB sales tax on services is Sindh's provincial sales tax, collected by the Sindh Revenue Board under the Sindh Sales Tax on Services Act, 2011. The standard rate is 15%, with reduced rates for listed services. Service providers in Sindh register online with SRB, charge tax on invoices and file monthly returns.</p>
-<p>For agencies, consultants, contractors, salons and other service businesses in Karachi, Hyderabad and the rest of Sindh, SRB sales tax on services is a monthly fact of life. The Sindh Finance Act 2026, in force from 1 July 2026, moved several services from reduced rates to the 15% standard rate and added new penalties linked to invoicing software. This guide covers SRB registration, current rates, the 2026 changes, returns, invoice requirements and a worked example. You can build a Sindh-ready invoice with our free <a href="/invoice-generator">invoice generator</a> in a few minutes.</p>
+<p>SRB sales tax on services is Sindh's provincial sales tax, collected by the Sindh Revenue Board under the Sindh Sales Tax on Services Act, 2011. The standard rate is 15%, with reduced rates for listed services. Service providers in Sindh register online with SRB, charge tax on invoices and file monthly returns.</p>
+<p>For agencies, consultants, contractors, salons and other service businesses in Karachi, Hyderabad and the rest of Sindh, SRB sales tax on services is a monthly fact of life. The Sindh Finance Act 2026, in force from 1 July 2026, moved several services from reduced rates to the 15% standard rate and added new penalties linked to invoicing software. This article covers SRB registration, current rates, the 2026 changes, returns, invoice requirements and a worked example. You can build a Sindh-ready invoice with our free <a href="/invoice-generator">invoice generator</a> in a few minutes.</p>
 <p><strong>Important:</strong> This is general information, not tax advice. Rates come from the Sindh Finance Act 2026 and KPMG's 2026 brief on provincial tax laws. Check SRB's current notifications and consult a tax practitioner for your specific case.</p>
 
 <h2>What is SRB sales tax on services?</h2>
@@ -665,7 +665,7 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       "JazzCash business account vs Easypaisa merchant account in 2026: how to sign up, QR and IBFT fees, limits, bank transfers and invoicing for wallet payments.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Pakistan",
     related: [
       "payment-gateway-pakistan",
@@ -708,8 +708,8 @@ export const PK_TAX_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A JazzCash business account or Easypaisa merchant account lets a small business accept payments by QR code, wallet transfer and bank transfer. Both are opened in-app with your CNIC. JazzCash's Q1 2026 schedule lists free registration and a 0.25% fee on QR payments, but 2% on incoming bank transfers, so the payment method matters.</p>
-<p>Shops, home businesses, tutors and freelancers across Pakistan use a JazzCash business account or an Easypaisa merchant account to get paid without cash. Setup takes minutes, but fees vary widely by how the customer pays, and few owners read the schedule of charges. This guide compares the two, walks through sign-up, shows the 2026 fees we could verify with a worked example, and explains how to invoice for wallet payments. To send a professional bill with a QR code or payment details, use our free <a href="/invoice-generator">invoice generator</a>.</p>
+<p>A JazzCash business account or Easypaisa merchant account lets a small business accept payments by QR code, wallet transfer and bank transfer. Both are opened in-app with your CNIC. JazzCash's Q1 2026 schedule lists free registration and a 0.25% fee on QR payments, but 2% on incoming bank transfers, so the payment method matters.</p>
+<p>Shops, home businesses, tutors and freelancers across Pakistan use a JazzCash business account or an Easypaisa merchant account to get paid without cash. Setup takes minutes, but fees vary widely by how the customer pays, and few owners read the schedule of charges. This article compares the two, walks through sign-up, shows the 2026 fees we could verify with a worked example, and explains how to invoice for wallet payments. To send a professional bill with a QR code or payment details, use our free <a href="/invoice-generator">invoice generator</a>.</p>
 
 <h2>What is a JazzCash business account?</h2>
 <p>JazzCash Business is the merchant app operated with Mobilink Microfinance Bank. It gives you a business wallet, a merchant QR code (also usable as a Till ID), payment links, and transfers to bank accounts. Customers pay by scanning your QR from JazzCash or other Raast-enabled apps, or by sending money to your account.</p>

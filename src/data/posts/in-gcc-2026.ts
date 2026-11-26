@@ -8,7 +8,7 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       "ITR for freelancers in India explained: which ITR form to use, ITR-3 vs ITR-4, 44ADA, due dates for AY 2026-27, TDS credits and a worked tax example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "section-44ada-freelancers",
@@ -55,9 +55,9 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> ITR for freelancers in India is usually ITR-4 or ITR-3. File ITR-4 (Sugam) if you are a resident declaring presumptive income under section 44ADA or 44AD with total income up to Rs 50 lakh and no exclusions. File ITR-3 if you keep regular books, earn more, have losses or capital gains, or are a company director.</p>
+<p>ITR for freelancers in India is usually ITR-4 or ITR-3. File ITR-4 (Sugam) if you are a resident declaring presumptive income under section 44ADA or 44AD with total income up to Rs 50 lakh and no exclusions. File ITR-3 if you keep regular books, earn more, have losses or capital gains, or are a company director.</p>
 
-<p>Freelance income in India is taxed as profits and gains of business or profession, which means the simple ITR-1 most salaried people use is off the table the moment you start invoicing clients. The real decision is between two forms: ITR-4, built for the presumptive scheme, and ITR-3, the full return for business and professional income. This guide explains which ITR form fits which freelancer, walks through ITR-3 vs ITR-4 with a comparison table, shows a worked tax calculation and covers due dates, TDS credits and the records you should have ready. If you have not yet chosen how to bill clients, our <a href="/invoice-generator">free invoice generator</a> creates numbered invoices that make filing much easier.</p>
+<p>Freelance income in India is taxed as profits and gains of business or profession, which means the simple ITR-1 most salaried people use is off the table the moment you start invoicing clients. The real decision is between two forms: ITR-4, built for the presumptive scheme, and ITR-3, the full return for business and professional income. The article below explains which ITR form fits which freelancer, walks through ITR-3 vs ITR-4 with a comparison table, shows a worked tax calculation and covers due dates, TDS credits and the records you should have ready. If you have not yet chosen how to bill clients, our <a href="/invoice-generator">free invoice generator</a> creates numbered invoices that make filing much easier.</p>
 
 <p><strong>Important:</strong> This is general information for FY 2025-26 (AY 2026-27), not tax advice. Rules and form instructions change every year, so confirm details on the Income Tax e-filing portal or with a chartered accountant.</p>
 
@@ -194,7 +194,7 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       "Proprietorship firm registration in India explained: why no single registration exists, the GST, Udyam and shop licences that prove your firm, costs and steps.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "udyam-registration",
@@ -237,9 +237,9 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Proprietorship firm registration in India is not a single process. No central law registers sole proprietorships, so the firm is identified by the owner's PAN and proves itself through other registrations: usually Udyam (free), a state shop and establishment licence, and GST once turnover crosses the threshold. Two of these normally let you open a current account in the firm's name.</p>
+<p>Proprietorship firm registration in India is not a single process. No central law registers sole proprietorships, so the firm is identified by the owner's PAN and proves itself through other registrations: usually Udyam (free), a state shop and establishment licence, and GST once turnover crosses the threshold. Two of these normally let you open a current account in the firm's name.</p>
 
-<p>Sole proprietorship is the most common way Indians start a business because it needs almost no setup. That simplicity also causes confusion: people search for proprietorship firm registration, find dozens of paid services and assume there is a certificate they are missing. There is not. This guide explains what a proprietorship really is, which registrations make it official in practice, what each one costs, a step-by-step sequence to follow, and how to start invoicing properly from day one with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Sole proprietorship is the most common way Indians start a business because it needs almost no setup. That simplicity also causes confusion: people search for proprietorship firm registration, find dozens of paid services and assume there is a certificate they are missing. There is not. The article below explains what a proprietorship really is, which registrations make it official in practice, what each one costs, a step-by-step sequence to follow, and how to start invoicing properly from day one with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Note:</strong> This article is general information, not legal or tax advice. Local rules, particularly shop and establishment laws, differ from state to state.</p>
 
@@ -372,7 +372,7 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
 </ul>
 <p>Unregistered proprietors should not charge GST at all; issue a plain invoice without tax. If you are registered under composition, the <a href="/blog/bill-of-supply-gst">bill of supply</a> replaces the tax invoice.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Paying an agent for Udyam registration.</strong> The portal is free and says no agency is authorised to charge for it.</li>
 <li><strong>Charging GST before you are registered.</strong> You cannot collect tax without a GSTIN.</li>
@@ -392,7 +392,7 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       "Saudi freelance license guide: how the freelance.sa certificate works, who can apply, the truth about a Saudi freelance visa, VAT thresholds and invoicing.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Saudi Arabia",
     related: [
       "saudi-vat-registration",
@@ -435,9 +435,9 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The Saudi freelance license is the Freelance Work Certificate issued through freelance.sa, an initiative of the Ministry of Human Resources and Social Development. Aimed at Saudi citizens, it lets you work independently in listed activities without a commercial registration. It is not a freelance visa for foreigners, and VAT applies only once you cross ZATCA's thresholds.</p>
+<p>The Saudi freelance license is the Freelance Work Certificate issued through freelance.sa, an initiative of the Ministry of Human Resources and Social Development. Aimed at Saudi citizens, it lets you work independently in listed activities without a commercial registration. It is not a freelance visa for foreigners, and VAT applies only once you cross ZATCA's thresholds.</p>
 
-<p>Saudi Arabia's freelance economy has grown quickly, and the government built freelance.sa to bring it into the formal system. The result is a digital certificate that gives individual freelancers official status, payment tools and a bank account tied to their activity. It also creates a lot of confusion, especially around the term Saudi freelance visa. This guide explains what the freelance certificate is, who it is for, how to apply, how it compares with other ways of working independently, and how to invoice clients correctly once you are set up. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> handles the basics in English or alongside an Arabic layout.</p>
+<p>Saudi Arabia's freelance economy has grown quickly, and the government built freelance.sa to bring it into the formal system. The result is a digital certificate that gives individual freelancers official status, payment tools and a bank account tied to their activity. It also creates a lot of confusion, especially around the term Saudi freelance visa. This article explains what the freelance certificate is, who it is for, how to apply, how it compares with other ways of working independently, and how to invoice clients correctly once you are set up. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> handles the basics in English or alongside an Arabic layout.</p>
 
 <p><strong>Note:</strong> This is general information as of 2026, not legal or tax advice. Saudi programmes change regularly, so confirm current rules on the official platforms.</p>
 
@@ -570,7 +570,7 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
 <h3>Getting paid and keeping records</h3>
 <p>Use the bank account linked to your certificate for all client payments, so your freelance income is clearly separated. Ask companies about their payment cycles up front, because large organisations often pay 30 to 60 days after invoice approval. If you work with foreign clients, compare transfer costs in our <a href="/blog/wise-vs-paypal">Wise vs PayPal comparison</a> before you choose a payout method. Keep copies of every invoice, contract and bank statement; our guide on <a href="/blog/how-long-to-keep-invoices">how long to keep invoices</a> covers retention periods by country.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Paying for a freelance visa.</strong> freelance.sa is for Saudi citizens, and agents selling expatriate freelance visas are a red flag.</li>
 <li><strong>Working outside your listed activity.</strong> Keep your services within the programme on your certificate.</li>
@@ -590,7 +590,7 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       "Dubai trade license guide for 2026: commercial, professional and industrial types, mainland vs free zone, what drives the cost, DET steps and invoicing tips.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Arab Emirates",
     related: [
       "uae-freelance-permit",
@@ -633,9 +633,9 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A Dubai trade license is the permit that lets a business operate in Dubai, issued by the Department of Economy and Tourism (DET) on the mainland or by a free zone authority. The main types are commercial, professional and industrial, plus tourism, agricultural and crafts. Cost depends on activity, office, visas and location, so compare full first-year quotes.</p>
+<p>A Dubai trade license is the permit that lets a business operate in Dubai, issued by the Department of Economy and Tourism (DET) on the mainland or by a free zone authority. The main types are commercial, professional and industrial, plus tourism, agricultural and crafts. Cost depends on activity, office, visas and location, so compare full first-year quotes.</p>
 
-<p>Whether you are a consultant leaving employment, a designer moving to Dubai or an e-commerce seller testing the Gulf market, almost every route to doing business legally starts with a trade licence. The good news is that the process is now largely online and foreign owners can hold most mainland companies outright. The harder part is choosing the right licence type and understanding what really drives the bill. This guide covers the Dubai trade license types, mainland versus free zone, what affects cost, a step-by-step application and how to invoice once you are licensed with our <a href="/invoice-generator/uae">UAE invoice generator</a>.</p>
+<p>Whether you are a consultant leaving employment, a designer moving to Dubai or an e-commerce seller testing the Gulf market, almost every route to doing business legally starts with a trade licence. The good news is that the process is now largely online and foreign owners can hold most mainland companies outright. The harder part is choosing the right licence type and understanding what really drives the bill. This article covers the Dubai trade license types, mainland versus free zone, what affects cost, a step-by-step application and how to invoice once you are licensed with our <a href="/invoice-generator/uae">UAE invoice generator</a>.</p>
 
 <p><strong>Note:</strong> This is general information as of 2026, not legal advice. Fees and requirements change, so confirm with DET or your chosen free zone before you commit.</p>
 
@@ -783,7 +783,7 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       "Free zone vs mainland UAE compared for 2026: market access, ownership, office rules, visas, corporate tax and VAT, with a worked example to help you choose.",
     category: "comparisons",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United Arab Emirates",
     related: [
       "uae-corporate-tax-freelancers",
@@ -826,9 +826,9 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the free zone vs mainland UAE decision, choose mainland if most of your clients are UAE onshore businesses or government, because mainland companies can trade anywhere in the country. Choose a free zone if you serve overseas clients or other free zone firms and want packaged, lower-cost setups. Since 2021, both allow full foreign ownership for most activities.</p>
+<p>In the free zone vs mainland UAE decision, choose mainland if most of your clients are UAE onshore businesses or government, because mainland companies can trade anywhere in the country. Choose a free zone if you serve overseas clients or other free zone firms and want packaged, lower-cost setups. Since 2021, both allow full foreign ownership for most activities.</p>
 
-<p>For years the advice was simple: foreigners went to free zones because mainland companies needed a UAE national partner. That changed when the Commercial Companies Law was amended to allow full foreign ownership of most onshore businesses. Corporate tax arrived in 2023 with its own free zone rules. So the choice between free zone vs mainland is now about where your customers are, what you can afford and how you will be taxed. This guide compares both side by side, works through a realistic example and explains how the decision shows up on your invoices from our <a href="/invoice-generator/uae">UAE invoice generator</a>.</p>
+<p>For years the advice was simple: foreigners went to free zones because mainland companies needed a UAE national partner. That changed when the Commercial Companies Law was amended to allow full foreign ownership of most onshore businesses. Corporate tax arrived in 2023 with its own free zone rules. So the choice between free zone vs mainland is now about where your customers are, what you can afford and how you will be taxed. What follows compares both side by side, works through a realistic example and explains how the decision shows up on your invoices from our <a href="/invoice-generator/uae">UAE invoice generator</a>.</p>
 
 <p><strong>Note:</strong> This is general information as of 2026, not legal or tax advice. Free zone rules differ by zone, so confirm details with the relevant authority and a tax adviser.</p>
 
@@ -938,7 +938,7 @@ export const IN_GCC_2026_POSTS: PostDraft[] = [
 <h2>How the choice shows up on your invoices</h2>
 <p>Whichever route you choose, your invoices should carry your licensed trade name exactly, your licence number and address in the zone or emirate, and your TRN once VAT-registered. Our <a href="/blog/trn-number-uae">TRN number guide</a> shows where it goes. Mainland and free zone businesses follow the same tax invoice rules, and both will need to prepare for structured e-invoicing, explained in our <a href="/blog/uae-e-invoicing-2027">UAE e-invoicing 2027</a> guide. If you bill overseas clients in dollars or euros, see <a href="/blog/foreign-currency-invoice">foreign currency invoices</a> for how to show amounts and exchange rates.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Choosing a free zone for 0% tax without checking qualifying income.</strong> Mainland revenue usually breaks the de minimis test.</li>
 <li><strong>Selling directly to mainland clients from a free zone without approval.</strong> This can breach your licence terms.</li>

@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       "How to start an LLC in 2026, step by step: pick a state, file articles of organization, write an operating agreement, get an EIN and budget for state fees.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "new-york-llc-publication-requirement",
@@ -58,11 +58,11 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start an LLC, choose your state, check that your business name is available, appoint a registered agent, file articles of organization with the Secretary of State and pay the fee, write an operating agreement, then get a free EIN and open a business bank account. State filing fees in 2026 range from roughly $35 to $500.</p>
+<p>To start an LLC, choose your state, check that your business name is available, appoint a registered agent, file articles of organization with the Secretary of State and pay the fee, write an operating agreement, then get a free EIN and open a business bank account. State filing fees in 2026 range from roughly $35 to $500.</p>
 
 <p>Learning how to start an LLC is less complicated than most people expect. For a freelancer, consultant or small trade business, the whole process can be done online in an afternoon, often without a lawyer. What matters is doing the steps in the right order and understanding the ongoing costs, not just the first filing fee. If you are still deciding whether you need an LLC at all, read our comparison of an <a href="/blog/llc-vs-sole-proprietorship">LLC vs sole proprietorship</a> first, then come back here. Once the LLC is approved, you can bill clients under its name straight away with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide walks through the 2026 process step by step, shows what LLC formation costs by state, explains the operating agreement, and covers how your new LLC is taxed and how its name should appear on invoices. It is general information, not legal or tax advice.</p>
+<p>The article below walks through the 2026 process step by step, shows what LLC formation costs by state, explains the operating agreement, and covers how your new LLC is taxed and how its name should appear on invoices. It is general information, not legal or tax advice.</p>
 
 <h2>What an LLC is and why owners choose one</h2>
 
@@ -222,7 +222,7 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       "What is a DBA? Learn how a doing business as (fictitious) name works, when you must register one, what it costs, and how to invoice under a DBA correctly.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "business-name-search",
@@ -268,9 +268,9 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A DBA, short for "doing business as", is a registered name a sole proprietor, partnership, LLC or corporation uses instead of its legal name. It is also called a trade name, fictitious name or assumed name. A DBA does not create a separate company or protect personal assets; it simply lets you trade, bank and invoice under a brand name.</p>
+<p>A DBA, short for "doing business as", is a registered name a sole proprietor, partnership, LLC or corporation uses instead of its legal name. It is also called a trade name, fictitious name or assumed name. A DBA does not create a separate company or protect personal assets; it simply lets you trade, bank and invoice under a brand name.</p>
 
-<p>If you have ever seen a contract signed "Jane Smith dba Bright Spark Electrical", you have already seen a DBA in action. So what is a DBA in practical terms? It is the legal bridge between who you are on paper and the name your customers know. For freelancers and small businesses it is often the cheapest way to build a brand. This guide explains how DBAs work in 2026, when you must file one, what it costs, how it compares with an LLC, and how to put a DBA on an invoice so payments never bounce. If you are ready to bill under your trade name, the <a href="/invoice-generator">free invoice generator</a> lets you show both names cleanly.</p>
+<p>If you have ever seen a contract signed "Jane Smith dba Bright Spark Electrical", you have already seen a DBA in action. So what is a DBA in practical terms? It is the legal bridge between who you are on paper and the name your customers know. For freelancers and small businesses it is often the cheapest way to build a brand. This page explains how DBAs work in 2026, when you must file one, what it costs, how it compares with an LLC, and how to put a DBA on an invoice so payments never bounce. If you are ready to bill under your trade name, the <a href="/invoice-generator">free invoice generator</a> lets you show both names cleanly.</p>
 
 <p>This is general information, not legal advice; DBA rules are set state by state and sometimes county by county.</p>
 
@@ -409,7 +409,7 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       "How to get a business license in 2026: which federal, state and local licenses you need, how to apply step by step, what a business license costs and renewals.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-start-a-food-truck-business",
@@ -454,9 +454,9 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To get a business license, identify every agency that regulates your activity (federal, state, county and city), choose your business structure and name, get an EIN, then apply to each agency online or in person and pay its fee. Most small businesses need a local business license plus a state sales tax permit; regulated trades also need a professional license.</p>
+<p>To get a business license, identify every agency that regulates your activity (federal, state, county and city), choose your business structure and name, get an EIN, then apply to each agency online or in person and pay its fee. Most small businesses need a local business license plus a state sales tax permit; regulated trades also need a professional license.</p>
 
-<p>Working out how to get a business license is confusing because there is no single license in the United States. Instead, you collect the specific approvals your activity and location require. A home-based copywriter might need only a city registration, while a food truck needs a health permit, a fire inspection and a vending permit on top. This guide shows you how to find what applies to you, the order to apply in, what a business license costs, and how to keep licenses current. Once you are licensed, you can start billing with our <a href="/invoice-generator">free invoice generator</a> and add license numbers to every invoice.</p>
+<p>Working out how to get a business license is confusing because there is no single license in the United States. Instead, you collect the specific approvals your activity and location require. A home-based copywriter might need only a city registration, while a food truck needs a health permit, a fire inspection and a vending permit on top. The article below shows you how to find what applies to you, the order to apply in, what a business license costs, and how to keep licenses current. Once you are licensed, you can start billing with our <a href="/invoice-generator">free invoice generator</a> and add license numbers to every invoice.</p>
 
 <p>This is general information, not legal advice. Always confirm requirements with the agencies that issue them.</p>
 
@@ -598,7 +598,7 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       "How to pay yourself as a business owner: owner's draw vs salary by business type, how much to take, the tax impact, and a worked example with real 2026 numbers.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "profit-first-method",
       "directors-loan-account",
@@ -642,9 +642,9 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How you pay yourself as a business owner depends on your structure. Sole proprietors, partners and default LLCs take an owner's draw, transferring profit to themselves and paying tax on the full profit. S corporation and C corporation owners who work in the business must be paid a salary through payroll, and can take distributions or dividends on top.</p>
+<p>How you pay yourself as a business owner depends on your structure. Sole proprietors, partners and default LLCs take an owner's draw, transferring profit to themselves and paying tax on the full profit. S corporation and C corporation owners who work in the business must be paid a salary through payroll, and can take distributions or dividends on top.</p>
 
-<p>Figuring out how to pay yourself is one of the first real money decisions a new owner faces, and getting it wrong causes two classic problems: a surprise tax bill, or a business account that runs dry the month a big client pays late. This guide explains owner's draw vs salary, which method applies to each business type, how much you can safely take, and walks through a worked example with real 2026 figures. Before you can pay yourself, you need money coming in; a clear, prompt invoice from our <a href="/invoice-generator">free invoice generator</a> is where that starts.</p>
+<p>Figuring out how to pay yourself is one of the first real money decisions a new owner faces, and getting it wrong causes two classic problems: a surprise tax bill, or a business account that runs dry the month a big client pays late. This page explains owner's draw vs salary, which method applies to each business type, how much you can safely take, and walks through a worked example with real 2026 figures. Before you can pay yourself, you need money coming in; a clear, prompt invoice from our <a href="/invoice-generator">free invoice generator</a> is where that starts.</p>
 
 <p>The tax rules below are US federal rules; in other countries the same principles apply but rates and terms differ. This is general information, not tax advice.</p>
 
@@ -785,7 +785,7 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       "Net 30 accounts explained: how net 30 vendors help build business credit, what you need to apply, how reporting works, and a step-by-step plan to start.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "business-credit-score",
@@ -828,9 +828,9 @@ export const START_BUSINESS_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Net 30 accounts are supplier credit lines that let your business buy now and pay in full within 30 days. When the vendor reports your on-time payments to business credit bureaus such as Dun & Bradstreet, Experian Business or Equifax Business, those accounts build a business credit file separate from your personal credit.</p>
+<p>Net 30 accounts are supplier credit lines that let your business buy now and pay in full within 30 days. When the vendor reports your on-time payments to business credit bureaus such as Dun & Bradstreet, Experian Business or Equifax Business, those accounts build a business credit file separate from your personal credit.</p>
 
-<p>For a new company, net 30 accounts are one of the most practical ways to start a business credit history. A good payment record with a few reporting suppliers can later help you qualify for higher limits, business credit cards and loans without relying on your personal credit. This guide explains how net 30 vendors work, what you need before you apply, which kinds of suppliers commonly offer starter terms, and a step-by-step plan to build credit. If you also extend terms to your own customers, our <a href="/invoice-generator">free invoice generator</a> lets you set net 30 due dates on every invoice.</p>
+<p>For a new company, net 30 accounts are one of the most practical ways to start a business credit history. A good payment record with a few reporting suppliers can later help you qualify for higher limits, business credit cards and loans without relying on your personal credit. This article explains how net 30 vendors work, what you need before you apply, which kinds of suppliers commonly offer starter terms, and a step-by-step plan to build credit. If you also extend terms to your own customers, our <a href="/invoice-generator">free invoice generator</a> lets you set net 30 due dates on every invoice.</p>
 
 <p>We have not been paid by any vendor named here, and vendor policies change, so confirm terms and credit reporting directly with each supplier before applying.</p>
 

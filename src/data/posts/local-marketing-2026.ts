@@ -8,7 +8,7 @@ export const LOCAL_MARKETING_2026_POSTS: PostDraft[] = [
       "Small Business Saturday 2026 is November 28. Promotion ideas for shops and service businesses, a 4-week plan, offer math and how to invoice gift cards.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "gift-certificate-template",
       "discount-on-invoice",
@@ -42,7 +42,7 @@ export const LOCAL_MARKETING_2026_POSTS: PostDraft[] = [
     ],
     content: `
 <p>Small Business Saturday 2026 falls on November 28, the Saturday after Thanksgiving. It is the one day of the holiday weekend built around independent businesses, which makes it a natural moment to bring in new customers, sell gift cards and fill January bookings. The businesses that do best treat it as a short campaign rather than a single sale: they plan the offer in early November, tell existing customers first, and make it easy to buy and pay on the day.</p>
-<p>This guide gives you promotion ideas for shops and service businesses, a four-week plan, the math to check an offer before you run it, and how to handle gift certificates and deposits on your invoices.</p>
+<p>What follows gives you promotion ideas for shops and service businesses, a four-week plan, the math to check an offer before you run it, and how to handle gift certificates and deposits on your invoices.</p>
 
 <h2>Small Business Saturday 2026: key dates</h2>
 <table><thead><tr><th>Day</th><th>Date (2026)</th><th>What small businesses typically do</th></tr></thead><tbody>
@@ -151,7 +151,7 @@ export const LOCAL_MARKETING_2026_POSTS: PostDraft[] = [
       "Set up a Google Business Profile the right way: eligibility, verification, name and address rules, categories, service areas, reviews and suspension risks.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-small-business",
       "how-to-get-clients-as-a-freelancer",
@@ -185,7 +185,7 @@ export const LOCAL_MARKETING_2026_POSTS: PostDraft[] = [
     ],
     content: `
 <p>A Google Business Profile is the free listing that shows your business in Google Maps and in the local results on Google Search, with your hours, phone number, reviews, photos and directions. For most local and service businesses it brings in more calls than the website does. Setting one up takes about 30 minutes, verification can take minutes or days, and getting the details right from the start is what keeps the profile from being suspended later.</p>
-<p>This guide covers eligibility, each setup step, Google's rules on names and addresses, service areas, categories, posts and reviews, plus a checklist of the mistakes that cause problems.</p>
+<p>The article below covers eligibility, each setup step, Google's rules on names and addresses, service areas, categories, posts and reviews, plus a checklist of the mistakes that cause problems.</p>
 
 <h2>Who is eligible for a Google Business Profile?</h2>
 <p>Google's guidelines require a business that makes in-person contact with customers during its stated hours, either at a location or by traveling to customers (<a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener noreferrer">Google Business Profile guidelines</a>). Purely online businesses without in-person contact are not eligible.</p>
@@ -298,7 +298,7 @@ export const LOCAL_MARKETING_2026_POSTS: PostDraft[] = [
       "How to get Google reviews the right way: when and how to ask, review links and QR codes, what Google and the FTC prohibit, and how to reply to reviews.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "thank-you-for-your-payment-message",
       "how-to-send-an-invoice-by-text",
@@ -436,7 +436,7 @@ export const LOCAL_MARKETING_2026_POSTS: PostDraft[] = [
       "Copy-and-paste review request templates for email and SMS: after service, after payment, reminders and B2B clients, with timing tips and rules to follow.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "thank-you-for-your-payment-message",
       "invoice-email-subject-lines",
@@ -602,7 +602,7 @@ export const LOCAL_MARKETING_2026_POSTS: PostDraft[] = [
       "A practical local SEO checklist for service businesses: Google Business Profile, NAP consistency, service pages, reviews, citations, schema and tracking.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "seo-pricing",
       "seo-services-invoice-template",

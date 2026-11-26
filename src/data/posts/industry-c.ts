@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "A free roofing invoice template guide: bill by the square, split materials and labor, handle insurance supplements, deposits and lien waivers, with an example.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "roofing-estimate-template",
       "how-to-bill-insurance-companies-as-a-contractor",
@@ -60,11 +60,11 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A roofing invoice template should list the roof size in squares (one square is 100 square feet), tear-off and disposal, each material with its quantity, installation labor, extras such as decking replacement found during tear-off, permits, the deposit already paid and the balance due. On insurance jobs, also show the claim number and keep any supplement on its own line.</p>
+<p>A roofing invoice template should list the roof size in squares (one square is 100 square feet), tear-off and disposal, each material with its quantity, installation labor, extras such as decking replacement found during tear-off, permits, the deposit already paid and the balance due. On insurance jobs, also show the claim number and keep any supplement on its own line.</p>
 
-<p>Roofing invoices carry more money than most trade invoices, and they're read by more people: the homeowner, sometimes a spouse, an insurance adjuster, and occasionally a mortgage company that co-signs the claim check. This guide covers what belongs on a roofing invoice template, how to price squares, how to handle supplements and deductibles, and a full worked example. You can build yours in the <a href="/invoice-generator?template=bold">free invoice generator with the Bold template</a>, which gives you a strong header for your company name and license number.</p>
+<p>Roofing invoices carry more money than most trade invoices, and they're read by more people: the homeowner, sometimes a spouse, an insurance adjuster, and occasionally a mortgage company that co-signs the claim check. This article covers what belongs on a roofing invoice template, how to price squares, how to handle supplements and deductibles, and a full worked example. You can build yours in the <a href="/invoice-generator?template=bold">free invoice generator with the Bold template</a>, which gives you a strong header for your company name and license number.</p>
 
-<h2>What should a roofing invoice include?</h2>
+<h2>What belongs on a roofing invoice</h2>
 <p>Start with the fields any contractor invoice needs (our <a href="/blog/contractor-invoice-template">contractor invoice template guide</a> covers those), then add the details specific to roofing work:</p>
 <ul>
 <li><strong>Contractor license or registration number</strong>, where your state or city requires one on contracts and invoices.</li>
@@ -155,7 +155,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
 </ul>
 <p>Painting the fascia or trim after a re-roof? Our <a href="/blog/painting-invoice-template">painting invoice template guide</a> shows how to bill that as a separate scope, and <a href="/blog/late-payment-fees">late payment fees</a> explains how to word terms that you can actually enforce.</p>
 
-<h2>Create your roofing invoice</h2>
+<h2>Make your roofing invoice now</h2>
 <p>Open the <a href="/invoice-generator?template=bold">invoice generator</a>, add your license number and the job address, enter each line in squares, linear feet or units, and subtract the deposit. Download the PDF and attach your photos and conditional waiver before you send it. Drafts save in your browser, so you can come back and add the supplement line once the adjuster signs off.</p>
 `,
   },
@@ -166,7 +166,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "Use this painting invoice template guide to bill per square foot or per room, show prep, paint and materials, and add change orders, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "painting-estimate-template",
       "drywall-invoice-template",
@@ -217,9 +217,9 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A painting invoice template should list each area painted with its pricing basis (square feet, per room or linear feet of trim), number of coats, prep work, paint by product and gallons, supplies, any approved change orders, the deposit paid and the balance due. Show colors and sheen so the client can match the invoice to the work they see.</p>
+<p>A painting invoice template should list each area painted with its pricing basis (square feet, per room or linear feet of trim), number of coats, prep work, paint by product and gallons, supplies, any approved change orders, the deposit paid and the balance due. Show colors and sheen so the client can match the invoice to the work they see.</p>
 
-<p>Painting clients are rarely accountants, but they do walk around the house with your invoice in hand. A clear painting invoice template lets them tick off each room, see why the accent wall cost extra, and pay without a phone call. This guide shows how to structure one, compares per square foot and per room pricing, and walks through a worked example. Build yours in the <a href="/invoice-generator?template=creative">invoice generator using the Creative template</a>, which suits a trade where color and finish are the product.</p>
+<p>Painting clients are rarely accountants, but they do walk around the house with your invoice in hand. A clear painting invoice template lets them tick off each room, see why the accent wall cost extra, and pay without a phone call. The article below shows how to structure one, compares per square foot and per room pricing, and walks through a worked example. Build yours in the <a href="/invoice-generator?template=creative">invoice generator using the Creative template</a>, which suits a trade where color and finish are the product.</p>
 
 <h2>What goes on a painting invoice</h2>
 <ul>
@@ -233,7 +233,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
 <li><strong>Change orders</strong>, numbered and dated.</li>
 <li><strong>Deposit received</strong> and balance due, with a real due date.</li>
 </ul>
-<p>The general fields are covered in <a href="/blog/how-to-write-an-invoice">how to write an invoice</a>; this guide focuses on what's specific to painting.</p>
+<p>The general fields are covered in <a href="/blog/how-to-write-an-invoice">how to write an invoice</a>; this page focuses on what's specific to painting.</p>
 
 <h2>Per square foot vs per room vs hourly pricing</h2>
 <table><thead><tr><th>Method</th><th>Best for</th><th>Watch out for</th></tr></thead><tbody>
@@ -317,7 +317,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "A pressure washing invoice template guide: price by square foot, bill house washes, driveways and commercial contracts, set minimums, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "car-wash-invoice-template",
       "window-cleaning-invoice-template",
@@ -369,11 +369,11 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A pressure washing invoice template should list each surface cleaned with its square footage and rate (siding, driveway, patio, deck, roof or gutters), the cleaning method (pressure or soft wash), any add-ons such as rust or oil stain treatment, discounts, the service date and payment terms. Residential jobs are usually due on completion; commercial work is often billed per visit.</p>
+<p>A pressure washing invoice template should list each surface cleaned with its square footage and rate (siding, driveway, patio, deck, roof or gutters), the cleaning method (pressure or soft wash), any add-ons such as rust or oil stain treatment, discounts, the service date and payment terms. Residential jobs are usually due on completion; commercial work is often billed per visit.</p>
 
-<p>Pressure washing is a quick-turnaround business. You might finish three jobs in a day, and the customer often pays before you've rolled up the hose. That makes a clean, repeatable pressure washing invoice template worth setting up once. This guide covers pricing units, minimums, commercial contracts and a worked residential example. You can make yours in the <a href="/invoice-generator?template=ocean">invoice generator with the Ocean template</a> and reuse it for every job.</p>
+<p>Pressure washing is a quick-turnaround business. You might finish three jobs in a day, and the customer often pays before you've rolled up the hose. That makes a clean, repeatable pressure washing invoice template worth setting up once. The article below covers pricing units, minimums, commercial contracts and a worked residential example. You can make yours in the <a href="/invoice-generator?template=ocean">invoice generator with the Ocean template</a> and reuse it for every job.</p>
 
-<h2>What to include on a pressure washing invoice</h2>
+<h2>What a pressure washing invoice should include</h2>
 <ul>
 <li><strong>Business name, phone and license or insurance details</strong> if your city requires them. Commercial clients often want a certificate of insurance on file before they'll pay.</li>
 <li><strong>Service address and date</strong>, which matters when you clean several properties for the same property manager.</li>
@@ -472,7 +472,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "Use this car detailing invoice template guide to bill packages, add-ons, condition surcharges, mobile fees and ceramic coating deposits, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-car-detailing-business",
       "how-much-to-charge-for-pressure-washing",
@@ -523,7 +523,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A car detailing invoice template should show the vehicle (year, make, model, color), the package performed, each add-on with its price, any condition surcharge for pet hair or heavy soiling, a mobile service fee if you came to the customer, deposits paid, the total and payment method. Keep tips separate from service charges.</p>
+<p>A car detailing invoice template should show the vehicle (year, make, model, color), the package performed, each add-on with its price, any condition surcharge for pet hair or heavy soiling, a mobile service fee if you came to the customer, deposits paid, the total and payment method. Keep tips separate from service charges.</p>
 
 <p>Detailing customers buy packages, then upgrade on the spot when they see the headlights or the dog hair. If your invoice doesn't show those changes clearly, you end up explaining the price difference at handover. This car detailing invoice template guide covers package pricing, add-ons, mobile fees, ceramic coating deposits and a worked example. Make yours in the <a href="/invoice-generator?template=dark">invoice generator with the Dark template</a>, which suits a premium detailing brand.</p>
 
@@ -625,7 +625,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "A salon invoice template guide for hair stylists and salon owners: bill services, bridal parties, products and monthly booth rent, with worked examples.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "salon-service-price-list",
       "how-to-start-a-barbershop",
@@ -680,9 +680,9 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A salon invoice template has two common uses. Stylists use it to bill clients for services such as bridal hair, color or event styling, listing each service, products, travel and deposits. Salon owners use it as a booth rent invoice, billing renters for the station, the rental period, any product purchases and agreed fees, with a clear due date.</p>
+<p>A salon invoice template has two common uses. Stylists use it to bill clients for services such as bridal hair, color or event styling, listing each service, products, travel and deposits. Salon owners use it as a booth rent invoice, billing renters for the station, the rental period, any product purchases and agreed fees, with a clear due date.</p>
 
-<p>Most salon appointments end with a card tap and a receipt, so many stylists never think about invoices until a bride books five people or a renter falls behind on rent. That's when a proper salon invoice template saves an awkward conversation. This guide covers both sides: hair stylist invoices for clients and booth rent invoices for salon owners. You can build either in the <a href="/invoice-generator?template=lavender">invoice generator with the Lavender template</a>.</p>
+<p>Most salon appointments end with a card tap and a receipt, so many stylists never think about invoices until a bride books five people or a renter falls behind on rent. That's when a proper salon invoice template saves an awkward conversation. The article below covers both sides: hair stylist invoices for clients and booth rent invoices for salon owners. You can build either in the <a href="/invoice-generator?template=lavender">invoice generator with the Lavender template</a>.</p>
 
 <h2>When a salon or stylist needs an invoice</h2>
 <ul>
@@ -720,7 +720,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
 </tbody></table>
 <p>The maths: $85 + $175 + $380 + $60 = $700. Half was paid at booking, leaving $350. Gratuity isn't included; if the party wants to tip, it's added at payment. Some stylists instead include a stated service charge for large parties. If you do, call it a service charge, not a tip, and say who receives it.</p>
 
-<h2>What is a booth rent invoice?</h2>
+<h2>Booth rent invoices explained</h2>
 <p>Booth renters (also called chair renters or suite renters) run their own businesses inside a salon. They lease a station, set their own prices and hours, buy their own products and keep their own clients. The salon owner is effectively their landlord, and the booth rent invoice is how the owner bills that rent.</p>
 <p>A booth rent invoice should show:</p>
 <ul>
@@ -777,7 +777,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "An event planner invoice template guide: retainers, milestone payment schedules, vendor pass-through costs, gratuities and overtime, with a full worked example.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "event-venue-invoice-template",
       "wedding-planner-invoice-template",
@@ -831,9 +831,9 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An event planner invoice template should show your planning fee and how it's calculated (flat, percentage of budget or hourly), the retainer already paid, which milestone payment this invoice covers, any reimbursable vendor costs paid on the client's behalf, overtime, gratuities you distributed, and the balance with a due date. Keep your fees and pass-through costs in separate sections.</p>
+<p>An event planner invoice template should show your planning fee and how it's calculated (flat, percentage of budget or hourly), the retainer already paid, which milestone payment this invoice covers, any reimbursable vendor costs paid on the client's behalf, overtime, gratuities you distributed, and the balance with a due date. Keep your fees and pass-through costs in separate sections.</p>
 
-<p>Event planning invoices go wrong in two ways: the client doesn't understand the payment schedule, or the planner's fee gets mixed up with money flowing to the florist, caterer and band. A well-built event planner invoice template keeps those separate. This guide covers fee models, retainers, milestone schedules, vendor pass-through, gratuities and a worked example. Build yours in the <a href="/invoice-generator?template=elegant">invoice generator with the Elegant template</a>, which reads well for weddings and private events.</p>
+<p>Event planning invoices go wrong in two ways: the client doesn't understand the payment schedule, or the planner's fee gets mixed up with money flowing to the florist, caterer and band. A well-built event planner invoice template keeps those separate. The article below covers fee models, retainers, milestone schedules, vendor pass-through, gratuities and a worked example. Build yours in the <a href="/invoice-generator?template=elegant">invoice generator with the Elegant template</a>, which reads well for weddings and private events.</p>
 
 <h2>Event planner fee models</h2>
 <table><thead><tr><th>Model</th><th>How it works</th><th>Best for</th></tr></thead><tbody>
@@ -926,7 +926,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "How a real estate commission invoice works: brokerage billing, agent splits, referral fee invoices and commercial lease commissions, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "real-estate-agent-invoice-template",
@@ -979,9 +979,9 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A real estate commission invoice is a bill for a commission earned on a sale, lease or referral. In most US states agents can't invoice clients directly: the brokerage bills the commission, often through a commission disbursement authorization (CDA) sent to title or escrow, then pays the agent their split. Referral fees are invoiced broker to broker under a written agreement.</p>
+<p>A real estate commission invoice is a bill for a commission earned on a sale, lease or referral. In most US states agents can't invoice clients directly: the brokerage bills the commission, often through a commission disbursement authorization (CDA) sent to title or escrow, then pays the agent their split. Referral fees are invoiced broker to broker under a written agreement.</p>
 
-<p>Searches for a "real estate commission invoice template" usually come from one of four situations: a brokerage billing closing, a broker billing a referral fee, a commercial broker billing a landlord for a lease commission, or an agent who wants to invoice their own brokerage. The rules for each are different, and licensing law matters more here than in most industries. This guide explains each case, shows a full commission split with real numbers, and points out where you need your state's rules. Use the <a href="/invoice-generator?template=corporate">invoice generator with the Corporate template</a> for referral and lease commission invoices.</p>
+<p>Searches for a "real estate commission invoice template" usually come from one of four situations: a brokerage billing closing, a broker billing a referral fee, a commercial broker billing a landlord for a lease commission, or an agent who wants to invoice their own brokerage. The rules for each are different, and licensing law matters more here than in most industries. What follows explains each case, shows a full commission split with real numbers, and points out where you need your state's rules. Use the <a href="/invoice-generator?template=corporate">invoice generator with the Corporate template</a> for referral and lease commission invoices.</p>
 
 <h2>Who can invoice for a real estate commission?</h2>
 <p>State licensing laws generally require that compensation for real estate activity flows through a broker. In Texas, for example, the <a href="https://www.trec.texas.gov/node/454" target="_blank" rel="noopener noreferrer">Texas Real Estate Commission</a> states that a sales agent may not accept compensation from anyone other than their sponsoring broker, or pay a commission except through that broker. Michigan, Nevada and many other states have similar rules, and some extend them explicitly to referral fees.</p>
@@ -1075,7 +1075,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "A virtual assistant invoice template guide: hourly billing with time logs, monthly retainers, overage hours and invoicing international clients, with examples.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "data-entry-invoice-template",
       "virtual-assistant-rates",
@@ -1126,7 +1126,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A virtual assistant invoice template should show the billing period, your rate, hours worked or the retainer amount, a time-log summary by task, any overage hours, reimbursable tools or expenses, the currency and the due date. Invoice retainers in advance and hourly work in arrears, and attach a detailed time log so the client can see where the hours went.</p>
+<p>A virtual assistant invoice template should show the billing period, your rate, hours worked or the retainer amount, a time-log summary by task, any overage hours, reimbursable tools or expenses, the currency and the due date. Invoice retainers in advance and hourly work in arrears, and attach a detailed time log so the client can see where the hours went.</p>
 
 <p>Virtual assistants usually juggle several clients, often in different countries, each on slightly different terms. One client is on a 20-hour retainer, another pays hourly, a third wants a fixed price for inbox cleanup. A consistent virtual assistant invoice template stops you rebuilding the invoice every month. Set yours up in the <a href="/invoice-generator?template=minimal">invoice generator with the Minimal template</a>, which keeps long task descriptions readable.</p>
 
@@ -1138,7 +1138,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
 </tbody></table>
 <p>Many VAs start hourly and move good clients onto a retainer after a few months, once both sides know the typical workload. Our <a href="/blog/retainer-invoice">retainer invoice guide</a> covers how to word the retainer itself, and <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a> explains rounding, minimum increments and timesheets.</p>
 
-<h2>What to include on a virtual assistant invoice</h2>
+<h2>What a virtual assistant invoice should include</h2>
 <ul>
 <li><strong>Your name or business name</strong>, contact email and country.</li>
 <li><strong>Client business name</strong> and the person who approves invoices.</li>
@@ -1237,7 +1237,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "A daycare invoice template guide: weekly or monthly tuition, late pick-up fees, sibling discounts and the year-end receipts parents need for Form 2441.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "admission-fee-receipt",
@@ -1291,9 +1291,9 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A daycare invoice template should list the provider's name, address and EIN or SSN, the parent and each child, the care period (week or month), tuition, fees such as registration or late pick-up, discounts, payments received and the due date. Parents need the provider's name, address and taxpayer ID to claim the child and dependent care credit on IRS Form 2441.</p>
+<p>A daycare invoice template should list the provider's name, address and EIN or SSN, the parent and each child, the care period (week or month), tuition, fees such as registration or late pick-up, discounts, payments received and the due date. Parents need the provider's name, address and taxpayer ID to claim the child and dependent care credit on IRS Form 2441.</p>
 
-<p>Childcare billing is recurring, emotional and tax-sensitive all at once. Parents pay every week or month, they notice every late fee, and in January they all ask for the same tax paperwork. A clear daycare invoice template handles all three. This guide covers tuition billing, fees, sibling discounts, the tax information parents need, and two worked examples. Build yours in the <a href="/invoice-generator?template=sunset">invoice generator with the Sunset template</a>, which has a warm look that suits a childcare setting.</p>
+<p>Childcare billing is recurring, emotional and tax-sensitive all at once. Parents pay every week or month, they notice every late fee, and in January they all ask for the same tax paperwork. A clear daycare invoice template handles all three. This page covers tuition billing, fees, sibling discounts, the tax information parents need, and two worked examples. Build yours in the <a href="/invoice-generator?template=sunset">invoice generator with the Sunset template</a>, which has a warm look that suits a childcare setting.</p>
 
 <h2>What to put on a daycare invoice</h2>
 <table><thead><tr><th>Field</th><th>Example</th><th>Why</th></tr></thead><tbody>
@@ -1391,7 +1391,7 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       "A moving invoice template guide: hourly crew rates, packing materials, binding vs non-binding estimates and FMCSA rules for interstate moves, with examples.",
     category: "industry-invoices",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-start-a-moving-company",
@@ -1443,11 +1443,11 @@ export const INDUSTRY_POSTS_C: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A moving invoice template should show the move date and addresses, the estimate type (binding or non-binding), crew size and hourly rate or weight-based charges, travel time, packing materials by item, specialty charges such as pianos or stairs, valuation coverage, deposits and the balance. For interstate moves, federal FMCSA rules control estimates and how much you can collect at delivery.</p>
+<p>A moving invoice template should show the move date and addresses, the estimate type (binding or non-binding), crew size and hourly rate or weight-based charges, travel time, packing materials by item, specialty charges such as pianos or stairs, valuation coverage, deposits and the balance. For interstate moves, federal FMCSA rules control estimates and how much you can collect at delivery.</p>
 
-<p>Moving invoices cause more complaints than almost any other consumer bill, mostly because the final number differs from the number the customer remembers. A clear moving invoice template that ties back to the estimate prevents most of that. This guide covers local hourly billing, packing materials, binding and non-binding estimates, federal rules for interstate moves, and worked examples. Build yours in the <a href="/invoice-generator?template=slate">invoice generator with the Slate template</a>.</p>
+<p>Moving invoices cause more complaints than almost any other consumer bill, mostly because the final number differs from the number the customer remembers. A clear moving invoice template that ties back to the estimate prevents most of that. This article covers local hourly billing, packing materials, binding and non-binding estimates, federal rules for interstate moves, and worked examples. Build yours in the <a href="/invoice-generator?template=slate">invoice generator with the Slate template</a>.</p>
 
-<h2>What to include on a moving invoice</h2>
+<h2>What a moving invoice should include</h2>
 <ul>
 <li><strong>Your company name, contact details and registration numbers.</strong> Interstate movers need a USDOT number; many states require a state license or permit number for intrastate moves.</li>
 <li><strong>Customer name</strong>, origin and destination addresses, and the move date.</li>

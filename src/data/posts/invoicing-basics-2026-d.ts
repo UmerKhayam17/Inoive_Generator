@@ -8,7 +8,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       "Use a paid invoice template to mark an invoice as paid correctly: what to change, PAID stamp wording, partial payments, records to keep and a worked example.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "paid-stamp-on-invoice",
       "proof-of-income-letter",
@@ -52,13 +52,13 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A paid invoice template is your original invoice updated to show it has been settled: same invoice number, date, items and total, plus the payment date, method and reference, an amount paid equal to the total and a balance due of zero. Add a PAID stamp or watermark only once the full amount has cleared.</p>
+<p>A paid invoice template is your original invoice updated to show it has been settled: same invoice number, date, items and total, plus the payment date, method and reference, an amount paid equal to the total and a balance due of zero. Add a PAID stamp or watermark only once the full amount has cleared.</p>
 
 <p>Customers ask for paid invoices all the time. An accounts team needs one to close a bill, a client wants proof for an expense claim, or a grant funder asks for evidence that a supplier was paid. A paid invoice template gives you a consistent way to answer those requests without inventing a new document each time. You can build one in our <a href="/invoice-generator">free invoice generator</a> by reopening the original invoice and filling in the amount paid field.</p>
 
-<p>This guide explains what changes (and what must not change) when you mark an invoice as paid, how a paid invoice differs from a receipt, how to handle deposits and partial payments, what records to keep, and a worked example with real totals.</p>
+<p>This article explains what changes (and what must not change) when you mark an invoice as paid, how a paid invoice differs from a receipt, how to handle deposits and partial payments, what records to keep, and a worked example with real totals.</p>
 
-<h2>What is a paid invoice?</h2>
+<h2>What a paid invoice covers</h2>
 <p>A paid invoice is the same invoice you sent the customer, updated to record that payment has been received in full. It is not a new sale and it is not a new invoice. It simply moves the document from "money owed" to "money received" so that both parties have a record of the settled transaction.</p>
 <p>That distinction matters because an invoice is a request for payment, as explained in our guide to <a href="/blog/what-is-an-invoice">what an invoice is</a>. Once the money arrives, you need some evidence of settlement. You have two choices: issue a separate receipt, or update the invoice itself. A paid invoice template is the second option, and for many freelancers and small businesses it is the simpler one because everything about the sale stays on one page.</p>
 <p>A paid invoice typically shows:</p>
@@ -200,7 +200,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       "Build a labor and materials invoice that clients understand: separate parts and labor lines, markup, sales tax on materials, deposits and a worked example.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "hardware-store-invoice-template",
       "siding-installation-invoice-template",
@@ -244,11 +244,11 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A labor and materials invoice lists the work you did and the parts you supplied as separate lines: labor as hours times a rate or a flat task fee, materials by item, quantity and unit price. Add markup into the material prices, apply sales tax according to your state's rules, subtract any deposit and show the balance due.</p>
+<p>A labor and materials invoice lists the work you did and the parts you supplied as separate lines: labor as hours times a rate or a flat task fee, materials by item, quantity and unit price. Add markup into the material prices, apply sales tax according to your state's rules, subtract any deposit and show the balance due.</p>
 
 <p>If you fix, build or install things, almost every job mixes two kinds of cost: your time and the stuff you bring. A labor and materials invoice (often called a parts and labor invoice in repair trades) shows both clearly so the client can see what they are paying for and you can apply the right tax. You can build one in our <a href="/invoice-generator">free invoice generator</a> with one line per labor task and one line per material.</p>
 
-<p>This guide covers how to structure the invoice, how to price labor and markup materials, how sales tax can differ between labor and materials, how to handle deposits, and a worked example with real arithmetic. For trade-specific layouts, see our guides for <a href="/blog/contractor-invoice-template">contractors</a> and <a href="/blog/handyman-invoice-template">handymen</a>.</p>
+<p>The article below covers how to structure the invoice, how to price labor and markup materials, how sales tax can differ between labor and materials, how to handle deposits, and a worked example with real arithmetic. For trade-specific layouts, see our guides for <a href="/blog/contractor-invoice-template">contractors</a> and <a href="/blog/handyman-invoice-template">handymen</a>.</p>
 
 <h2>What is a labor and materials invoice?</h2>
 <p>A labor and materials invoice is a bill for a job where you supply both work and goods. It differs from a pure service invoice (time only) and a pure sales invoice (goods only) because it has two distinct sections that may be priced, taxed and disputed differently.</p>
@@ -372,7 +372,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       "Use this payment request template to ask for money before or after work, see when a request for payment letter beats an invoice, with UK late payment maths.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["proforma-invoice-guide", "deposit-invoice", "overdue-invoice", "late-payment-fees"],
     faqs: [
       {
@@ -409,11 +409,11 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A payment request template asks a customer to pay a set amount by a set date. Use it before work starts (deposits, retainers, materials) or after an invoice is overdue (a request for payment letter). It should state who is paying whom, what the money covers, the amount, due date, how to pay and the invoice or quote it relates to.</p>
+<p>A payment request template asks a customer to pay a set amount by a set date. Use it before work starts (deposits, retainers, materials) or after an invoice is overdue (a request for payment letter). It should state who is paying whom, what the money covers, the amount, due date, how to pay and the invoice or quote it relates to.</p>
 
 <p>Not every request for money is an invoice. Sometimes you need cash before you can start, such as a deposit to secure a booking or to buy materials. Sometimes an invoice already exists and you need a firmer nudge to get it paid. A payment request template covers both situations, and choosing the right format keeps your records clean and your customer clear about what they owe. You can produce both kinds of document in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<p>This guide explains the difference between a payment request, a request for payment letter and an invoice, gives templates for each, shows UK late payment interest worked out with real numbers and lists the mistakes that slow payment down.</p>
+<p>This article explains the difference between a payment request, a request for payment letter and an invoice, gives templates for each, shows UK late payment interest worked out with real numbers and lists the mistakes that slow payment down.</p>
 
 <h2>What is a payment request template?</h2>
 <p>A payment request template is a reusable format for asking a customer to pay. It comes in two broad types:</p>
@@ -543,7 +543,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       "Use this delivery note template to record what was shipped and received, get proof of delivery signed, handle part deliveries and match notes to invoices.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "delivery-receipt-format",
       "packing-slip-vs-invoice",
@@ -586,11 +586,11 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A delivery note template lists the goods in a shipment, with item descriptions, codes and quantities, the order number, delivery address and date, but usually no prices. The customer checks the goods against it and signs a copy, which becomes your proof of delivery. You then issue an invoice for what was actually delivered.</p>
+<p>A delivery note template lists the goods in a shipment, with item descriptions, codes and quantities, the order number, delivery address and date, but usually no prices. The customer checks the goods against it and signs a copy, which becomes your proof of delivery. You then issue an invoice for what was actually delivered.</p>
 
 <p>If you ship goods to business customers, a delivery note is the document that settles "did it arrive?" before anyone argues about "how much do I owe?". It travels with the goods, gets signed by the receiver and comes back to you as proof that the order was fulfilled. Your invoice, which you can build in our <a href="/invoice-generator">free invoice generator</a>, then bills exactly what the delivery note confirms.</p>
 
-<p>This guide explains what a delivery note template should include, how it differs from an invoice and a packing slip, how proof of delivery works, how to handle part deliveries, and a worked example matching a delivery note to an invoice. If you ship within India under GST, the rules for a <a href="/blog/delivery-challan-format">delivery challan</a> apply instead.</p>
+<p>This article explains what a delivery note template should include, how it differs from an invoice and a packing slip, how proof of delivery works, how to handle part deliveries, and a worked example matching a delivery note to an invoice. If you ship within India under GST, the rules for a <a href="/blog/delivery-challan-format">delivery challan</a> apply instead.</p>
 
 <h2>What is a delivery note?</h2>
 <p>A delivery note (sometimes called a delivery docket, goods delivery note or dispatch note) is a document that accompanies goods to the customer. It lists what is in the delivery so the receiver can check it on arrival. Most delivery notes are produced in at least two copies: one stays with the customer and one is signed and returned to the supplier.</p>
@@ -715,7 +715,7 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       "Learn how a freight invoice works, what each charge means, how to audit freight bills for accessorial errors and how to dispute or issue one, with an example.",
     category: "invoicing-basics",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "logistics-invoice-template",
       "freight-broker-invoice-template",
@@ -759,9 +759,9 @@ export const INVOICING_BASICS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A freight invoice (or freight bill) is the carrier's or forwarder's bill for moving goods. It lists the shipment references, weight and class, base linehaul rate, discounts, fuel surcharge and accessorial charges. Before paying, audit it against your quote, the bill of lading and proof of delivery, and dispute any charge that does not match in writing.</p>
+<p>A freight invoice (or freight bill) is the carrier's or forwarder's bill for moving goods. It lists the shipment references, weight and class, base linehaul rate, discounts, fuel surcharge and accessorial charges. Before paying, audit it against your quote, the bill of lading and proof of delivery, and dispute any charge that does not match in writing.</p>
 
-<p>Freight costs are one of the easiest places for a small business to overpay without noticing. A typical freight invoice packs a dozen numbers into a small space: tariff charges, discounts, surcharges, weights, classes and fees with abbreviations nobody explains. This guide is written mainly for the business paying the freight invoice, whether you are a manufacturer, wholesaler or online seller. If you are an owner-operator or small carrier sending bills, our <a href="/blog/trucking-invoice-template">trucking invoice template</a> covers rate confirmations and broker paperwork, and you can create the invoice itself in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Freight costs are one of the easiest places for a small business to overpay without noticing. A typical freight invoice packs a dozen numbers into a small space: tariff charges, discounts, surcharges, weights, classes and fees with abbreviations nobody explains. This article is written mainly for the business paying the freight invoice, whether you are a manufacturer, wholesaler or online seller. If you are an owner-operator or small carrier sending bills, our <a href="/blog/trucking-invoice-template">trucking invoice template</a> covers rate confirmations and broker paperwork, and you can create the invoice itself in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p>Below you will find what each part of a freight bill means, the common accessorial charges, a step-by-step freight audit, a worked example of catching an error, the federal rules on payment periods, and how to dispute a bill.</p>
 

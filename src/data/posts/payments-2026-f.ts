@@ -8,7 +8,7 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       "PayPal goods and services vs friends and family explained: fees, buyer and seller protection, business account rules and which option to use when you get paid.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "paypal-business-vs-personal-account",
       "paypal-fees",
@@ -51,9 +51,9 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In the PayPal goods and services vs friends and family choice, use goods and services whenever money is paying for work or products. The seller pays a fee (2.99% for a standard goods and services payment in the US as of 2026), but eligible payments get PayPal protection. Friends and family is free from a bank or balance, but it is meant for personal transfers and has no Purchase Protection.</p>
+<p>In the PayPal goods and services vs friends and family choice, use goods and services whenever money is paying for work or products. The seller pays a fee (2.99% for a standard goods and services payment in the US as of 2026), but eligible payments get PayPal protection. Friends and family is free from a bank or balance, but it is meant for personal transfers and has no Purchase Protection.</p>
 
-<p>If you are a freelancer or small business owner, the PayPal goods and services vs friends and family question is really about three things: who pays the fee, who is protected if something goes wrong, and whether your records will hold up at tax time. This guide covers all three, with current fee figures, a worked example and a clear rule for when each option fits. If you prefer to bill with a proper document first, you can create one in our <a href="/invoice-generator">free invoice generator</a> and add your PayPal payment link to it.</p>
+<p>If you are a freelancer or small business owner, the PayPal goods and services vs friends and family question is really about three things: who pays the fee, who is protected if something goes wrong, and whether your records will hold up at tax time. This article covers all three, with current fee figures, a worked example and a clear rule for when each option fits. If you prefer to bill with a proper document first, you can create one in our <a href="/invoice-generator">free invoice generator</a> and add your PayPal payment link to it.</p>
 
 <h2>Goods and Services vs Friends and Family at a Glance</h2>
 
@@ -187,7 +187,7 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       "Stripe fees in 2026 explained: 2.9% + 30¢ card rate, Stripe Invoicing fee, international card fee, ACH, disputes and payouts, with a worked invoice example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-create-invoice-in-xero",
       "credit-card-processing-fees",
@@ -235,9 +235,9 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Stripe fees in the US as of 2026 start at 2.9% + 30¢ per successful domestic card payment. International cards add 1.5%, currency conversion adds 1%, and Stripe Invoicing adds 0.4% per paid invoice (Starter). ACH Direct Debit costs 0.8% capped at $5. Disputes cost $15, and Instant Payouts cost 1.5%.</p>
+<p>Stripe fees in the US as of 2026 start at 2.9% + 30¢ per successful domestic card payment. International cards add 1.5%, currency conversion adds 1%, and Stripe Invoicing adds 0.4% per paid invoice (Starter). ACH Direct Debit costs 0.8% capped at $5. Disputes cost $15, and Instant Payouts cost 1.5%.</p>
 
-<p>Stripe fees are simple on the surface, but the real cost of a payment depends on how the client pays, where their card was issued and whether you send the bill through Stripe Invoicing. This guide breaks down every Stripe fee a small business or freelancer is likely to meet, shows a worked example with real arithmetic, and explains how to keep the total down. If you want to bill first and collect through Stripe afterwards, you can build the invoice in our <a href="/invoice-generator">free invoice generator</a> and add your payment link.</p>
+<p>Stripe fees are simple on the surface, but the real cost of a payment depends on how the client pays, where their card was issued and whether you send the bill through Stripe Invoicing. What follows breaks down every Stripe fee a small business or freelancer is likely to meet, shows a worked example with real arithmetic, and explains how to keep the total down. If you want to bill first and collect through Stripe afterwards, you can build the invoice in our <a href="/invoice-generator">free invoice generator</a> and add your payment link.</p>
 
 <h2>Stripe Fees at a Glance (US, 2026)</h2>
 
@@ -389,7 +389,7 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       "Venmo business account fees for 2026: the 1.9% + 10¢ seller fee, Tap to Pay, instant transfers, refunds and 1099-K rules, with a worked monthly example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "zelle-vs-venmo",
@@ -434,9 +434,9 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Venmo business account fees in 2026 are 1.9% + $0.10 per payment received through a business profile, 2.29% plus roughly 10 cents for Tap to Pay, and 1.75% (min $0.25, max $25) for instant transfers to your bank. There is no setup or monthly fee, standard bank transfers are free, and Venmo does not refund seller fees on refunds.</p>
+<p>Venmo business account fees in 2026 are 1.9% + $0.10 per payment received through a business profile, 2.29% plus roughly 10 cents for Tap to Pay, and 1.75% (min $0.25, max $25) for instant transfers to your bank. There is no setup or monthly fee, standard bank transfers are free, and Venmo does not refund seller fees on refunds.</p>
 
-<p>Venmo is one of the most familiar payment apps in the United States, which makes it a natural way for small businesses, side hustles and freelancers to get paid. But Venmo business account fees work differently from personal payments. This guide explains every fee on a Venmo business profile, compares it with other options, and walks through a worked monthly example. If you bill clients before they pay, create the bill in our <a href="/invoice-generator">free invoice generator</a> and add your Venmo handle or QR code to it.</p>
+<p>Venmo is one of the most familiar payment apps in the United States, which makes it a natural way for small businesses, side hustles and freelancers to get paid. But Venmo business account fees work differently from personal payments. What follows explains every fee on a Venmo business profile, compares it with other options, and walks through a worked monthly example. If you bill clients before they pay, create the bill in our <a href="/invoice-generator">free invoice generator</a> and add your Venmo handle or QR code to it.</p>
 
 <h2>Venmo Business Account Fees at a Glance</h2>
 
@@ -587,7 +587,7 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       "How long does a wire transfer take? Domestic US wires usually arrive the same business day; international wires take 1-5 business days. Cutoffs and delays.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "ach-vs-wire-transfer",
       "cross-border-payment-fees",
@@ -633,9 +633,9 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How long does a wire transfer take? A domestic US wire usually arrives the same business day, often within hours, if your bank sends it before its cutoff. An international wire typically takes one to five business days. Wires do not move on US weekends or federal holidays, so a wire requested on Friday evening normally lands on Monday.</p>
+<p>How long does a wire transfer take? A domestic US wire usually arrives the same business day, often within hours, if your bank sends it before its cutoff. An international wire typically takes one to five business days. Wires do not move on US weekends or federal holidays, so a wire requested on Friday evening normally lands on Monday.</p>
 
-<p>Wire transfers are the standard way to move large or urgent payments, from a client settling a big invoice to a deposit on equipment. Knowing how long a wire transfer takes helps you set realistic due dates, avoid awkward "it's on its way" conversations, and plan cash flow. This guide explains domestic and international wire timing, cutoff times, what causes delays and how to make sure the wire you are owed arrives quickly. If you are about to bill a client by wire, start with a clear invoice from our <a href="/invoice-generator">free invoice generator</a> that includes complete bank details.</p>
+<p>Wire transfers are the standard way to move large or urgent payments, from a client settling a big invoice to a deposit on equipment. Knowing how long a wire transfer takes helps you set realistic due dates, avoid awkward "it's on its way" conversations, and plan cash flow. This article explains domestic and international wire timing, cutoff times, what causes delays and how to make sure the wire you are owed arrives quickly. If you are about to bill a client by wire, start with a clear invoice from our <a href="/invoice-generator">free invoice generator</a> that includes complete bank details.</p>
 
 <h2>Wire Transfer Times at a Glance</h2>
 
@@ -774,7 +774,7 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       "What is a voided check? Learn how to void a check safely for direct deposit or vendor setup, what details it shares, and alternatives if you have no checkbook.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-set-up-direct-deposit",
@@ -819,9 +819,9 @@ export const PAYMENTS_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> What is a voided check? It is a blank check with VOID written across the front so it can never be cashed, used only to share your bank's routing number and your account number. Employers use a voided check to set up direct deposit, and clients use one for vendor setup when they pay you by ACH.</p>
+<p>What is a voided check? It is a blank check with VOID written across the front so it can never be cashed, used only to share your bank's routing number and your account number. Employers use a voided check to set up direct deposit, and clients use one for vendor setup when they pay you by ACH.</p>
 
-<p>If a new client, employer or payroll provider has asked for a voided check, they want a reliable copy of your bank details, not a payment. This guide explains what a voided check is, how to void one safely, what information it shares, how it is used for direct deposit and vendor setup, and what to do if you do not have a checkbook. If you are setting up to get paid by bank transfer, pair your bank details with a clear invoice from our <a href="/invoice-generator">free invoice generator</a> so clients have everything in one place.</p>
+<p>If a new client, employer or payroll provider has asked for a voided check, they want a reliable copy of your bank details, not a payment. The article below explains what a voided check is, how to void one safely, what information it shares, how it is used for direct deposit and vendor setup, and what to do if you do not have a checkbook. If you are setting up to get paid by bank transfer, pair your bank details with a clear invoice from our <a href="/invoice-generator">free invoice generator</a> so clients have everything in one place.</p>
 
 <h2>What a Voided Check Is (and Is Not)</h2>
 

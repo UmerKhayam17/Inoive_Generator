@@ -8,7 +8,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
       "Delivery order format explained: the seller's release order to a warehouse and the shipping line DO for import cargo, with fields, a filled example and steps.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["gate-pass-format", "delivery-note-template", "sales-order-template"],
     faqs: [
       {
@@ -35,7 +35,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>A delivery order format tells someone who holds your goods to hand them over to a named person. It shows up in two places: a seller's order instructing its warehouse to release stock to a customer, and a shipping line's DO that lets an importer collect cargo from the port. Both need the same core details: who releases, who collects, exactly what, against which reference, and until when the order is valid.</p>
 
-<p>This guide covers both types, lists the fields you need, gives a filled-in sample for each, and explains how the delivery order fits with sales orders, gate passes, delivery notes and invoices.</p>
+<p>The article below covers both types, lists the fields you need, gives a filled-in sample for each, and explains how the delivery order fits with sales orders, gate passes, delivery notes and invoices.</p>
 
 <h2>What is a delivery order?</h2>
 <p>A delivery order (DO) is a release instruction. The person who controls the goods (a warehouse keeper, depot or carrier) will not hand them over on someone's word alone; they need a signed, numbered document from the owner or the party with the right to release. The DO is that document.</p>
@@ -149,7 +149,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Close it.</strong> When goods are released, file the signed copy and update your stock records.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>No expiry date</strong>, leaving open release authority on old paperwork.</li>
 <li><strong>Quantities in the wrong unit</strong>, such as cartons instead of pieces.</li>
@@ -167,7 +167,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
       "Goods return note format for sending goods back to a supplier or accepting a customer return: fields, a filled example, debit/credit note links and common errors.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["goods-received-note", "debit-note-vs-credit-note", "refund-invoice"],
     faqs: [
       {
@@ -194,7 +194,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>When six LED panels arrive with cracked diffusers, the panels go back to the supplier with a goods return note, and your accounts team raises a debit note for 176.40. The goods return note format is the paperwork for that physical return: it says what is going back, why, against which invoice, and who handed it over. Without it, a supplier can reasonably say they never got the goods back, and the credit never arrives.</p>
 
-<p>This guide covers the return note in both directions (to suppliers and from customers), the fields to include, a filled example with the tax worked out, and how the note connects to debit notes, credit notes and stock records.</p>
+<p>This article covers the return note in both directions (to suppliers and from customers), the fields to include, a filled example with the tax worked out, and how the note connects to debit notes, credit notes and stock records.</p>
 
 <h2>Two directions, one document</h2>
 <ul>
@@ -301,7 +301,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
 <h3>Food and pharmaceuticals</h3>
 <p>Add batch numbers and expiry dates, and record whether the product can be resold. Returned medicines and chilled food are usually destroyed, not restocked.</p>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Returning without authorisation</strong>, then arguing about restocking fees.</li>
 <li><strong>No reference to the original invoice</strong>, so the supplier cannot raise the credit.</li>
@@ -320,7 +320,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
       "Stock register format with columns for receipts, issues and balance, a worked weighted-average example, Excel setup, GST record notes and stock-count tips.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["goods-received-note", "purchase-register-format", "inventory-management-spreadsheet"],
     faqs: [
@@ -442,7 +442,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
 <p>In India, GST law requires registered persons to maintain accounts of stock of goods. The CGST Rules (Rule 56) describe records such as opening balance, receipt, supply, goods lost, stolen, destroyed, written off or disposed of as gifts or free samples, and the balance of stock; you can read the text in the <a href="https://cbic-gst.gov.in/pdf/24092021-CGST-Rules-2017-Part-A-Rules.pdf" target="_blank" rel="noopener noreferrer">CGST Rules published by CBIC</a>, and check for later amendments. Manufacturers usually also track raw materials, work in progress and finished goods separately.</p>
 <p>Elsewhere, tax authorities generally expect you to support closing stock figures in your accounts. In the US, IRS <a href="https://www.irs.gov/publications/p583" target="_blank" rel="noopener noreferrer">Publication 583</a> covers keeping business records. This section is general information, not tax or legal advice; confirm the requirements that apply to your business.</p>
 
-<h2>Common mistakes</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Posting from supplier invoices instead of GRNs</strong>, so short deliveries inflate stock.</li>
 <li><strong>Using selling price for issues</strong>, which overstates cost of sales.</li>
@@ -461,7 +461,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
       "Purchase register format to record every supplier bill: columns, a GST-style example with CGST, SGST and IGST totals, debit notes, Excel tips and checks.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: ["sales-register-format", "goods-received-note", "purchase-invoice-vs-sales-invoice"],
     faqs: [
@@ -597,7 +597,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
 <h3>US</h3>
 <p>There is no input VAT, so the register focuses on expense category and vendor details. Keep the vendor's tax ID if you may need to issue Form 1099.</p>
 
-<h2>Common mistakes</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Using your own invoice number</strong> instead of the supplier's.</li>
 <li><strong>Entering bills twice</strong>, once from email and once from the paper copy.</li>
@@ -615,7 +615,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
       "Cash book format with single, double and triple column layouts, a daily cash book example with cash and bank balances, contra entries, Excel tips and checks.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cash-receipt-template", "petty-cash-log", "bank-reconciliation"],
     faqs: [
       {
@@ -640,7 +640,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>The cash book is the one record most small businesses can't skip: every time money comes in or goes out, it gets a line. A good cash book format shows receipts on one side, payments on the other, and a balance you can check against the cash drawer and the bank statement. This guide covers the single, double and triple column formats, works through a daily cash book example with real balances, and shows a simpler running-balance version for Excel.</p>
+<p>The cash book is the one record most small businesses can't skip: every time money comes in or goes out, it gets a line. A good cash book format shows receipts on one side, payments on the other, and a balance you can check against the cash drawer and the bank statement. This post covers the single, double and triple column formats, works through a daily cash book example with real balances, and shows a simpler running-balance version for Excel.</p>
 
 <h2>What is a cash book?</h2>
 <p>A cash book is a chronological record of cash and bank transactions. In double-entry terms it is unusual: it is both the book where transactions are first recorded and the ledger account for cash and bank, so its closing balance is the figure that goes on the balance sheet. If <a href="/blog/double-entry-bookkeeping">double-entry bookkeeping</a> is new to you, the rule for the cash book is simple: money in is a debit, money out is a credit.</p>
@@ -751,7 +751,7 @@ export const ORDERS_RECORDS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Post to the ledgers.</strong> Customer receipts go to customer accounts, supplier payments to supplier accounts, and expenses to expense accounts.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Recording bank receipts in the cash column</strong>, which makes the drawer look short.</li>
 <li><strong>Missing contra entries</strong>, so cash withdrawn appears out of nowhere.</li>

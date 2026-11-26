@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       "Free podcast editing invoice template: bill per episode or per hour, add show notes and revisions, and see a worked example with real line items and totals.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "video-editing-invoice-template",
       "freelance-invoice-template",
@@ -49,11 +49,11 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A podcast editing invoice template is a ready-made invoice for audio editors that lists each episode edited, the pricing basis (per episode, per hour or per finished minute), extras such as show notes, transcripts and revisions, and the total due with payment terms. It helps shows understand what they paid for and helps you get paid on time.</p>
+<p>A podcast editing invoice template is a ready-made invoice for audio editors that lists each episode edited, the pricing basis (per episode, per hour or per finished minute), extras such as show notes, transcripts and revisions, and the total due with payment terms. It helps shows understand what they paid for and helps you get paid on time.</p>
 
-<p>Podcast editing looks simple from the outside: a client sends raw audio, you send back a clean episode. In practice, one episode can involve noise reduction, removing filler words, leveling multiple guests, adding intro and outro music, writing show notes and handling a round of changes. If your invoice only says "Podcast editing, $150," you invite questions and scope creep. This guide shows what a good podcast editing invoice includes, how to price the common services, a full worked example and the mistakes that slow payment.</p>
+<p>Podcast editing looks simple from the outside: a client sends raw audio, you send back a clean episode. In practice, one episode can involve noise reduction, removing filler words, leveling multiple guests, adding intro and outro music, writing show notes and handling a round of changes. If your invoice only says "Podcast editing, $150," you invite questions and scope creep. This article shows what a good podcast editing invoice includes, how to price the common services, a full worked example and the mistakes that slow payment.</p>
 
-<h2>What is a podcast editing invoice?</h2>
+<h2>How a podcast editing invoice works</h2>
 <p>A podcast editing invoice is a bill from an audio editor or production service to a podcast host, brand or agency. Like any <a href="/blog/freelance-invoice-template">freelance invoice template</a>, it is a request for payment that also serves as a record for both parties' bookkeeping. What makes it specific to podcasting is the detail: episode numbers, raw and finished runtime, the editing level and any add-ons.</p>
 <p>Podcast editors typically bill in one of three ways:</p>
 <ul>
@@ -128,7 +128,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <h3>How to handle a launch package</h3>
 <p>A new show often needs a trailer, three to five launch episodes, intro music licensing and artwork coordination. Treat this as a project: take a deposit, bill the balance on delivery, and keep music licensing fees as a separate pass-through line so the client sees what went to the music library. Our guide to <a href="/blog/deposit-invoice">deposit invoices</a> shows how to credit the upfront payment on the final bill.</p>
 
-<h2>Common podcast editing invoice mistakes</h2>
+<h2>Where podcast editing invoices go wrong</h2>
 <ul>
 <li><strong>Vague descriptions.</strong> "Editing services" tells the client nothing. Name the episode and the service level.</li>
 <li><strong>No raw audio limit.</strong> Without a cap, a 2-hour unplanned recording costs you double the time for the same fee.</li>
@@ -164,7 +164,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       "Voice over invoice template for session fees, usage and licensing, and buyouts. See what to include, a worked example with totals and mistakes to avoid.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "recording-studio-invoice-template",
       "voice-over-rates",
@@ -206,9 +206,9 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A voice over invoice template is an invoice built for voice actors that separates the session fee (recording time and performance) from usage or licensing fees (where, how long and in which media the recording can be used), lists any buyout, pickups, studio time and editing, and states the total and payment terms. Clear usage terms protect your future income.</p>
+<p>A voice over invoice template is an invoice built for voice actors that separates the session fee (recording time and performance) from usage or licensing fees (where, how long and in which media the recording can be used), lists any buyout, pickups, studio time and editing, and states the total and payment terms. Clear usage terms protect your future income.</p>
 
-<p>Voice over pricing is different from most freelance work because the same 30 seconds of audio can be worth $250 for an internal training video or many times more for a national TV campaign. The difference is usage. Your invoice should make it obvious what the client bought and for how long, so renewals and expansions are easy to bill later. This guide explains the fields, the main pricing structures, a full example invoice and the errors that cost voice talent money.</p>
+<p>Voice over pricing is different from most freelance work because the same 30 seconds of audio can be worth $250 for an internal training video or many times more for a national TV campaign. The difference is usage. Your invoice should make it obvious what the client bought and for how long, so renewals and expansions are easy to bill later. This post explains the fields, the main pricing structures, a full example invoice and the errors that cost voice talent money.</p>
 
 <h2>What is a voice over invoice?</h2>
 <p>A voice over invoice is a payment request from a voice actor or voice production service to a client such as an ad agency, production company, e-learning developer or small business. It works like any <a href="/blog/independent-contractor-invoice">independent contractor invoice</a>, but it also records the license you granted. That second job is why vague invoices are risky: if the invoice and quote do not state the usage, it is harder to prove a client went beyond what they paid for.</p>
@@ -279,7 +279,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <h3>What to write in the invoice email</h3>
 <p>Keep the covering email short: the project name, the files delivered, the total, the due date and the PO number. For example: "Hi Dana, attached is invoice VO-2026-052 for the Fall Sale online spot and the website explainer, total $1,325, due Nov 28 under PO 4471. Usage details are in the notes. Thanks for the session!" Agencies forward invoices to accounts payable, so a clear subject line such as "Invoice VO-2026-052, PO 4471, Fall Sale VO" helps it reach the right person.</p>
 
-<h2>Common voice over invoice mistakes</h2>
+<h2>Voice over invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Leaving usage off the invoice.</strong> If the license is only in an email thread, it is easy to lose. Put it on the invoice too.</li>
 <li><strong>Using "buyout" without defining it.</strong> Always state media, territory and term, even for buyouts.</li>
@@ -292,7 +292,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <h2>Taxes and paperwork for freelance voice actors</h2>
 <p>Non-union freelance voice actors in the US are usually independent contractors. Clients may ask for a W-9, and for payments made in 2026 or later a business generally issues a Form 1099-NEC only once it pays you $2,000 or more in the year. You still report all of your income. The <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center">IRS self-employed tax center</a> explains estimated payments, and our guide to <a href="/blog/quarterly-estimated-taxes-freelancers">quarterly estimated taxes for freelancers</a> walks through the dates. This is general information, not tax advice.</p>
 
-<h2>Voice over invoice checklist</h2>
+<h2>Before you send: voice over invoice checks</h2>
 <ul>
 <li>Session and usage on separate lines (or a clearly defined all-in or buyout fee)</li>
 <li>Media, region and start and end dates for every usage line</li>
@@ -313,7 +313,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       "Motion graphics invoice template for animators: bill per second or per project, handle revisions and deposits, and copy a worked example with clear totals.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "video-editing-invoice-template",
       "graphic-design-invoice-template",
@@ -354,11 +354,11 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A motion graphics invoice template is an invoice for animators and motion designers that lists the project stages (script, styleframes, animatic, animation, final delivery), the pricing basis (per project, per second or per hour), revision rounds, deposits already paid and any licensed assets, and ends with a clear balance due and payment terms.</p>
+<p>A motion graphics invoice template is an invoice for animators and motion designers that lists the project stages (script, styleframes, animatic, animation, final delivery), the pricing basis (per project, per second or per hour), revision rounds, deposits already paid and any licensed assets, and ends with a clear balance due and payment terms.</p>
 
-<p>Motion graphics projects run in stages, and money problems usually start when the invoice does not follow those stages. A client approves styleframes, then asks for a new color palette after the animation is rendered, and suddenly a two-week job takes six. A well-built invoice ties every payment to a milestone and every extra to a change. This guide covers what to include, how per-second and project pricing translate to invoice lines, a worked example and mistakes to avoid.</p>
+<p>Motion graphics projects run in stages, and money problems usually start when the invoice does not follow those stages. A client approves styleframes, then asks for a new color palette after the animation is rendered, and suddenly a two-week job takes six. A well-built invoice ties every payment to a milestone and every extra to a change. This post covers what to include, how per-second and project pricing translate to invoice lines, a worked example and mistakes to avoid.</p>
 
-<h2>What is a motion graphics invoice?</h2>
+<h2>How a motion graphics invoice works</h2>
 <p>A motion graphics invoice is a bill from a motion designer, animator or studio to a client for animated video work: explainer videos, logo stings, title sequences, social ads, UI animations or broadcast graphics. It sits between a <a href="/blog/video-editing-invoice-template">video editing invoice</a> and a <a href="/blog/graphic-design-invoice-template">graphic design invoice</a>: it has design deliverables and usage questions like design work, and time-based production like video.</p>
 
 <h2>How to price motion graphics: per second, per project or hourly</h2>
@@ -368,9 +368,9 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <tr><td>Hourly or day rate</td><td>Time billed against a timesheet</td><td>Agency bookings, ongoing edits, unclear scope</td><td>"Motion design, 3 days at $X/day"</td></tr>
 <tr><td>Retainer</td><td>Monthly fee for a set amount of capacity</td><td>Brands needing regular social content</td><td>"October content retainer, up to 20 hrs"</td></tr>
 </tbody></table>
-<p>Complexity drives price more than length: simple kinetic type takes far less time per second than character animation or 3D. Rates vary widely by market and experience, so this guide does not quote a universal rate. Use your own target hourly rate and a time estimate per stage, then convert to a project fee. Our guide on <a href="/blog/value-based-pricing">value-based pricing</a> explains when to price on outcome instead of hours.</p>
+<p>Complexity drives price more than length: simple kinetic type takes far less time per second than character animation or 3D. Rates vary widely by market and experience, so this article does not quote a universal rate. Use your own target hourly rate and a time estimate per stage, then convert to a project fee. Our guide on <a href="/blog/value-based-pricing">value-based pricing</a> explains when to price on outcome instead of hours.</p>
 
-<h2>What to include on a motion graphics invoice template</h2>
+<h2>What to include on a motion graphics invoice</h2>
 <ul>
 <li>Your name or studio, contact info, tax ID if registered, and logo</li>
 <li>Client company, contact, and PO or project code</li>
@@ -429,7 +429,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <p>Rounded up with a small contingency, that becomes the $6,300 fixed fee. Dividing $6,300 by 90 seconds gives an effective rate of $70 per finished second, which is the figure you might quote next time a client asks for per-second pricing on similar work. If the client later asks for 120 seconds, you already know the extra 30 seconds will add roughly a third of the animation hours, so you can price the change order with confidence.</p>
 <p>Keep your estimate spreadsheet after the project. Comparing estimated hours to actual hours across several jobs is the fastest way to find out whether your per-second rates are profitable or whether certain stages, often revisions, are quietly eating your margin.</p>
 
-<h2>Common motion graphics invoice mistakes</h2>
+<h2>Motion graphics invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Invoicing the whole fee at the end.</strong> A cancelled six-week project can leave you with nothing. Use milestones.</li>
 <li><strong>Not pricing aspect ratio versions.</strong> 9:16 and 1:1 cuts are new layouts, not exports. Quote them.</li>
@@ -439,7 +439,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <li><strong>No running balance.</strong> Show deposit and milestone credits so the client can follow the total.</li>
 </ul>
 
-<h2>Motion graphics invoice checklist</h2>
+<h2>Before you send: motion graphics invoice checks</h2>
 <ul>
 <li>Milestone and percentage being billed</li>
 <li>Deliverables with durations and aspect ratios</li>
@@ -461,7 +461,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       "Illustrator invoice template for commissions: bill sketches, finals and usage rights, add a kill fee clause and copy a worked example with realistic totals.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "illustration-pricing",
       "artist-commission-invoice-template",
@@ -502,14 +502,14 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An illustrator invoice template is an invoice built for commissioned illustration that bills by stage (deposit, sketches, final art), lists the usage rights granted (media, territory, duration, exclusivity), includes revision and rush charges, references a kill fee for cancellations, and shows payments already received and the balance due.</p>
+<p>An illustrator invoice template is an invoice built for commissioned illustration that bills by stage (deposit, sketches, final art), lists the usage rights granted (media, territory, duration, exclusivity), includes revision and rush charges, references a kill fee for cancellations, and shows payments already received and the balance due.</p>
 
-<p>Illustration is priced on two things at once: the work and the rights. A spot illustration for a small blog might be a few hundred dollars, while the same drawing used on national packaging can be worth much more. Your invoice is where those rights get recorded. This guide covers what an illustrator invoice should include, how to bill commission stages, a full example with numbers and the mistakes that cost illustrators money.</p>
+<p>Illustration is priced on two things at once: the work and the rights. A spot illustration for a small blog might be a few hundred dollars, while the same drawing used on national packaging can be worth much more. Your invoice is where those rights get recorded. The article below covers what an illustrator invoice should include, how to bill commission stages, a full example with numbers and the mistakes that cost illustrators money.</p>
 
-<h2>What is an illustrator invoice?</h2>
+<h2>What an illustrator invoice covers</h2>
 <p>An illustrator invoice is a payment request from an illustrator to a client such as a publisher, agency, brand, game studio or private individual. It covers the creative work and, crucially, the license to use it. It is similar to a <a href="/blog/graphic-design-invoice-template">graphic design invoice</a>, but illustration jobs lean more on usage rights, staged approvals and kill fees, so those belong on the invoice too. Private commissions for fans and collectors are covered in our <a href="/blog/artist-commission-invoice-template">art commission invoice</a> guide.</p>
 
-<h2>What to include on an illustrator invoice template</h2>
+<h2>What belongs on an illustrator invoice</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Header</td><td>Your name or studio, logo, contact, tax ID if registered</td></tr>
 <tr><td>Client</td><td>Company, art director or contact, billing address, PO or job number</td></tr>
@@ -575,7 +575,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <p>Agencies deserve special attention. Some write "pay when paid" terms into their contracts, meaning they only pay you after their client pays them. Try to replace that with a fixed due date, or at least a long-stop date such as 60 days after delivery. If an invoice does go unpaid, our guide on <a href="/blog/client-not-paying-invoice">what to do when a client is not paying</a> walks through reminders, final notices and small claims options.</p>
 <p>For private commissions from overseas buyers, ask for payment in full before you start or before you ship, and quote in a single currency. Card and platform fees can take a noticeable bite out of small commissions, so decide upfront whether you will absorb them or add a stated processing fee where the law allows.</p>
 
-<h2>Common illustrator invoice mistakes</h2>
+<h2>Where illustrator invoices go wrong</h2>
 <ul>
 <li><strong>No usage statement.</strong> Without it, clients may assume they can use the art anywhere, forever.</li>
 <li><strong>Selling copyright by accident.</strong> Phrases like "all rights" on an invoice can cause disputes. Be specific.</li>
@@ -585,7 +585,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <li><strong>Accepting payment on publication without a long-stop date.</strong> If publication slips, so does your pay.</li>
 </ul>
 
-<h2>Illustrator invoice checklist</h2>
+<h2>Before you send: illustrator invoice checks</h2>
 <ul>
 <li>Each illustration listed with size, format and color</li>
 <li>Stage billed and deposit credited</li>
@@ -605,7 +605,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       "UX design invoice template for discovery, research, wireframes and prototypes. Learn milestone billing, see a worked example and avoid common mistakes.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "web-development-invoice-template",
       "milestone-payments",
@@ -646,11 +646,11 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A UX design invoice template is an invoice for user experience designers that bills by project phase (discovery, research, information architecture, wireframes, prototype, usability testing, handoff), shows the milestone or hours being charged, lists research costs such as participant incentives, credits any deposit and states the balance and payment terms.</p>
+<p>A UX design invoice template is an invoice for user experience designers that bills by project phase (discovery, research, information architecture, wireframes, prototype, usability testing, handoff), shows the milestone or hours being charged, lists research costs such as participant incentives, credits any deposit and states the balance and payment terms.</p>
 
-<p>UX projects have a lot of invisible work. Interviews, synthesis, journey maps and test sessions do not look like "design" to some clients, so an invoice that only says "UX design, $8,000" can trigger questions. A phase-based invoice explains what was done, matches the proposal, and makes payment a routine approval. This guide covers the fields, milestone billing, a worked example and common mistakes.</p>
+<p>UX projects have a lot of invisible work. Interviews, synthesis, journey maps and test sessions do not look like "design" to some clients, so an invoice that only says "UX design, $8,000" can trigger questions. A phase-based invoice explains what was done, matches the proposal, and makes payment a routine approval. This article covers the fields, milestone billing, a worked example and common mistakes.</p>
 
-<h2>What is a UX design invoice?</h2>
+<h2>UX design invoices explained</h2>
 <p>A UX design invoice is a bill from a UX designer, product designer or UX research consultant to a client for work that shapes how users experience a product, app or website. It is closely related to a <a href="/blog/web-development-invoice-template">web development invoice</a>, since the two are often part of the same product build, but UX invoices focus on research and design deliverables rather than code.</p>
 
 <h2>Typical UX project phases and what to bill</h2>
@@ -665,7 +665,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 </tbody></table>
 <p>Naming deliverables on each invoice line connects your bill to something the client can open and review. That is the main reason milestone billing gets paid faster than a lump sum.</p>
 
-<h2>What to include on a UX design invoice template</h2>
+<h2>What belongs on a UX design invoice</h2>
 <ul>
 <li>Your name or studio, contact details, tax ID if registered, logo</li>
 <li>Client company, project owner, billing contact, PO number if required</li>
@@ -726,7 +726,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <h2>What to write in the UX invoice email</h2>
 <p>Product teams approve invoices faster when the email repeats what they already signed off. Keep it to four lines: the milestone name, the approval date, the total and the due date, plus a link to the deliverables. For example: "Hi Priya, attached is invoice UX-2026-009 for milestone 3 (wireframes, approved Oct 23) and change order CO-1, total $4,930, due Nov 13. Wireframes are in the shared Figma project. Milestone 4 is scheduled for Nov 20." If the client uses a vendor portal, upload the PDF there as well and keep a screenshot of the submission.</p>
 
-<h2>Common UX design invoice mistakes</h2>
+<h2>Where UX design invoices go wrong</h2>
 <ul>
 <li><strong>Billing research as "consulting."</strong> Name the interviews, tests and reports so the value is visible.</li>
 <li><strong>Doing extra flows without a change order.</strong> Scope grows quietly in UX; price it before you draw it.</li>
@@ -739,7 +739,7 @@ export const INDUSTRY_POSTS_S: PostDraft[] = [
 <h2>Taxes and records for freelance UX designers</h2>
 <p>Most freelance UX designers in the US work as independent contractors and may receive a Form 1099-NEC from clients who pay $2,000 or more for services in 2026, under the higher threshold that applies to payments made after 2025. Keep every invoice, and set aside money for income and self-employment tax; our guide on <a href="/blog/quarterly-estimated-taxes-freelancers">quarterly estimated taxes</a> explains deadlines, and the <a href="https://www.irs.gov/forms-pubs/about-form-1099-nec">IRS Form 1099-NEC page</a> has the official instructions. This is general information, not tax advice.</p>
 
-<h2>UX design invoice checklist</h2>
+<h2>Before you send: UX design invoice checks</h2>
 <ul>
 <li>Phase or milestone name and percentage</li>
 <li>Deliverables listed and approval date</li>

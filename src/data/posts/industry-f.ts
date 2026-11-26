@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       "Use this hotel invoice template guide to bill room nights, occupancy taxes, incidentals and corporate stays, with folio vs invoice explained and a sample.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "booking-confirmation-template",
       "vacation-rental-invoice-template",
@@ -56,11 +56,11 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A hotel invoice template should list the guest and bill-to party, stay dates, room type, number of nights and nightly rate, then each occupancy or lodging tax and fee on its own line, incidentals by date, deposits and payments received, and the balance due, with the property's tax registration number and a unique invoice number.</p>
+<p>A hotel invoice template should list the guest and bill-to party, stay dates, room type, number of nights and nightly rate, then each occupancy or lodging tax and fee on its own line, incidentals by date, deposits and payments received, and the balance due, with the property's tax registration number and a unique invoice number.</p>
 
 <p>Hotel billing looks simple from the front desk: the guest checks out, the system prints a bill, and the card is charged. Behind that page are several moving parts, including room nights that may carry different rates, taxes set by more than one level of government, restaurant and minibar charges posted from other outlets, and companies that want the bill in their own name. A clear hotel invoice template keeps those parts visible, so guests and corporate accounts payable teams can check the bill without calling you.</p>
 
-<p>This guide explains how a folio relates to an invoice, which charges and taxes belong on a hotel bill, how to handle corporate and direct-billed stays, and what a finished invoice looks like with the arithmetic shown. It is written for small hotels, guest houses, bed and breakfasts, serviced apartments and vacation rental hosts who need a professional invoice without a full property management system.</p>
+<p>This article explains how a folio relates to an invoice, which charges and taxes belong on a hotel bill, how to handle corporate and direct-billed stays, and what a finished invoice looks like with the arithmetic shown. It is written for small hotels, guest houses, bed and breakfasts, serviced apartments and vacation rental hosts who need a professional invoice without a full property management system.</p>
 
 <h2>Folio vs invoice: what a hotel actually issues</h2>
 <p>In hotel accounting, the <strong>folio</strong> is the guest's running account. Every charge is posted to it during the stay: the room and tax each night, a dinner charged to the room, laundry, parking, and any payments or deposits. The folio stays open until check-out, and it can be split, for example a company folio for room and tax and a personal folio for incidentals.</p>
@@ -148,7 +148,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
 </ul>
 <p>To build this in our <a href="/invoice-generator">free invoice generator</a>, enter each line with its quantity and rate, enter the tax lines as their own items because the tool applies one tax rate to the whole invoice, put the deposit in the amount paid field, and download the PDF. A refined layout such as the <a href="/invoice-templates/elegant">elegant invoice template</a> suits hospitality branding. The generator does not handle reservations, folios or outlet postings, so it works best for small properties, guest houses and one-off corporate bills rather than as a replacement for a property management system.</p>
 
-<h2>Common mistakes on hotel invoices</h2>
+<h2>Common hotel invoice mistakes</h2>
 <ul>
 <li><strong>One lump sum for "room and taxes".</strong> Guests and auditors want to see each tax. Bundling them hides errors and can breach local display rules.</li>
 <li><strong>Applying the room tax to everything.</strong> Parking, food and retail often carry different tax treatment.</li>
@@ -171,7 +171,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       "A restaurant bill format guide covering items, GST in India, provincial sales tax in Pakistan and service charge rules, with sample bills and the math shown.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["catering-invoice-template", "gst-invoice-guide", "bill-format"],
     faqs: [
       {
@@ -212,11 +212,11 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A standard restaurant bill format shows the restaurant's name, address and tax number, a bill number, date, time and table, each item with quantity, price and amount, the subtotal, discounts, each tax on its own line, any voluntary service charge or tip, the total and the payment method, plus any fiscal number required.</p>
+<p>A standard restaurant bill format shows the restaurant's name, address and tax number, a bill number, date, time and table, each item with quantity, price and amount, the subtotal, discounts, each tax on its own line, any voluntary service charge or tip, the total and the payment method, plus any fiscal number required.</p>
 
 <p>Restaurant bills are among the most-read documents in business. Every customer checks the total, many check the items, and a growing number check the tax lines and service charge too. Tax authorities read them as well: in India and Pakistan, restaurant bills are a focus of enforcement, and in Pakistan provincial authorities use real-time invoice monitoring to track them. A clear restaurant bill format protects you on both fronts.</p>
 
-<p>This guide covers the fields every bill needs, how GST works on restaurant bills in India, how provincial sales tax works in Pakistan, what the current rules say about service charge, and when a printed invoice from a generator is appropriate instead of a point-of-sale receipt. Tax rates in this guide were checked in October 2026, but they change often, so confirm them before you print.</p>
+<p>The article below covers the fields every bill needs, how GST works on restaurant bills in India, how provincial sales tax works in Pakistan, what the current rules say about service charge, and when a printed invoice from a generator is appropriate instead of a point-of-sale receipt. Tax rates in this article were checked in October 2026, but they change often, so confirm them before you print.</p>
 
 <h2>The standard restaurant bill format</h2>
 <p>Whatever the country, a restaurant bill has three blocks: a header that identifies the business and the transaction, a body that lists what was ordered, and a footer that totals the bill and records payment. The checklist below covers what to include.</p>
@@ -310,7 +310,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       "Build a car rental invoice template that bills daily rates, extra mileage, fuel, add-ons, late returns and deposits, plus a worked example and a checklist.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "limo-service-invoice-template",
       "equipment-rental-invoice-template",
@@ -353,11 +353,11 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A car rental invoice template should show the rental agreement number, vehicle, pickup and return times, odometer and fuel readings, and the daily or weekly rate, then list extra mileage, fuel, add-ons, late return charges and each tax or fee on separate lines, apply any deposit, and finish with the balance due or the refund owed.</p>
+<p>A car rental invoice template should show the rental agreement number, vehicle, pickup and return times, odometer and fuel readings, and the daily or weekly rate, then list extra mileage, fuel, add-ons, late return charges and each tax or fee on separate lines, apply any deposit, and finish with the balance due or the refund owed.</p>
 
 <p>Car rentals generate some of the most disputed invoices in consumer billing. The renter agreed to a daily rate online, then received a final bill with mileage, fuel, an extra driver, an airport fee and a late return charge. Each of those may be perfectly valid, but if the invoice does not show where each number came from, the renter assumes the worst and calls their card issuer.</p>
 
-<p>This guide is for independent rental agencies, car hire operators, peer-to-peer hosts who bill directly, and businesses renting vans or equipment vehicles. It covers the pricing structures used in car rental, how to present each charge, how deposits and damage should be handled, and a worked car rental invoice template with every calculation shown.</p>
+<p>The article below is for independent rental agencies, car hire operators, peer-to-peer hosts who bill directly, and businesses renting vans or equipment vehicles. It covers the pricing structures used in car rental, how to present each charge, how deposits and damage should be handled, and a worked car rental invoice template with every calculation shown.</p>
 
 <h2>What makes a car rental invoice different</h2>
 <p>Most service invoices list work done. A rental invoice reconciles a contract: the rental agreement signed at pickup sets the rate, the mileage allowance, the fuel policy and the return time, and the invoice compares that agreement with what actually happened. The key evidence is recorded at the counter:</p>
@@ -442,7 +442,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
 <h2>Business rentals and long-term hire</h2>
 <p>Companies renting vans, trucks or pool cars by the month expect invoices that fit their approval process. Quote their PO number, invoice per vehicle or per month as agreed, and attach the mileage log. For long-term hire, a monthly invoice with the period dates, vehicle and monthly rate is simpler than daily lines. If a business customer pays late, your terms should state any late fee in advance; our guide to <a href="/blog/late-payment-fees">late payment fees</a> explains how to set and show them. For businesses that move goods rather than rent vehicles, the <a href="/blog/moving-company-invoice-template">moving company invoice template</a> covers labor and truck time instead.</p>
 
-<h2>Common mistakes on car rental invoices</h2>
+<h2>Where car rental invoices go wrong</h2>
 <ul>
 <li><strong>Missing odometer readings.</strong> A mileage charge without the readings and allowance looks arbitrary.</li>
 <li><strong>Fuel charged without a recorded level.</strong> If pickup fuel was not recorded, the refueling charge is hard to defend.</li>
@@ -462,7 +462,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       "Use this dog walking invoice template guide to bill walks, extra dogs, pet sitting visits, packages and holiday rates, with a sample monthly invoice.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "babysitting-rates",
       "recurring-invoices-guide",
@@ -504,11 +504,11 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A dog walking invoice template lists each pet, the service period, every walk or visit type with its duration, quantity and rate, add-ons such as extra dogs or medication, holiday surcharges, package credits or discounts, payments received and the balance due, plus your payment methods and cancellation policy. Bill regular clients weekly or monthly.</p>
+<p>A dog walking invoice template lists each pet, the service period, every walk or visit type with its duration, quantity and rate, add-ons such as extra dogs or medication, holiday surcharges, package credits or discounts, payments received and the balance due, plus your payment methods and cancellation policy. Bill regular clients weekly or monthly.</p>
 
 <p>Dog walking is a business of small, frequent transactions. A single client might book twenty walks a month, a couple of drop-in visits and a weekend of pet sitting, and each of those comes with its own rate. If your invoice says "October services, $786", the client has to trust you. If it lists every service type with the count and the rate, they can check it against their own calendar in a minute, and they pay faster.</p>
 
-<p>This guide is for independent dog walkers, pet sitters and small pet care businesses. It covers the services and pricing structures most walkers use, how to show packages and extras, how to handle cancellations and payments, and a worked monthly dog walking invoice template with the arithmetic shown.</p>
+<p>The article below is for independent dog walkers, pet sitters and small pet care businesses. It covers the services and pricing structures most walkers use, how to show packages and extras, how to handle cancellations and payments, and a worked monthly dog walking invoice template with the arithmetic shown.</p>
 
 <h2>What to include in a dog walking invoice template</h2>
 <p>Before sending each invoice, check it against this list:</p>
@@ -598,7 +598,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
 <h3>Expenses and records</h3>
 <p>If you buy food, treats or poop bags for a client, or pay a vet on their behalf, list the cost as a separate reimbursable line and keep the receipt. For your own taxes, keep invoices together with mileage logs and receipts for supplies, insurance and training. The IRS <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center" target="_blank" rel="noopener noreferrer">self-employed individuals tax center</a> explains record-keeping and estimated tax for US walkers, and our guide to <a href="/blog/self-employed-tax-deductions">self-employed tax deductions</a> covers common business costs.</p>
 
-<h2>Common mistakes on dog walking invoices</h2>
+<h2>Where dog walking invoices go wrong</h2>
 <ul>
 <li><strong>One lump sum for the month.</strong> Clients cannot reconcile it against their calendar.</li>
 <li><strong>No pet names.</strong> Multi-dog households and shared custody of a pet need to see who was walked.</li>
@@ -618,7 +618,7 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       "School fee voucher format explained: bank, school and student copies, fee heads, due date, late fee, arrears and concessions, with a worked Pakistan example.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["tuition-fee-receipt", "tutoring-invoice-template", "daycare-invoice-template", "delivery-challan-format"],
     faqs: [
       {
@@ -659,11 +659,11 @@ export const INDUSTRY_POSTS_F: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A school fee voucher format has matching bank, school and student copies, each with the school and bank details, a voucher number, student name and class, fee month, fee heads such as tuition, exam and transport, arrears and concessions, the total payable by the due date, a late fee and the total payable after the due date.</p>
+<p>A school fee voucher format has matching bank, school and student copies, each with the school and bank details, a voucher number, student name and class, fee month, fee heads such as tuition, exam and transport, arrears and concessions, the total payable by the due date, a late fee and the total payable after the due date.</p>
 
 <p>In Pakistan and much of South Asia, school fees are still collected through a printed voucher, often called a fee challan, that the parent takes to a bank branch or pays through a banking app. The voucher is a small document doing a big job: it tells the parent what to pay, tells the bank where to credit it, and gives the school a record to match against its accounts. When the format is unclear, payments land against the wrong student, late fees are disputed and the accounts office spends the first week of every month answering calls.</p>
 
-<p>This guide explains the standard school fee voucher format, what each copy is for, which fields to include, how to show late fees, arrears and concessions, and what a complete voucher looks like with the totals worked out. It also covers when a simple school fee invoice is enough, for example at a tuition academy or a small private school.</p>
+<p>This article explains the standard school fee voucher format, what each copy is for, which fields to include, how to show late fees, arrears and concessions, and what a complete voucher looks like with the totals worked out. It also covers when a simple school fee invoice is enough, for example at a tuition academy or a small private school.</p>
 
 <h2>What is a school fee voucher?</h2>
 <p>A school fee voucher is a request for payment covering a period of study, usually a month, a quarter or a term. It works like an invoice, but it is designed around bank deposits rather than direct transfers. The same voucher number appears on every copy, and the bank stamps each one when the payment is received.</p>

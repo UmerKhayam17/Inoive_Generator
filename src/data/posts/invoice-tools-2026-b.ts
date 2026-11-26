@@ -8,7 +8,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
       "Bookkeeping for freelancers made simple: a one-hour setup, the records you need, a sample monthly ledger, a weekly routine, tax set-asides and common mistakes.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "how-to-organize-receipts",
@@ -40,7 +40,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>Bookkeeping for freelancers comes down to four habits: keep business money in its own account, issue numbered invoices, save every receipt, and record each transaction in one place every week. You do not need double-entry accounting or expensive software to start. A business bank account, a simple ledger and a receipts folder can be set up in about an hour and maintained in 20 to 30 minutes a week.</p>
 
-<p>This guide walks through that setup, shows a sample month of freelance books, gives a weekly and monthly routine, and lists the mistakes that cause the most pain at tax time. It is general information, not tax or accounting advice.</p>
+<p>This article walks through that setup, shows a sample month of freelance books, gives a weekly and monthly routine, and lists the mistakes that cause the most pain at tax time. It is general information, not tax or accounting advice.</p>
 
 <h2>Why freelancers need bookkeeping</h2>
 <ul>
@@ -160,7 +160,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
       "Receipt scanning apps compared for 2026: app types, key features, which suits freelancers or teams, whether scanned receipts meet tax rules, and setup tips.",
     category: "comparisons",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-organize-receipts",
       "ai-bookkeeping",
@@ -287,7 +287,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
       "How to organize receipts for taxes: a simple digital system, folders and file names, categories, what each receipt must show, how long to keep them, examples.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "receipt-scanning-apps",
@@ -319,7 +319,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>The easiest way to organize receipts for taxes is to make one simple rule: every receipt gets captured digitally the day you receive it, filed in a folder for the tax year, named with its date, vendor and amount, and recorded in your books. Do that consistently and tax time becomes a matter of filtering and totalling, not emptying envelopes onto the kitchen table.</p>
 
-<p>This guide sets out a complete receipt organization system for freelancers and small businesses, with folder structures, file naming, categories, a monthly routine, retention periods and a worked example. It is general information, not tax advice.</p>
+<p>This article sets out a complete receipt organization system for freelancers and small businesses, with folder structures, file naming, categories, a monthly routine, retention periods and a worked example. It is general information, not tax advice.</p>
 
 <h2>What a receipt needs to show</h2>
 <p>Before organizing receipts, make sure they are worth keeping. A receipt that supports a business expense should show:</p>
@@ -412,7 +412,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
 <li>Store the year's file somewhere dry and labelled with the destruction date.</li>
 </ul>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li>Leaving receipts in wallets, cars and jacket pockets until year-end.</li>
 <li>Relying on bank statements instead of receipts.</li>
@@ -463,7 +463,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
       "Lost receipt? How to get a copy, what counts as alternative evidence for taxes, a missing receipt declaration sample, IRS and HMRC rules, and how to prevent it.",
     category: "business-finance",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "how-to-organize-receipts",
@@ -573,7 +573,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
 </ul>
 <p>Our guides on <a href="/blog/how-to-organize-receipts">how to organize receipts for taxes</a> and the main types of <a href="/blog/receipt-scanning-apps">receipt scanning apps</a> show how to set this up in an afternoon.</p>
 
-<h2>Common mistakes</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li>Inventing round-number estimates with no supporting evidence.</li>
 <li>Claiming VAT back without a valid VAT invoice.</li>
@@ -607,7 +607,7 @@ export const INVOICE_TOOLS_2026_B_POSTS: PostDraft[] = [
       "Rent agreement format with every key clause, a filled-in sample, the 11-month rule, stamp duty and registration basics in India, deposit limits and mistakes.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: [
       "rent-receipt-template",

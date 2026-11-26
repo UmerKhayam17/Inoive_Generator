@@ -8,7 +8,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
       "How to value a small business using SDE multiples, EBITDA, asset and cash flow methods, with a step-by-step worked example and the adjustments buyers make.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["letter-of-intent-template", "ebitda", "profit-and-loss-statement", "balance-sheet-small-business"],
     faqs: [
       {
@@ -50,7 +50,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
     ],
     content: `<p>Here is how to value a small business in short: work out seller's discretionary earnings (SDE), the profit a full-time owner actually gets from the business, multiply it by a figure that reflects risk and growth, then cross-check the answer against asset value and expected cash flow. Finally, adjust for debt, cash and working capital to reach the amount the seller receives.</p>
 
-<p>That is the method brokers, buyers and lenders use for most owner-run businesses with a few million dollars of revenue or less. This guide explains each step, compares the main business valuation methods, and walks through a full numerical example so you can estimate a realistic range for your own company before you speak to a broker or buyer.</p>
+<p>That is the method brokers, buyers and lenders use for most owner-run businesses with a few million dollars of revenue or less. This article explains each step, compares the main business valuation methods, and walks through a full numerical example so you can estimate a realistic range for your own company before you speak to a broker or buyer.</p>
 
 <h2>Why the valuation method matters</h2>
 
@@ -224,7 +224,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
       "SBA loans explained for 2026: 7(a) rate caps and fees, 504 and microloan limits, the new ownership rules, eligibility, and a worked repayment example.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-plan-template",
       "invoice-financing-vs-line-of-credit",
@@ -276,7 +276,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
     ],
     content: `<p>SBA loans are business loans made by banks and other approved lenders and partly guaranteed by the US Small Business Administration. The guarantee lowers the lender's risk, so borrowers get longer terms, capped interest rates and smaller down payments. The main programs are 7(a) loans up to $5 million, 504 loans for property and major equipment, and microloans up to $50,000.</p>
 
-<p>This guide covers how each program works, the 7(a) rate caps and fees that apply in late 2026, who qualifies under the tightened 2026 ownership rules, and a worked example of what a loan actually costs. Rules and fees change every fiscal year, so treat the figures here as a starting point and confirm them with an SBA lender or on sba.gov before you apply.</p>
+<p>What follows covers how each program works, the 7(a) rate caps and fees that apply in late 2026, who qualifies under the tightened 2026 ownership rules, and a worked example of what a loan actually costs. Rules and fees change every fiscal year, so treat the figures here as a starting point and confirm them with an SBA lender or on sba.gov before you apply.</p>
 
 <h2>How SBA loans work</h2>
 
@@ -425,7 +425,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
       "Zero-based budgeting explained for small businesses: how it works, a step-by-step process, a worked ZBB example with numbers, and when it is worth the effort.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "budget-vs-actual",
       "small-business-budget",
@@ -468,7 +468,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
     ],
     content: `<p>Zero-based budgeting (ZBB) is a method where every expense starts at zero and must be justified for the coming period, instead of copying last year's budget and adding a percentage. For a small business, that means listing each activity, deciding what it really needs to cost, and funding only what supports your goals. It takes more effort, but it cuts waste quickly.</p>
 
-<p>This guide explains how zero-based budgeting works, how it compares with the traditional approach, a step-by-step process you can follow in a spreadsheet, and a worked ZBB example for a small business with real numbers. If you have never built a budget at all, start with the basics in our <a href="/blog/small-business-budget">small business budget guide</a>, then come back here.</p>
+<p>This article explains how zero-based budgeting works, how it compares with the traditional approach, a step-by-step process you can follow in a spreadsheet, and a worked ZBB example for a small business with real numbers. If you have never built a budget at all, start with the basics in our <a href="/blog/small-business-budget">small business budget guide</a>, then come back here.</p>
 
 <h2>How zero-based budgeting works</h2>
 
@@ -607,7 +607,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
       "Current ratio vs quick ratio explained: both liquidity ratio formulas, the acid-test calculation, worked examples with numbers and what good results look like.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "financial-ratios-small-business",
       "working-capital",
@@ -654,7 +654,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
     ],
     content: `<p>Current ratio vs quick ratio comes down to inventory. The current ratio divides all current assets by current liabilities. The quick ratio, or acid-test ratio, counts only cash, short-term investments and receivables, leaving out inventory and prepaid expenses. Both measure whether you can pay bills due within a year; the quick ratio is the stricter test.</p>
 
-<p>These liquidity ratios are among the first numbers a lender, investor or supplier checks. This guide gives both formulas, works through examples for two very different businesses, explains what good results look like and shows how to improve them. You only need your <a href="/blog/balance-sheet-small-business">balance sheet</a> to calculate them.</p>
+<p>These liquidity ratios are among the first numbers a lender, investor or supplier checks. What follows gives both formulas, works through examples for two very different businesses, explains what good results look like and shows how to improve them. You only need your <a href="/blog/balance-sheet-small-business">balance sheet</a> to calculate them.</p>
 
 <h2>What liquidity ratios measure</h2>
 
@@ -835,7 +835,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
       "Inventory turnover ratio explained: the formula, how to calculate days inventory outstanding, a worked example with numbers, and practical ways to improve it.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["cost-of-goods-sold", "cash-conversion-cycle", "inventory-management-spreadsheet"],
     faqs: [
       {
@@ -877,7 +877,7 @@ export const BUSINESS_FINANCE_2026_C_POSTS: PostDraft[] = [
     ],
     content: `<p>The inventory turnover ratio shows how many times a business sells and replaces its stock in a period. The formula is cost of goods sold divided by average inventory. Divide 365 by the result to get days inventory outstanding (DIO), the average number of days stock sits before it sells. Higher turnover and lower DIO usually mean less cash tied up.</p>
 
-<p>For any business that sells physical products, this is one of the most useful numbers to track. This guide covers the formula, how to calculate DIO, a step-by-step worked example, how to read the results for your industry, and practical ways to improve turnover without running out of stock.</p>
+<p>For any business that sells physical products, this is one of the most useful numbers to track. The article below covers the formula, how to calculate DIO, a step-by-step worked example, how to read the results for your industry, and practical ways to improve turnover without running out of stock.</p>
 
 <h2>The inventory turnover ratio formula</h2>
 

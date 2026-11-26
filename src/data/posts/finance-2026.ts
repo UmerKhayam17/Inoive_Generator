@@ -8,7 +8,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       "AI invoicing explained: which billing and accounts receivable tasks AI can automate in 2026, where it still needs a human, and how to start safely and cheaply.",
     category: "business-finance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "ai-vs-accountant",
       "invoice-ocr-data-extraction",
@@ -59,9 +59,9 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> AI invoicing uses machine learning and language models to take routine work out of billing: reading documents, drafting invoices and emails, matching incoming payments to open invoices, predicting who will pay late and sending automated payment reminders. In 2026 it reliably automates data entry and follow-up. It does not replace human review of tax, pricing, disputes or legal e-invoicing compliance.</p>
+<p>AI invoicing uses machine learning and language models to take routine work out of billing: reading documents, drafting invoices and emails, matching incoming payments to open invoices, predicting who will pay late and sending automated payment reminders. In 2026 it reliably automates data entry and follow-up. It does not replace human review of tax, pricing, disputes or legal e-invoicing compliance.</p>
 
-<p>"AI" now appears on nearly every invoicing and accounting product page, which makes it hard to tell what is genuinely automated and what is a chatbot bolted onto the same software. This guide sorts the tasks AI handles well from the ones that still need you, shows the time arithmetic so you can judge whether it is worth paying for, and gives a safe way to start. If you just need a clean invoice right now, the <a href="/invoice-generator">free invoice generator</a> builds one in your browser with no account.</p>
+<p>"AI" now appears on nearly every invoicing and accounting product page, which makes it hard to tell what is genuinely automated and what is a chatbot bolted onto the same software. What follows sorts the tasks AI handles well from the ones that still need you, shows the time arithmetic so you can judge whether it is worth paying for, and gives a safe way to start. If you just need a clean invoice right now, the <a href="/invoice-generator">free invoice generator</a> builds one in your browser with no account.</p>
 
 <p>A note on scope: we describe categories of features rather than ranking specific AI products, because features and prices change monthly. Always test a tool on your own invoices before relying on it.</p>
 
@@ -157,7 +157,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       "Build a 13-week cash flow forecast: a weekly template, a fully worked example with real arithmetic, how to forecast receipts from invoices, and fixes for gaps.",
     category: "business-finance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-emergency-fund",
       "hiring-your-first-employee",
@@ -210,9 +210,9 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A cash flow forecast predicts how much cash will enter and leave your bank account over a set period, so you can spot shortfalls before they happen. The 13-week version breaks one quarter into weekly columns: opening cash, plus expected receipts, minus expected payments, equals closing cash. Update it every week and act on the lowest balance.</p>
+<p>A cash flow forecast predicts how much cash will enter and leave your bank account over a set period, so you can spot shortfalls before they happen. The 13-week version breaks one quarter into weekly columns: opening cash, plus expected receipts, minus expected payments, equals closing cash. Update it every week and act on the lowest balance.</p>
 
-<p>Most small businesses do not fail because they are unprofitable on paper; they get into trouble because cash arrives later than bills fall due. A weekly cash flow projection makes that timing visible. This guide gives you a 13-week cash flow template, a fully worked example, a method for forecasting receipts from your open invoices, and the levers to pull when the forecast shows a gap. For the wider picture, including tactics for improving cash flow in general, see our <a href="/blog/cash-flow-management">cash flow management guide</a>.</p>
+<p>Most small businesses do not fail because they are unprofitable on paper; they get into trouble because cash arrives later than bills fall due. A weekly cash flow projection makes that timing visible. This page gives you a 13-week cash flow template, a fully worked example, a method for forecasting receipts from your open invoices, and the levers to pull when the forecast shows a gap. For the wider picture, including tactics for improving cash flow in general, see our <a href="/blog/cash-flow-management">cash flow management guide</a>.</p>
 
 <p><em>This article is general information, not financial advice. Use your own figures and consider advice from an accountant for important funding decisions.</em></p>
 
@@ -333,7 +333,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       "Payday Super for Australian employers: super paid with each pay from 1 July 2026, the 7 business day rule, the 12% super guarantee and a checklist.",
     category: "business-finance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Australia",
     related: ["australia-tax-invoice-requirements", "cash-flow-forecast", "bookkeeping-basics"],
     faqs: [
@@ -379,9 +379,9 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Payday Super is the Australian rule, in force from 1 July 2026, that employers must pay employees' super guarantee contributions with each pay rather than quarterly. Contributions must be received by the employee's super fund within 7 business days of payday (20 business days for a new employee's first contribution). The super guarantee rate is 12% of qualifying earnings.</p>
+<p>Payday Super is the Australian rule, in force from 1 July 2026, that employers must pay employees' super guarantee contributions with each pay rather than quarterly. Contributions must be received by the employee's super fund within 7 business days of payday (20 business days for a new employee's first contribution). The super guarantee rate is 12% of qualifying earnings.</p>
 
-<p>For decades, Australian employers could pay super up to 28 days after the end of each quarter. Payday Super ends that. If you run payroll, the change affects your cash flow, your payroll software and the way you treat some contractors. This guide explains what changed, works through the arithmetic for a typical employee, and gives a checklist you can use now. If you also invoice your own customers, the <a href="/blog/australia-tax-invoice-requirements">ATO tax invoice requirements</a> guide covers what your invoices must show.</p>
+<p>For decades, Australian employers could pay super up to 28 days after the end of each quarter. Payday Super ends that. If you run payroll, the change affects your cash flow, your payroll software and the way you treat some contractors. The article below explains what changed, works through the arithmetic for a typical employee, and gives a checklist you can use now. If you also invoice your own customers, the <a href="/blog/australia-tax-invoice-requirements">ATO tax invoice requirements</a> guide covers what your invoices must show.</p>
 
 <p><strong>Important:</strong> This is general information, not tax, legal or financial advice. Payday Super rules and ATO guidance are new and may be refined. Confirm current requirements on the <a href="https://www.ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super" target="_blank" rel="noopener noreferrer">ATO's Payday Super pages</a> or with a registered tax agent.</p>
 
@@ -476,7 +476,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       "Invoice financing vs a business line of credit: how each works, a cost example with real arithmetic, who qualifies and which suits your working capital.",
     category: "business-finance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-line-of-credit",
       "invoice-discounting-vs-factoring",
@@ -528,9 +528,9 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Invoice financing lets you borrow against unpaid invoices, typically receiving a large share of their value upfront and repaying when customers pay. A business line of credit lets you draw cash up to a limit for any purpose and pay interest only on what you use. Invoice financing is easier to qualify for; a line of credit is usually cheaper.</p>
+<p>Invoice financing lets you borrow against unpaid invoices, typically receiving a large share of their value upfront and repaying when customers pay. A business line of credit lets you draw cash up to a limit for any purpose and pay interest only on what you use. Invoice financing is easier to qualify for; a line of credit is usually cheaper.</p>
 
-<p>Both are working capital tools designed to bridge the gap between paying your costs and getting paid by customers. They suit different situations, and their pricing is presented so differently that comparing them takes some arithmetic. This guide explains how each works, puts them side by side with a worked cost example, and helps you decide which fits. If you are weighing the related option of selling invoices outright, see our <a href="/blog/invoice-factoring">invoice factoring guide</a>.</p>
+<p>Both are working capital tools designed to bridge the gap between paying your costs and getting paid by customers. They suit different situations, and their pricing is presented so differently that comparing them takes some arithmetic. This article explains how each works, puts them side by side with a worked cost example, and helps you decide which fits. If you are weighing the related option of selling invoices outright, see our <a href="/blog/invoice-factoring">invoice factoring guide</a>.</p>
 
 <p><em>This article is general information, not financial advice. Rates in the examples are illustrative, not market quotes. Read every agreement in full and consider independent advice before signing.</em></p>
 
@@ -656,7 +656,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       "Bad debt write-off explained: when to write off an unpaid invoice, direct and allowance journal entries, US tax rules and UK VAT bad debt relief.",
     category: "business-finance",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "allowance-for-doubtful-accounts",
@@ -707,9 +707,9 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A bad debt write-off removes an unpaid invoice you no longer expect to collect from accounts receivable and records it as bad debt expense. Small businesses using the direct write-off method debit bad debt expense and credit accounts receivable. The write-off is an accounting entry; it does not cancel the customer's debt, and tax relief has separate rules.</p>
+<p>A bad debt write-off removes an unpaid invoice you no longer expect to collect from accounts receivable and records it as bad debt expense. Small businesses using the direct write-off method debit bad debt expense and credit accounts receivable. The write-off is an accounting entry; it does not cancel the customer's debt, and tax relief has separate rules.</p>
 
-<p>Sooner or later most businesses send an invoice that never gets paid. Leaving it in your receivables overstates your assets and distorts your cash forecast, while writing it off too early can throw away a recoverable debt or a tax claim. This guide covers when to write off an unpaid invoice, the journal entries for both main methods with worked numbers, how the tax side works in the US, UK and Australia, and what to do if the money turns up later.</p>
+<p>Sooner or later most businesses send an invoice that never gets paid. Leaving it in your receivables overstates your assets and distorts your cash forecast, while writing it off too early can throw away a recoverable debt or a tax claim. This article covers when to write off an unpaid invoice, the journal entries for both main methods with worked numbers, how the tax side works in the US, UK and Australia, and what to do if the money turns up later.</p>
 
 <p><strong>Important:</strong> This is general information, not tax, legal or accounting advice. Tax treatment of bad debts depends on your accounting method and jurisdiction. Check the official guidance, such as the <a href="https://www.irs.gov/taxtopics/tc453" target="_blank" rel="noopener noreferrer">IRS Topic 453 on bad debt deductions</a> or <a href="https://www.gov.uk/guidance/relief-from-vat-on-bad-debts-notice-70018" target="_blank" rel="noopener noreferrer">HMRC VAT Notice 700/18</a>, or ask an accountant.</p>
 
@@ -834,7 +834,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       "Zoho Invoice vs Wave compared: free plan limits, payment fees, reminders, bookkeeping and who each suits, with 2026 pricing from the official pricing pages.",
     category: "comparisons",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-create-invoice-in-wave",
       "zoho-books-vs-quickbooks",
@@ -885,7 +885,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In Zoho Invoice vs Wave, choose Zoho Invoice if you want the most complete free invoicing app, with automated reminders, recurring invoices and a client portal, and can live with a 500-invoice yearly cap. Choose Wave if you want free invoicing plus basic bookkeeping in one place and are based in the US or Canada. Both charge for online payments.</p>
+<p>In Zoho Invoice vs Wave, choose Zoho Invoice if you want the most complete free invoicing app, with automated reminders, recurring invoices and a client portal, and can live with a 500-invoice yearly cap. Choose Wave if you want free invoicing plus basic bookkeeping in one place and are based in the US or Canada. Both charge for online payments.</p>
 
 <p>Zoho Invoice and Wave are two of the most widely recommended free invoicing tools, but they are free for different reasons and suit different businesses. This head-to-head compares their free plans, payment fees, reminders, bookkeeping and limits, using each provider's official pricing pages at the time of writing (October 2026). We have not run a hands-on test of either product, and prices and limits change, so confirm on the linked pages. For a wider comparison including other tools, see our roundup of <a href="/blog/best-free-invoicing-software">free invoicing software</a>.</p>
 
@@ -983,7 +983,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       "Xero vs QuickBooks Online compared: 2026 US plan prices, invoice limits, users, invoicing features and which small business accounting software suits you.",
     category: "comparisons",
     date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "xero-vs-zoho-books",
       "how-to-start-a-bookkeeping-business",
@@ -1034,7 +1034,7 @@ export const FINANCE_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> In Xero vs QuickBooks, Xero is usually cheaper for teams because it has no per-user fees, with US plans from $27 a month (capped at 20 invoices). QuickBooks Online has a limited free plan, paid plans from $38 a month, more US accountants who use it, and deeper features on higher tiers. Prices are regular US rates at the time of writing.</p>
+<p>In Xero vs QuickBooks, Xero is usually cheaper for teams because it has no per-user fees, with US plans from $27 a month (capped at 20 invoices). QuickBooks Online has a limited free plan, paid plans from $38 a month, more US accountants who use it, and deeper features on higher tiers. Prices are regular US rates at the time of writing.</p>
 
 <p>Xero and QuickBooks Online are the two best-known cloud accounting platforms for small businesses. Both handle invoicing, bank reconciliation, bills, reports and sales tax, and both connect to hundreds of apps. The differences that matter in practice are price per user, invoice limits on entry plans, regional strength and which one your accountant prefers. This comparison uses the official US pricing pages as of October 2026, not hands-on testing. For a service-business angle, see <a href="/blog/freshbooks-vs-quickbooks">FreshBooks vs QuickBooks</a>.</p>
 

@@ -5,10 +5,10 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
     slug: "pet-grooming-invoice-template",
     title: "Pet Grooming Invoice Template: Groom Prices, Add-Ons, Tips",
     description:
-      "Use this pet grooming invoice template to bill full grooms, baths, dematting and add-ons, with 2026 grooming prices, a dog grooming receipt and an example.",
+      "This pet grooming invoice template helps you bill full grooms, baths, dematting and add-ons, with 2026 grooming prices, a dog grooming receipt and an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "dog-walking-invoice-template",
       "salon-invoice-template",
@@ -54,13 +54,13 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A pet grooming invoice lists your salon or mobile business details, the owner and each pet by name and breed, a unique invoice number and date, every service such as full groom, bath and brush or nail trim, add-ons like dematting or teeth brushing, any discount or tax, the total, deposits paid and the balance due. Paid at pickup, it doubles as the dog grooming receipt.</p>
+<p>A pet grooming invoice lists your salon or mobile business details, the owner and each pet by name and breed, a unique invoice number and date, every service such as full groom, bath and brush or nail trim, add-ons like dematting or teeth brushing, any discount or tax, the total, deposits paid and the balance due. Paid at pickup, it doubles as the dog grooming receipt.</p>
 
 <p>Grooming is a high-volume, low-ticket business. A busy groomer can see eight or more dogs a day, and every one of them comes with slightly different needs: a matted doodle, a nervous terrier that needs extra handling, a cat that needs a sanitary trim. When the bill does not explain those differences, owners query it at the counter. A clear pet grooming invoice, built in a <a href="/invoice-generator">free invoice generator</a>, answers the question before it is asked.</p>
 
-<p>This guide covers what to put on a grooming invoice, typical 2026 grooming prices by dog size, how to bill add-ons, matting and no-shows, a worked example with real arithmetic, tax and tips, and the mistakes that cost groomers money. If you also walk or sit pets, see our guides to the <a href="/blog/dog-walking-invoice-template">dog walking invoice template</a> and the <a href="/blog/pet-sitting-invoice-template">pet sitting invoice template</a>.</p>
+<p>This article covers what to put on a grooming invoice, typical 2026 grooming prices by dog size, how to bill add-ons, matting and no-shows, a worked example with real arithmetic, tax and tips, and the mistakes that cost groomers money. If you also walk or sit pets, see our guides to the <a href="/blog/dog-walking-invoice-template">dog walking invoice template</a> and the <a href="/blog/pet-sitting-invoice-template">pet sitting invoice template</a>.</p>
 
-<h2>What to include on a pet grooming invoice</h2>
+<h2>What belongs on a pet grooming invoice</h2>
 <p>A grooming bill should be readable in the time it takes an owner to clip on a lead. Keep the layout simple and put each pet and service on its own line. Include:</p>
 <ul>
 <li><strong>Your business details:</strong> salon or mobile business name, address, phone, email and logo. Add a business licence number if your city or state requires one.</li>
@@ -159,7 +159,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
 </ol>
 <p>Many groomers rebook at the counter. Putting "Next groom recommended: 6 weeks" in the notes, along with the date you agreed, turns the invoice into a reminder that brings the client back on schedule.</p>
 
-<h2>Common pet grooming invoice mistakes</h2>
+<h2>Where pet grooming invoices go wrong</h2>
 <ul>
 <li><strong>One lump-sum line:</strong> owners cannot see what they paid for, so they question the price.</li>
 <li><strong>Surprise surcharges:</strong> a dematting fee nobody mentioned at drop-off is the fastest way to lose a client.</li>
@@ -170,7 +170,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
 </ul>
 <p>A tidy layout also builds trust. Pick a clean design from our invoice templates, such as the <a href="/invoice-templates/minimal">minimal template</a>, and use it for every client.</p>
 
-<h2>Create your pet grooming invoice</h2>
+<h2>Make your pet grooming invoice now</h2>
 <p>A good pet grooming invoice names every pet, lists each service and add-on, explains any surcharge and shows deposits clearly, so owners pay without argument and rebook with confidence. Build yours in the <a href="/invoice-generator">free invoice generator</a>: add your logo, enter each groom, apply your multi-pet discount, record payment and download the PDF as an invoice or a receipt. Planning to expand into sitting? Read our guide to <a href="/blog/pet-sitting-rates">pet sitting rates</a> next.</p>
 `,
   },
@@ -181,7 +181,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
       "Use this pet sitting invoice template to bill drop-ins, overnight stays, house sitting, holiday rates and extra pets, with a worked example and billing tips.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "dog-walking-invoice-template",
       "deposit-invoice",
@@ -227,13 +227,13 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A pet sitting invoice template shows your details, the client and home address, each pet, the booking dates, and every service as its own line: drop-in visits, overnight stays or house sitting nights, extra-pet and holiday surcharges, medication care and reimbursed supplies. Then show any discount, the total, the deposit already paid and the balance due with a clear due date.</p>
+<p>A pet sitting invoice template shows your details, the client and home address, each pet, the booking dates, and every service as its own line: drop-in visits, overnight stays or house sitting nights, extra-pet and holiday surcharges, medication care and reimbursed supplies. Then show any discount, the total, the deposit already paid and the balance due with a clear due date.</p>
 
 <p>Pet sitting is built on trust. Clients hand you their keys, their home and an animal they treat as family. The invoice is part of that trust: it should show exactly what you did on which days, with no surprises. This pet sitting invoice template guide focuses on multi-day bookings, overnight stays and house sitting. If most of your work is daily walks, our <a href="/blog/dog-walking-invoice-template">dog walking invoice template</a> covers per-walk and package billing in depth. You can build any of these invoices in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p>Below you will find what to include, how to structure overnight and house sitting invoice lines, typical 2026 rates, a full worked example, deposits and cancellations, tax, and the mistakes that cost sitters money.</p>
 
-<h2>What to include on a pet sitting invoice template</h2>
+<h2>What belongs on a pet sitting invoice</h2>
 <ul>
 <li><strong>Your details:</strong> name or business name, phone, email and logo. Add insurance or bonding details if you advertise them.</li>
 <li><strong>Client and service address:</strong> the billing name and the home where the pets live, if different.</li>
@@ -335,10 +335,10 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
     slug: "courier-delivery-invoice-template",
     title: "Courier Invoice Template: Per-Mile, Per-Drop and Rush Fees",
     description:
-      "Use this courier invoice template to bill per-mile and per-drop deliveries, rush and waiting fees, tolls and monthly accounts, with a worked example.",
+      "This courier invoice template helps you bill per-mile and per-drop deliveries, rush and waiting fees, tolls and monthly accounts, with a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "transport-invoice-template",
       "trucking-invoice-template",
@@ -381,13 +381,13 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A courier invoice template lists your details and the client's, an invoice number, the billing period, and every delivery with its date, job reference, route, distance or zone and price. Rush, waiting and after-hours fees go on separate lines, tolls and parking are passed through at cost, and the invoice ends with any discount, tax, the total and your payment terms.</p>
+<p>A courier invoice template lists your details and the client's, an invoice number, the billing period, and every delivery with its date, job reference, route, distance or zone and price. Rush, waiting and after-hours fees go on separate lines, tolls and parking are passed through at cost, and the invoice ends with any discount, tax, the total and your payment terms.</p>
 
 <p>Courier work is high volume and low margin. A busy driver can run dozens of drops a day, and a small dispute on each one quickly adds up. Business clients, from law firms and pharmacies to print shops and caterers, also need to match your bill to their own job numbers. A clear courier invoice template, built in our <a href="/invoice-generator">free invoice generator</a>, solves both problems: every drop is visible, every surcharge has a reason, and the client's accounts team can approve it in minutes.</p>
 
-<p>This guide covers what to include on a delivery service invoice, per-mile and per-drop pricing, surcharges, a worked monthly invoice with real arithmetic, payment terms and the mistakes that cost couriers money. If you haul freight on trailers rather than parcels, see our <a href="/blog/trucking-invoice-template">trucking invoice template</a> instead.</p>
+<p>This article covers what to include on a delivery service invoice, per-mile and per-drop pricing, surcharges, a worked monthly invoice with real arithmetic, payment terms and the mistakes that cost couriers money. If you haul freight on trailers rather than parcels, see our <a href="/blog/trucking-invoice-template">trucking invoice template</a> instead.</p>
 
-<h2>What to include on a courier invoice template</h2>
+<h2>What to include on a courier invoice</h2>
 <ul>
 <li><strong>Your business details:</strong> trading name, address, phone, email, logo and any operating licence or insurance reference your clients ask for.</li>
 <li><strong>Client details:</strong> company name, billing address and the contact or department that approves invoices.</li>
@@ -472,7 +472,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
 <p>Sales tax on delivery depends on the state. Delivery billed as a standalone service is often not taxed, but a delivery charge attached to a taxable sale can be. In VAT countries, courier services are normally taxable once you are registered. Check your tax authority's rules or our overview of <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices in the US</a>. This is general information, not tax advice.</p>
 <p>If you drive for a courier company as a contractor, you invoice that company rather than the end client, often weekly. List each route or drop count, your agreed rate and any fuel or toll reimbursement. Our <a href="/blog/independent-contractor-invoice">independent contractor invoice guide</a> shows the format. Keep fuel, maintenance, insurance and phone records, because those costs, or the standard mileage rate, reduce your taxable profit.</p>
 
-<h2>Common courier invoice mistakes</h2>
+<h2>Courier invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>No job references:</strong> the client cannot match charges to bookings and holds the whole invoice.</li>
 <li><strong>Surcharges with no explanation:</strong> "Extras $120" will be disputed. "Waiting time, job 4471, 4 x 15 min" will not.</li>
@@ -491,10 +491,10 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
     slug: "seo-services-invoice-template",
     title: "SEO Invoice Template: Monthly Retainers, Audits and Add-Ons",
     description:
-      "Use this SEO invoice template to bill monthly retainers, audits, content and links clearly, with 2026 SEO package pricing, a worked example and payment tips.",
+      "With this SEO invoice template you can bill monthly retainers, audits, content and links clearly, with 2026 SEO package pricing, a worked example and payment tips.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "seo-pricing",
       "retainer-invoice",
@@ -541,13 +541,13 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An SEO invoice template shows your business details, the client and website, an invoice number and date, the service period, the monthly SEO retainer or package with a short list of deliverables, any one-off work like audits, extra content or hours as separate lines, pass-through tool costs, any discount or tax, the total and clear payment terms. Bill retainers monthly in advance.</p>
+<p>An SEO invoice template shows your business details, the client and website, an invoice number and date, the service period, the monthly SEO retainer or package with a short list of deliverables, any one-off work like audits, extra content or hours as separate lines, pass-through tool costs, any discount or tax, the total and clear payment terms. Bill retainers monthly in advance.</p>
 
 <p>SEO is slow, ongoing work that clients cannot see happening. Rankings move over months, and much of the effort, from fixing crawl errors to rewriting title tags, is invisible on the live site. That makes the invoice unusually important: it is the monthly proof of what the client is paying for. A clear SEO invoice template, built in our <a href="/invoice-generator">free invoice generator</a>, connects each charge to real deliverables and keeps clients paying through the quiet months before results show.</p>
 
-<p>This guide covers what to include, how to structure SEO retainer billing and monthly SEO packages, typical 2026 prices, a worked example, payment terms, scope control and common mistakes. Agencies that bundle SEO with ads and social should also read our <a href="/blog/marketing-agency-invoice-template">marketing agency invoice template</a>.</p>
+<p>This article covers what to include, how to structure SEO retainer billing and monthly SEO packages, typical 2026 prices, a worked example, payment terms, scope control and common mistakes. Agencies that bundle SEO with ads and social should also read our <a href="/blog/marketing-agency-invoice-template">marketing agency invoice template</a>.</p>
 
-<h2>What to include on an SEO invoice template</h2>
+<h2>What an SEO invoice should include</h2>
 <ul>
 <li><strong>Your details:</strong> business name, address, email, logo and tax ID or VAT number if you have one.</li>
 <li><strong>Client details:</strong> company name, billing contact and the website or domains you work on.</li>
@@ -629,7 +629,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
 <h2>Tax on SEO services</h2>
 <p>In most US states, SEO and other professional digital marketing services are not subject to sales tax, but a handful of states tax some digital or information services, so check where your clients are based. In VAT countries, SEO is a standard-rated service once you are registered, and B2B services to clients in another country often fall under the reverse charge. Use the <a href="/tools/sales-tax-calculator">sales tax calculator</a> if you do need to add tax. This is general information, not tax advice.</p>
 
-<h2>Common SEO invoice mistakes</h2>
+<h2>SEO billing errors that delay payment</h2>
 <ul>
 <li><strong>A bare "SEO services" line:</strong> clients cannot see what they bought and start questioning the retainer.</li>
 <li><strong>Unapproved extras:</strong> billing for work the client did not agree to damages trust fast.</li>
@@ -640,7 +640,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
 </ul>
 <p>Digital clients notice design. A clean layout such as the <a href="/invoice-templates/modern">modern template</a> or the agency design fits SEO work well.</p>
 
-<h2>Create your SEO invoice</h2>
+<h2>Build your SEO invoice in minutes</h2>
 <p>A strong SEO invoice template turns invisible work into a clear monthly record: the package, the deliverables, approved extras and pass-through costs, all on one page with firm payment terms. Create your next SEO retainer invoice in the <a href="/invoice-generator">free invoice generator</a> and send it with your monthly report. If you also sell social or video work, compare our guides to <a href="/blog/social-media-management-pricing">social media management pricing</a> and the <a href="/blog/video-editing-invoice-template">video editing invoice template</a>. When your invoice looks right, download it as a PDF and send it straight to your client.</p>
 `,
   },
@@ -651,7 +651,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
       "Use this video editing invoice template to bill edits, revision rounds, color grading, captions and rush fees, with video editor rates and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-a-freelance-video-editor",
       "videographer-invoice-template",
@@ -698,13 +698,13 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A video editing invoice lists your details and the client's, an invoice number, the project and deliverables, and the editing fee, whether hourly, per project or per finished minute. Extra revision rounds, color grading, sound mix, captions and rush fees go on separate lines, licensed music or stock footage is billed at cost, and the invoice ends with the deposit paid and the balance due.</p>
+<p>A video editing invoice lists your details and the client's, an invoice number, the project and deliverables, and the editing fee, whether hourly, per project or per finished minute. Extra revision rounds, color grading, sound mix, captions and rush fees go on separate lines, licensed music or stock footage is billed at cost, and the invoice ends with the deposit paid and the balance due.</p>
 
 <p>Editing is where a video takes shape, and it is also where projects drift. A client sends more footage than expected, asks for a "quick change" after the final cut, or needs a vertical version for social media. Without a clear invoice, each extra lands as unpaid work. A video editing invoice template, built in our <a href="/invoice-generator">free invoice generator</a>, ties every charge to an agreed deliverable or approved change and keeps revision rounds visible.</p>
 
-<p>This guide is for post-production work: freelance editors, YouTube and podcast editors and small post houses. If you also shoot, our <a href="/blog/videographer-invoice-template">videographer invoice template</a> covers shoot days, crew and licensing. Below you will find what to include, video editor rates and pricing models, revision rounds, a worked example and the mistakes that cost editors money.</p>
+<p>The article below is for post-production work: freelance editors, YouTube and podcast editors and small post houses. If you also shoot, our <a href="/blog/videographer-invoice-template">videographer invoice template</a> covers shoot days, crew and licensing. Below you will find what to include, video editor rates and pricing models, revision rounds, a worked example and the mistakes that cost editors money.</p>
 
-<h2>What to include on a video editing invoice</h2>
+<h2>What a video editing invoice should include</h2>
 <ul>
 <li><strong>Your details:</strong> name or studio name, email, address, logo and any tax ID.</li>
 <li><strong>Client details:</strong> company or creator name and billing contact.</li>
@@ -784,7 +784,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
 <p>Creators and brands that publish on a schedule often prefer a monthly package: for example, four long-form videos and twelve short-form clips a month for a fixed fee. Packages give you predictable income and give the client a fixed budget, but they need clear limits. Define the length range for each video, the number of revision rounds per video, the turnaround time and what happens to unused videos at the end of the month. Most editors let unused videos roll over for one month at most, or not at all, so they are not left with a backlog.</p>
 <p>Invoice packages at the start of the month, with one line for the package and separate lines for anything beyond it, such as an extra video, a thumbnail set or a rush turnaround. If a client sends far more footage than usual, flag it before you start, not on the invoice. A short note such as "Episode 14 had four hours of raw footage, quoted at two extra hours, approved 9 November" keeps the package fair for both sides.</p>
 
-<h2>Common video editing invoice mistakes</h2>
+<h2>Video editing invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Unlimited revisions by omission:</strong> if the quote did not set a number, every change feels free to the client.</li>
 <li><strong>Hiding extras inside the edit fee:</strong> a higher total with no explanation gets disputed.</li>
@@ -795,7 +795,7 @@ export const INDUSTRY_POSTS_O: PostDraft[] = [
 </ul>
 <p>Creative clients notice presentation. The <a href="/invoice-templates/creative">creative template</a> or the dark design suit video work, and the full <a href="/invoice-templates">invoice templates gallery</a> has more options.</p>
 
-<h2>Create your video editing invoice</h2>
+<h2>Make your video editing invoice now</h2>
 <p>A clear video editing invoice lists the deliverables, shows revision rounds and rush fees as separate lines, passes licences through at cost and credits the deposit, so clients see exactly how the final number was reached. Create yours in the <a href="/invoice-generator">free invoice generator</a> and send it with your delivery link. If you edit for brands and creators, our guides to <a href="/blog/ugc-rates">UGC rates</a> and the <a href="/blog/seo-services-invoice-template">SEO invoice template</a> cover neighbouring services you can bundle. It is free, needs no account, and exports a print-ready PDF invoice.</p>
 `,
   },

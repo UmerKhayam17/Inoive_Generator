@@ -8,7 +8,7 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       "Snow removal prices for 2026: how much to charge for snow plowing per push, per hour or per season, with a cost formula, worked quote and contract tips.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "snow-removal-invoice-template",
@@ -51,9 +51,9 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Snow removal prices in 2026 are best built from your own costs: labour, truck and plow ownership, fuel, insurance and profit, turned into an hourly rate. A solo operator with an $82 per hour route rate would charge about $35 per push for a standard two-car driveway, sell seasonal contracts based on average storm counts, and bill salting separately.</p>
+<p>Snow removal prices in 2026 are best built from your own costs: labour, truck and plow ownership, fuel, insurance and profit, turned into an hourly rate. A solo operator with an $82 per hour route rate would charge about $35 per push for a standard two-car driveway, sell seasonal contracts based on average storm counts, and bill salting separately.</p>
 
-<p>If you are asking how much to charge for snow plowing, the answer depends on three choices: how you price (per push, per hour, per inch or per season), what your equipment really costs you, and how much weather risk you are willing to carry. This guide walks through each one with real arithmetic, then shows how to turn the price into an invoice using our <a href="/invoice-generator">free invoice generator</a>. If you already know your prices and just need a layout, see the <a href="/blog/snow-removal-invoice-template">snow removal invoice template guide</a>.</p>
+<p>If you are asking how much to charge for snow plowing, the answer depends on three choices: how you price (per push, per hour, per inch or per season), what your equipment really costs you, and how much weather risk you are willing to carry. What follows walks through each one with real arithmetic, then shows how to turn the price into an invoice using our <a href="/invoice-generator">free invoice generator</a>. If you already know your prices and just need a layout, see the <a href="/blog/snow-removal-invoice-template">snow removal invoice template guide</a>.</p>
 
 <p>This is general pricing and tax information for US operators, not tax or legal advice. Check your state's rules on sales tax and contracts before you sign clients.</p>
 
@@ -253,7 +253,7 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       "How much do painters charge in 2026? Set painting cost per square foot and hourly rates for interior and exterior jobs, with a formula and a worked quote.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "painting-invoice-template",
       "handyman-rates",
@@ -295,9 +295,9 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How much do painters charge in 2026? An owner-operator should set prices from an hourly rate built on income, costs and billable hours, often $50 to $60 an hour against a $23.75 employee median. A standard 12 by 14 foot bedroom then prices at about $1,100 with materials, or roughly $2.90 per square foot of wall.</p>
+<p>How much do painters charge in 2026? An owner-operator should set prices from an hourly rate built on income, costs and billable hours, often $50 to $60 an hour against a $23.75 employee median. A standard 12 by 14 foot bedroom then prices at about $1,100 with materials, or roughly $2.90 per square foot of wall.</p>
 
-<p>Clients ask how much painters charge because they want a number they can compare. You need a number that covers paint, prep, insurance and your time. This guide shows how to build an hourly rate, convert it into painting cost per square foot for interior and exterior jobs, and invoice it with our <a href="/invoice-generator">free invoice generator</a>. If you only need the invoice fields, our <a href="/blog/painting-invoice-template">painting invoice template guide</a> covers the layout.</p>
+<p>Clients ask how much painters charge because they want a number they can compare. You need a number that covers paint, prep, insurance and your time. This article shows how to build an hourly rate, convert it into painting cost per square foot for interior and exterior jobs, and invoice it with our <a href="/invoice-generator">free invoice generator</a>. If you only need the invoice fields, our <a href="/blog/painting-invoice-template">painting invoice template guide</a> covers the layout.</p>
 
 <h2>How much do painters charge: the 2026 benchmarks</h2>
 
@@ -506,7 +506,7 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       "How much to charge for dog walking in 2026: dog walker rates per walk, a pricing formula, add-on fees, packages and a worked weekly invoice you can copy.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "dog-walking-invoice-template",
       "babysitting-rates",
@@ -548,9 +548,9 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How much to charge for dog walking in 2026 depends on your costs and how many walks you can fit in a day. Divide your target income plus business costs by your realistic yearly walks. A walker aiming for $40,000 with $6,000 in costs and 2,400 walks needs about $19 per walk, so pricing a 30 minute walk at $22 to $25 is sensible.</p>
+<p>How much to charge for dog walking in 2026 depends on your costs and how many walks you can fit in a day. Divide your target income plus business costs by your realistic yearly walks. A walker aiming for $40,000 with $6,000 in costs and 2,400 walks needs about $19 per walk, so pricing a 30 minute walk at $22 to $25 is sensible.</p>
 
-<p>Dog walker rates vary by city, walk length and how many dogs you take out, but every sustainable price starts with the same math. This guide shows that formula, a sample rate card, how platform fees change your numbers, and a weekly invoice built in our <a href="/invoice-generator">free invoice generator</a>. If you want the invoice layout first, see our <a href="/blog/dog-walking-invoice-template">dog walking invoice template</a>.</p>
+<p>Dog walker rates vary by city, walk length and how many dogs you take out, but every sustainable price starts with the same math. This page shows that formula, a sample rate card, how platform fees change your numbers, and a weekly invoice built in our <a href="/invoice-generator">free invoice generator</a>. If you want the invoice layout first, see our <a href="/blog/dog-walking-invoice-template">dog walking invoice template</a>.</p>
 
 <h2>Dog walker rates in 2026: what the data shows</h2>
 
@@ -710,7 +710,7 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       "Pet sitting rates for 2026: how much to charge for pet sitting drop-ins, overnight stays and holidays, with a rate formula, sample rate card and invoice.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "dog-walking-invoice-template",
       "babysitting-rates",
@@ -752,9 +752,9 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Pet sitting rates in 2026 should be built per visit and per overnight, not guessed per day. Calculate a drop-in price from your income, costs and capacity, such as $25 for 30 minutes, then set an overnight rate that covers the evening and morning slots you give up, such as $85. Add per pet fees and a holiday surcharge.</p>
+<p>Pet sitting rates in 2026 should be built per visit and per overnight, not guessed per day. Calculate a drop-in price from your income, costs and capacity, such as $25 for 30 minutes, then set an overnight rate that covers the evening and morning slots you give up, such as $85. Add per pet fees and a holiday surcharge.</p>
 
-<p>Knowing how much to charge for pet sitting is harder than pricing a dog walk, because one booking can block a whole day or night. This guide shows how to price drop-in visits, overnight stays and holidays from first principles, with a worked seven night booking you can recreate in our <a href="/invoice-generator">free invoice generator</a>. For the invoice layout itself, see our new <a href="/blog/pet-sitting-invoice-template">pet sitting invoice template guide</a>.</p>
+<p>Knowing how much to charge for pet sitting is harder than pricing a dog walk, because one booking can block a whole day or night. The article below shows how to price drop-in visits, overnight stays and holidays from first principles, with a worked seven night booking you can recreate in our <a href="/invoice-generator">free invoice generator</a>. For the invoice layout itself, see our new <a href="/blog/pet-sitting-invoice-template">pet sitting invoice template guide</a>.</p>
 
 <h2>Pet sitting rates in 2026: the benchmarks</h2>
 
@@ -913,7 +913,7 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       "How much to charge for tutoring in 2026: tutor hourly rates by subject and level, a pricing formula, package and platform fee math, and a worked invoice.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "tutoring-invoice-template",
       "music-lesson-invoice-template",
@@ -955,9 +955,9 @@ export const PRICING_GUIDES_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How much to charge for tutoring in 2026 should come from a simple formula: target income plus costs, divided by realistic yearly sessions. A full-time tutor aiming for $45,000 with $5,000 in costs and 880 sessions needs about $57 an hour. Then adjust by subject and level, from homework help at a lower rate to advanced math and test prep at a premium.</p>
+<p>How much to charge for tutoring in 2026 should come from a simple formula: target income plus costs, divided by realistic yearly sessions. A full-time tutor aiming for $45,000 with $5,000 in costs and 880 sessions needs about $57 an hour. Then adjust by subject and level, from homework help at a lower rate to advanced math and test prep at a premium.</p>
 
-<p>Tutor hourly rates vary widely, from student tutors helping younger children to former teachers coaching entrance exams. This guide shows how to calculate your own rate, set prices by subject, account for platform fees, and bill families with our <a href="/invoice-generator">free invoice generator</a>. For the invoice layout and fields, see our <a href="/blog/tutoring-invoice-template">tutoring invoice template guide</a>.</p>
+<p>Tutor hourly rates vary widely, from student tutors helping younger children to former teachers coaching entrance exams. This article shows how to calculate your own rate, set prices by subject, account for platform fees, and bill families with our <a href="/invoice-generator">free invoice generator</a>. For the invoice layout and fields, see our <a href="/blog/tutoring-invoice-template">tutoring invoice template guide</a>.</p>
 
 <h2>How much to charge for tutoring: 2026 benchmarks</h2>
 

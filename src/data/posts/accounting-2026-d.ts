@@ -8,7 +8,7 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       "How to calculate net income step by step: the net income formula, what to subtract, a full worked example for a company and a sole trader, and common mistakes.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "gross-profit-vs-net-profit",
       "profit-and-loss-statement",
@@ -50,9 +50,9 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To calculate net income, take total revenue and subtract every expense for the period: cost of goods sold, operating expenses, interest and other non-operating costs, and income tax. The net income formula is <strong>Net income = Total revenue - Total expenses</strong>. A positive result is a profit, a negative result is a net loss.</p>
+<p>To calculate net income, take total revenue and subtract every expense for the period: cost of goods sold, operating expenses, interest and other non-operating costs, and income tax. The net income formula is <strong>Net income = Total revenue - Total expenses</strong>. A positive result is a profit, a negative result is a net loss.</p>
 
-<p>Knowing how to calculate net income matters because it is the number lenders, investors, buyers and tax forms all come back to. This guide walks through the formula in layers, shows a full worked example for a small company and a freelancer, and covers the adjustments that trip people up. If you are still deciding which profit figure you need, our comparison of <a href="/blog/gross-profit-vs-net-profit">gross profit vs net profit</a> explains the difference, and clean records from an <a href="/invoice-generator">online invoice generator</a> make the revenue side of the calculation far easier.</p>
+<p>Knowing how to calculate net income matters because it is the number lenders, investors, buyers and tax forms all come back to. This article walks through the formula in layers, shows a full worked example for a small company and a freelancer, and covers the adjustments that trip people up. If you are still deciding which profit figure you need, our comparison of <a href="/blog/gross-profit-vs-net-profit">gross profit vs net profit</a> explains the difference, and clean records from an <a href="/invoice-generator">online invoice generator</a> make the revenue side of the calculation far easier.</p>
 
 <h2>The net income formula in its three common forms</h2>
 
@@ -275,7 +275,7 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       "Operating income explained: the operating income formula, a worked example, operating margin, and how it compares with net income, EBIT and EBITDA.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "gross-profit-vs-net-profit",
       "ebitda",
@@ -317,9 +317,9 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Operating income is the profit a business earns from its normal operations before interest and income tax. The operating income formula is <strong>Operating income = Revenue - Cost of goods sold - Operating expenses</strong>. Divide it by revenue to get operating margin, the share of each sales dollar the core business keeps.</p>
+<p>Operating income is the profit a business earns from its normal operations before interest and income tax. The operating income formula is <strong>Operating income = Revenue - Cost of goods sold - Operating expenses</strong>. Divide it by revenue to get operating margin, the share of each sales dollar the core business keeps.</p>
 
-<p>Operating income is the cleanest way to judge whether the work you actually do is profitable, separate from how you financed the business or what you owe in tax. This guide covers the formula three ways, a worked example with a year-on-year comparison, and how operating income compares with net income, EBIT and EBITDA. Every figure starts from your sales, so consistent records from an <a href="/invoice-generator">invoice generator</a> matter here too.</p>
+<p>Operating income is the cleanest way to judge whether the work you actually do is profitable, separate from how you financed the business or what you owe in tax. What follows covers the formula three ways, a worked example with a year-on-year comparison, and how operating income compares with net income, EBIT and EBITDA. Every figure starts from your sales, so consistent records from an <a href="/invoice-generator">invoice generator</a> matter here too.</p>
 
 <h2>What operating income measures</h2>
 
@@ -504,7 +504,7 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       "Contribution margin explained: per-unit and total formulas, the contribution margin ratio, and worked examples for product mix, discounts and special orders.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["customer-acquisition-cost", "break-even-point", "fixed-vs-variable-costs", "unit-economics", "markup-vs-margin"],
     faqs: [
       {
@@ -541,9 +541,9 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Contribution margin is sales minus variable costs: the amount each sale contributes toward fixed costs and then profit. Per unit, <strong>contribution margin = price - variable cost per unit</strong>. The <strong>contribution margin ratio</strong> is that figure divided by price. A $32 product with $12.80 of variable costs has a $19.20 contribution margin and a 60% ratio.</p>
+<p>Contribution margin is sales minus variable costs: the amount each sale contributes toward fixed costs and then profit. Per unit, <strong>contribution margin = price - variable cost per unit</strong>. The <strong>contribution margin ratio</strong> is that figure divided by price. A $32 product with $12.80 of variable costs has a $19.20 contribution margin and a 60% ratio.</p>
 
-<p>Contribution margin is one of the most practical numbers a small business can know, because it answers everyday questions: which product should I push, can I afford this discount, and is that wholesale order worth taking? This guide covers the per-unit, total and ratio formulas, a full worked example with three products, and how to use the figures for real decisions. If you sell from invoices, the <a href="/invoice-generator">free invoice generator</a> keeps each sale itemised, which makes the calculation much easier.</p>
+<p>Contribution margin is one of the most practical numbers a small business can know, because it answers everyday questions: which product should I push, can I afford this discount, and is that wholesale order worth taking? What follows covers the per-unit, total and ratio formulas, a full worked example with three products, and how to use the figures for real decisions. If you sell from invoices, the <a href="/invoice-generator">free invoice generator</a> keeps each sale itemised, which makes the calculation much easier.</p>
 
 <h2>Contribution margin formulas</h2>
 
@@ -733,7 +733,7 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       "Overhead costs explained: types and examples, three ways to calculate an overhead rate, and how to include overhead in pricing, with a job-costing example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "operating-expenses",
       "fixed-vs-variable-costs",
@@ -775,9 +775,9 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Overhead costs are the indirect expenses of running a business, such as rent, insurance, office wages, software and depreciation, that cannot be traced to a single job or product. To price for them, calculate an <strong>overhead rate</strong> (total overhead / an allocation base such as direct labour hours) and add that rate to the cost of every job before adding profit.</p>
+<p>Overhead costs are the indirect expenses of running a business, such as rent, insurance, office wages, software and depreciation, that cannot be traced to a single job or product. To price for them, calculate an <strong>overhead rate</strong> (total overhead / an allocation base such as direct labour hours) and add that rate to the cost of every job before adding profit.</p>
 
-<p>Many small businesses lose money not because their prices are far too low, but because overhead costs never make it into the price at all. This guide explains the types of overhead, three ways to calculate an overhead rate, and a full job-costing example that shows how to include overhead in pricing. Once your rates are right, an <a href="/invoice-generator">online invoice generator</a> makes it easy to bill them consistently.</p>
+<p>Many small businesses lose money not because their prices are far too low, but because overhead costs never make it into the price at all. This article explains the types of overhead, three ways to calculate an overhead rate, and a full job-costing example that shows how to include overhead in pricing. Once your rates are right, an <a href="/invoice-generator">online invoice generator</a> makes it easy to bill them consistently.</p>
 
 <h2>What counts as overhead costs</h2>
 
@@ -980,7 +980,7 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       "Cost plus pricing explained: the formula, how to choose a markup for a target margin, product and service examples, cost-plus contracts and invoicing them.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-price-a-product",
       "markup-vs-margin",
@@ -1022,9 +1022,9 @@ export const ACCOUNTING_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Cost plus pricing means calculating the full cost of a product or service and adding a set markup for profit. The formula is <strong>Price = Unit cost × (1 + Markup %)</strong>. A product that costs $10.00 with a 50% markup sells for $15.00. To target a margin instead, use Price = Cost / (1 - Margin).</p>
+<p>Cost plus pricing means calculating the full cost of a product or service and adding a set markup for profit. The formula is <strong>Price = Unit cost × (1 + Markup %)</strong>. A product that costs $10.00 with a 50% markup sells for $15.00. To target a margin instead, use Price = Cost / (1 - Margin).</p>
 
-<p>Cost plus pricing is the most common way small businesses set prices, because it is simple and guarantees each sale covers its cost. It also has well-known weaknesses. This guide explains the formula, how to build a complete cost, how to pick a markup for a target margin, worked examples for products, services and cost-plus contracts, and how to invoice them with the <a href="/invoice-generator">free invoice generator</a>. If you are comparing pricing strategies more broadly, our guide to <a href="/blog/how-to-price-a-product">how to price a product</a> covers seven of them side by side.</p>
+<p>Cost plus pricing is the most common way small businesses set prices, because it is simple and guarantees each sale covers its cost. It also has well-known weaknesses. What follows explains the formula, how to build a complete cost, how to pick a markup for a target margin, worked examples for products, services and cost-plus contracts, and how to invoice them with the <a href="/invoice-generator">free invoice generator</a>. If you are comparing pricing strategies more broadly, our guide to <a href="/blog/how-to-price-a-product">how to price a product</a> covers seven of them side by side.</p>
 
 <h2>The cost plus pricing formula</h2>
 

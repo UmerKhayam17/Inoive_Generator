@@ -8,7 +8,7 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       "Form 2553 explained: who can elect S corp status, the March 15 deadline, shareholder consent, late election relief and how reasonable salary changes your taxes.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["s-corp-reasonable-salary", "s-corp-vs-c-corp", "s-corp-vs-llc", "llc-tax-rate", "director-salary-vs-dividends"],
     faqs: [
@@ -46,9 +46,9 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Form 2553 is the IRS form an eligible corporation or LLC files to be taxed as an S corporation. For the election to apply to a calendar tax year, file it no later than 2 months and 15 days after the year begins (March 15 for most businesses), with every shareholder's signed consent.</p>
+<p>Form 2553 is the IRS form an eligible corporation or LLC files to be taxed as an S corporation. For the election to apply to a calendar tax year, file it no later than 2 months and 15 days after the year begins (March 15 for most businesses), with every shareholder's signed consent.</p>
 
-<p>The S corp election is one of the most talked-about tax moves for profitable freelancers and small businesses, mainly because it can reduce self-employment tax. It also adds payroll, a separate business return and stricter rules about how you pay yourself. This guide walks through who qualifies, how to fill out Form 2553 line by line, the deadlines for the 2027 tax year, late election relief, and a worked example of the potential savings. It is general information, not tax or legal advice.</p>
+<p>The S corp election is one of the most talked-about tax moves for profitable freelancers and small businesses, mainly because it can reduce self-employment tax. It also adds payroll, a separate business return and stricter rules about how you pay yourself. The article below walks through who qualifies, how to fill out Form 2553 line by line, the deadlines for the 2027 tax year, late election relief, and a worked example of the potential savings. It is general information, not tax or legal advice.</p>
 
 <h2>What is Form 2553 and what does an S corp election do?</h2>
 <p>Form 2553, Election by a Small Business Corporation, tells the IRS that your business wants to be taxed under Subchapter S of the Internal Revenue Code. An S corporation is not a separate type of company under state law. It is a tax status that a corporation or an LLC can choose.</p>
@@ -175,7 +175,7 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       "Business meals deduction 2026: when meals are 50% or 100% deductible, what changed for employer meals, the records the IRS wants and worked examples.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "self-employed-tax-deductions",
@@ -217,9 +217,9 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The business meals deduction lets you deduct 50% of the cost of food and drinks that have a clear business purpose, such as meals with clients or meals while traveling overnight for work. In 2026, entertainment is still not deductible, and most meals provided to employees for the employer's convenience became nondeductible.</p>
+<p>The business meals deduction lets you deduct 50% of the cost of food and drinks that have a clear business purpose, such as meals with clients or meals while traveling overnight for work. In 2026, entertainment is still not deductible, and most meals provided to employees for the employer's convenience became nondeductible.</p>
 
-<p>Meals are one of the most common deductions for freelancers and small businesses, and one of the most commonly misclaimed. This guide covers the 50% rule, when meals are fully deductible, what changed in 2026, the records the IRS expects, a worked example with numbers and the mistakes to avoid. It is general information, not tax advice; confirm details for your situation with a tax professional.</p>
+<p>Meals are one of the most common deductions for freelancers and small businesses, and one of the most commonly misclaimed. The article below covers the 50% rule, when meals are fully deductible, what changed in 2026, the records the IRS expects, a worked example with numbers and the mistakes to avoid. It is general information, not tax advice; confirm details for your situation with a tax professional.</p>
 
 <h2>What counts as a deductible business meal?</h2>
 <p>A business meal is food or drink that is an ordinary and necessary expense of carrying on your trade or business. Under the IRS rules for meal expenses, a meal with a business contact is generally deductible at 50% if all of these are true:</p>
@@ -327,7 +327,7 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       "Employer payroll taxes for 2026: FICA rates, the $184,500 Social Security wage base, FUTA, state unemployment tax, deposit rules and the real cost of a hire.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["simple-ira", "form-w-2", "how-to-do-payroll-yourself", "hiring-your-first-employee", "w2-vs-1099"],
     faqs: [
@@ -365,9 +365,9 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Employer payroll taxes are the taxes a business pays on top of employee wages. In 2026 they include 6.2% Social Security tax on wages up to $184,500, 1.45% Medicare tax on all wages, federal unemployment tax (FUTA, usually 0.6% on the first $7,000) and state unemployment tax (SUTA), which varies by state.</p>
+<p>Employer payroll taxes are the taxes a business pays on top of employee wages. In 2026 they include 6.2% Social Security tax on wages up to $184,500, 1.45% Medicare tax on all wages, federal unemployment tax (FUTA, usually 0.6% on the first $7,000) and state unemployment tax (SUTA), which varies by state.</p>
 
-<p>When you hire your first employee, the hourly rate is not the full cost. You also pay your share of payroll taxes, withhold the employee's share, deposit everything on schedule and file quarterly and annual returns. This guide explains each employer payroll tax for 2026, the forms and deposit rules, and a worked example of the real cost of an employee. It is general information, not tax advice. The official reference is IRS <a href="https://www.irs.gov/publications/p15">Publication 15 (Circular E), Employer's Tax Guide</a>.</p>
+<p>When you hire your first employee, the hourly rate is not the full cost. You also pay your share of payroll taxes, withhold the employee's share, deposit everything on schedule and file quarterly and annual returns. The article below explains each employer payroll tax for 2026, the forms and deposit rules, and a worked example of the real cost of an employee. It is general information, not tax advice. The official reference is IRS <a href="https://www.irs.gov/publications/p15">Publication 15 (Circular E), Employer's Tax Guide</a>.</p>
 
 <h2>What are employer payroll taxes?</h2>
 <p>Payroll taxes fall into two groups:</p>
@@ -487,7 +487,7 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       "Business tax extension guide: how to file Form 7004, 2027 deadlines for S corps, partnerships and C corps, why tax is still due on time, and penalties to avoid.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "form-4868",
@@ -531,9 +531,9 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A business tax extension gives you extra time to file, not to pay. Partnerships, S corporations and C corporations file IRS Form 7004 by the original due date to get an automatic extension, usually six months. For 2026 calendar-year returns, that means filing Form 7004 by March 15, 2027 or April 15, 2027.</p>
+<p>A business tax extension gives you extra time to file, not to pay. Partnerships, S corporations and C corporations file IRS Form 7004 by the original due date to get an automatic extension, usually six months. For 2026 calendar-year returns, that means filing Form 7004 by March 15, 2027 or April 15, 2027.</p>
 
-<p>Waiting on a final K-1, a late bookkeeping cleanup or simply a busy accountant are all good reasons to extend a business return. The extension itself is simple. The mistake many owners make is treating it as an extension to pay. This guide covers who uses Form 7004, the 2027 deadlines, how to file step by step, how to estimate the payment and the penalties for getting it wrong. It is general information, not tax advice.</p>
+<p>Waiting on a final K-1, a late bookkeeping cleanup or simply a busy accountant are all good reasons to extend a business return. The extension itself is simple. The mistake many owners make is treating it as an extension to pay. This post covers who uses Form 7004, the 2027 deadlines, how to file step by step, how to estimate the payment and the penalties for getting it wrong. It is general information, not tax advice.</p>
 
 <h2>What is Form 7004?</h2>
 <p>Form 7004, Application for Automatic Extension of Time To File Certain Business Income Tax, Information, and Other Returns, is the IRS form businesses use to extend the filing deadline for returns such as:</p>
@@ -560,7 +560,7 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
 <p>Fiscal-year businesses use the 15th day of the third month (partnerships and S corps) or fourth month (C corps) after the year ends. A C corporation with a June 30 year end has a September 15 original deadline and a seven-month extension. If a date falls on a weekend or legal holiday, it moves to the next business day, and the IRS sometimes postpones deadlines for disaster areas. All of the key dates are in our <a href="/blog/business-tax-deadlines-2027">2027 business tax deadlines calendar</a>.</p>
 
 <h2>Does an extension give you more time to pay?</h2>
-<p>No, and this is the most important point in this guide. Tax owed is due by the original deadline. That matters most for:</p>
+<p>No, and this is the most important point in this page. Tax owed is due by the original deadline. That matters most for:</p>
 <ul>
 <li><strong>C corporations,</strong> which pay income tax at the entity level (21% federal rate).</li>
 <li><strong>Sole proprietors and owners of pass-through entities,</strong> who pay tax on their share of business income on their personal return by April 15, even if their partnership or S corp return is extended.</li>
@@ -654,7 +654,7 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       "How to file a sales tax return: filing frequency, what to report, exempt sales, zero returns, a worked example and the mistakes that trigger state penalties.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: ["sales-tax-by-state", "sellers-permit", "how-to-calculate-sales-tax"],
     faqs: [
@@ -692,9 +692,9 @@ export const US_TAX_2026_G_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To file a sales tax return, log in to the state revenue portal for each state where you hold a permit, report your gross sales, deductions such as exempt and resale sales, and taxable sales by location, then pay the tax due by the deadline. File every period you are assigned, even with zero sales.</p>
+<p>To file a sales tax return, log in to the state revenue portal for each state where you hold a permit, report your gross sales, deductions such as exempt and resale sales, and taxable sales by location, then pay the tax due by the deadline. File every period you are assigned, even with zero sales.</p>
 
-<p>Collecting sales tax on invoices is only half the job. The other half is reporting it and sending it to the state on schedule. Sales tax returns are not complicated once you know what each line means, but missed returns and wrong figures are a common source of penalties for small businesses. This guide explains how to file a sales tax return step by step, how filing frequency works, what to do with exempt sales and zero returns, and how to avoid the mistakes that auditors look for. It is general information; rules differ by state, so always read your state's instructions.</p>
+<p>Collecting sales tax on invoices is only half the job. The other half is reporting it and sending it to the state on schedule. Sales tax returns are not complicated once you know what each line means, but missed returns and wrong figures are a common source of penalties for small businesses. The article below explains how to file a sales tax return step by step, how filing frequency works, what to do with exempt sales and zero returns, and how to avoid the mistakes that auditors look for. It is general information; rules differ by state, so always read your state's instructions.</p>
 
 <h2>What is a sales tax return?</h2>
 <p>A sales tax return is a periodic report to a state (and sometimes a city or county) showing how much you sold, how much of that was taxable, and how much sales tax you collected or owe. You file it in every state where you are registered, which generally means states where you have <a href="/blog/sales-tax-nexus">sales tax nexus</a>, either physical presence or economic nexus from sales volume.</p>

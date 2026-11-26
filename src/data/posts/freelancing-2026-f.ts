@@ -8,7 +8,7 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       "How to become a freelance graphic designer: the skills, tools, portfolio, pricing and invoicing steps to land your first clients and get paid on time in 2026.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["graphic-design-pricing", "graphic-design-invoice-template", "freelance-portfolio"],
     faqs: [
       {
@@ -45,9 +45,9 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a freelance graphic designer, build solid design skills, pick a niche, create a portfolio of 6 to 12 strong pieces, set your rates, register your business for tax, and use a simple contract and invoice process. Most designers then win first clients through their network, marketplaces and direct outreach, and grow through referrals.</p>
+<p>To become a freelance graphic designer, build solid design skills, pick a niche, create a portfolio of 6 to 12 strong pieces, set your rates, register your business for tax, and use a simple contract and invoice process. Most designers then win first clients through their network, marketplaces and direct outreach, and grow through referrals.</p>
 
-<p>Freelance graphic design is one of the most common ways creatives go independent, and also one of the most competitive. The designers who do well treat it as a business: they choose a clear offer, show proof, price for profit and get paid on time. This guide walks through each step, from skills and software to pricing, contracts and invoicing, with a worked example of how a first-year designer can plan income.</p>
+<p>Freelance graphic design is one of the most common ways creatives go independent, and also one of the most competitive. The designers who do well treat it as a business: they choose a clear offer, show proof, price for profit and get paid on time. This article walks through each step, from skills and software to pricing, contracts and invoicing, with a worked example of how a first-year designer can plan income.</p>
 
 <h2>What does a freelance graphic designer do?</h2>
 <p>A freelance graphic designer is a self-employed designer who creates visual communication for clients on a project or retainer basis, instead of working for one employer. Typical work includes:</p>
@@ -169,7 +169,7 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       "How to become a freelance web developer in 2026: skills and stack, portfolio, finding clients, pricing projects and retainers, contracts and invoicing tips.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "web-developer-hourly-rate",
       "web-development-invoice-template",
@@ -210,9 +210,9 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a freelance web developer, master HTML, CSS and JavaScript plus one main stack (such as React/Next.js or WordPress), build three to five live portfolio projects, define a niche and service packages, set project and retainer prices, use a written contract with milestone payments, and invoice clearly. First clients usually come from your network, agencies and marketplaces.</p>
+<p>To become a freelance web developer, master HTML, CSS and JavaScript plus one main stack (such as React/Next.js or WordPress), build three to five live portfolio projects, define a niche and service packages, set project and retainer prices, use a written contract with milestone payments, and invoice clearly. First clients usually come from your network, agencies and marketplaces.</p>
 
-<p>Web development is one of the most practical freelance skills: almost every business needs a website, an online store or a tool that saves time. That demand also attracts a lot of competition. This guide explains how to go from developer to freelance business owner, with the skills to learn, how to price projects, where to find clients, and how to handle contracts, milestones and invoices so you get paid for every hour of work.</p>
+<p>Web development is one of the most practical freelance skills: almost every business needs a website, an online store or a tool that saves time. That demand also attracts a lot of competition. The article below explains how to go from developer to freelance business owner, with the skills to learn, how to price projects, where to find clients, and how to handle contracts, milestones and invoices so you get paid for every hour of work.</p>
 
 <h2>What does a freelance web developer do?</h2>
 <p>A freelance web developer is a self-employed developer who builds and maintains websites and web applications for clients. Work usually falls into three types:</p>
@@ -337,7 +337,7 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       "How to become a freelance video editor: skills, software, demo reel, finding clients, pricing per project or minute, revisions and invoicing, step by step.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "video-editing-rates",
       "video-editing-invoice-template",
@@ -378,9 +378,9 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a freelance video editor, learn one professional editing program (Premiere Pro, DaVinci Resolve or Final Cut Pro), master pacing, sound and color basics, build a short demo reel plus full sample edits in a niche, set per-video or day rates with defined revisions, and use a clear contract and invoice. First clients often come from creators, agencies and local businesses.</p>
+<p>To become a freelance video editor, learn one professional editing program (Premiere Pro, DaVinci Resolve or Final Cut Pro), master pacing, sound and color basics, build a short demo reel plus full sample edits in a niche, set per-video or day rates with defined revisions, and use a clear contract and invoice. First clients often come from creators, agencies and local businesses.</p>
 
-<p>Video is everywhere, from YouTube channels and short-form social clips to corporate training and ads, and much of it is edited by freelancers. This guide covers the skills and gear you need, how to build a portfolio without paid clients, how to price and scope edits, and how to invoice so you get paid for revisions and rush work instead of absorbing them.</p>
+<p>Video is everywhere, from YouTube channels and short-form social clips to corporate training and ads, and much of it is edited by freelancers. This article covers the skills and gear you need, how to build a portfolio without paid clients, how to price and scope edits, and how to invoice so you get paid for revisions and rush work instead of absorbing them.</p>
 
 <h2>What does a freelance video editor do?</h2>
 <p>A freelance video editor is a self-employed editor who turns raw footage into finished videos for clients. Typical tasks include selecting takes, cutting for story and pacing, syncing audio, adding music and sound effects, basic color correction, captions, titles and simple motion graphics, then exporting in the right formats for each platform.</p>
@@ -515,7 +515,7 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       "How to become a freelance social media manager: skills, tools, certifications, packages and pricing, finding clients, contracts and monthly retainer invoicing.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "social-media-management-pricing",
       "social-media-manager-invoice-template",
@@ -556,9 +556,9 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a freelance social media manager, learn content planning, copywriting, basic design, scheduling tools and analytics for two or three platforms, build case studies (even from your own or volunteer accounts), create monthly packages, find clients in a niche, and work on a written retainer with clear deliverables, reporting and monthly invoicing.</p>
+<p>To become a freelance social media manager, learn content planning, copywriting, basic design, scheduling tools and analytics for two or three platforms, build case studies (even from your own or volunteer accounts), create monthly packages, find clients in a niche, and work on a written retainer with clear deliverables, reporting and monthly invoicing.</p>
 
-<p>Most small businesses know they should post consistently on social media, and most do not have the time. That gap is what freelance social media managers fill. This guide covers the skills and tools you need, how to get proof without experience, how to package and price monthly services, where to find clients, and how to invoice retainers so you get paid before the month's work begins.</p>
+<p>Most small businesses know they should post consistently on social media, and most do not have the time. That gap is what freelance social media managers fill. This article covers the skills and tools you need, how to get proof without experience, how to package and price monthly services, where to find clients, and how to invoice retainers so you get paid before the month's work begins.</p>
 
 <h2>What does a freelance social media manager do?</h2>
 <p>A freelance social media manager is a self-employed marketer who plans, creates, publishes and measures social media content for clients. Depending on the package, that includes:</p>
@@ -691,7 +691,7 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       "How to become a freelance translator: language pairs, specialization, certification (ATA, CIOL), CAT tools, finding agencies and clients, rates and invoicing.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["translation-rates", "translation-invoice-template", "invoice-international-clients"],
     faqs: [
       {
@@ -728,9 +728,9 @@ export const FREELANCING_2026_F_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To become a freelance translator, reach professional-level skill in at least one language pair (translating into your native language), choose a specialization, get a relevant qualification or certification such as ATA or CIOL if possible, learn a CAT tool, build a CV and samples, apply to translation agencies and approach direct clients, then set per-word rates and invoice clearly.</p>
+<p>To become a freelance translator, reach professional-level skill in at least one language pair (translating into your native language), choose a specialization, get a relevant qualification or certification such as ATA or CIOL if possible, learn a CAT tool, build a CV and samples, apply to translation agencies and approach direct clients, then set per-word rates and invoice clearly.</p>
 
-<p>Translation is a natural freelance career: most translators are self-employed, work remotely and serve clients across borders. It is also changing fast because of machine translation, which makes specialization and professional positioning more important than ever. This guide explains how to start, which credentials and tools matter, how to find agencies and direct clients, how to price per word, and how to invoice international clients.</p>
+<p>Translation is a natural freelance career: most translators are self-employed, work remotely and serve clients across borders. It is also changing fast because of machine translation, which makes specialization and professional positioning more important than ever. This article explains how to start, which credentials and tools matter, how to find agencies and direct clients, how to price per word, and how to invoice international clients.</p>
 
 <h2>What does a freelance translator do?</h2>
 <p>A freelance translator is a self-employed language professional who converts written text from a source language into a target language, preserving meaning, tone and purpose for the target readers. Common services include:</p>

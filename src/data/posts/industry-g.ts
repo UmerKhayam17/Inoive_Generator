@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       "Build a property management invoice that bills owners clearly: management fee %, leasing fees, maintenance markup and owner statements, with a worked sample.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["rent-invoice-template", "rent-receipt-template", "markup-vs-margin"],
     faqs: [
       {
@@ -49,11 +49,11 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A property management invoice bills a property owner for your management fee (often a percentage of collected rent), one-off fees such as leasing or renewal fees, and maintenance costs you paid on their behalf, with any agreed markup shown separately. Each line should name the property, the period and the fee basis from the management agreement.</p>
+<p>A property management invoice bills a property owner for your management fee (often a percentage of collected rent), one-off fees such as leasing or renewal fees, and maintenance costs you paid on their behalf, with any agreed markup shown separately. Each line should name the property, the period and the fee basis from the management agreement.</p>
 
 <p>Property managers sit in an unusual billing position. You collect money from tenants, pay vendors for repairs, hold deposits, and then take your own fee out of what is left. Owners see the result as a single net payment, and when something looks off they want to know exactly where every dollar went. A clear property management invoice, paired with a monthly owner statement, answers that question before it is asked.</p>
 
-<p>This guide covers the fee structures managers commonly use, what each owner invoice should contain, how to show maintenance markups honestly, how the invoice relates to the owner statement, and a worked sample with the arithmetic shown. It is written for independent managers, small firms and landlords who manage units for friends or family and want their billing to look professional.</p>
+<p>The article below covers the fee structures managers commonly use, what each owner invoice should contain, how to show maintenance markups honestly, how the invoice relates to the owner statement, and a worked sample with the arithmetic shown. It is written for independent managers, small firms and landlords who manage units for friends or family and want their billing to look professional.</p>
 
 <h2>Property management invoice vs owner statement</h2>
 <p>These two documents are often confused, and many managers send only one. They do different jobs:</p>
@@ -81,7 +81,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
 <h3>Collected rent vs scheduled rent</h3>
 <p>The single most important word on a percentage-based invoice is the fee base. "8% of rent collected" and "8% of scheduled rent" produce different numbers in any month a tenant pays late, pays partly or does not pay at all. Write the base on every invoice line, and show the rent figure you applied it to, so the owner can match it to the rent ledger.</p>
 
-<h2>What to include on a property management invoice</h2>
+<h2>Fields every property management invoice needs</h2>
 <p>Use this checklist for every owner invoice:</p>
 <ul>
 <li>Your business name, address, contact details and, where required, your broker or property management license number.</li>
@@ -146,7 +146,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
 <p>Management fees are business income for you and a deductible expense for most rental owners, so owners and their accountants rely on your invoices at tax time. In the United States, property managers who collect rent for owners generally report rents on Form 1099-MISC; see the IRS page <a href="https://www.irs.gov/forms-pubs/about-form-1099-misc" target="_blank" rel="noopener noreferrer">About Form 1099-MISC</a> for current instructions, and our explainer on <a href="/blog/1099-nec-vs-1099-misc-vs-1099-k">1099-NEC vs 1099-MISC vs 1099-K</a> for how the forms differ. Whether sales tax or VAT applies to property management services depends on your state or country, so confirm locally before adding tax to the invoice.</p>
 <p>Trust accounting rules for rent and security deposits are set by state real estate regulators and local landlord and tenant law. They affect how money flows, not just how invoices look, so check the rules that apply to your license before you start deducting fees from rent.</p>
 
-<h2>Common mistakes on property management invoices</h2>
+<h2>Where property management invoices go wrong</h2>
 <ul>
 <li><strong>No fee base.</strong> "Management fee: $340" invites questions. "8% of $4,250 rent collected" does not.</li>
 <li><strong>Hidden markups.</strong> Showing only a marked-up vendor total breaks trust and may breach the agreement.</li>
@@ -169,7 +169,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       "Use this DJ invoice template guide to bill weddings, parties and corporate gigs: package rates, deposits, overtime, travel and equipment add-ons, with a sample.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "dj-rates",
       "musician-invoice-template",
@@ -216,14 +216,14 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A DJ invoice template should show the event date, venue and set times, your package or hourly rate, each add-on such as lighting or ceremony sound, overtime, travel, the deposit already paid and the balance due. Reference the signed contract and state the due date so the client pays before the music starts.</p>
+<p>A DJ invoice template should show the event date, venue and set times, your package or hourly rate, each add-on such as lighting or ceremony sound, overtime, travel, the deposit already paid and the balance due. Reference the signed contract and state the due date so the client pays before the music starts.</p>
 
 <p>DJs are paid for a few hours on the night, but the work starts months earlier with the first inquiry and the deposit. In between come planning calls, playlist requests, equipment prep and travel. When the invoice shows only "DJ services: $1,500", clients wonder what they paid for and planners cannot match it to the quote. A clear DJ invoice template lays out the package, every add-on and every payment, so the final balance is never a surprise.</p>
 
-<p>This guide covers the pricing models mobile and club DJs use, what to put on every invoice, how to handle deposits, overtime and travel, and a worked sample for a wedding. It is written for wedding and party DJs, corporate event DJs and anyone who books gigs directly rather than through an agency that handles billing.</p>
+<p>This article covers the pricing models mobile and club DJs use, what to put on every invoice, how to handle deposits, overtime and travel, and a worked sample for a wedding. It is written for wedding and party DJs, corporate event DJs and anyone who books gigs directly rather than through an agency that handles billing.</p>
 
 <h2>How DJs price events</h2>
-<p>Your invoice should mirror the way you quoted the job. The table below summarizes the common models. Prices vary widely by city, experience and event type, so treat any figures in this guide as illustrative.</p>
+<p>Your invoice should mirror the way you quoted the job. The table below summarizes the common models. Prices vary widely by city, experience and event type, so treat any figures in this article as illustrative.</p>
 <table><thead><tr><th>Pricing model</th><th>How it works</th><th>Best for</th><th>Invoice line example</th></tr></thead><tbody>
 <tr><td>Package</td><td>Fixed price for a set number of hours with standard sound and basic lighting</td><td>Weddings, private parties</td><td>Wedding reception package, 5 hours</td></tr>
 <tr><td>Hourly</td><td>Rate per hour, often with a minimum booking</td><td>Bars, small parties, corporate mixers</td><td>DJ performance, 4 hrs x $150</td></tr>
@@ -294,7 +294,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
 <p>Corporate events and venues pay differently from couples. Expect to provide a formal invoice with the company's legal name, the event name and a PO number, and expect payment on terms such as 30 days rather than before the event. Many will ask for a certificate of insurance before you load in and, in the United States, a completed <a href="https://www.irs.gov/forms-pubs/about-form-w-9" target="_blank" rel="noopener noreferrer">Form W-9</a> before they release payment. Our guide to <a href="/blog/w9-and-1099-for-contractors">W-9 and 1099 forms for contractors</a> explains what happens to that information.</p>
 <p>If a corporate client is slow to pay, your contract's late payment clause matters. See our overview of <a href="/blog/late-payment-fees">late payment fees</a> for how to word one that is enforceable and reasonable.</p>
 
-<h2>Common mistakes on DJ invoices</h2>
+<h2>Where DJ invoices go wrong</h2>
 <ul>
 <li><strong>No event details.</strong> An invoice without the date, venue and times is hard for a client or planner to match to a booking.</li>
 <li><strong>Package with no inclusions.</strong> List what the package covers so add-ons are clearly extra.</li>
@@ -316,7 +316,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       "A snow removal invoice template guide for plow operators: bill per push, per hour or seasonal contracts, add salting and trigger depths, with a worked sample.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-much-to-charge-for-lawn-mowing",
       "landscaping-invoice-template",
@@ -358,14 +358,14 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A snow removal invoice template should list each visit by date and time, the service performed (plowing, shoveling, salting or hauling), the snow depth where billing depends on it, and the rate under your contract, whether per push, per hour or seasonal. Show the trigger depth, seasonal installments and payment terms clearly.</p>
+<p>A snow removal invoice template should list each visit by date and time, the service performed (plowing, shoveling, salting or hauling), the snow depth where billing depends on it, and the rate under your contract, whether per push, per hour or seasonal. Show the trigger depth, seasonal installments and payment terms clearly.</p>
 
 <p>Snow removal billing has a rhythm unlike most trades. Work arrives in bursts, often overnight, across dozens of properties in a few hours. Clients rarely see you on site, so the invoice is the main evidence that the work was done. A vague bill for "snow services, December" invites disputes. A clear snow removal invoice, with every push and salt application dated and tied to the contract, gets paid.</p>
 
-<p>This guide covers the pricing models plow operators use, how trigger depths and salting work on an invoice, how to bill seasonal contracts, and a worked monthly sample with the arithmetic shown. It is written for owner-operators, landscapers who plow in winter and small crews with residential and commercial accounts.</p>
+<p>This article covers the pricing models plow operators use, how trigger depths and salting work on an invoice, how to bill seasonal contracts, and a worked monthly sample with the arithmetic shown. It is written for owner-operators, landscapers who plow in winter and small crews with residential and commercial accounts.</p>
 
 <h2>Snow removal pricing models</h2>
-<p>Your invoice should match the pricing model in your contract. Most contractors use one or a mix of the models below. All figures in this guide are illustrative; rates depend on the region, the size of the lot, equipment and how much snow the area usually gets.</p>
+<p>Your invoice should match the pricing model in your contract. Most contractors use one or a mix of the models below. All figures in this article are illustrative; rates depend on the region, the size of the lot, equipment and how much snow the area usually gets.</p>
 <table><thead><tr><th>Model</th><th>How it is billed</th><th>Who carries the risk</th><th>Invoice line example</th></tr></thead><tbody>
 <tr><td>Per push (per visit)</td><td>Flat fee each time the lot or driveway is plowed</td><td>Client pays more in snowy winters</td><td>Plow driveway, 14 Dec, 6:10 am, 4 in</td></tr>
 <tr><td>Per inch or per event tier</td><td>Price depends on depth band, such as 2 to 6 in, 6 to 12 in</td><td>Shared, scales with storm size</td><td>Plow, 6 to 12 in tier, 22 Dec</td></tr>
@@ -378,7 +378,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
 <h3>Trigger depth and service standards</h3>
 <p>The trigger depth is the snowfall that obliges you to show up, such as 2 inches. It should be in the contract and repeated on the snow removal invoice, ideally in the header notes: "Trigger depth: 2 in. Salting for ice events and refreeze." Commercial contracts often add a service standard, such as clearing lots by 7 am or keeping accumulation below a set depth during continuous snowfall, which can mean several pushes in one storm. Note each push separately when that happens.</p>
 
-<h2>What to include on a snow removal invoice</h2>
+<h2>Fields every snow removal invoice needs</h2>
 <p>Use this checklist for every invoice:</p>
 <ul>
 <li>Business name, address, phone, email and any license or tax number your area requires.</li>
@@ -448,7 +448,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
 </ul>
 <p>Sales tax treatment of snow plowing and de-icing materials varies by state, so read your state's guidance and our overview of <a href="/blog/sales-tax-on-invoices-us">sales tax on US invoices</a> before you add a tax line.</p>
 
-<h2>Common mistakes on snow removal invoices</h2>
+<h2>Where snow removal invoices go wrong</h2>
 <ul>
 <li><strong>One line for the month.</strong> "Snow removal, December: $720" gives the client nothing to check. List each visit.</li>
 <li><strong>No times or depths.</strong> Without them, you cannot show the trigger was met.</li>
@@ -470,7 +470,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       "Set up a security guard invoice template that bills guard hours by post, holiday and overtime premiums, patrols and supervisors clearly, with a worked sample.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "security-services-quotation-format",
       "locksmith-invoice-template",
@@ -513,14 +513,14 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A security guard invoice template should bill hours by site, post and guard classification at the contracted rate, with overtime and holiday hours on separate lines showing the premium. Add patrols, alarm call-outs and supervisor hours as their own items, reference the contract or PO number, state the billing period, and attach the matching timesheets.</p>
+<p>A security guard invoice template should bill hours by site, post and guard classification at the contracted rate, with overtime and holiday hours on separate lines showing the premium. Add patrols, alarm call-outs and supervisor hours as their own items, reference the contract or PO number, state the billing period, and attach the matching timesheets.</p>
 
 <p>Security billing is mostly arithmetic, but it is arithmetic across many shifts, guards and sites. A client's accounts payable team receives an invoice for hundreds of hours and has to decide whether it is right. If the hours do not match their sign-in sheets, or overtime appears without explanation, the whole invoice waits. A clear security guard invoice template breaks the total into posts, classifications and premium hours so it can be checked quickly and paid on time.</p>
 
-<p>This guide explains common billing structures for guard services, what each invoice should contain, how to handle overtime and holidays, how to bill patrols and call-outs, and a worked sample with the arithmetic. It applies to small guard companies, event security firms and independent officers who contract directly with clients.</p>
+<p>This article explains common billing structures for guard services, what each invoice should contain, how to handle overtime and holidays, how to bill patrols and call-outs, and a worked sample with the arithmetic. It applies to small guard companies, event security firms and independent officers who contract directly with clients.</p>
 
 <h2>How security services are billed</h2>
-<p>Most security contracts set an hourly bill rate per guard classification, with premiums for certain hours. The table below lists the usual structures. All figures in this guide are illustrative; bill rates depend on location, wage levels, licensing, insurance and contract terms.</p>
+<p>Most security contracts set an hourly bill rate per guard classification, with premiums for certain hours. The table below lists the usual structures. All figures in this page are illustrative; bill rates depend on location, wage levels, licensing, insurance and contract terms.</p>
 <table><thead><tr><th>Billing model</th><th>How it works</th><th>Typical use</th><th>Invoice line example</th></tr></thead><tbody>
 <tr><td>Hourly by classification</td><td>Hours x rate for unarmed, armed, supervisor, K9</td><td>Static posts, ongoing contracts</td><td>Unarmed officer, Post 1 Lobby, 168 hrs x $28</td></tr>
 <tr><td>Overtime premium</td><td>Contracted multiplier on hours the client requested beyond schedule</td><td>Extra coverage, short-notice shifts</td><td>OT, client request 12 Mar, 6 hrs x $42</td></tr>
@@ -617,7 +617,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       "Build a solar installation invoice with progress payments, equipment and labor lines and permits, plus 2026 notes on US tax credits and net metering changes.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["solar-panel-quotation-format", "milestone-payments", "deposit-invoice", "electrician-invoice-template"],
     faqs: [
       {
@@ -658,11 +658,11 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A solar installation invoice should list equipment by make, model and quantity, then labor, electrical work, permits and interconnection fees, with the system size and installation address. Bill in stages under the contract, such as a deposit, equipment delivery and completion, and show the completion date, payments received and balance due.</p>
+<p>A solar installation invoice should list equipment by make, model and quantity, then labor, electrical work, permits and interconnection fees, with the system size and installation address. Bill in stages under the contract, such as a deposit, equipment delivery and completion, and show the completion date, payments received and balance due.</p>
 
 <p>Solar projects combine an expensive equipment purchase with skilled electrical and roofing work, a permit process, a utility approval and, in many markets, incentive paperwork that depends on dates and documents. Customers are spending a large sum and often financing it, so they read every line. A clear solar installation invoice shows what was installed, what each stage costs and what has been paid, and it gives the customer and their tax adviser the records they need.</p>
 
-<p>This guide covers progress payment structures, how to separate equipment and labor, what to include on every invoice, how the 2026 changes to US tax credits and to net metering in several markets affect your paperwork, and a worked sample. Tax and incentive rules in this guide were checked in October 2026, but they change often, so confirm them before relying on them.</p>
+<p>The article below covers progress payment structures, how to separate equipment and labor, what to include on every invoice, how the 2026 changes to US tax credits and to net metering in several markets affect your paperwork, and a worked sample. Tax and incentive rules in this article were checked in October 2026, but they change often, so confirm them before relying on them.</p>
 
 <h2>How solar installers bill: pricing and payment models</h2>
 <p>Residential solar is usually sold at a fixed contract price, often expressed per watt for comparison, and paid in stages. Commercial projects may follow construction-style progress billing. The table below shows the common models; all figures are illustrative.</p>
@@ -675,7 +675,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
 </tbody></table>
 <p>A typical residential schedule is a deposit at signing, a payment when equipment arrives or installation starts, and the final balance at completion, inspection or utility permission to operate. Our guide to <a href="/blog/milestone-payments">milestone payments</a> explains how to tie each payment to a clear, verifiable event, and the <a href="/blog/deposit-invoice">deposit invoice</a> guide covers the first bill. Some states and countries limit how large a down payment a home improvement contractor can take before work starts, so check your local contractor rules.</p>
 
-<h2>What to include on a solar installation invoice</h2>
+<h2>What a solar installation invoice should include</h2>
 <p>Use this checklist on every stage invoice and the final one:</p>
 <ul>
 <li>Company name, address, contact details, contractor or electrical license number and tax registration number.</li>
@@ -736,7 +736,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
 <h2>Electrical, roofing and construction overlap</h2>
 <p>Solar jobs often include work that is billed like other trades: a main panel upgrade, a new subpanel, trenching for a ground mount or roof repairs before installation. Bill these as separate lines with a clear description, or as a change order if they were not in the original contract. Our <a href="/blog/electrician-invoice-template">electrician invoice template</a> guide covers electrical lines, and the <a href="/blog/construction-invoice-guide">construction invoice guide</a> covers retainage and progress billing on larger commercial jobs.</p>
 
-<h2>Common mistakes on solar invoices</h2>
+<h2>Solar billing errors that delay payment</h2>
 <ul>
 <li><strong>Promising tax credits.</strong> Do not state that a customer will receive a federal credit that has ended, or any specific tax result.</li>
 <li><strong>No completion date.</strong> Customers and tax preparers may need it; put it on the final invoice.</li>
@@ -758,7 +758,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       "A makeup artist invoice template guide for bridal and event work: trials, party rates, early start fees, travel and deposits, with a sample you can copy.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cosmetics-shop-bill-format",
       "makeup-artist-rates",
@@ -801,14 +801,14 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A makeup artist invoice template should show the event date, location and ready-by time, then each service with the number of people and rate: bridal makeup, trial, bridal party, add-ons such as lashes, early start fees, travel and on-site touch-up time. Subtract the retainer already paid and state when the balance is due.</p>
+<p>A makeup artist invoice template should show the event date, location and ready-by time, then each service with the number of people and rate: bridal makeup, trial, bridal party, add-ons such as lashes, early start fees, travel and on-site touch-up time. Subtract the retainer already paid and state when the balance is due.</p>
 
 <p>Makeup artists who work weddings and events juggle more billing pieces than their price list suggests. A booking might start with a trial months ahead, grow from three bridesmaids to six, add a mother of the bride and a flower girl, require a 5 am start and finish with two hours of touch-ups at the venue. If the invoice does not keep up with those changes, the balance on the wedding morning becomes an awkward conversation. A clear makeup artist invoice template lists everything per person, so the client can see exactly what the total covers.</p>
 
-<p>This guide covers how bridal and event makeup artists price their work, what to put on each invoice, how to handle retainers, trials, early starts and travel, and a worked bridal sample with the arithmetic. It is written for freelance makeup artists and small beauty teams who bill clients directly.</p>
+<p>The article below covers how bridal and event makeup artists price their work, what to put on each invoice, how to handle retainers, trials, early starts and travel, and a worked bridal sample with the arithmetic. It is written for freelance makeup artists and small beauty teams who bill clients directly.</p>
 
 <h2>How makeup artists price bridal and event work</h2>
-<p>Most artists combine per-person rates with fees for time and travel. The table below shows the common models; any figures in this guide are illustrative, since rates vary by city, experience and the style of work.</p>
+<p>Most artists combine per-person rates with fees for time and travel. The table below shows the common models; any figures in this page are illustrative, since rates vary by city, experience and the style of work.</p>
 <table><thead><tr><th>Pricing model</th><th>How it works</th><th>Best for</th><th>Invoice line example</th></tr></thead><tbody>
 <tr><td>Bridal rate</td><td>Fixed fee for the bride, often including lashes and a longer appointment</td><td>Weddings</td><td>Bridal makeup with lashes</td></tr>
 <tr><td>Per person (party rate)</td><td>Rate per bridesmaid, family member or guest</td><td>Bridal parties, events</td><td>Bridesmaid makeup, 4 x $95</td></tr>
@@ -901,7 +901,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       "Use this travel agency invoice template guide to separate service fees from pass-through fares, handle agent vs principal billing, deposits and VAT or GST.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "tour-package-quotation-format",
       "hotel-invoice-template",
@@ -947,11 +947,11 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A travel agency invoice template should list each booking (flights, hotels, tours, transfers) with the supplier, confirmation number and amount, and show your service or planning fees on separate lines. Whether you act as agent or principal decides how bookings and taxes appear. Add travelers, travel dates, deposits paid, the balance due and supplier cancellation terms.</p>
+<p>A travel agency invoice template should list each booking (flights, hotels, tours, transfers) with the supplier, confirmation number and amount, and show your service or planning fees on separate lines. Whether you act as agent or principal decides how bookings and taxes appear. Add travelers, travel dates, deposits paid, the balance due and supplier cancellation terms.</p>
 
 <p>Travel invoices carry a lot of other people's money. A single trip can include an airline ticket, three hotels, a cruise, airport transfers and a guided tour, each from a different supplier with its own deposit and deadline, plus your own fee for putting it together. Clients want to know what they are paying for. Tax authorities want to know which part is your income. A clear travel agency invoice template answers both questions on one page.</p>
 
-<p>This guide covers the agent vs principal question, how to separate pass-through costs from your fees, the main fee models, VAT and GST points for the UK and India, deposits and final payments, and a worked sample. It is written for independent travel advisors, small agencies and tour organizers. Tax details were checked in October 2026 but change often, so confirm them locally.</p>
+<p>This page covers the agent vs principal question, how to separate pass-through costs from your fees, the main fee models, VAT and GST points for the UK and India, deposits and final payments, and a worked sample. It is written for independent travel advisors, small agencies and tour organizers. Tax details were checked in October 2026 but change often, so confirm them locally.</p>
 
 <h2>Agent vs principal: the decision that shapes your invoice</h2>
 <p>Before designing a travel agency invoice template, decide in what capacity you are selling each booking:</p>
@@ -965,7 +965,7 @@ export const INDUSTRY_POSTS_G: PostDraft[] = [
 <p>Many agencies do both: booking flights as an agent and selling their own packages as principal. Use separate invoice sections, or separate invoices, so each is treated correctly. Your contracts with suppliers and your booking terms with clients should match how you invoice.</p>
 
 <h2>Travel agency pricing and fee models</h2>
-<p>Agencies earn money in several ways, and your invoice should show the client-facing ones. All amounts in this guide are illustrative.</p>
+<p>Agencies earn money in several ways, and your invoice should show the client-facing ones. All amounts in this article are illustrative.</p>
 <table><thead><tr><th>Income source</th><th>How it works</th><th>Shown on client invoice?</th><th>Invoice line example</th></tr></thead><tbody>
 <tr><td>Supplier commission</td><td>Hotel, cruise or tour supplier pays the agent a percentage</td><td>No, it is billed to the supplier</td><td>Not on client invoice</td></tr>
 <tr><td>Booking service fee</td><td>Flat fee per booking or per traveler</td><td>Yes</td><td>Air booking service fee, 2 x $50</td></tr>

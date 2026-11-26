@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       "How to start a dog walking business in 2026: register, insure and bond, set walk prices, find clients, weigh apps and invoice monthly, with a worked budget.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "dog-walking-invoice-template",
       "llc-vs-sole-proprietorship",
@@ -50,11 +50,11 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a dog walking business, decide on your services and area, register the business and get any local license, buy pet care liability insurance and a bond, set clear prices per walk, write a simple service agreement, find your first clients locally or through an app, and invoice regular clients weekly or monthly. You can launch in a few weeks on a small budget.</p>
+<p>To start a dog walking business, decide on your services and area, register the business and get any local license, buy pet care liability insurance and a bond, set clear prices per walk, write a simple service agreement, find your first clients locally or through an app, and invoice regular clients weekly or monthly. You can launch in a few weeks on a small budget.</p>
 
 <p>Learning how to start a dog walking business is mostly about trust and routine. Owners hand you their keys and their dogs, so they want to see that you are insured, organized and reliable before they book. The good news is that you need very little equipment, and regular weekday clients give you predictable income from the first month. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> creates a professional invoice in a couple of minutes.</p>
 
-<p>This guide covers each step, from choosing services to collecting payment, with a worked startup budget and first-month income example. It is written mainly for US readers, and it is general information, not legal or tax advice.</p>
+<p>This article covers each step, from choosing services to collecting payment, with a worked startup budget and first-month income example. It is written mainly for US readers, and it is general information, not legal or tax advice.</p>
 
 <h2>How to Start a Dog Walking Business: Is It Worth It in 2026?</h2>
 
@@ -255,7 +255,7 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       "How to start a painting business in 2026: licensing, EPA lead-safe certification, insurance, equipment, pricing jobs, winning bids and invoicing with deposits.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "painting-invoice-template",
       "estimate-template",
@@ -297,11 +297,11 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a painting business, choose interior, exterior or commercial work, register the business and get any state contractor and local license, obtain EPA lead-safe firm certification for pre-1978 homes, buy liability insurance, gather equipment, learn to measure and price jobs, and invoice with a deposit and a final balance. Many painters launch within a month.</p>
+<p>To start a painting business, choose interior, exterior or commercial work, register the business and get any state contractor and local license, obtain EPA lead-safe firm certification for pre-1978 homes, buy liability insurance, gather equipment, learn to measure and price jobs, and invoice with a deposit and a final balance. Many painters launch within a month.</p>
 
 <p>Learning how to start a painting business is mostly about three skills: estimating accurately, working cleanly in other people's homes, and collecting payment without awkwardness. The paint itself is cheap compared with your time, so the owners who succeed are the ones who price labor properly and keep projects on schedule. When you finish your first job, our free <a href="/invoice-generator">invoice generator</a> builds a professional invoice with your deposit already deducted.</p>
 
-<p>This guide covers licensing, lead-safe rules, insurance, equipment, pricing and billing, with a worked estimate and invoice. It is written mainly for US readers and is general information, not legal or tax advice.</p>
+<p>This article covers licensing, lead-safe rules, insurance, equipment, pricing and billing, with a worked estimate and invoice. It is written mainly for US readers and is general information, not legal or tax advice.</p>
 
 <h2>How to Start a Painting Business: Is It Worth It in 2026?</h2>
 
@@ -473,7 +473,7 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       "How to start a junk removal business in 2026: pick a truck or trailer, check DOT rules, get insured, price loads around dump fees and invoice each haul clearly.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "dumpster-rental-business",
       "junk-removal-invoice-template",
@@ -516,11 +516,11 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a junk removal business, choose your vehicle (pickup and dump trailer, box truck or dump truck), register the business and get any local hauler permit, check whether DOT rules apply to your vehicle weight, buy commercial auto and liability insurance, find the dumps and recyclers near you, price loads by volume with dump fees built in, and invoice every haul on completion.</p>
+<p>To start a junk removal business, choose your vehicle (pickup and dump trailer, box truck or dump truck), register the business and get any local hauler permit, check whether DOT rules apply to your vehicle weight, buy commercial auto and liability insurance, find the dumps and recyclers near you, price loads by volume with dump fees built in, and invoice every haul on completion.</p>
 
 <p>Learning how to start a junk removal business is mostly a numbers exercise. Every job has three costs you must cover: disposal fees, labor and vehicle time. Get those right in your price list and the business can be profitable from the first week. Get them wrong and heavy loads quietly cost you money. When you finish a job, our free <a href="/invoice-generator">invoice generator</a> creates a professional invoice in a couple of minutes, ready to send before you leave the driveway.</p>
 
-<p>This guide covers vehicles, permits, insurance, pricing, marketing and billing, with a worked job profit example. It is written mainly for US readers and is general information, not legal or tax advice.</p>
+<p>This page covers vehicles, permits, insurance, pricing, marketing and billing, with a worked job profit example. It is written mainly for US readers and is general information, not legal or tax advice.</p>
 
 <h2>How to Start a Junk Removal Business: Is It Worth It in 2026?</h2>
 
@@ -714,7 +714,7 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       "How to start a tutoring business in 2026: pick subjects and format, register, set rates and packages, find students, and invoice parents, with a worked example.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "tutoring-invoice-template",
       "llc-vs-sole-proprietorship",
@@ -756,11 +756,11 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a tutoring business, choose your subjects and student age range, decide between online, in-home or group sessions, register the business, set hourly rates and prepaid packages, write a short tutoring agreement, find students through schools, parents and local listings, and invoice families monthly or sell packages upfront. Most tutors can start within weeks.</p>
+<p>To start a tutoring business, choose your subjects and student age range, decide between online, in-home or group sessions, register the business, set hourly rates and prepaid packages, write a short tutoring agreement, find students through schools, parents and local listings, and invoice families monthly or sell packages upfront. Most tutors can start within weeks.</p>
 
 <p>Learning how to start a tutoring business is mostly about matching your strongest subjects to families who need them, then running a simple, reliable schedule. You need no premises and very little equipment, and one happy parent often leads to two more students. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> builds a clean session or package invoice in a couple of minutes.</p>
 
-<p>This guide covers each step, with a session format comparison, a worked monthly income example and a sample invoice. It is written mainly for US readers and is general information, not legal or tax advice.</p>
+<p>This post covers each step, with a session format comparison, a worked monthly income example and a sample invoice. It is written mainly for US readers and is general information, not legal or tax advice.</p>
 
 <h2>How to Start a Tutoring Business: Is It Worth It in 2026?</h2>
 
@@ -947,7 +947,7 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       "How to start a home bakery business in 2026: cottage food laws, allowed foods, labels, permits, pricing per item, deposits for custom cakes and order invoices.",
     category: "business-finance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "bakery-invoice-template",
       "deposit-invoice",
@@ -989,11 +989,11 @@ export const START_BUSINESS_2026_C_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To start a home bakery business, read your state's cottage food law to see which baked goods you can make at home, register or get a permit if required, set up compliant labels, check local zoning and licenses, price each item from full cost plus margin, take deposits on custom orders and invoice every order. Foods outside the cottage law need a commercial kitchen.</p>
+<p>To start a home bakery business, read your state's cottage food law to see which baked goods you can make at home, register or get a permit if required, set up compliant labels, check local zoning and licenses, price each item from full cost plus margin, take deposits on custom orders and invoice every order. Foods outside the cottage law need a commercial kitchen.</p>
 
 <p>Learning how to start a home bakery business begins with one question: what does your state's cottage food law allow? Those laws let you bake in your own kitchen and sell low-risk foods without a commercial kitchen, but each state sets its own list of approved foods, sales channels and label rules. Once you know the rules, the business side is simple: price properly, take deposits and send clear invoices. Our free <a href="/invoice-generator">invoice generator</a> handles the billing in a couple of minutes per order.</p>
 
-<p>This guide covers the legal steps, pricing and invoicing, with a worked cost and order example. It is written mainly for US readers and is general information, not legal, food safety or tax advice. Always confirm rules with your state and local authorities.</p>
+<p>This article covers the legal steps, pricing and invoicing, with a worked cost and order example. It is written mainly for US readers and is general information, not legal, food safety or tax advice. Always confirm rules with your state and local authorities.</p>
 
 <h2>How to Start a Home Bakery Business Under Cottage Food Laws</h2>
 

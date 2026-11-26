@@ -8,7 +8,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
       "Invoice received acknowledgement email templates for AP teams: confirm receipt, give an expected payment date, flag missing details, plus a receipt log example.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-approval-request-email",
       "accounts-payable-process",
@@ -123,7 +123,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
 <p><strong>Larger AP teams:</strong> automate the acknowledgement from the AP inbox and send personal replies only for problems.</p>
 <p><strong>Public sector and large corporate buyers:</strong> suppliers often submit through a portal that confirms receipt automatically, so email acknowledgements are mainly for invoices outside that system.</p>
 
-<h2>Mistakes to avoid</h2>
+<h2>Where people go wrong</h2>
 <ul>
 <li><strong>Promising payment before approval</strong> and then having to retract it.</li>
 <li><strong>Saying an invoice is "invalid"</strong> without explaining which field is wrong.</li>
@@ -142,7 +142,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
       "Apology email for a wrong or late invoice: 8 templates for billing errors, overcharges, duplicates and delays, plus how to correct the invoice properly.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-correct-an-invoice",
       "reply-to-invoice-query",
@@ -266,7 +266,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
 </ul>
 <p>A two-minute check against this list costs far less than an apology email, a credit note and a delayed payment.</p>
 
-<h2>Mistakes to avoid</h2>
+<h2>Avoid these errors</h2>
 <ul>
 <li><strong>Silently sending a "new" invoice</strong> with no explanation, which can lead to both being paid.</li>
 <li><strong>Deleting the wrong invoice</strong> from your records and leaving a numbering gap.</li>
@@ -285,7 +285,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
       "How to reply to an invoice query from a client: email templates for questions on hours, prices, tax, missing PO numbers and duplicates, with a worked example.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "invoice-dispute",
       "apology-email-wrong-invoice",
@@ -316,7 +316,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>A client emails: "Can you explain line 3 on this invoice?" How you reply to an invoice query decides whether you are paid on time or the invoice sits on hold for weeks. The best reply acknowledges the question quickly, answers it with evidence, states clearly what the client owes and what happens next, and corrects the invoice immediately if the client turns out to be right.</p>
 
-<p>This guide gives you a reply framework, templates for the most common invoice queries and a worked example showing how to split a queried invoice so the undisputed amount can still be paid.</p>
+<p>This post gives you a reply framework, templates for the most common invoice queries and a worked example showing how to split a queried invoice so the undisputed amount can still be paid.</p>
 
 <h2>Common types of invoice query</h2>
 <table><thead><tr><th>Query</th><th>What usually answers it</th></tr></thead><tbody>
@@ -406,7 +406,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Ask AP for confirmation of receipt</strong> so problems surface early; many teams send an <a href="/blog/invoice-received-acknowledgement-email">invoice received acknowledgement</a>.</li>
 </ul>
 
-<h2>Mistakes to avoid</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Getting defensive</strong> or treating a question as an accusation.</li>
 <li><strong>Answering from memory</strong> instead of checking the records.</li>
@@ -425,7 +425,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
       "Price increase letter templates for clients: B2B, retail, retainers, freelancers and supplier-cost increases, plus notice periods and a worked example.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-raise-prices",
       "rate-card-template",
@@ -555,7 +555,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
 <h2>What to do on the effective date</h2>
 <p>On the day the new prices start, check that every recurring invoice, subscription and saved template uses the new rate, and that any quotes still valid at the old price are clearly marked with their expiry dates. Add a one-line note on the first invoice at the new rate referring back to your letter, for example "Rates updated from 1 January 2027 as advised on 15 November 2026". AP teams compare invoices with previous months, and that note answers their question before they ask it.</p>
 
-<h2>Mistakes to avoid</h2>
+<h2>Frequent errors and how to prevent them</h2>
 <ul>
 <li><strong>Letting the invoice announce the increase.</strong> It almost guarantees a query and a delayed payment.</li>
 <li><strong>Apologising repeatedly</strong> or over-justifying.</li>
@@ -575,7 +575,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
       "Missing invoice from a supplier? Email templates to request a copy, what to check first, VAT rules on lost invoices and how to avoid paying twice.",
     category: "guides",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "duplicate-invoice-copy",
@@ -605,7 +605,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A missing invoice from a supplier is more than an admin nuisance. Without it you cannot approve the payment properly, your books show a gap, and in VAT or GST systems you may not be able to reclaim the tax. The fix is usually simple: ask the supplier for a copy of the original invoice, with the same number and date, and give them enough detail to find it in seconds. This guide gives you request templates, the checks to run first and the tax points to know.</p>
+<p>A missing invoice from a supplier is more than an admin nuisance. Without it you cannot approve the payment properly, your books show a gap, and in VAT or GST systems you may not be able to reclaim the tax. The fix is usually simple: ask the supplier for a copy of the original invoice, with the same number and date, and give them enough detail to find it in seconds. This article gives you request templates, the checks to run first and the tax points to know.</p>
 
 <h2>First, check it is really missing</h2>
 <p>Before emailing the supplier, spend five minutes on these checks. Invoices are more often misfiled than unsent.</p>
@@ -684,7 +684,7 @@ export const INVOICE_EMAILS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Prevent a repeat</strong>: give suppliers one invoice address as part of your <a href="/blog/accounts-payable-process">accounts payable process</a>.</li>
 </ol>
 
-<h2>Mistakes to avoid</h2>
+<h2>Pitfalls to avoid</h2>
 <ul>
 <li><strong>Asking for "a new invoice"</strong>, which may produce a second number and a double charge.</li>
 <li><strong>Paying from memory</strong> without any document.</li>

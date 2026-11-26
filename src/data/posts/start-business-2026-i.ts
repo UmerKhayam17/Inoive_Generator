@@ -8,7 +8,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       "How to start a barbershop: licenses, startup costs, booth rent vs commission, pricing a haircut menu, a worked monthly budget and how to bill and track income.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "salon-invoice-template",
       "how-to-start-a-small-business",
@@ -41,7 +41,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>Starting a barbershop comes down to four things done in order: getting licensed (you, your staff and the shop itself), finding a space that can be built out without blowing the budget, choosing between booth rental and commission, and setting prices that cover rent with room to spare. Get those right and the rest is filling chairs. This guide covers each step with real cost ranges, a sample service menu, and a worked monthly budget so you can see whether the numbers work before you sign a lease.</p>
+<p>Starting a barbershop comes down to four things done in order: getting licensed (you, your staff and the shop itself), finding a space that can be built out without blowing the budget, choosing between booth rental and commission, and setting prices that cover rent with room to spare. Get those right and the rest is filling chairs. This article covers each step with real cost ranges, a sample service menu, and a worked monthly budget so you can see whether the numbers work before you sign a lease.</p>
 
 <p>Barbering is a stable trade. The US Bureau of Labor Statistics projects 5% employment growth for barbers, hairstylists and cosmetologists from 2024 to 2034, faster than the average for all occupations, and reports a median hourly wage of $18.73 for barbers in May 2024 (see the <a href="https://www.bls.gov/ooh/personal-care-and-service/barbers-hairstylists-and-cosmetologists.htm" target="_blank" rel="noopener noreferrer">BLS Occupational Outlook Handbook</a>). Shop owners earn differently from employees: their income is chair rent or commission margin minus overhead, which is why planning matters.</p>
 
@@ -170,7 +170,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       "How to start a dumpster rental business: truck and container costs, CDL rules, permits, pricing by size and weight, a worked profit example and invoicing tips.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-junk-removal-business",
       "equipment-rental-invoice-template",
@@ -203,7 +203,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A dumpster rental business delivers roll-off containers to homeowners, contractors and businesses, picks them up when full, and pays to dump the contents at a landfill or transfer station. The model is simple and the demand is steady, but profit depends on three numbers you must get right before you buy a single container: landfill tipping fees, truck costs, and how many days a month each container is out earning. This guide walks through equipment, licensing, pricing, a worked profit example and how to bill customers so weight overages actually get paid.</p>
+<p>A dumpster rental business delivers roll-off containers to homeowners, contractors and businesses, picks them up when full, and pays to dump the contents at a landfill or transfer station. The model is simple and the demand is steady, but profit depends on three numbers you must get right before you buy a single container: landfill tipping fees, truck costs, and how many days a month each container is out earning. What follows walks through equipment, licensing, pricing, a worked profit example and how to bill customers so weight overages actually get paid.</p>
 
 <h2>How a dumpster rental business makes money</h2>
 <p>Each rental is a bundle: delivery, a set rental period, pickup, and disposal of up to a stated weight. You make money on the spread between the flat price and your costs for the truck trip and the tipping fee. Extra revenue comes from overweight charges, extended rental days and fees for prohibited items. Unlike <a href="/blog/how-to-start-a-junk-removal-business">junk removal</a>, the customer does the loading, so labor per job is low and one driver can run several jobs a day.</p>
@@ -289,7 +289,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
 </ul>
 <p>For contractor accounts, take a card on file or a deposit for the first few jobs, then extend terms once they pay reliably. Our <a href="/blog/equipment-rental-invoice-template">equipment rental invoice template</a> has a layout that works well for container rentals.</p>
 
-<h2>Common mistakes to avoid</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Buying too many containers early.</strong> Idle steel earns nothing. Add containers when you regularly turn customers away.</li>
 <li><strong>Not knowing your tipping fees.</strong> A rise of $15 a ton on 130 tons a month costs nearly $2,000.</li>
@@ -323,7 +323,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       "How to start a law firm as a solo attorney: startup costs, trust accounts, fee agreements, billing models, collection benchmarks and a worked first-year budget.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "legal-invoice-template",
       "retainer-invoice",
@@ -356,7 +356,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>To start a law firm as a solo, you need four things in place before the first client signs: an entity and bar registration that fit your state's rules, a properly set up client trust account, a written fee agreement for each billing model you plan to use, and a billing system that turns your time into collected cash. The legal work you already know how to do. The business side is where new firms struggle, so this guide focuses on costs, trust accounting, fee structures, collection benchmarks and a realistic first-year budget.</p>
+<p>To start a law firm as a solo, you need four things in place before the first client signs: an entity and bar registration that fit your state's rules, a properly set up client trust account, a written fee agreement for each billing model you plan to use, and a billing system that turns your time into collected cash. The legal work you already know how to do. The business side is where new firms struggle, so this page focuses on costs, trust accounting, fee structures, collection benchmarks and a realistic first-year budget.</p>
 <p>This article is general information, not legal or ethics advice. Professional conduct rules vary by state; check your state bar's rules and ethics hotline for your situation.</p>
 
 <h2>Step by step: how to start a law firm</h2>
@@ -482,7 +482,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       "The short-term rental tax loophole explained: the 7-day stay rule, material participation tests, cost segregation, 100% bonus depreciation and a worked example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "vacation-rental-invoice-template",
@@ -619,7 +619,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       "How big should a business emergency fund be? Use cash buffer days, a step-by-step sizing method, a worked example and tips on where to keep the reserve.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cash-flow-management",
       "cash-flow-forecast",
@@ -652,7 +652,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A business emergency fund is cash set aside only for genuine shocks, such as a major client disappearing, a slow season that runs long, or a broken truck. For most small businesses, the right size is three to six months of essential operating expenses, held in a separate, safe account you can reach within a day or two. The exact number depends on how predictable your income is and how heavy your fixed costs are, and this guide shows how to calculate yours.</p>
+<p>A business emergency fund is cash set aside only for genuine shocks, such as a major client disappearing, a slow season that runs long, or a broken truck. For most small businesses, the right size is three to six months of essential operating expenses, held in a separate, safe account you can reach within a day or two. The exact number depends on how predictable your income is and how heavy your fixed costs are, and this article shows how to calculate yours.</p>
 
 <h2>Why a business emergency fund matters</h2>
 <p>Many small businesses run with very little cushion. A JPMorgan Chase Institute study of about 600,000 small businesses found the median business held enough cash to cover only 27 days of outflows if inflows stopped, with a quarter holding fewer than 13 days, and restaurants holding a median of just 16 (<a href="https://www.jpmorganchase.com/institute/all-topics/business-growth-and-entrepreneurship/report-cash-flows-balances-and-buffer-days" target="_blank" rel="noopener noreferrer">JPMorgan Chase Institute, Cash Flows, Balances, and Buffer Days</a>). That means a single late payment from a big client, or one bad month, can force an owner to miss payroll, delay suppliers or borrow at high rates.</p>
@@ -747,7 +747,7 @@ export const START_BUSINESS_2026_I_POSTS: PostDraft[] = [
 <h2>Emergency funds for freelancers and sole proprietors</h2>
 <p>If you work alone, your business and personal finances are closely linked, so plan two reserves: a business reserve covering two to three months of business costs and a minimum owner draw, and a personal emergency fund for household costs. Keep them in separate accounts. Freelancers with irregular income can smooth things further by paying themselves a fixed monthly amount from the business account, leaving surplus in the business during good months. That way, a slow month reduces the business balance rather than your personal budget. Also keep your tax set-aside separate; income tax and self-employment tax on last quarter's profits are due even if this quarter is slow.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li>Sizing the fund from revenue instead of essential costs</li>
 <li>Keeping it in the operating account, where it slowly gets spent</li>

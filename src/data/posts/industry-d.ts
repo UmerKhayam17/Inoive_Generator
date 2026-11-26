@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_D: PostDraft[] = [
       "Learn how usage-based billing works and how to invoice metered SaaS usage clearly: pricing models, tiers, overages, minimum commits and a worked example.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "laundry-service-invoice-template",
       "recurring-invoices-guide",
@@ -54,11 +54,11 @@ export const INDUSTRY_POSTS_D: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Usage-based billing charges customers for what they actually consume in a period, such as API calls, storage or seats. To invoice it, measure usage at period end, apply your pricing model (per unit, tiered, volume or overage on top of a base fee), list each tier as its own line with quantity and rate, then add tax and any credits.</p>
+<p>Usage-based billing charges customers for what they actually consume in a period, such as API calls, storage or seats. To invoice it, measure usage at period end, apply your pricing model (per unit, tiered, volume or overage on top of a base fee), list each tier as its own line with quantity and rate, then add tax and any credits.</p>
 
 <p>Usage-based billing, also called metered billing or consumption pricing, has become a standard way to sell SaaS, APIs and cloud services. It lines up price with value, but it makes invoices harder to read. A flat subscription invoice has one line; a usage invoice may have a base fee, three pricing tiers, an overage, a prorated plan change and a prepaid credit. If the customer cannot check the math, they will question it.</p>
 
-<p>This guide explains the main metered pricing models, how each one should appear on an invoice, how to handle minimum commits, proration and credits, and a fully worked sample invoice with every calculation shown. If you bill a small number of usage customers, you can build each invoice in our <a href="/invoice-generator">free invoice generator</a> once you have the usage numbers from your product.</p>
+<p>This article explains the main metered pricing models, how each one should appear on an invoice, how to handle minimum commits, proration and credits, and a fully worked sample invoice with every calculation shown. If you bill a small number of usage customers, you can build each invoice in our <a href="/invoice-generator">free invoice generator</a> once you have the usage numbers from your product.</p>
 
 <h2>What usage-based billing means for your invoices</h2>
 <p>With a fixed subscription, you know the invoice amount before the period starts. With usage-based billing, you only know it after the period ends and the usage data is final. That changes three things about how you invoice:</p>
@@ -183,7 +183,7 @@ export const INDUSTRY_POSTS_D: PostDraft[] = [
       "Use this marketing agency invoice template guide to bill retainers, pass-through ad spend, management fees and markups clearly, with a worked sample invoice.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "digital-marketing-quotation-format",
       "how-to-start-a-social-media-marketing-agency",
@@ -233,11 +233,11 @@ export const INDUSTRY_POSTS_D: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A marketing agency invoice template should separate four kinds of charges: the monthly retainer, pass-through ad spend by platform, the management fee (with its percentage and base shown), and any marked-up third-party costs or out-of-scope work. Show deposits already received and the balance due, then send it on a consistent date each month.</p>
+<p>A marketing agency invoice template should separate four kinds of charges: the monthly retainer, pass-through ad spend by platform, the management fee (with its percentage and base shown), and any marked-up third-party costs or out-of-scope work. Show deposits already received and the balance due, then send it on a consistent date each month.</p>
 
 <p>Agency billing looks simple until media spend enters the picture. A retainer alone is one line. Add Google and Meta spend, a percentage management fee, stock assets with a markup and a rush landing page, and the invoice suddenly has to explain where every dollar went. Clients who cannot follow the math delay approval, and clients who suspect hidden margins start shopping for a new agency.</p>
 
-<p>This guide shows how to structure a marketing agency invoice template for retainers, ad spend and fees, how to calculate management fees and markups, and a worked sample you can copy. You can build the invoice in our <a href="/invoice-generator">free invoice generator</a>, and the <a href="/invoice-templates/agency">agency invoice template</a> is designed for exactly this kind of multi-line, multi-service bill.</p>
+<p>This post shows how to structure a marketing agency invoice template for retainers, ad spend and fees, how to calculate management fees and markups, and a worked sample you can copy. You can build the invoice in our <a href="/invoice-generator">free invoice generator</a>, and the <a href="/invoice-templates/agency">agency invoice template</a> is designed for exactly this kind of multi-line, multi-service bill.</p>
 
 <h2>How marketing agencies usually bill</h2>
 <p>Most agencies use one or a mix of these models. Your marketing agency invoice template should mirror whichever your contract sets out.</p>
@@ -334,7 +334,7 @@ export const INDUSTRY_POSTS_D: PostDraft[] = [
 <li>Payment methods; if you accept cards, our guide on <a href="/blog/how-to-accept-credit-card-payments">accepting credit card payments</a> covers fees and setup.</li>
 </ul>
 
-<h2>Common mistakes on agency invoices</h2>
+<h2>Agency invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Lumping media and fees together.</strong> "October services: $22,400" forces the client to ask how much was spend and how much was fee. Separate them.</li>
 <li><strong>Hiding the management fee base.</strong> A fee without its percentage and base looks arbitrary, even when it is correct.</li>
@@ -357,7 +357,7 @@ export const INDUSTRY_POSTS_D: PostDraft[] = [
       "Learn when an ecommerce invoice is needed for Shopify, WooCommerce and Amazon orders, what it must show, and how to handle sales tax, VAT and refunds.",
     category: "industry-invoices",
     date: "2026-10-27",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "amazon-business-invoice",
       "cash-on-delivery-invoicing",
@@ -405,11 +405,11 @@ export const INDUSTRY_POSTS_D: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An ecommerce invoice is a formal billing document for an online order, with a unique invoice number, seller and buyer details, line items, tax breakdown and payment status. Consumer orders often only need a receipt, but business buyers, VAT countries and wholesale orders usually need a proper invoice, whether you sell on Shopify, WooCommerce or Amazon.</p>
+<p>An ecommerce invoice is a formal billing document for an online order, with a unique invoice number, seller and buyer details, line items, tax breakdown and payment status. Consumer orders often only need a receipt, but business buyers, VAT countries and wholesale orders usually need a proper invoice, whether you sell on Shopify, WooCommerce or Amazon.</p>
 
 <p>Online sellers send a lot of documents: order confirmations, shipping notifications, packing slips, receipts and sometimes invoices. Many store owners assume the order confirmation email is an invoice. Sometimes it is close enough; often it is not. The gap usually shows up when a business customer asks for a "proper invoice" for their accounts, a tax authority asks for invoice records, or an accountant tries to match refunds to original sales.</p>
 
-<p>This guide explains when you need an ecommerce invoice, how B2B and B2C requirements differ, how sales tax, VAT and marketplace facilitator rules affect what you put on the invoice, how to number invoices and handle refunds, and when to use an app versus making invoices manually. For one-off invoices, such as a wholesale order or a customer request, you can use our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The article below explains when you need an ecommerce invoice, how B2B and B2C requirements differ, how sales tax, VAT and marketplace facilitator rules affect what you put on the invoice, how to number invoices and handle refunds, and when to use an app versus making invoices manually. For one-off invoices, such as a wholesale order or a customer request, you can use our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Ecommerce invoice vs order confirmation vs receipt</h2>
 <p>These three documents overlap, which is why they get confused.</p>

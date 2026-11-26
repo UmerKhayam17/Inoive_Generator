@@ -8,7 +8,7 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
       "How to write a check step by step: date, payee, amount in numbers and words, writing cents as a fraction, memo and signature, plus a business check example.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-fill-out-a-money-order",
@@ -55,9 +55,9 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
         a: "To endorse a check you received, sign on the back in the endorsement area near the top. For safer deposits, add 'For deposit only' and your account number under your signature, which is called a restrictive endorsement. Mobile deposits often require extra wording such as 'For mobile deposit only at [bank name]'. Keep the paper check for a couple of weeks until the deposit has fully cleared.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> To write a check, fill in six parts in order: the date, the payee's name on the "Pay to the order of" line, the amount in numbers in the box, the amount in words with cents written as a fraction (for example "Two hundred forty-five and 50/100"), an optional memo such as an invoice number, and your signature. Then record it in your check register.</p>
+    content: `<p>To write a check, fill in six parts in order: the date, the payee's name on the "Pay to the order of" line, the amount in numbers in the box, the amount in words with cents written as a fraction (for example "Two hundred forty-five and 50/100"), an optional memo such as an invoice number, and your signature. Then record it in your check register.</p>
 
-<p>That is how to write a check in under a minute. The rest of this guide covers the details that trip people up: writing cents, filling out a business check against an invoice, what to do with mistakes, and how to stop check fraud. If you are the one getting paid, you can send clients a clear bill with our free <a href="/invoice-generator">online invoice generator</a> so they have the exact payee name, invoice number and total they need to write the check correctly.</p>
+<p>That is how to write a check in under a minute. The rest of this article covers the details that trip people up: writing cents, filling out a business check against an invoice, what to do with mistakes, and how to stop check fraud. If you are the one getting paid, you can send clients a clear bill with our free <a href="/invoice-generator">online invoice generator</a> so they have the exact payee name, invoice number and total they need to write the check correctly.</p>
 
 <p><em>This is general information about US checks, not legal or banking advice. Your bank's own rules apply to your account.</em></p>
 
@@ -228,7 +228,7 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
       "Free promissory note template guide: what to include, secured vs unsecured notes, interest and repayment terms, a worked loan schedule and how to sign one.",
     category: "payments",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "iou-template",
       "payment-plan-agreement",
@@ -270,9 +270,9 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
         a: "The lender keeps the signed original, because it is the evidence of the debt. The borrower should get a copy. When the loan is fully repaid, the lender marks the original 'Paid in Full', signs and dates it, and returns it to the borrower or gives a written release. If the note was secured, the lender should also release the lien or collateral filing.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> A promissory note template is a ready-made document where a borrower promises in writing to repay a loan. It should name the borrower and lender, state the principal, interest rate and repayment schedule, set out late fees and default terms, say whether the note is secured by collateral or unsecured, and be signed and dated by the borrower.</p>
+    content: `<p>A promissory note template is a ready-made document where a borrower promises in writing to repay a loan. It should name the borrower and lender, state the principal, interest rate and repayment schedule, set out late fees and default terms, say whether the note is secured by collateral or unsecured, and be signed and dated by the borrower.</p>
 
-<p>Promissory notes are used for everything from family loans to business owners lending money to their company to clients who need to repay a large overdue bill over time. This guide gives you a fill-in promissory note template, explains secured vs unsecured notes, and walks through a full repayment schedule with real numbers. If your situation is an unpaid invoice rather than a cash loan, it may help to first send a clear statement of what is owed, which you can create with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Promissory notes are used for everything from family loans to business owners lending money to their company to clients who need to repay a large overdue bill over time. The article below gives you a fill-in promissory note template, explains secured vs unsecured notes, and walks through a full repayment schedule with real numbers. If your situation is an unpaid invoice rather than a cash loan, it may help to first send a clear statement of what is owed, which you can create with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><em>This article is general information, not legal or tax advice. Lending rules and usury limits vary by state and country, so have a lawyer review notes for large amounts.</em></p>
 
@@ -453,7 +453,7 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
       "Upwork fees in 2026 explained: the variable 0-15% freelancer service fee, Connects, Freelancer Plus, client fees and withdrawal fees, with a worked example.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "toptal-vs-upwork",
       "virtual-assistant-rates",
@@ -500,9 +500,9 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
         a: "Decide the amount you want to receive, then divide it by one minus the fee rate. If you want $1,800 in hand and the contract fee is 10%, bid $1,800 divided by 0.90, which is $2,000. At a 15% fee you would need $1,800 divided by 0.85, about $2,117.65. Add an allowance for Connects and withdrawal fees on top.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> As of 2026, Upwork fees for freelancers are a variable service fee of 0% to 15% per contract, taken from each payment, plus the cost of Connects to bid ($0.15 each beyond your free monthly allowance) and a withdrawal fee that depends on how you are paid, such as $0.99 for Direct to Local Bank. Clients pay their own separate marketplace and contract fees.</p>
+    content: `<p>As of 2026, Upwork fees for freelancers are a variable service fee of 0% to 15% per contract, taken from each payment, plus the cost of Connects to bid ($0.15 each beyond your free monthly allowance) and a withdrawal fee that depends on how you are paid, such as $0.99 for Direct to Local Bank. Clients pay their own separate marketplace and contract fees.</p>
 
-<p>That headline rate is only part of what Upwork costs you. This guide breaks down every Upwork fee a freelancer pays in 2026, shows how the variable service fee changed things, and works through a real project so you can see your true take-home pay. If you also invoice clients outside the platform, our free <a href="/invoice-generator">invoice generator</a> lets you bill them directly with no commission at all.</p>
+<p>That headline rate is only part of what Upwork costs you. This article breaks down every Upwork fee a freelancer pays in 2026, shows how the variable service fee changed things, and works through a real project so you can see your true take-home pay. If you also invoice clients outside the platform, our free <a href="/invoice-generator">invoice generator</a> lets you bill them directly with no commission at all.</p>
 
 <p><em>Fees change often. Figures below are from Upwork's own help center and pricing pages as of 2026; always check the fee shown on your contract before you accept.</em></p>
 
@@ -666,7 +666,7 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
       "Fiverr fees for sellers explained: the 20% service fee, buyer fees, the 14-day clearing period, withdrawal fees by payout method and a worked earnings example.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "upwork-vs-fiverr",
       "fiverr-upwork-invoice",
@@ -707,9 +707,9 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
         a: "In most tax systems, the 20% Fiverr fee and withdrawal charges are business expenses. In the US, sellers generally report gross earnings and deduct the fees as an expense, so keep your Fiverr earnings statements. Other countries treat platform income differently, so check your local rules or ask a tax professional. This is general information, not tax advice.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> Fiverr fees for sellers are a flat 20% of every order, including gig extras and tips, so you keep 80%. After a 14-day clearing period for most sellers, you pay a withdrawal fee that depends on the payout method: as of 2026, nothing from Fiverr for PayPal, $1 for bank transfer via Payoneer, and $3 to a Payoneer account.</p>
+    content: `<p>Fiverr fees for sellers are a flat 20% of every order, including gig extras and tips, so you keep 80%. After a 14-day clearing period for most sellers, you pay a withdrawal fee that depends on the payout method: as of 2026, nothing from Fiverr for PayPal, $1 for bank transfer via Payoneer, and $3 to a Payoneer account.</p>
 
-<p>The flat fee makes Fiverr easier to budget than some platforms, but the full cost of selling also includes withdrawal fees, currency conversion and the buyer fees that affect how attractive your price looks. This guide covers each one, shows how much you really keep with a worked example, and explains how to price gigs around the fee. If you also work with clients outside Fiverr, our free <a href="/invoice-generator">invoice generator</a> lets you bill them directly with no commission.</p>
+<p>The flat fee makes Fiverr easier to budget than some platforms, but the full cost of selling also includes withdrawal fees, currency conversion and the buyer fees that affect how attractive your price looks. This article covers each one, shows how much you really keep with a worked example, and explains how to price gigs around the fee. If you also work with clients outside Fiverr, our free <a href="/invoice-generator">invoice generator</a> lets you bill them directly with no commission.</p>
 
 <p><em>Fees below come from Fiverr's own help center as of 2026. Fiverr updates its policies, so confirm current figures in your account before relying on them.</em></p>
 
@@ -866,7 +866,7 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
       "The best freelance websites for 2026 compared: Upwork, Fiverr, Freelancer.com, PeoplePerHour, Guru, Contra, Toptal and LinkedIn, with fees and who each suits.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-a-freelancer",
       "how-to-get-clients-as-a-freelancer",
@@ -881,7 +881,7 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
       },
       {
         q: "Which freelance platform has the lowest fees?",
-        a: "Among the platforms in this guide, Contra advertises commission-free payments for freelancers, so you keep 100% of what you earn, while clients pay a contract fee. Guru's freelancer fees range from about 5% to 9% depending on membership. Upwork's variable fee runs from 0% to 15% per contract. Fiverr charges sellers a flat 20%. Fees change often, so check each platform's pricing page before committing.",
+        a: "Among the platforms in this article, Contra advertises commission-free payments for freelancers, so you keep 100% of what you earn, while clients pay a contract fee. Guru's freelancer fees range from about 5% to 9% depending on membership. Upwork's variable fee runs from 0% to 15% per contract. Fiverr charges sellers a flat 20%. Fees change often, so check each platform's pricing page before committing.",
       },
       {
         q: "Is Upwork or Fiverr better for freelancers?",
@@ -908,9 +908,9 @@ export const PAYMENTS_2026_G_POSTS: PostDraft[] = [
         a: "Writers and designers do well on Fiverr, where packaged services like logo designs or blog posts sell easily, and on Upwork, where content and design are among the busiest categories. Contra suits creatives who want a portfolio-led profile without commission. Beyond marketplaces, niche job boards and LinkedIn often lead to better-paid retainer work with agencies and in-house marketing teams.",
       },
     ],
-    content: `<p><strong>Quick answer:</strong> The best freelance websites in 2026 are Upwork for proposal-based contracts (0% to 15% fee), Fiverr for packaged services (20% seller fee), Freelancer.com for contests and bidding (10% or $5), PeoplePerHour for UK and European clients, Guru for lower fees, Contra for commission-free work, Toptal for vetted senior talent, and LinkedIn for direct B2B clients.</p>
+    content: `<p>The best freelance websites in 2026 are Upwork for proposal-based contracts (0% to 15% fee), Fiverr for packaged services (20% seller fee), Freelancer.com for contests and bidding (10% or $5), PeoplePerHour for UK and European clients, Guru for lower fees, Contra for commission-free work, Toptal for vetted senior talent, and LinkedIn for direct B2B clients.</p>
 
-<p>The right freelance platform depends on what you sell, how you like to win work and how much commission you can absorb. This guide compares the major freelance websites side by side, explains each one's fees and best use, and shows how much a $3,000 project actually pays on each. Whichever platforms you use, you will still need to bill direct clients, which you can do for free with our <a href="/invoice-generator">invoice generator</a>.</p>
+<p>The right freelance platform depends on what you sell, how you like to win work and how much commission you can absorb. The article below compares the major freelance websites side by side, explains each one's fees and best use, and shows how much a $3,000 project actually pays on each. Whichever platforms you use, you will still need to bill direct clients, which you can do for free with our <a href="/invoice-generator">invoice generator</a>.</p>
 
 <p><em>Fees are taken from each platform's own pricing or help pages as of 2026 and change regularly. Check the current figures before you sign up.</em></p>
 

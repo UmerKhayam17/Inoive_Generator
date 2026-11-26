@@ -8,7 +8,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
       "SadaPay vs NayaPay compared for Pakistani freelancers: receiving foreign payments, SadaBiz, remittance partners, cards, limits and invoice records.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "receive-payment-from-abroad-pakistan",
       "freelancer-digital-account-pakistan",
@@ -142,7 +142,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
       "Ramp vs Brex in 2026: free and paid plans, card controls, bill pay, global spend, Brex under Capital One, and which corporate card fits your business.",
     category: "comparisons",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-credit-card",
       "virtual-cards-for-business",
@@ -279,7 +279,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
       "Business debit card vs credit card: fraud liability, rewards, credit building, cash flow, personal guarantees and when a small business should use each.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "business-credit-card",
       "business-credit-score",
@@ -310,7 +310,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
     content: `
 <p>The core difference in the <strong>business debit card</strong> vs credit card question is whose money you spend. A business debit card takes money straight from your business checking account, so it is simple, cheap and cannot get you into debt, but fraud hits your cash directly and it does nothing for your credit. A business credit card spends the issuer's money, giving you a grace period, rewards, stronger dispute options and a way to build business credit, as long as you pay it off and accept that most require a personal guarantee.</p>
 
-<p>Most small businesses end up using both, each for different jobs. This guide compares them on fraud protection, cost, cash flow, credit building and bookkeeping, then gives a simple rule for which card to use where.</p>
+<p>Most small businesses end up using both, each for different jobs. This article compares them on fraud protection, cost, cash flow, credit building and bookkeeping, then gives a simple rule for which card to use where.</p>
 
 <h2>Business debit card vs credit card: comparison table</h2>
 <table><thead><tr><th>Factor</th><th>Business debit card</th><th>Business credit card</th></tr></thead><tbody>
@@ -363,7 +363,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
 <li><strong>Anything client-billable:</strong> a dedicated card makes rebilling easier.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Carrying a balance to chase rewards.</strong> Interest wipes out any cash back.</li>
 <li><strong>Using a personal card for business.</strong> It complicates bookkeeping and can weaken LLC liability protection.</li>
@@ -406,7 +406,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
       "How to use a business savings account for tax money: how much to set aside, where to keep it, FDIC limits, taxes on interest and a simple invoice system.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-much-to-set-aside-for-taxes",
@@ -438,7 +438,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
     content: `
 <p>A <strong>business savings account</strong> for tax money is the simplest fix for the most common self-employed money problem: spending cash that is really owed to the IRS. Open a separate savings account, move a fixed share of every client payment into it the day it arrives (often 25% to 30% of profit), and pay quarterly estimated taxes from it. Choose an FDIC-insured account with no monthly fee, easy transfers to your checking account and a competitive interest rate.</p>
 
-<p>This guide covers how much to set aside, where to keep it, how interest is taxed, FDIC limits, and a step-by-step system that ties savings to your invoices. It is general information, not tax advice; a tax professional can tailor percentages to your situation.</p>
+<p>What follows covers how much to set aside, where to keep it, how interest is taxed, FDIC limits, and a step-by-step system that ties savings to your invoices. It is general information, not tax advice; a tax professional can tailor percentages to your situation.</p>
 
 <h2>Why a separate account for tax money works</h2>
 <p>When income arrives in irregular chunks, a checking balance feels like spendable money. By April it is not. Self-employed people pay income tax plus self-employment tax of 15.3% on most net earnings, and nobody withholds it for them. A separate account turns tax from a surprise into a bill that is already paid for. It also pairs naturally with methods like <a href="/blog/profit-first-method">Profit First</a>, where every deposit is split into accounts by purpose.</p>
@@ -499,7 +499,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
 </tbody></table>
 <p>At filing time, the designer has $2,400 left over to cover any balance due and the tax on interest earned. Because the money never sat in checking, there was no temptation to spend it, and no <a href="/blog/estimated-tax-penalty">estimated tax penalty</a> from missed quarters.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Saving from profit you have not calculated.</strong> If you do not track expenses, save from gross until you do.</li>
 <li><strong>Using the tax account as an emergency fund.</strong> Keep a separate cushion.</li>
@@ -543,7 +543,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
       "How to use Treasury bills for business cash reserves: terms, 2026 yields, TreasuryDirect vs brokers, state tax exemption, laddering and key risks.",
     category: "business-finance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "business-emergency-fund",
@@ -575,7 +575,7 @@ export const BANKING_CARDS_2026_POSTS: PostDraft[] = [
     content: `
 <p><strong>Treasury bills for business</strong> cash reserves are a low-risk way to earn market interest on money you will not need for a few weeks to a year, such as an emergency fund, quarterly tax money or cash raised for a planned purchase. T-bills are short-term US government debt sold at a discount in $100 increments, maturing in 4 to 52 weeks. In late October 2026, Treasury's daily rates showed yields of roughly 4% to 4.4% depending on term, the interest is exempt from state and local income tax, and there is no $250,000 FDIC limit to manage.</p>
 
-<p>This guide explains how T-bills work, how a business can buy them, how they compare with savings and money market options, how to ladder maturities to match your cash needs, and the mistakes to avoid. It is general information, not investment or tax advice.</p>
+<p>The article below explains how T-bills work, how a business can buy them, how they compare with savings and money market options, how to ladder maturities to match your cash needs, and the mistakes to avoid. It is general information, not investment or tax advice.</p>
 
 <h2>How Treasury bills work</h2>
 <p>According to <a href="https://www.treasurydirect.gov/marketable-securities/treasury-bills/" target="_blank" rel="noopener noreferrer">TreasuryDirect's Treasury bills page</a>, bills are sold at a discount or at face value, with the rate set at auction, and mature in 4, 6, 8, 13, 17, 26 or 52 weeks. You pay less than face value and receive the full face value at maturity; the difference is your interest. The minimum purchase is $100, in $100 increments, and a noncompetitive bid can buy up to $10 million of a bill per auction. Interest is subject to federal income tax but not state or local income tax.</p>

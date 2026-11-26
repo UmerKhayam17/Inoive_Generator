@@ -8,7 +8,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       "Water damage restoration invoice template with mitigation line items, drying equipment per day, Xactimate-style pricing, direction to pay and an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-bill-insurance-companies-as-a-contractor",
@@ -54,12 +54,12 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A water damage restoration invoice template bills for emergency water mitigation and related repairs. It lists the loss address, claim number and date of loss, then itemizes extraction, removal of wet materials, drying equipment per day, antimicrobial treatment, monitoring and labor in insurer-friendly units, with the deductible, insurer payments and balance due.</p>
+<p>A water damage restoration invoice template bills for emergency water mitigation and related repairs. It lists the loss address, claim number and date of loss, then itemizes extraction, removal of wet materials, drying equipment per day, antimicrobial treatment, monitoring and labor in insurer-friendly units, with the deductible, insurer payments and balance due.</p>
 
 <p>Water losses are billed differently from most contracting work. The customer is usually a homeowner or property manager, but the money often comes from an insurance company, and an adjuster will compare every line on your invoice with their own estimate. A clear water damage restoration invoice that follows familiar line items, units and documentation standards gets paid faster and with fewer cuts.</p>
-<p>This guide covers what a water damage invoice should include, how mitigation line items are priced, how equipment days are calculated, how direction to pay and assignment of benefits work, and how to handle deductibles and supplements. It includes a full example invoice with real arithmetic. You can build it in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article covers what a water damage invoice should include, how mitigation line items are priced, how equipment days are calculated, how direction to pay and assignment of benefits work, and how to handle deductibles and supplements. It includes a full example invoice with real arithmetic. You can build it in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is a water damage restoration invoice?</h2>
+<h2>How a water damage restoration invoice works</h2>
 <p>A water damage restoration invoice is a bill from a mitigation or restoration contractor for work after a water loss, such as a burst pipe, appliance leak, roof leak or flood. It usually covers two stages:</p>
 <ul>
 <li><strong>Mitigation (emergency services):</strong> stopping the damage from spreading. Extraction, removing saturated materials, setting drying equipment, antimicrobial application and daily monitoring until materials reach a dry standard.</li>
@@ -67,7 +67,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 </ul>
 <p>The industry's main reference for water damage work is the IICRC S500 standard, published by the <a href="https://iicrc.org/s500/">Institute of Inspection, Cleaning and Restoration Certification</a>. It classifies water by contamination (Category 1 clean water, Category 2 significantly contaminated or gray water, Category 3 grossly contaminated or black water) and the job by evaporation load (Class 1 to Class 4). Those classifications drive the scope, and referencing them on your invoice helps justify what you did.</p>
 
-<h2>What should a water mitigation invoice include?</h2>
+<h2>Fields every water mitigation invoice needs</h2>
 <table><thead><tr><th>Section</th><th>Details</th></tr></thead><tbody>
 <tr><td>Company</td><td>Name, address, license number where required, IICRC firm certification if held</td></tr>
 <tr><td>Customer and property</td><td>Owner name, loss address, contact, property manager if any</td></tr>
@@ -170,7 +170,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 <li><strong>Follow up on supplements</strong> for hidden damage, then issue a revised invoice.</li>
 </ol>
 
-<h2>Common water damage invoicing mistakes</h2>
+<h2>Water damage invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Lump-sum invoices.</strong> "Water mitigation: $3,700" invites the adjuster to cut it. Itemize.</li>
 <li><strong>No drying logs.</strong> Equipment days without readings are the most frequently reduced items.</li>
@@ -191,7 +191,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       "Deck builder invoice template with per square foot pricing, composite vs wood materials, permits, railings, stairs and progress payments, plus an example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["carpentry-invoice-template", "progress-billing", "fencing-invoice-template"],
     faqs: [
       {
@@ -228,12 +228,12 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A deck builder invoice template bills a homeowner for a new deck, deck rebuild or repair. It lists the deck size in square feet, the decking material (pressure-treated, cedar, composite or PVC), framing, footings, railings per linear foot, stairs, permits, demolition and disposal, change orders, progress payments received and the balance due.</p>
+<p>A deck builder invoice template bills a homeowner for a new deck, deck rebuild or repair. It lists the deck size in square feet, the decking material (pressure-treated, cedar, composite or PVC), framing, footings, railings per linear foot, stairs, permits, demolition and disposal, change orders, progress payments received and the balance due.</p>
 
 <p>Decks are sold by the square foot but built from dozens of parts: footings, posts, beams, joists, ledger flashing, boards, fasteners, rails and stairs. When the invoice shows only a single total, homeowners struggle to see what they paid for, and disagreements over upgrades and hidden rot get harder to settle. An itemized deck builder invoice protects your margin and your reputation.</p>
-<p>This guide explains how deck builders price jobs, how composite and wood materials affect the invoice, how to handle permits and inspections, how to structure progress payments and what to include on each invoice. It includes a complete example and a worked per square foot calculation. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article explains how deck builders price jobs, how composite and wood materials affect the invoice, how to handle permits and inspections, how to structure progress payments and what to include on each invoice. It includes a complete example and a worked per square foot calculation. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
-<h2>What is a deck builder invoice?</h2>
+<h2>Deck builder invoices explained</h2>
 <p>A deck builder invoice is a request for payment from a deck contractor or carpenter for building, replacing or repairing a deck, porch or similar outdoor structure. It sits inside a home improvement contract and usually comes in several parts: a deposit invoice, one or more progress invoices and a final invoice. It is closely related to a <a href="/blog/carpentry-invoice-template">carpentry invoice</a>, with more emphasis on materials, permits and inspections.</p>
 
 <h2>How deck builders price a job</h2>
@@ -281,7 +281,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 </ol>
 <p>Each invoice should show the contract total, approved change orders, amounts previously invoiced and paid, and the balance remaining. Our guide to <a href="/blog/progress-billing">progress billing</a> explains the format, and the <a href="/blog/deposit-invoice">deposit invoice guide</a> covers the first payment. On larger jobs where you pay suppliers or subcontractors, a <a href="/blog/lien-waiver">lien waiver</a> with each payment reassures the homeowner.</p>
 
-<h2>What should a deck builder invoice include?</h2>
+<h2>What a deck builder invoice should include</h2>
 <ul>
 <li>Company name, address, phone, license and insurance details.</li>
 <li>Homeowner name and job address.</li>
@@ -351,7 +351,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 <li>Add warranty notes and payment methods, download the PDF and send it after the walkthrough.</li>
 </ol>
 
-<h2>Common deck builder invoicing mistakes</h2>
+<h2>Where deck builder invoices go wrong</h2>
 <ul>
 <li><strong>One lump sum</strong> with no square footage or materials listed.</li>
 <li><strong>No change orders in writing</strong> for rot repair or upgrades discovered mid-job.</li>
@@ -372,7 +372,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       "Custom furniture invoice template for woodworkers and furniture makers: deposits, board foot materials, finishing, delivery, sales tax and a full example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "furniture-shop-bill-format",
       "carpentry-invoice-template",
@@ -414,10 +414,10 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A custom furniture invoice template bills a client for a commissioned piece such as a dining table, bookcase or bed. It describes the piece, wood species and dimensions, the agreed price or materials and labor, finishing, hardware, design fees, delivery and installation, sales tax, the deposit received and the balance due before release.</p>
+<p>A custom furniture invoice template bills a client for a commissioned piece such as a dining table, bookcase or bed. It describes the piece, wood species and dimensions, the agreed price or materials and labor, finishing, hardware, design fees, delivery and installation, sales tax, the deposit received and the balance due before release.</p>
 
 <p>Custom furniture makers and woodworkers sell something unusual: a one-off object, designed with the client, that can take weeks to build and costs hundreds or thousands of dollars in lumber before the first cut. That makes deposits, clear specifications and change orders essential, and the custom furniture invoice is where they all come together.</p>
-<p>This guide covers how furniture makers price commissions, how to calculate board feet and finishing, how to set a deposit schedule, what to include on a woodworking invoice, how sales tax works and how to handle delivery, storage and changes. It includes a full example and a worked board foot calculation. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The article below covers how furniture makers price commissions, how to calculate board feet and finishing, how to set a deposit schedule, what to include on a woodworking invoice, how sales tax works and how to handle delivery, storage and changes. It includes a full example and a worked board foot calculation. You can create the invoice in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is a custom furniture invoice?</h2>
 <p>A custom furniture invoice is a request for payment from a furniture maker, woodworker or small furniture studio for a made-to-order piece. Unlike a retail furniture receipt, it describes a specific design, often with drawings attached, and usually comes in stages: a deposit invoice at order, sometimes a progress invoice, and a final invoice before delivery.</p>
@@ -539,7 +539,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 <li>Subtract the deposit, add your title, warranty and care notes, then send the PDF a week before delivery.</li>
 </ol>
 
-<h2>Common custom furniture invoicing mistakes</h2>
+<h2>Custom furniture invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Vague descriptions.</strong> "Table: $5,400" is hard to defend if the client disputes the size or finish.</li>
 <li><strong>No deposit or too small a deposit</strong> to cover lumber.</li>
@@ -559,7 +559,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       "Chimney sweep invoice template with sweeping, NFPA 211 Level 1, 2 and 3 inspections, video scans, caps, liners and masonry repairs, plus a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "home-inspection-invoice-template",
       "hvac-invoice-template",
@@ -600,10 +600,10 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A chimney sweep invoice template bills a homeowner or property manager for chimney sweeping, inspection and repair. It lists the appliance and flue serviced, the sweep, the NFPA 211 inspection level (1, 2 or 3), video scans, parts such as caps, dampers and liners, masonry or waterproofing work, trip fees, tax where applicable and the amount due.</p>
+<p>A chimney sweep invoice template bills a homeowner or property manager for chimney sweeping, inspection and repair. It lists the appliance and flue serviced, the sweep, the NFPA 211 inspection level (1, 2 or 3), video scans, parts such as caps, dampers and liners, masonry or waterproofing work, trip fees, tax where applicable and the amount due.</p>
 
 <p>Chimney work ranges from a quick annual sweep to a multi-day liner or crown rebuild. Customers often book a cleaning and then hear about repairs, which makes a clear chimney sweep invoice (with a link to the written inspection report) important for trust and for winning follow-up work. Real estate agents, insurers and buyers also ask for proof that a chimney was inspected.</p>
-<p>This guide covers what a chimney sweep invoice should include, how the NFPA 211 inspection levels work, typical services and repairs, how to price and present them, and a complete example invoice with real arithmetic. You can create it in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article covers what a chimney sweep invoice should include, how the NFPA 211 inspection levels work, typical services and repairs, how to price and present them, and a complete example invoice with real arithmetic. You can create it in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is a chimney sweep invoice?</h2>
 <p>A chimney sweep invoice is a bill from a chimney service company for cleaning, inspecting or repairing chimneys, fireplaces, wood and pellet stoves, inserts, gas appliance vents and sometimes dryer vents. It records the services delivered, parts installed and payment, while a separate inspection report records the condition of the system.</p>
@@ -636,7 +636,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 </tbody></table>
 <p>We do not give typical prices because they vary widely by region, roof access and chimney height. Build your price list from your own labor, insurance, equipment and travel costs, and publish it so customers know what to expect; our <a href="/blog/price-list-template">price list template</a> can help. A <a href="/blog/service-call-fee">service call fee</a> is another common way to cover travel time for small jobs.</p>
 
-<h2>What should a chimney sweep invoice include?</h2>
+<h2>What belongs on a chimney sweep invoice</h2>
 <ul>
 <li>Company name, address, phone, license (where required) and certifications.</li>
 <li>Customer name, service address and contact details.</li>
@@ -650,7 +650,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 <li>Payment terms and warranty on repairs or parts.</li>
 </ul>
 
-<h2>Example chimney sweep invoice</h2>
+<h2>Sample chimney sweep invoice</h2>
 <p>A chimney company performs a sweep, Level 2 inspection with video scan for a home sale, installs a cap and seals a cracked crown. Names and prices are fictional and illustrative only.</p>
 <p><strong>Hearthside Chimney Services</strong> | 230 Old Mill Road, Burlington, VT 05401 | CSIA Certified Chimney Sweep on staff<br>
 <strong>Invoice:</strong> HCS-26-1192 | <strong>Service date:</strong> October 27, 2026 | <strong>Due:</strong> on receipt<br>
@@ -724,7 +724,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 <li>For real estate inspections, invoice the party who ordered the work, which might be the seller, buyer or agent, and agree up front who pays. The <a href="/blog/home-inspection-invoice-template">home inspection invoice template</a> deals with the same issue.</li>
 </ul>
 
-<h2>Common chimney sweep invoicing mistakes</h2>
+<h2>Common chimney sweep invoice mistakes</h2>
 <ul>
 <li><strong>Not naming the inspection level,</strong> which leaves customers and buyers unsure what was checked.</li>
 <li><strong>No report reference,</strong> so repair recommendations get lost.</li>
@@ -744,7 +744,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       "Demolition invoice template for interior and structural demo: disposal and dumpster fees, hazmat surveys, permits, utility disconnects and a worked example.",
     category: "industry-invoices",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "excavation-invoice-template",
@@ -790,10 +790,10 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A demolition invoice template bills for tearing down or stripping out all or part of a structure. It lists the scope (interior selective demo or full structural demolition), labor, equipment, dumpsters and disposal by load or ton, permits, utility disconnects, hazmat surveys and abatement, site restoration, salvage credits, payments received and the balance due.</p>
+<p>A demolition invoice template bills for tearing down or stripping out all or part of a structure. It lists the scope (interior selective demo or full structural demolition), labor, equipment, dumpsters and disposal by load or ton, permits, utility disconnects, hazmat surveys and abatement, site restoration, salvage credits, payments received and the balance due.</p>
 
 <p>Demolition looks simple from the outside, but the cost depends on hidden factors: what the building is made of, whether asbestos or lead paint is present, how far debris must travel and what the landfill charges per ton. When those details are missing from a demolition invoice, owners question the bill and general contractors delay payment. An itemized demolition invoice template solves that.</p>
-<p>This guide covers interior vs structural demolition, how demo jobs are priced, disposal and dumpster billing, hazmat surveys and permits, what a demolition invoice should include, and a full example with real arithmetic. You can recreate it in our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>This article covers interior vs structural demolition, how demo jobs are priced, disposal and dumpster billing, hazmat surveys and permits, what a demolition invoice should include, and a full example with real arithmetic. You can recreate it in our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is a demolition invoice?</h2>
 <p>A demolition invoice is a bill from a demolition contractor, general contractor or specialty subcontractor for removing structures or building components, hauling away debris and preparing the site for the next phase. On commercial projects it is usually a subcontractor progress invoice to the general contractor; see the <a href="/blog/construction-subcontractor-invoice-template">construction subcontractor invoice template</a> for that format. On residential jobs, it often goes straight to the homeowner.</p>
@@ -840,7 +840,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 </ul>
 <p>On the invoice, show the survey fee, any abatement subcontract, the permit and utility fees as separate lines. If hazardous materials appear mid-job, bill the extra work through a written change order. This section is general information, not legal or compliance advice; check the rules with your state environmental agency and local building department.</p>
 
-<h2>What should a demolition invoice include?</h2>
+<h2>What to include on a demolition invoice</h2>
 <ul>
 <li>Contractor name, address, license number and insurance information.</li>
 <li>Customer name, site address and project or contract number.</li>
@@ -926,7 +926,7 @@ export const INDUSTRY_POSTS_X: PostDraft[] = [
 <li>Attach documentation and send the PDF with the appropriate <a href="/blog/lien-waiver">lien waiver</a>.</li>
 </ol>
 
-<h2>Common demolition invoicing mistakes</h2>
+<h2>Common demolition invoice mistakes</h2>
 <ul>
 <li><strong>Lump sum with no disposal detail,</strong> which invites disputes when tonnage runs over.</li>
 <li><strong>No weight tickets</strong> to support overage charges.</li>

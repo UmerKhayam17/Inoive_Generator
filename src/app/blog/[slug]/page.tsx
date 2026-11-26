@@ -6,7 +6,15 @@ import { Breadcrumbs, breadcrumbSchema } from "@/components/layout/Breadcrumbs";
 import { SmoothScrollButton } from "@/components/layout/SmoothScrollButton";
 import { AdSlot } from "@/components/layout/AdSlot";
 import { Button } from "@/components/ui/button";
-import { CATEGORIES, POSTS, getPost, relatedPosts, type Post } from "@/data/blog";
+import {
+  ALL_POSTS,
+  CATEGORIES,
+  POSTS,
+  getPost,
+  isNoindexPost,
+  relatedPosts,
+  type Post,
+} from "@/data/blog";
 import { SITE } from "@/data/site";
 import {
   absoluteUrl,
@@ -42,7 +50,7 @@ function withAnchors(html: string): { html: string; headings: Heading[] } {
 }
 
 export function generateStaticParams() {
-  return POSTS.map((p) => ({ slug: p.slug }));
+  return ALL_POSTS.map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({
@@ -66,6 +74,7 @@ export async function generateMetadata({
     title: { absolute: title },
     description,
     alternates: { canonical: url },
+    ...(isNoindexPost(slug) ? { robots: { index: false, follow: true } } : {}),
     ...pageSocial({
       title: post?.title ?? title,
       description,

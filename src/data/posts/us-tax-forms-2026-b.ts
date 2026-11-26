@@ -8,7 +8,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
       "Form 1096 is only for paper 1099 filing. See who still needs it in 2027, the 10-return e-file rule, FIRE to IRIS changes, deadlines and how to fill it out.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-file-1099-nec",
@@ -44,7 +44,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>Form 1096 is the cover sheet you mail to the IRS with paper copies of Forms 1099, 1098, 5498 and W-2G. In 2027 you still need it only if you file fewer than 10 information returns in total and choose paper; anyone filing 10 or more, or filing electronically through IRIS, never touches a Form 1096 at all. For most small businesses that pay a handful of contractors, the honest answer is "probably not, but it depends on how many forms you file and how you file them."</p>
 
-<p>This guide explains what Form 1096 does, who still uses it for 2026 tax-year returns filed in early 2027, how the retirement of the IRS FIRE system and the new $2,000 Form 1099-NEC threshold change the picture, and how to fill out the form box by box if you do mail paper. It is general information, not tax advice; check the current IRS instructions or a tax professional for your situation.</p>
+<p>This article explains what Form 1096 does, who still uses it for 2026 tax-year returns filed in early 2027, how the retirement of the IRS FIRE system and the new $2,000 Form 1099-NEC threshold change the picture, and how to fill out the form box by box if you do mail paper. It is general information, not tax advice; check the current IRS instructions or a tax professional for your situation.</p>
 
 <h2>What is Form 1096?</h2>
 <p>Form 1096, "Annual Summary and Transmittal of U.S. Information Returns," is a one-page summary that sits on top of a stack of paper information returns. It tells the IRS who is filing, which form type is enclosed, how many forms are in the stack and the total dollar amount reported. The IRS scans it alongside Copy A of each form.</p>
@@ -146,7 +146,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
       "How to file an amended tax return on Form 1040-X: when you must amend, when you shouldn't, deadlines, e-filing, processing times and a self-employed example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "self-employed-tax-deductions",
@@ -186,7 +186,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>An amended tax return is how you correct a federal individual income tax return you have already filed. You use Form 1040-X when your filing status, income, deductions, credits or dependents were wrong, and you generally have three years from filing (or two years from paying) to claim any refund. If the only problem is a math error or a missing schedule the IRS asked for, you do not need to amend at all.</p>
 
-<p>For self-employed people, amended returns are common: a late Form 1099, a forgotten batch of invoices, a missed home office deduction or a corrected 1099-K. This guide covers when to file an amended tax return, when not to, how to fill out Form 1040-X, how long it takes, and a worked example for a freelancer. It is general information rather than tax advice; for anything complex, talk to a tax professional.</p>
+<p>For self-employed people, amended returns are common: a late Form 1099, a forgotten batch of invoices, a missed home office deduction or a corrected 1099-K. What follows covers when to file an amended tax return, when not to, how to fill out Form 1040-X, how long it takes, and a worked example for a freelancer. It is general information rather than tax advice; for anything complex, talk to a tax professional.</p>
 
 <h2>When should you file an amended tax return?</h2>
 <p>The IRS says to file Form 1040-X when there is a change to your filing status, income, deductions, credits, dependents or tax liability. Typical triggers for business owners and freelancers:</p>
@@ -292,7 +292,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
       "How to set an S corp reasonable salary: IRS factors, court cases, the 60/40 myth, 2026 and 2027 payroll tax math and a worked example for a one-owner S corp.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "s-corp-election-form-2553",
@@ -328,7 +328,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>An S corp reasonable salary is the wage you pay yourself as an owner-employee that matches what the business would pay someone else to do your job. The IRS requires it before you take tax-advantaged distributions, but it sets no formula: you justify the number with market pay data, your duties and hours, and the company's profits. Pay too little and the IRS can reclassify distributions as wages; pay too much and you give away the payroll tax savings that made the S corp election worthwhile.</p>
 
-<p>This guide explains the rules, the factors courts use, the payroll tax math for 2026 and 2027, a worked example and a simple process to set and document your number. It is general information, not tax or legal advice; a CPA familiar with your industry should sign off on your final figure.</p>
+<p>The article below explains the rules, the factors courts use, the payroll tax math for 2026 and 2027, a worked example and a simple process to set and document your number. It is general information, not tax or legal advice; a CPA familiar with your industry should sign off on your final figure.</p>
 
 <h2>Why S corp reasonable salary matters</h2>
 <p>An S corporation's profit flows through to its owners' personal returns, and distributions are not subject to Social Security and Medicare tax. Wages are. That gap is the whole appeal of electing S status on <a href="/blog/s-corp-election-form-2553">Form 2553</a>: a sole proprietor pays <a href="/blog/self-employment-tax">self-employment tax</a> on nearly all net profit, while an S corp owner pays payroll tax only on salary.</p>
@@ -384,7 +384,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
 <li><strong>Revisit at year-end.</strong> If profit jumped, consider a bonus through payroll before December 31.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Taking distributions with no payroll at all.</strong> The most common red flag.</li>
 <li><strong>Applying the 60/40 rule blindly.</strong> It is a heuristic, not law, and ignores your role and market.</li>
@@ -426,7 +426,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
       "Missed the Form 2553 deadline? How late S corp election relief under Rev. Proc. 2013-30 works: the 3-year-75-day window, requirements, statements and steps.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "s-corp-election-form-2553",
@@ -462,7 +462,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>If you missed the deadline to file Form 2553, the IRS offers a simplified fix: late S corp election relief under Revenue Procedure 2013-30. In most cases you have up to 3 years and 75 days from the date you wanted S status to begin, you pay no user fee, and you simply file Form 2553 with a reasonable-cause statement. The catch is that the business and every shareholder must have acted as if the election were already in place.</p>
 
-<p>This guide covers who qualifies for late S corp election relief, the required statements, how to file, a worked timeline, and what to do if you are outside the window. It is general information, not tax or legal advice, and late elections are a classic area where a CPA or tax attorney earns their fee.</p>
+<p>This post covers who qualifies for late S corp election relief, the required statements, how to file, a worked timeline, and what to do if you are outside the window. It is general information, not tax or legal advice, and late elections are a classic area where a CPA or tax attorney earns their fee.</p>
 
 <h2>How a late S corp election happens</h2>
 <p>Form 2553 has a short deadline: no more than 2 months and 15 days after the start of the tax year the election should take effect, or any time in the prior year. For a calendar-year company that is March 15. New businesses miss it all the time because:</p>
@@ -537,7 +537,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
 <h2>Effects on payroll, state taxes and invoicing while you wait</h2>
 <p>While the request is pending, keep operating as an S corporation: run payroll, make estimated payments and file Form 1120-S on time. Stopping payroll or switching to Schedule C reporting in the meantime undermines the consistency requirement. If the IRS rejected an 1120-S because there was no election on file, include a copy of the late Form 2553 or follow the instructions in the IRS letter. States that recognize the federal S election generally follow the IRS acceptance, but a few have their own forms, so check yours. Customers paying you do not need to do anything differently as long as you invoice under the same legal name and EIN.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Missing shareholder signatures.</strong> Anyone who was a shareholder during the period must consent, including former owners and, in community property states, spouses.</li>
 <li><strong>Wrong effective date.</strong> Use the date you actually intended, which must match how you filed.</li>
@@ -559,7 +559,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
       "How the pass-through entity tax (PTET) works after the 2025 SALT cap change: who benefits, state examples, deadlines, a worked example and common mistakes.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "s-corp-vs-llc",
@@ -595,7 +595,7 @@ export const US_TAX_FORMS_2026_B_POSTS: PostDraft[] = [
     content: `
 <p>A pass-through entity tax (PTET) is an elective state income tax paid by a partnership or S corporation on behalf of its owners, designed to get around the federal cap on deducting state and local taxes. The business deducts the state tax on its federal return, owners receive a state credit, and the result is usually a lower combined federal tax bill. Roughly three dozen states offer some version, and the 2025 federal tax law kept the workaround intact.</p>
 
-<p>This guide explains how the pass-through entity tax works, how the new $40,000 SALT cap changes the math, how a few major states handle the election, a worked example, and the mistakes owners make. It is general information, not tax advice. PTET rules differ by state and change often, so confirm details with your state tax agency or a CPA before electing.</p>
+<p>This article explains how the pass-through entity tax works, how the new $40,000 SALT cap changes the math, how a few major states handle the election, a worked example, and the mistakes owners make. It is general information, not tax advice. PTET rules differ by state and change often, so confirm details with your state tax agency or a CPA before electing.</p>
 
 <h2>Why the pass-through entity tax exists</h2>
 <p>From 2018, individuals could deduct no more than $10,000 of state and local taxes (SALT) on Schedule A. Owners of partnerships and S corporations in high-tax states were hit hard because their business profits flow onto their personal returns and are taxed by the state at the individual level.</p>

@@ -8,7 +8,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
       "Workmanship warranty template for contractors: what to cover and exclude, how long to offer, federal warranty rules, sample wording and invoice tips.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "contractor-invoice-template",
@@ -156,7 +156,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
       "How to trademark a business name in 2026: search, classes, use vs intent-to-use, USPTO fees ($350 per class plus surcharges), timelines and common refusals.",
     category: "guides",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "business-name-search",
@@ -194,7 +194,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>To trademark a business name in the US, you search for conflicting marks, decide which goods or services the name covers, and file a federal application with the US Patent and Trademark Office (USPTO), paying $350 per class plus any surcharges. An examiner reviews it, the mark is published for opposition, and if all goes well it registers, typically in under a year on current USPTO timelines. This guide walks through each step, the 2026 fees, how trademarks differ from LLC and DBA registration, and the mistakes that get applications refused.</p>
+<p>To trademark a business name in the US, you search for conflicting marks, decide which goods or services the name covers, and file a federal application with the US Patent and Trademark Office (USPTO), paying $350 per class plus any surcharges. An examiner reviews it, the mark is published for opposition, and if all goes well it registers, typically in under a year on current USPTO timelines. This article walks through each step, the 2026 fees, how trademarks differ from LLC and DBA registration, and the mistakes that get applications refused.</p>
 
 <p>This is general information, not legal advice. Trademark clearance is nuanced, and a trademark attorney can save you from building a brand on a name you cannot protect.</p>
 
@@ -299,7 +299,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
       "Work for hire agreements explained for freelancers: the 9 eligible categories, when you need an assignment instead, California risks and a sample clause.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "freelance-contract-template",
@@ -333,7 +333,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A work for hire agreement is a written contract that makes the client, not the freelancer, the legal author and copyright owner of commissioned work. The catch for freelancers is that US copyright law only allows this for nine specific categories of work, and only with a written agreement signed by both sides. For everything else, such as logos, websites and photos, the client needs a copyright assignment instead. This guide explains when work for hire actually applies, the alternatives, the California employment trap, and how to price and invoice the transfer of rights.</p>
+<p>A work for hire agreement is a written contract that makes the client, not the freelancer, the legal author and copyright owner of commissioned work. The catch for freelancers is that US copyright law only allows this for nine specific categories of work, and only with a written agreement signed by both sides. For everything else, such as logos, websites and photos, the client needs a copyright assignment instead. What follows explains when work for hire actually applies, the alternatives, the California employment trap, and how to price and invoice the transfer of rights.</p>
 
 <p>This is general information about US law, not legal advice. Copyright and employment law details matter here, so get a lawyer to review contracts for high-value work.</p>
 
@@ -416,7 +416,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
 <h2>What if you are outside the US or your client is?</h2>
 <p>Work for hire is a US concept. Many countries have no equivalent for commissioned freelance work and instead require a written assignment, and some give creators moral rights that cannot be fully waived. If your client is overseas, use an assignment clause that names the governing law and, where relevant, includes a moral rights waiver to the extent permitted. If you are outside the US working for a US client, the client will usually still want the work for hire wording plus assignment, so make sure the payment trigger and background IP carve-outs are included.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Assuming "work for hire" covers everything.</strong> It does not; add an assignment.</li>
 <li><strong>Transferring rights before payment.</strong> If the client never pays, you have given away your leverage.</li>
@@ -436,7 +436,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
       "How to write an intellectual property clause for freelance contracts: assignment vs license, background IP, transfer on payment and portfolio rights.",
     category: "freelancing",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "freelance-contract-template",
       "ai-generated-work-copyright",
@@ -550,7 +550,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
 </ul>
 <p>At launch, the client delays the final payment for 60 days. Because ownership has not transferred, the developer's polite reminder notes that the license is limited to testing until the invoice is paid. Payment arrives within a week. If it had not, our guide to what to do when a <a href="/blog/client-not-paying-invoice">client is not paying an invoice</a> covers the next steps. A <a href="/blog/deposit-invoice">deposit invoice</a> for the 40% upfront payment also reduced her risk from the start.</p>
 
-<h2>Common mistakes</h2>
+<h2>What to avoid</h2>
 <ul>
 <li><strong>Assigning "upon creation."</strong> You lose leverage before you are paid.</li>
 <li><strong>Accepting "including pre-existing materials."</strong> That can hand over your toolkit.</li>
@@ -571,7 +571,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
       "How to write a no-show fee policy: sample wording, how much to charge, card-on-file consent, Medicare and Medicaid limits, and invoicing missed visits.",
     category: "invoicing-basics",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cancellation-fee-invoice",
       "deposit-invoice",
@@ -604,7 +604,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p>A no-show fee policy tells clients up front that missing an appointment without notice will cost them a set amount, and explains how and when you will charge it. Written clearly and agreed at booking, it cuts no-shows, compensates you for empty slots and avoids awkward arguments. This guide gives copy-ready wording, how to set the amount, card-on-file consent, the special rules for healthcare providers, and how to invoice a missed appointment cleanly.</p>
+<p>A no-show fee policy tells clients up front that missing an appointment without notice will cost them a set amount, and explains how and when you will charge it. Written clearly and agreed at booking, it cuts no-shows, compensates you for empty slots and avoids awkward arguments. This page gives copy-ready wording, how to set the amount, card-on-file consent, the special rules for healthcare providers, and how to invoice a missed appointment cleanly.</p>
 
 <p>If you already charge for late cancellations, read our guide to the <a href="/blog/cancellation-fee-invoice">cancellation fee</a> alongside this one; here we focus specifically on clients who simply do not show up.</p>
 
@@ -691,7 +691,7 @@ export const CONTRACTS_IP_2026_POSTS: PostDraft[] = [
 </ul>
 <p>If the fee stays unpaid, treat it like any overdue invoice, with reminders and, if your terms allow, <a href="/blog/late-payment-fees">late payment fees</a>. Spell the policy out in your <a href="/blog/invoice-terms-and-conditions">invoice terms and conditions</a> too.</p>
 
-<h2>Common mistakes</h2>
+<h2>Things that trip people up</h2>
 <ul>
 <li><strong>Surprise fees.</strong> Charging a fee the client never agreed to invites chargebacks and bad reviews.</li>
 <li><strong>Inconsistent enforcement.</strong> Waive selectively and record why.</li>

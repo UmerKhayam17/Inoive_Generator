@@ -8,7 +8,7 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       "Italy e-invoicing via the SDI explained: who must use FatturaPA XML, the codice destinatario, the 12-day deadline, forfettari rules and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Italy",
     related: [
       "e-invoicing-mandates-2027",
@@ -51,7 +51,7 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Italy e-invoicing runs through the SDI (Sistema di Interscambio), the Agenzia delle Entrate's clearance hub. Almost every Italian business and self-employed person, including forfettari since 1 January 2024, must issue invoices as FatturaPA XML files, address them with a codice destinatario or PEC, and transmit them to the SDI, usually within 12 days of the sale.</p>
+<p>Italy e-invoicing runs through the SDI (Sistema di Interscambio), the Agenzia delle Entrate's clearance hub. Almost every Italian business and self-employed person, including forfettari since 1 January 2024, must issue invoices as FatturaPA XML files, address them with a codice destinatario or PEC, and transmit them to the SDI, usually within 12 days of the sale.</p>
 <p>Italy was the first EU country to make e-invoicing mandatory for business-to-business and business-to-consumer sales, starting in 2019, and its system has become a template for later mandates. If you are comparing countries, our overview of <a href="/blog/e-invoicing-mandates-2027">e-invoicing mandates coming in 2027</a> shows where Italy fits. If you just need a clean invoice for a client outside Italy's system, you can build one in our free <a href="/invoice-generator">invoice generator</a>.</p>
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Italian rules have many sector exceptions, so confirm your position with a commercialista.</p>
 
@@ -176,7 +176,7 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       "CFDI invoice basics for Mexico: what CFDI 4.0 requires, the RFC and receiver data SAT checks, PUE vs PPD, retentions, cancellation rules and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Mexico",
     related: [
       "spanish-invoice-template",
@@ -221,8 +221,8 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A CFDI invoice is Mexico's mandatory electronic invoice: an XML file in CFDI 4.0 format, sealed by the issuer and certified by a PAC or SAT's free service. It must include the issuer's and buyer's RFC, the buyer's exact name, tax postal code, tax regime and uso CFDI, or SAT will reject it.</p>
-<p>Mexico has required electronic invoicing for years, and it runs one of the most comprehensive clearance systems in the world. Whether you are a Mexican freelancer issuing your first factura electrónica or a foreign company receiving CFDIs from suppliers, this guide covers what you need. If you are outside Mexico and simply need a professional invoice for a Mexican client, our free <a href="/invoice-generator">invoice generator</a> handles that.</p>
+<p>A CFDI invoice is Mexico's mandatory electronic invoice: an XML file in CFDI 4.0 format, sealed by the issuer and certified by a PAC or SAT's free service. It must include the issuer's and buyer's RFC, the buyer's exact name, tax postal code, tax regime and uso CFDI, or SAT will reject it.</p>
+<p>Mexico has required electronic invoicing for years, and it runs one of the most comprehensive clearance systems in the world. Whether you are a Mexican freelancer issuing your first factura electrónica or a foreign company receiving CFDIs from suppliers, this page covers what you need. If you are outside Mexico and simply need a professional invoice for a Mexican client, our free <a href="/invoice-generator">invoice generator</a> handles that.</p>
 <p><strong>Important:</strong> This is general information, not tax advice. SAT rules change every year through the Resolución Miscelánea Fiscal, so confirm details with a contador.</p>
 
 <h2>What a CFDI invoice is and how certification works</h2>
@@ -338,7 +338,7 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       "Nigeria e-invoicing explained: the NRS (formerly FIRS) MBS rollout for large, medium and emerging taxpayers, live dates, IRNs, APPs and how to prepare now.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Nigeria",
     related: [
       "e-invoicing-mandates-2027",
@@ -381,8 +381,8 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Nigeria e-invoicing is live in phases through the NRS Merchant Buyer Solution (MBS), the platform launched by FIRS. Large taxpayers (turnover above 5 billion naira) had to be fully compliant by 31 July 2026, medium taxpayers (1 to 5 billion naira) went live on 1 July 2026 with enforcement from early 2027, and smaller "emerging" taxpayers go live on 1 July 2027.</p>
-<p>Nigeria is one of Africa's most significant new e-invoicing mandates, and as of late 2026 it is in the middle of its rollout. This guide explains who is covered now, who is next, and what to do today. For a wider view, see our roundup of <a href="/blog/e-invoicing-mandates-2027">e-invoicing mandates coming in 2027</a>. If you just need a clean invoice for a Nigerian client today, our free <a href="/invoice-generator">invoice generator</a> creates one in minutes.</p>
+<p>Nigeria e-invoicing is live in phases through the NRS Merchant Buyer Solution (MBS), the platform launched by FIRS. Large taxpayers (turnover above 5 billion naira) had to be fully compliant by 31 July 2026, medium taxpayers (1 to 5 billion naira) went live on 1 July 2026 with enforcement from early 2027, and smaller "emerging" taxpayers go live on 1 July 2027.</p>
+<p>Nigeria is one of Africa's most significant new e-invoicing mandates, and as of late 2026 it is in the middle of its rollout. This article explains who is covered now, who is next, and what to do today. For a wider view, see our roundup of <a href="/blog/e-invoicing-mandates-2027">e-invoicing mandates coming in 2027</a>. If you just need a clean invoice for a Nigerian client today, our free <a href="/invoice-generator">invoice generator</a> creates one in minutes.</p>
 <p><strong>Important:</strong> This is general information, not tax or legal advice. The NRS publishes updates by public notice, so confirm dates with your adviser or Access Point Provider.</p>
 
 <h2>What Nigeria e-invoicing is and who runs it</h2>
@@ -500,7 +500,7 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       "KRA eTIMS explained for freelancers and service providers: who must issue eTIMS invoices, which solution to use, the 2026 expense validation and an example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Kenya",
     related: [
       "freelancer-invoice-guide",
@@ -543,8 +543,8 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> KRA eTIMS is Kenya's mandatory electronic tax invoicing system. Every person carrying on business, including freelancers and non-VAT service providers, must issue invoices through eTIMS. Clients cannot deduct expenses without an eTIMS invoice, and from 1 January 2026 KRA validates income tax returns against eTIMS data, so compliant invoices now directly affect your clients' tax bills.</p>
-<p>For freelancers, consultants and small service businesses, eTIMS has gone from a VAT tool to something every client asks about. This guide covers who needs it, which eTIMS solution fits, what changed in 2026 and how an eTIMS invoice works in practice. If you invoice foreign clients and need a standard invoice instead, use our free <a href="/invoice-generator">invoice generator</a>, and see our <a href="/blog/freelancer-invoice-guide">freelancer invoice guide</a> for the basics.</p>
+<p>KRA eTIMS is Kenya's mandatory electronic tax invoicing system. Every person carrying on business, including freelancers and non-VAT service providers, must issue invoices through eTIMS. Clients cannot deduct expenses without an eTIMS invoice, and from 1 January 2026 KRA validates income tax returns against eTIMS data, so compliant invoices now directly affect your clients' tax bills.</p>
+<p>For freelancers, consultants and small service businesses, eTIMS has gone from a VAT tool to something every client asks about. The article below covers who needs it, which eTIMS solution fits, what changed in 2026 and how an eTIMS invoice works in practice. If you invoice foreign clients and need a standard invoice instead, use our free <a href="/invoice-generator">invoice generator</a>, and see our <a href="/blog/freelancer-invoice-guide">freelancer invoice guide</a> for the basics.</p>
 <p><strong>Important:</strong> This is general information, not tax advice. KRA issues frequent public notices, so check the latest guidance or speak to a tax agent.</p>
 
 <h2>What KRA eTIMS is</h2>
@@ -665,7 +665,7 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       "Romania e-Factura explained: B2B and B2C rules, the SPV, the 5 working day deadline from 2026, CNP changes under Law 88/2026, fines and a worked example.",
     category: "tax-compliance",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "Romania",
     related: [
       "e-invoicing-mandates-2027",
@@ -708,8 +708,8 @@ export const EINVOICING_2027_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Romania e-Factura (RO e-Factura) is ANAF's mandatory e-invoicing system. Romanian businesses must upload B2B invoices (since 2024) and B2C invoices (since 1 January 2025) as XML through the system, accessed via the SPV, within 5 working days of issue from 2026. Since 1 June 2026, Law 88/2026 has made it optional for suppliers identified only by CNP.</p>
-<p>Romania moved from voluntary e-invoicing to one of the EU's broadest mandates in about three years, and the rules kept shifting through 2025 and 2026. This guide sets out what applies as of late 2026, with dates, fines and a worked example. For the European picture, see our overview of <a href="/blog/e-invoicing-mandates-2027">e-invoicing mandates coming in 2027</a>. If you are a foreign supplier billing a Romanian client, you can build a standard invoice in our free <a href="/invoice-generator">invoice generator</a>.</p>
+<p>Romania e-Factura (RO e-Factura) is ANAF's mandatory e-invoicing system. Romanian businesses must upload B2B invoices (since 2024) and B2C invoices (since 1 January 2025) as XML through the system, accessed via the SPV, within 5 working days of issue from 2026. Since 1 June 2026, Law 88/2026 has made it optional for suppliers identified only by CNP.</p>
+<p>Romania moved from voluntary e-invoicing to one of the EU's broadest mandates in about three years, and the rules kept shifting through 2025 and 2026. This page sets out what applies as of late 2026, with dates, fines and a worked example. For the European picture, see our overview of <a href="/blog/e-invoicing-mandates-2027">e-invoicing mandates coming in 2027</a>. If you are a foreign supplier billing a Romanian client, you can build a standard invoice in our free <a href="/invoice-generator">invoice generator</a>.</p>
 <p><strong>Important:</strong> This is general information, not tax or legal advice. Romanian e-invoicing law has been amended repeatedly, so confirm with a Romanian accountant.</p>
 
 <h2>How Romania e-Factura works</h2>

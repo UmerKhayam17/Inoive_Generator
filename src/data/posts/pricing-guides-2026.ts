@@ -8,7 +8,7 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       "How much to charge for house cleaning in 2026: hourly, per square foot and flat-rate prices, a cost-plus formula, add-on pricing and a worked quote example.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cleaning-service-invoice-template",
       "how-to-set-freelance-rates",
@@ -54,9 +54,9 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> For how much to charge for house cleaning in 2026, most US cleaners charge $30 to $80 per hour per cleaner, $0.10 to $0.20 per square foot for a standard clean, or a flat $140 to $220 per visit for an average home. Set your own price by adding labour, supplies, travel and overhead, then adding 20% to 30% profit.</p>
+<p>For how much to charge for house cleaning in 2026, most US cleaners charge $30 to $80 per hour per cleaner, $0.10 to $0.20 per square foot for a standard clean, or a flat $140 to $220 per visit for an average home. Set your own price by adding labour, supplies, travel and overhead, then adding 20% to 30% profit.</p>
 
-<p>Knowing how much to charge for house cleaning is the difference between a cleaning business that pays you well and one that just keeps you busy. This guide walks through current 2026 cleaning prices per hour and per square foot, a simple cost-plus formula, how to price recurring and deep cleans, and a worked example you can copy. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> turns your price into a professional invoice in a couple of minutes.</p>
+<p>Knowing how much to charge for house cleaning is the difference between a cleaning business that pays you well and one that just keeps you busy. This article walks through current 2026 cleaning prices per hour and per square foot, a simple cost-plus formula, how to price recurring and deep cleans, and a worked example you can copy. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> turns your price into a professional invoice in a couple of minutes.</p>
 
 <p>All figures below are US market ranges drawn from published 2026 cost guides and government wage data. Local prices vary a lot, so treat them as a check on your own numbers, not as a price to copy.</p>
 
@@ -215,7 +215,7 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       "How much to charge for lawn mowing in 2026: per-visit, per-acre and hourly lawn care pricing, a cost-plus formula, seasonal contracts and a worked example.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "snow-removal-pricing",
       "landscaping-invoice-template",
@@ -258,9 +258,9 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> For how much to charge for lawn mowing in 2026, most US operators charge $45 to $85 per visit for a quarter-acre lawn, $60 to $150 for one acre, and $32 to $68 per hour for overgrown or irregular jobs. Calculate your price from labour, fuel, equipment wear and overhead, then add 20% to 30% profit.</p>
+<p>For how much to charge for lawn mowing in 2026, most US operators charge $45 to $85 per visit for a quarter-acre lawn, $60 to $150 for one acre, and $32 to $68 per hour for overgrown or irregular jobs. Calculate your price from labour, fuel, equipment wear and overhead, then add 20% to 30% profit.</p>
 
-<p>Working out how much to charge for lawn mowing is the first real business decision a lawn care operator makes, and getting it wrong is expensive across a 30-week season. This guide covers 2026 lawn care pricing per visit, per acre and per hour, a step-by-step formula, seasonal contracts and a worked example. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> creates a clean lawn care invoice in minutes.</p>
+<p>Working out how much to charge for lawn mowing is the first real business decision a lawn care operator makes, and getting it wrong is expensive across a 30-week season. The article below covers 2026 lawn care pricing per visit, per acre and per hour, a step-by-step formula, seasonal contracts and a worked example. When you are ready to bill, our free <a href="/invoice-generator">invoice generator</a> creates a clean lawn care invoice in minutes.</p>
 
 <p>Figures are US ranges from published 2026 pricing guides and federal wage data. Use them to sense-check your own costs, not as a price to copy.</p>
 
@@ -409,7 +409,7 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       "Handyman rates in 2026: how much a handyman charges per hour, a sample handyman price list, minimum and trip fees, and a formula to set your own hourly rate.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "carpentry-invoice-template",
       "handyman-invoice-template",
@@ -452,9 +452,9 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Handyman rates in 2026 typically run $50 to $125 per hour in the US, with platform averages lower (Taskrabbit reports about $38 per hour on its marketplace) and big-city independents higher. How much a handyman charges per hour should cover pay, vehicle, tools, insurance and unbilled admin time, plus profit.</p>
+<p>Handyman rates in 2026 typically run $50 to $125 per hour in the US, with platform averages lower (Taskrabbit reports about $38 per hour on its marketplace) and big-city independents higher. How much a handyman charges per hour should cover pay, vehicle, tools, insurance and unbilled admin time, plus profit.</p>
 
-<p>Clients search "how much does a handyman charge per hour" before they call, and handymen search the same thing before they quote. This guide gives current handyman rates, a sample handyman price list, how minimum and trip charges work, and a formula you can use to set your own rate. When you finish a job, our free <a href="/invoice-generator">invoice generator</a> helps you bill labour and materials on one clean invoice.</p>
+<p>Clients search "how much does a handyman charge per hour" before they call, and handymen search the same thing before they quote. This article gives current handyman rates, a sample handyman price list, how minimum and trip charges work, and a formula you can use to set your own rate. When you finish a job, our free <a href="/invoice-generator">invoice generator</a> helps you bill labour and materials on one clean invoice.</p>
 
 <p>Figures below are US ranges from Taskrabbit's 2026 cost guide and federal wage data. Treat them as a market check, not a price to copy.</p>
 
@@ -611,7 +611,7 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       "Pressure washing prices for 2026: price per square foot by surface, typical job totals, minimum charges, a pricing formula and a worked house wash quote.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "pressure-washing-invoice-template",
       "how-to-set-freelance-rates",
@@ -653,9 +653,9 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Pressure washing prices in 2026 typically run $0.20 to $0.40 per square foot for driveways and patios, $0.20 to $0.50 for vinyl siding and $0.50 to $1.00 for roof soft washing. Typical jobs land at $150 to $400 for a driveway and $400 to $1,400 for a two-story house. Always add a minimum charge.</p>
+<p>Pressure washing prices in 2026 typically run $0.20 to $0.40 per square foot for driveways and patios, $0.20 to $0.50 for vinyl siding and $0.50 to $1.00 for roof soft washing. Typical jobs land at $150 to $400 for a driveway and $400 to $1,400 for a two-story house. Always add a minimum charge.</p>
 
-<p>If you are wondering how much to charge for pressure washing, the honest answer is: price per square foot by surface, then check the total against your costs and an hourly target. This guide covers 2026 pressure washing prices by surface, typical job totals, a pricing formula, minimum charges and a worked house-and-driveway quote. When the job is done, our free <a href="/invoice-generator">invoice generator</a> creates a professional invoice in minutes.</p>
+<p>If you are wondering how much to charge for pressure washing, the honest answer is: price per square foot by surface, then check the total against your costs and an hourly target. This article covers 2026 pressure washing prices by surface, typical job totals, a pricing formula, minimum charges and a worked house-and-driveway quote. When the job is done, our free <a href="/invoice-generator">invoice generator</a> creates a professional invoice in minutes.</p>
 
 <p>Figures are US ranges from Housecall Pro's 2026 pricing guide, which draws on its price-book data for the 12 months to September 2026 plus third-party estimates. Use them as a benchmark, not as a price to copy.</p>
 
@@ -823,7 +823,7 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       "Babysitting rates for 2026: national averages, how much to charge for babysitting per child, extra fees for nights and holidays, tax rules and a worked example.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "babysitting-invoice-template",
       "dog-walking-rates",
@@ -867,9 +867,9 @@ export const PRICING_GUIDES_2026_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Babysitting rates in 2026 average roughly $20 to $30 per hour in the US. Care.com reported a national posted rate of $19.81 per hour, while UrbanSitter's 2026 study put booked rates at $26.24 for one child and $29.87 for two. How much to charge for babysitting depends on your city, number of children, experience and timing.</p>
+<p>Babysitting rates in 2026 average roughly $20 to $30 per hour in the US. Care.com reported a national posted rate of $19.81 per hour, while UrbanSitter's 2026 study put booked rates at $26.24 for one child and $29.87 for two. How much to charge for babysitting depends on your city, number of children, experience and timing.</p>
 
-<p>Whether you are a teen sitter setting your first rate, a college student picking up evenings, or a parent wondering what is fair, this guide covers current babysitting rates, how to adjust for extra children, nights and holidays, a worked example, and the tax rules families should know. If you sit for regular families, our free <a href="/invoice-generator">invoice generator</a> makes weekly billing simple.</p>
+<p>Whether you are a teen sitter setting your first rate, a college student picking up evenings, or a parent wondering what is fair, this article covers current babysitting rates, how to adjust for extra children, nights and holidays, a worked example, and the tax rules families should know. If you sit for regular families, our free <a href="/invoice-generator">invoice generator</a> makes weekly billing simple.</p>
 
 <p>Figures come from Care.com, UrbanSitter (as reported by NBC stations in 2026), the US Bureau of Labor Statistics and the IRS. Rates vary widely by city, so use them as a starting point.</p>
 

@@ -8,7 +8,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "Looking for an Invoice2go alternative? Compare free and paid invoicing tools by cost, invoice limits, payments and accounting, with links to official pricing.",
     category: "comparisons",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "best-free-invoicing-software",
       "invoice-simple-alternatives",
@@ -57,9 +57,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The best Invoice2go alternative depends on what you use it for. If you only need clean, professional invoices, a free browser-based invoice generator does the job with no subscription. If you want card payments built in, look at Square Invoices or PayPal. If you need bookkeeping too, Wave, Zoho Invoice, FreshBooks or QuickBooks cover invoicing plus accounting.</p>
+<p>The best Invoice2go alternative depends on what you use it for. If you only need clean, professional invoices, a free browser-based invoice generator does the job with no subscription. If you want card payments built in, look at Square Invoices or PayPal. If you need bookkeeping too, Wave, Zoho Invoice, FreshBooks or QuickBooks cover invoicing plus accounting.</p>
 
-<p>Invoice2go is a mobile-first invoicing app aimed at trades and small service businesses. It is a capable product, but it is a paid subscription with invoice limits on the lower plans, and not everyone needs everything it offers. This guide compares seven realistic Invoice2go alternatives on cost, limits, payments and accounting so you can pick one without guesswork. If you just need an invoice today, our <a href="/invoice-generator">free invoice generator</a> runs in your browser with no account.</p>
+<p>Invoice2go is a mobile-first invoicing app aimed at trades and small service businesses. It is a capable product, but it is a paid subscription with invoice limits on the lower plans, and not everyone needs everything it offers. The article below compares seven realistic Invoice2go alternatives on cost, limits, payments and accounting so you can pick one without guesswork. If you just need an invoice today, our <a href="/invoice-generator">free invoice generator</a> runs in your browser with no account.</p>
 
 <p>A note on fairness: we have not run a hands-on test of every product below. The comparison is based on each company's own published plan information at the time of writing. Software pricing and plan limits change often, so always confirm on the official pricing page before you commit.</p>
 
@@ -159,7 +159,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "Markup vs margin explained with simple formulas, a markup-to-margin conversion chart, worked pricing examples and the costly mistakes small businesses make.",
     category: "business-finance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "wholesale-pricing",
       "materials-markup",
@@ -213,9 +213,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Markup is profit divided by cost; margin is profit divided by selling price. If something costs $60 and sells for $100, the $40 profit is a 66.7% markup ($40 ÷ $60) but a 40% margin ($40 ÷ $100). Margin can never reach 100%, while markup can go as high as you like. Confusing the two is one of the most common ways businesses underprice.</p>
+<p>Markup is profit divided by cost; margin is profit divided by selling price. If something costs $60 and sells for $100, the $40 profit is a 66.7% markup ($40 ÷ $60) but a 40% margin ($40 ÷ $100). Margin can never reach 100%, while markup can go as high as you like. Confusing the two is one of the most common ways businesses underprice.</p>
 
-<p>Markup vs margin is not an academic distinction. If you think "I add 30%" means you keep 30% of every sale, you are pricing below where you think you are. This guide gives you the formulas, a conversion chart, worked examples with real numbers and the pricing mistakes to avoid. When your prices are set, put them on a clear itemized invoice with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Markup vs margin is not an academic distinction. If you think "I add 30%" means you keep 30% of every sale, you are pricing below where you think you are. This article gives you the formulas, a conversion chart, worked examples with real numbers and the pricing mistakes to avoid. When your prices are set, put them on a clear itemized invoice with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Markup vs margin: the definitions</h2>
 <p>Both measures start with the same number, <strong>gross profit</strong>: selling price minus the cost of the goods or service. They differ only in what you divide by.</p>
@@ -344,7 +344,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "Use a reverse sales tax calculation to find the pre-tax price and tax from a total. Formula, worked examples for sales tax and VAT, rounding and common errors.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "General",
     related: [
       "how-to-start-a-vending-machine-business",
@@ -396,9 +396,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To calculate sales tax from a total, divide the total by 1 plus the tax rate as a decimal. That gives the pre-tax price. Subtract it from the total to get the tax. Example: a $541.25 total at 8.25% tax is $541.25 ÷ 1.0825 = $500.00 before tax, so the sales tax is $41.25. The same method works for VAT and GST.</p>
+<p>To calculate sales tax from a total, divide the total by 1 plus the tax rate as a decimal. That gives the pre-tax price. Subtract it from the total to get the tax. Example: a $541.25 total at 8.25% tax is $541.25 ÷ 1.0825 = $500.00 before tax, so the sales tax is $41.25. The same method works for VAT and GST.</p>
 
-<p>A reverse sales tax calculation is what you need when someone hands you a single "all-in" figure: a client who agreed a total budget, a receipt that only shows the grand total, or a price you quoted including tax. This guide shows the formula, worked examples for US sales tax, UK VAT and other rates, how to handle rounding and the mistakes that overstate tax. If you want the answer without the arithmetic, our <a href="/tools/sales-tax-calculator">sales tax calculator</a> has an inclusive mode that backs the tax out for you, and you can put the result straight onto an invoice in the <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>A reverse sales tax calculation is what you need when someone hands you a single "all-in" figure: a client who agreed a total budget, a receipt that only shows the grand total, or a price you quoted including tax. This post shows the formula, worked examples for US sales tax, UK VAT and other rates, how to handle rounding and the mistakes that overstate tax. If you want the answer without the arithmetic, our <a href="/tools/sales-tax-calculator">sales tax calculator</a> has an inclusive mode that backs the tax out for you, and you can put the result straight onto an invoice in the <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This article is general information, not tax advice. Tax rates, what is taxable and how tax must be shown on invoices vary by country, state and locality, and they change. Confirm the correct rate and rules with your tax authority or a qualified adviser.</p>
 
@@ -524,7 +524,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "Learn the days sales outstanding (DSO) formula, how to calculate it with worked examples, what a good DSO looks like and practical ways to bring it down.",
     category: "business-finance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cash-conversion-cycle",
       "accounts-receivable-guide",
@@ -574,9 +574,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Days sales outstanding (DSO) is the average number of days it takes to collect payment after a credit sale. The DSO formula is: accounts receivable ÷ credit sales for the period × number of days in the period. If you have $108,000 in receivables and made $270,000 of credit sales in a 90-day quarter, DSO = 108,000 ÷ 270,000 × 90 = 36 days.</p>
+<p>Days sales outstanding (DSO) is the average number of days it takes to collect payment after a credit sale. The DSO formula is: accounts receivable ÷ credit sales for the period × number of days in the period. If you have $108,000 in receivables and made $270,000 of credit sales in a 90-day quarter, DSO = 108,000 ÷ 270,000 × 90 = 36 days.</p>
 
-<p>Days sales outstanding is the single number that tells you whether your invoicing and collections are working. If it creeps up, cash is getting stuck with your customers even when sales look healthy. This guide explains the DSO formula, shows several worked examples, covers what "good" looks like and lists practical ways to lower it, starting with clear invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Days sales outstanding is the single number that tells you whether your invoicing and collections are working. If it creeps up, cash is getting stuck with your customers even when sales look healthy. This page explains the DSO formula, shows several worked examples, covers what "good" looks like and lists practical ways to lower it, starting with clear invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>What is days sales outstanding?</h2>
 <p>When you sell on credit, you deliver first and get paid later. The money owed sits in <a href="/blog/accounts-receivable-guide">accounts receivable</a> until the customer pays. DSO converts that balance into days: roughly how many days of sales are currently waiting to be collected.</p>
@@ -670,7 +670,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "Quarterly estimated taxes explained for freelancers: 2026 and 2027 due dates, who must pay, safe harbor rules, Form 1040-ES, penalties and a worked example.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-much-to-set-aside-for-taxes",
@@ -725,9 +725,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Quarterly estimated taxes are payments self-employed people make to the IRS during the year because no tax is withheld from their income. For 2026, the federal due dates are April 15, June 15 and September 15, 2026, and January 15, 2027. You generally must pay if you expect to owe $1,000 or more, and you avoid penalties by paying at least 90% of this year's tax or 100% (sometimes 110%) of last year's.</p>
+<p>Quarterly estimated taxes are payments self-employed people make to the IRS during the year because no tax is withheld from their income. For 2026, the federal due dates are April 15, June 15 and September 15, 2026, and January 15, 2027. You generally must pay if you expect to owe $1,000 or more, and you avoid penalties by paying at least 90% of this year's tax or 100% (sometimes 110%) of last year's.</p>
 
-<p>If you invoice clients rather than receive a paycheck, quarterly estimated taxes are part of running your business. This guide covers who has to pay, the 2026 and 2027 deadlines, the safe harbor rules, how to calculate and pay with Form 1040-ES, and what happens if you fall behind. Good records make all of it easier, so keep every invoice you issue; our <a href="/invoice-generator/usa">US invoice generator</a> produces numbered PDFs you can file by quarter.</p>
+<p>If you invoice clients rather than receive a paycheck, quarterly estimated taxes are part of running your business. This article covers who has to pay, the 2026 and 2027 deadlines, the safe harbor rules, how to calculate and pay with Form 1040-ES, and what happens if you fall behind. Good records make all of it easier, so keep every invoice you issue; our <a href="/invoice-generator/usa">US invoice generator</a> produces numbered PDFs you can file by quarter.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Thresholds, due dates, penalty rates and safe harbor rules are set by the IRS and Congress and can change. Check the current <a href="https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes" target="_blank" rel="noopener noreferrer">IRS estimated taxes guidance</a> and Form 1040-ES instructions, or speak with a qualified tax professional, before relying on any figure here.</p>
 
@@ -821,7 +821,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "The 1099-K threshold is back to $20,000 and 200 transactions. What it means for PayPal, Venmo and Stripe sellers, personal payments, state rules and your taxes.",
     category: "tax-compliance",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "ebay-seller-1099-k",
@@ -873,9 +873,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> The federal 1099-K threshold is more than $20,000 in payments for goods or services <em>and</em> more than 200 transactions in a calendar year. The One Big Beautiful Bill Act, signed in July 2025, restored this threshold retroactively and scrapped the planned drop to $600. Payments made directly by card have no threshold, some states report at lower amounts, and all business income is taxable whether or not you get a form.</p>
+<p>The federal 1099-K threshold is more than $20,000 in payments for goods or services <em>and</em> more than 200 transactions in a calendar year. The One Big Beautiful Bill Act, signed in July 2025, restored this threshold retroactively and scrapped the planned drop to $600. Payments made directly by card have no threshold, some states report at lower amounts, and all business income is taxable whether or not you get a form.</p>
 
-<p>The 1099-K threshold has changed more often than almost any other tax number in recent years, so it is no surprise that freelancers and online sellers are confused. This guide explains the current rule, how it applies to PayPal, Venmo, Stripe and similar platforms, how to keep personal payments out of it and what to do when a form arrives. Whatever the threshold, your own invoices are your best evidence of what you earned; you can create numbered PDFs with our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>The 1099-K threshold has changed more often than almost any other tax number in recent years, so it is no surprise that freelancers and online sellers are confused. This article explains the current rule, how it applies to PayPal, Venmo, Stripe and similar platforms, how to keep personal payments out of it and what to do when a form arrives. Whatever the threshold, your own invoices are your best evidence of what you earned; you can create numbered PDFs with our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not tax advice. Reporting thresholds and IRS guidance have changed several times and may change again, and state rules differ. Check IRS.gov, your state revenue department and your platform's tax documentation, or speak to a qualified tax professional.</p>
 
@@ -964,7 +964,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "What a remittance advice is, the fields a remittance advice template needs, how it links payments to invoice numbers, ACH remittance data and a worked example.",
     category: "invoicing-basics",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "cash-application",
       "payment-receipt-template",
@@ -1014,9 +1014,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A remittance advice is a document a customer sends to a supplier to explain a payment: which invoices it pays, how much goes to each, any discounts, credits or deductions taken, the payment date, method and reference. It lets the supplier match money in the bank to the right invoices. It is sent by the payer, unlike a receipt, which the seller issues.</p>
+<p>A remittance advice is a document a customer sends to a supplier to explain a payment: which invoices it pays, how much goes to each, any discounts, credits or deductions taken, the payment date, method and reference. It lets the supplier match money in the bank to the right invoices. It is sent by the payer, unlike a receipt, which the seller issues.</p>
 
-<p>If you have ever received a single bank transfer for an odd amount and spent an hour working out which invoices it covered, you already know why a remittance advice matters. This guide explains what a remittance advice is, what fields a remittance advice template needs, how it ties to invoice numbers, how ACH remittance works, and what to do when customers don't send one. It starts with your own invoices: clear, unique numbers from our <a href="/invoice-generator">free invoice generator</a> make every payment easier to match.</p>
+<p>If you have ever received a single bank transfer for an odd amount and spent an hour working out which invoices it covered, you already know why a remittance advice matters. The article below explains what a remittance advice is, what fields a remittance advice template needs, how it ties to invoice numbers, how ACH remittance works, and what to do when customers don't send one. It starts with your own invoices: clear, unique numbers from our <a href="/invoice-generator">free invoice generator</a> make every payment easier to match.</p>
 
 <h2>What is a remittance advice?</h2>
 <p>To "remit" is to send money. A remittance advice (also called a remittance slip, payment advice or remittance) is the note that goes with, or follows, that money. It can be:</p>
@@ -1119,7 +1119,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "Accounts payable vs accounts receivable: key differences, journal entries, a side-by-side example, DSO and DPO, and how both affect small business cash flow.",
     category: "comparisons",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "accounts-payable-kpis",
       "accounts-receivable-guide",
@@ -1169,9 +1169,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Accounts receivable (AR) is money owed <em>to</em> your business by customers you have invoiced. Accounts payable (AP) is money your business owes <em>to</em> suppliers whose bills you haven't paid yet. AR is an asset and AP is a liability on the balance sheet. The same invoice is a receivable for the seller and a payable for the buyer.</p>
+<p>Accounts receivable (AR) is money owed <em>to</em> your business by customers you have invoiced. Accounts payable (AP) is money your business owes <em>to</em> suppliers whose bills you haven't paid yet. AR is an asset and AP is a liability on the balance sheet. The same invoice is a receivable for the seller and a payable for the buyer.</p>
 
-<p>Accounts payable vs accounts receivable is one of the first distinctions anyone doing their own books has to get straight, and mixing them up leads to wrong balance sheets and bad cash decisions. This guide explains both side by side, with journal entries, a worked example and the metrics that tie them to cash flow. If you are on the receivables side, start with clear, numbered invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Accounts payable vs accounts receivable is one of the first distinctions anyone doing their own books has to get straight, and mixing them up leads to wrong balance sheets and bad cash decisions. This article explains both side by side, with journal entries, a worked example and the metrics that tie them to cash flow. If you are on the receivables side, start with clear, numbered invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Accounts payable vs accounts receivable: side by side</h2>
 <table><thead><tr><th></th><th>Accounts receivable (AR)</th><th>Accounts payable (AP)</th></tr></thead><tbody>
@@ -1279,7 +1279,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "How to spot an invoice scam or fake invoice: business email compromise, fake PayPal invoices, bank detail fraud, how to verify and what to do if you paid.",
     category: "payments",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "ai-fraud-detection-payments",
       "duplicate-invoice-payments",
@@ -1330,9 +1330,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> An invoice scam tricks a business into paying a fake invoice or sending a real payment to a criminal's account. Watch for invoices for things you didn't order, emails announcing new bank details, slightly misspelled sender addresses and pressure to pay fast. Before paying any changed or unfamiliar details, call the supplier on a number you already have. If you've paid, contact your bank immediately.</p>
+<p>An invoice scam tricks a business into paying a fake invoice or sending a real payment to a criminal's account. Watch for invoices for things you didn't order, emails announcing new bank details, slightly misspelled sender addresses and pressure to pay fast. Before paying any changed or unfamiliar details, call the supplier on a number you already have. If you've paid, contact your bank immediately.</p>
 
-<p>Invoice fraud works because paying invoices is routine. A fake invoice that looks like the real thing, arrives at a busy moment and asks for a plausible amount can slip through even careful businesses. This guide explains the common types of invoice scam, the warning signs, how to verify bank detail changes and exactly what to do if you have already paid. It also covers how to make your own invoices harder to fake, starting with consistent invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Invoice fraud works because paying invoices is routine. A fake invoice that looks like the real thing, arrives at a busy moment and asks for a plausible amount can slip through even careful businesses. This article explains the common types of invoice scam, the warning signs, how to verify bank detail changes and exactly what to do if you have already paid. It also covers how to make your own invoices harder to fake, starting with consistent invoices from our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <h2>Common types of invoice scam</h2>
 <h3>1. Business email compromise and bank detail changes</h3>
@@ -1420,7 +1420,7 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       "How to take an unpaid invoice to small claims court: demand letter steps, US state limits, UK online money claims and fees, and an evidence checklist.",
     category: "payments",
     date: "2026-10-23",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States / United Kingdom",
     related: [
       "statute-of-limitations-unpaid-invoice",
@@ -1472,9 +1472,9 @@ export const FINANCE_ADVANCED_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> To take an unpaid invoice to small claims court, first send a written demand letter giving a final deadline. If that fails, file a claim in the right court (within its money limit), pay the filing fee, serve the client and bring evidence: the contract, invoice, proof of delivery and your chase emails. US limits vary by state; in England and Wales you can usually claim online.</p>
+<p>To take an unpaid invoice to small claims court, first send a written demand letter giving a final deadline. If that fails, file a claim in the right court (within its money limit), pay the filing fee, serve the client and bring evidence: the contract, invoice, proof of delivery and your chase emails. US limits vary by state; in England and Wales you can usually claim online.</p>
 
-<p>Going to small claims court over an unpaid invoice feels like a big step, but the process is designed for small businesses and freelancers without lawyers. This guide covers the demand letter, US state limits with examples, the UK online money claim process and fees, the evidence you need and what happens after judgment. It assumes you have already tried the friendlier steps in our guide to a <a href="/blog/client-not-paying-invoice">client not paying an invoice</a>. If you need to reissue the invoice cleanly before you start, use our <a href="/invoice-generator">free invoice generator</a>.</p>
+<p>Going to small claims court over an unpaid invoice feels like a big step, but the process is designed for small businesses and freelancers without lawyers. What follows covers the demand letter, US state limits with examples, the UK online money claim process and fees, the evidence you need and what happens after judgment. It assumes you have already tried the friendlier steps in our guide to a <a href="/blog/client-not-paying-invoice">client not paying an invoice</a>. If you need to reissue the invoice cleanly before you start, use our <a href="/invoice-generator">free invoice generator</a>.</p>
 
 <p><strong>Important:</strong> This is general information, not legal advice. Court limits, fees and procedures differ by state and country and change over time. Check your court's official website, and consider speaking to a lawyer or a free advice service before you file.</p>
 

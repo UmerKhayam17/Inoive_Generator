@@ -8,7 +8,7 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "Graphic design pricing for 2026: how to work out your hourly rate, how much to charge for a logo, package tiers and a worked logo quote you can copy.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-become-a-freelance-graphic-designer",
       "freelance-portfolio",
@@ -52,9 +52,9 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Graphic design pricing in 2026 should start from your own hourly floor: target income plus business costs plus self-employment tax, divided by realistic billable hours. Many freelance designers land between $50 and $120 an hour. A simple logo usually takes 8 to 20 hours, so how much to charge for a logo typically works out to a few hundred to a couple of thousand dollars.</p>
+<p>Graphic design pricing in 2026 should start from your own hourly floor: target income plus business costs plus self-employment tax, divided by realistic billable hours. Many freelance designers land between $50 and $120 an hour. A simple logo usually takes 8 to 20 hours, so how much to charge for a logo typically works out to a few hundred to a couple of thousand dollars.</p>
 
-<p>This guide shows you how to set graphic design pricing you can defend, from a beginner logo to a full brand identity. You will get a rate formula, a package table, a worked logo quote with real arithmetic, and a payment structure you can put straight onto a <a href="/invoice-generator">free invoice generator</a>. If you also need a ready layout, our <a href="/blog/graphic-design-invoice-template">graphic design invoice template guide</a> covers the fields designers should include.</p>
+<p>This article shows you how to set graphic design pricing you can defend, from a beginner logo to a full brand identity. You will get a rate formula, a package table, a worked logo quote with real arithmetic, and a payment structure you can put straight onto a <a href="/invoice-generator">free invoice generator</a>. If you also need a ready layout, our <a href="/blog/graphic-design-invoice-template">graphic design invoice template guide</a> covers the fields designers should include.</p>
 
 <h2>Graphic design pricing benchmarks for 2026</h2>
 
@@ -204,7 +204,7 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "Web design pricing in 2026: how much a website costs by type, freelance web developer rates, ongoing fees, and a worked quote for a 5-page business site.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "web-design-quotation-template",
       "web-developer-hourly-rate",
@@ -252,9 +252,9 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Web design pricing in 2026 depends on scope. A simple small-business site from a freelancer often costs around $1,500 to $5,000, a custom design $5,000 to $15,000, and ecommerce or complex builds more. How much a website costs is mostly hours times rate: many freelance web developers charge $60 to $150 an hour, plus yearly running costs.</p>
+<p>Web design pricing in 2026 depends on scope. A simple small-business site from a freelancer often costs around $1,500 to $5,000, a custom design $5,000 to $15,000, and ecommerce or complex builds more. How much a website costs is mostly hours times rate: many freelance web developers charge $60 to $150 an hour, plus yearly running costs.</p>
 
-<p>This guide breaks web design pricing into the parts clients actually pay for, so you can quote with confidence or understand a quote you have received. You will find typical project ranges, freelance web developer rates, ongoing costs, a worked quote for a five-page site and a payment schedule you can invoice using our <a href="/invoice-generator">invoice generator</a>. For invoice layout specifics, see the <a href="/blog/web-development-invoice-template">web development invoice template guide</a>.</p>
+<p>The article below breaks web design pricing into the parts clients actually pay for, so you can quote with confidence or understand a quote you have received. You will find typical project ranges, freelance web developer rates, ongoing costs, a worked quote for a five-page site and a payment schedule you can invoice using our <a href="/invoice-generator">invoice generator</a>. For invoice layout specifics, see the <a href="/blog/web-development-invoice-template">web development invoice template guide</a>.</p>
 
 <h2>How much does a website cost in 2026?</h2>
 
@@ -415,7 +415,7 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "Freelance writing rates for 2026: per-word, hourly and per-post pricing, editorial rate benchmarks, blog post pricing and a worked example to set your rate.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "grant-writer-invoice-template",
       "how-to-become-a-freelance-writer",
@@ -459,9 +459,9 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Freelance writing rates in 2026 vary by type of work, but editorial survey data puts many professional article rates around 15 to 45 cents a word, or roughly $70 to $112 an hour. Price each piece from both word count and hours: research, drafting and edits. A 1,500-word blog post taking six hours at $60 an hour is $360.</p>
+<p>Freelance writing rates in 2026 vary by type of work, but editorial survey data puts many professional article rates around 15 to 45 cents a word, or roughly $70 to $112 an hour. Price each piece from both word count and hours: research, drafting and edits. A 1,500-word blog post taking six hours at $60 an hour is $360.</p>
 
-<p>This guide explains how to set freelance writing rates that hold up: per-word, per-hour and per-post pricing, current rate benchmarks, blog post pricing tables, and a worked example with real numbers. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> lets you list each article with its word count and price. Copywriters can also check the <a href="/blog/copywriter-invoice-template">copywriter invoice template guide</a> for layout tips.</p>
+<p>The article below explains how to set freelance writing rates that hold up: per-word, per-hour and per-post pricing, current rate benchmarks, blog post pricing tables, and a worked example with real numbers. When you are ready to bill, our <a href="/invoice-generator">free invoice generator</a> lets you list each article with its word count and price. Copywriters can also check the <a href="/blog/copywriter-invoice-template">copywriter invoice template guide</a> for layout tips.</p>
 
 <h2>Freelance writing rate benchmarks for 2026</h2>
 
@@ -610,7 +610,7 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "Photography pricing guide for 2026: how much to charge for photography sessions, wedding photographer prices, cost of doing business and a worked quote.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "photography-invoice-template",
       "deposit-invoice",
@@ -656,9 +656,9 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> Photography pricing should cover every hour behind a shoot, not just the time with the camera. Add up consultation, shooting, travel, culling, editing and delivery, multiply by your hourly rate, then add gear, software and production costs. Using this photography pricing method, a one-hour portrait session often lands around $150 to $500 and a full wedding several thousand dollars.</p>
+<p>Photography pricing should cover every hour behind a shoot, not just the time with the camera. Add up consultation, shooting, travel, culling, editing and delivery, multiply by your hourly rate, then add gear, software and production costs. Using this photography pricing method, a one-hour portrait session often lands around $150 to $500 and a full wedding several thousand dollars.</p>
 
-<p>This guide explains how much to charge for photography in 2026, with benchmarks, a cost-of-doing-business formula, package tables, wedding photographer prices and a worked wedding quote with real arithmetic. When you book a client, you can bill the retainer straight away with our <a href="/invoice-generator">free invoice generator</a>. For layout specifics, see our <a href="/blog/photography-invoice-template">photography invoice template guide</a>.</p>
+<p>The article below explains how much to charge for photography in 2026, with benchmarks, a cost-of-doing-business formula, package tables, wedding photographer prices and a worked wedding quote with real arithmetic. When you book a client, you can bill the retainer straight away with our <a href="/invoice-generator">free invoice generator</a>. For layout specifics, see our <a href="/blog/photography-invoice-template">photography invoice template guide</a>.</p>
 
 <h2>Photography pricing benchmarks for 2026</h2>
 
@@ -808,7 +808,7 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       "How much do bookkeepers charge in 2026? Hourly and monthly bookkeeping pricing, catch-up and cleanup fees, and a worked monthly quote for a small business.",
     category: "freelancing",
     date: "2026-10-29",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-start-a-bookkeeping-business",
       "bookkeeping-services-invoice-template",
@@ -851,9 +851,9 @@ export const PRICING_GUIDES_2026_B_POSTS: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> How much do bookkeepers charge? In 2026, many freelance bookkeepers bill around $40 to $90 an hour, or a flat monthly fee from a few hundred dollars for a small sole trader to over $1,000 for busy businesses. The price depends on transaction volume, accounts reconciled, payroll and how organised the records are. Catch-up work is priced separately.</p>
+<p>How much do bookkeepers charge? In 2026, many freelance bookkeepers bill around $40 to $90 an hour, or a flat monthly fee from a few hundred dollars for a small sole trader to over $1,000 for busy businesses. The price depends on transaction volume, accounts reconciled, payroll and how organised the records are. Catch-up work is priced separately.</p>
 
-<p>This guide explains how bookkeeping pricing works for both sides: owners comparing quotes and bookkeepers setting their own rates. You will find hourly and monthly models, pricing tiers by transaction volume, catch-up fees and a worked monthly quote with real arithmetic. If you bill clients yourself, our <a href="/invoice-generator">free invoice generator</a> handles recurring monthly invoices, and the <a href="/blog/bookkeeping-services-invoice-template">bookkeeping services invoice template guide</a> shows which fields to include.</p>
+<p>What follows explains how bookkeeping pricing works for both sides: owners comparing quotes and bookkeepers setting their own rates. You will find hourly and monthly models, pricing tiers by transaction volume, catch-up fees and a worked monthly quote with real arithmetic. If you bill clients yourself, our <a href="/invoice-generator">free invoice generator</a> handles recurring monthly invoices, and the <a href="/blog/bookkeeping-services-invoice-template">bookkeeping services invoice template guide</a> shows which fields to include.</p>
 
 <h2>Bookkeeping rate benchmarks for 2026</h2>
 

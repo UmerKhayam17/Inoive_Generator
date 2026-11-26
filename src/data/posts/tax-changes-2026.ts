@@ -8,7 +8,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
       "Cell phone tax deduction rules for the self-employed: how to calculate business use, deduct internet and a new phone, what records to keep and common mistakes.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "self-employed-tax-deductions",
@@ -48,7 +48,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
     content: `
 <p>The cell phone tax deduction for self-employed people covers the business-use share of your phone plan, the phone itself and accessories, and the same logic applies to home internet. If you use your phone 60% for work, you deduct 60% of the costs on Schedule C. You do not need a call-by-call log, but you do need a reasonable, documented method for your percentage.</p>
 
-<p>This guide explains how to calculate business use, how the rules differ for a second business line, a new phone purchase, internet and employees, plus a worked example and the mistakes that cause trouble. It is general information, not tax advice; check with a tax professional for your specific situation.</p>
+<p>The article below explains how to calculate business use, how the rules differ for a second business line, a new phone purchase, internet and employees, plus a worked example and the mistakes that cause trouble. It is general information, not tax advice; check with a tax professional for your specific situation.</p>
 
 <h2>Who can claim the cell phone tax deduction?</h2>
 <table><thead><tr><th>Taxpayer</th><th>Phone and internet deductible?</th><th>Where</th></tr></thead><tbody>
@@ -146,7 +146,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
       "SALT cap 2026 explained: the $40,400 limit, the 30% phase-down above $505,000 MAGI, what business taxes escape the cap, PTET and a worked example.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "pass-through-entity-tax",
@@ -186,7 +186,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
     content: `
 <p>The SALT cap limits how much state and local tax you can deduct when you itemize. For 2026, the cap is $40,400 ($20,200 if married filing separately), up from $40,000 in 2025, and it shrinks by 30% of modified adjusted gross income above $505,000, down to a floor of $10,000. Taxes paid by your business or on rental property are generally deducted outside the cap.</p>
 
-<p>The One Big Beautiful Bill Act, signed in July 2025, quadrupled the old $10,000 limit, which changes whether many homeowners and business owners should itemize. This guide covers the 2026 numbers, the phase-down math, how SALT interacts with business taxes and the pass-through entity tax, two worked examples, and planning moves. It is general information, not tax advice; check your own figures with a tax professional.</p>
+<p>The One Big Beautiful Bill Act, signed in July 2025, quadrupled the old $10,000 limit, which changes whether many homeowners and business owners should itemize. This article covers the 2026 numbers, the phase-down math, how SALT interacts with business taxes and the pass-through entity tax, two worked examples, and planning moves. It is general information, not tax advice; check your own figures with a tax professional.</p>
 
 <h2>SALT cap 2026 at a glance</h2>
 <table><thead><tr><th>Tax year</th><th>Cap (single or joint)</th><th>Cap (married filing separately)</th><th>MAGI phase-down threshold (joint and single)</th></tr></thead><tbody>
@@ -287,7 +287,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
       "Car loan interest deduction for 2026 explained: the $10,000 limit, US final assembly rule, income phase-out, Schedule 1-A and how it differs for business use.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "one-big-beautiful-bill-small-business",
@@ -327,7 +327,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
     content: `
 <p>The car loan interest deduction lets you deduct up to $10,000 a year of interest on a loan for a new, US-assembled personal vehicle, for tax years 2025 through 2028. You claim it on Schedule 1-A whether or not you itemize, but it shrinks once modified adjusted gross income passes $100,000 ($200,000 for joint filers). Used cars, leases and business vehicles do not qualify.</p>
 
-<p>The deduction was created by the One Big Beautiful Bill Act in July 2025 and finalized by IRS regulations. This guide explains who qualifies, how the phase-out works, how to check final assembly, a worked example, and how the personal deduction interacts with the business car expense rules that self-employed people already use. It is general information, not tax advice.</p>
+<p>The deduction was created by the One Big Beautiful Bill Act in July 2025 and finalized by IRS regulations. The article below explains who qualifies, how the phase-out works, how to check final assembly, a worked example, and how the personal deduction interacts with the business car expense rules that self-employed people already use. It is general information, not tax advice.</p>
 
 <h2>Car loan interest deduction rules at a glance</h2>
 <p>The <a href="https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors" target="_blank" rel="noopener noreferrer">IRS overview of the new deductions</a> lists the core requirements:</p>
@@ -401,7 +401,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
 <li><strong>Keep records</strong>: purchase contract, loan agreement, lender statements and the assembly evidence.</li>
 </ol>
 
-<h2>Common mistakes</h2>
+<h2>Mistakes that cause problems</h2>
 <ul>
 <li><strong>Claiming interest on a used car</strong> or a lease. Neither qualifies.</li>
 <li><strong>Assuming brand means US assembly.</strong> Check the plant.</li>
@@ -435,7 +435,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
       "States with no income tax in 2026: the nine states, what they tax instead, business taxes freelancers still owe, residency rules and how to move properly.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "digital-nomad-tax",
@@ -471,7 +471,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
     content: `
 <p>Nine states have no tax on wages or ordinary personal income in 2026: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming. For a freelancer, living in one of them means your business profit escapes state income tax, though you still owe federal income tax, self-employment tax and any state business, sales or property taxes. Moving there only helps if you genuinely change residency.</p>
 
-<p>This guide lists the states with no income tax, what each taxes instead, how residency and income sourcing work for freelancers who serve clients nationwide, a worked example, and the steps to move without a residency audit going wrong. It is general information, not tax advice; state rules change, so confirm the details with the state and a tax professional.</p>
+<p>This post lists the states with no income tax, what each taxes instead, how residency and income sourcing work for freelancers who serve clients nationwide, a worked example, and the steps to move without a residency audit going wrong. It is general information, not tax advice; state rules change, so confirm the details with the state and a tax professional.</p>
 
 <h2>The nine states with no income tax in 2026</h2>
 <table><thead><tr><th>State</th><th>Personal income tax</th><th>Main business taxes to know</th><th>State sales tax</th></tr></thead><tbody>
@@ -540,7 +540,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
 </ol>
 <p>States such as California and New York are known for auditing high earners who claim to have left. Your client invoices, showing your business address and where services were performed, are part of the evidence.</p>
 
-<h2>Common mistakes</h2>
+<h2>Errors to watch for</h2>
 <ul>
 <li><strong>Keeping the old home and social life</strong> while claiming to live elsewhere.</li>
 <li><strong>Forming an LLC in a no-tax state while living in a high-tax state.</strong> Your home state still taxes you as a resident, and may require the LLC to register there.</li>
@@ -565,7 +565,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
       "1031 exchange basics for business and investment property: what qualifies, the 45 and 180-day deadlines, qualified intermediaries, boot and Form 8824.",
     category: "tax-compliance",
     date: "2026-11-03",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "how-to-calculate-depreciation",
@@ -605,7 +605,7 @@ export const TAX_CHANGES_2026_POSTS: PostDraft[] = [
     content: `
 <p>A 1031 exchange lets you sell business or investment real estate and reinvest the proceeds in other real estate without paying tax on the gain now. You must identify replacement property within 45 days, close within 180 days, keep your hands off the cash by using a qualified intermediary, and report the exchange on Form 8824. The tax is deferred into the new property, not eliminated.</p>
 
-<p>This guide covers 1031 exchange basics for small business owners and landlords: what property qualifies, the deadlines, identification rules, boot, a worked example, and the mistakes that turn an exchange into a taxable sale. It is general information, not tax or legal advice; exchanges are unforgiving, so involve a qualified intermediary and a tax adviser before you list the property.</p>
+<p>This article covers 1031 exchange basics for small business owners and landlords: what property qualifies, the deadlines, identification rules, boot, a worked example, and the mistakes that turn an exchange into a taxable sale. It is general information, not tax or legal advice; exchanges are unforgiving, so involve a qualified intermediary and a tax adviser before you list the property.</p>
 
 <h2>What qualifies for a 1031 exchange?</h2>
 <p>According to the IRS <a href="https://www.irs.gov/instructions/i8824" target="_blank" rel="noopener noreferrer">Instructions for Form 8824</a>, for 2018 and later years like-kind exchange treatment applies only to exchanges of real property held for use in a trade or business or for investment, other than real property held primarily for sale.</p>

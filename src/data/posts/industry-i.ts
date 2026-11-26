@@ -5,10 +5,10 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
     slug: "pool-cleaning-invoice-template",
     title: "Pool Cleaning Invoice Template: Monthly Service Billing",
     description:
-      "Use this pool cleaning invoice template to bill weekly service, chemicals, filter cleans and repairs clearly, with typical rates, payment terms and a sample.",
+      "With this pool cleaning invoice template you can bill weekly service, chemicals, filter cleans and repairs clearly, with typical rates, payment terms and a sample.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "recurring-invoices-guide",
       "landscaping-invoice-template",
@@ -53,13 +53,13 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A pool cleaning invoice template shows your business details, the client and pool address, a unique invoice number, the service period, the number of cleaning visits and the monthly or per-visit rate, any extra chemicals, filter cleans or repairs, tax if it applies, the total due and your payment terms. Bill monthly, on the same day each month.</p>
+<p>A pool cleaning invoice template shows your business details, the client and pool address, a unique invoice number, the service period, the number of cleaning visits and the monthly or per-visit rate, any extra chemicals, filter cleans or repairs, tax if it applies, the total due and your payment terms. Bill monthly, on the same day each month.</p>
 
 <p>Pool service is repeat work. The same client, the same pool, the same visit every week, often for years. That makes billing simple in theory, but it is also where small errors creep in: a skipped visit nobody credited, chemicals added without a line on the bill, a filter clean the client never agreed to. A clear pool cleaning invoice template removes those arguments before they start.</p>
 
-<p>This guide covers what to put on a pool service invoice, the main pricing models with typical ranges, how to bill chemicals and repairs, payment terms, a worked example you can build in our free invoice generator, and the mistakes that cost pool businesses money.</p>
+<p>The article below covers what to put on a pool service invoice, the main pricing models with typical ranges, how to bill chemicals and repairs, payment terms, a worked example you can build in our free invoice generator, and the mistakes that cost pool businesses money.</p>
 
-<h2>What a pool cleaning invoice template should include</h2>
+<h2>What a pool cleaning invoice should include</h2>
 <p>A pool cleaning invoice template should be readable in ten seconds. The homeowner wants to know what they paid for this month and whether anything extra was added. Include:</p>
 <ul>
 <li><strong>Your business details:</strong> trading name, address, phone, email and logo. Add a contractor or pool operator licence number if your state or city expects it.</li>
@@ -147,7 +147,7 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
 <h2>Commercial and HOA pool billing</h2>
 <p>Commercial pools at apartment complexes, hotels, gyms and HOA communities are billed differently from back-yard pools. Visits are more frequent, sometimes daily in summer, and the client usually has a manager or board who approves invoices before an accounts team pays them. Expect to provide a PO number, a monthly invoice that lists every visit date, and copies of your service logs on request. Payment terms of net 30 are common, so price the contract to cover the wait. If you look after several pools for one management company, ask whether they want one invoice per site or a single invoice with a line per property. Either way, put the site name in each description so nothing is paid against the wrong building.</p>
 
-<h2>Common pool cleaning invoice mistakes</h2>
+<h2>Pool cleaning billing errors that delay payment</h2>
 <ul>
 <li><strong>Missing service period.</strong> "Pool service, $160" does not tell the client which month they are paying for. Always include dates.</li>
 <li><strong>Unexplained chemical charges.</strong> List each chemical and quantity, especially when it is outside the plan.</li>
@@ -168,7 +168,7 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
       "Use this tree service invoice template to bill tree removal, pruning, stump grinding, haul-away and crane work clearly, with typical rates and a worked example.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-much-to-charge-for-lawn-mowing",
       "landscaping-invoice-template",
@@ -210,13 +210,13 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A tree service invoice template lists your company details, the client and property address, a unique invoice number, a description of each tree and the work done (removal, pruning, stump grinding, haul-away), equipment such as a crane, any permit fees, deposits already paid, tax if it applies and the balance due with clear payment terms.</p>
+<p>A tree service invoice template lists your company details, the client and property address, a unique invoice number, a description of each tree and the work done (removal, pruning, stump grinding, haul-away), equipment such as a crane, any permit fees, deposits already paid, tax if it applies and the balance due with clear payment terms.</p>
 
 <p>Tree work is expensive, risky and often a surprise to the client. A storm drops a limb on the garage, or a dying oak needs to come down before winter. The bill can run to thousands of dollars, so the client wants to see exactly what they are paying for, and their insurer may want to see it too. A detailed tree service invoice template protects you in both cases.</p>
 
-<p>This guide covers what to include on a tree removal invoice, how arborists price work, deposits and payment terms, a worked example, insurance claims, tax and the common mistakes to avoid.</p>
+<p>The article below covers what to include on a tree removal invoice, how arborists price work, deposits and payment terms, a worked example, insurance claims, tax and the common mistakes to avoid.</p>
 
-<h2>What a tree service invoice template should include</h2>
+<h2>Fields every tree service invoice needs</h2>
 <p>A good tree service invoice template mirrors the estimate the client accepted, so they can compare the two line by line. Include:</p>
 <ul>
 <li><strong>Company details:</strong> name, address, phone, email and logo, plus your contractor licence, arborist certification or insurance reference if clients or your state expect it.</li>
@@ -320,10 +320,10 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
     slug: "carpet-cleaning-invoice-template",
     title: "Carpet Cleaning Invoice Template: Rooms, Rates and Receipts",
     description:
-      "Use this carpet cleaning invoice template to bill per room or per square foot, stain treatment, stairs and upholstery cleaning, with typical rates and a sample.",
+      "This carpet cleaning invoice template helps you bill per room or per square foot, stain treatment, stairs and upholstery cleaning, with typical rates and a sample.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-much-to-charge-for-house-cleaning",
       "cleaning-service-invoice-template",
@@ -365,13 +365,13 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A carpet cleaning invoice template lists your business details, the client and service address, a unique invoice number and date, each room or area cleaned (or the square footage), the cleaning method, add-ons such as stain or pet odour treatment, upholstery pieces, any discount, tax where it applies, the total and payment details. Mark it paid to use it as a receipt.</p>
+<p>A carpet cleaning invoice template lists your business details, the client and service address, a unique invoice number and date, each room or area cleaned (or the square footage), the cleaning method, add-ons such as stain or pet odour treatment, upholstery pieces, any discount, tax where it applies, the total and payment details. Mark it paid to use it as a receipt.</p>
 
 <p>Carpet cleaning jobs are short and usually paid on the day, so it is tempting to skip proper paperwork. But clients often ask for a carpet cleaning receipt for a landlord, an insurance claim or their own records, and commercial clients will not pay without an invoice. A simple carpet cleaning invoice template covers all of these with one document.</p>
 
-<p>This guide covers what to include, pricing per room and per square foot, upholstery cleaning billing, receipts, a worked example in our free invoice generator, tax, and the most common mistakes. If you also do general domestic or office cleaning, see our <a href="/blog/cleaning-service-invoice-template">cleaning service invoice template</a> guide as well.</p>
+<p>This article covers what to include, pricing per room and per square foot, upholstery cleaning billing, receipts, a worked example in our free invoice generator, tax, and the most common mistakes. If you also do general domestic or office cleaning, see our <a href="/blog/cleaning-service-invoice-template">cleaning service invoice template</a> guide as well.</p>
 
-<h2>What a carpet cleaning invoice template should include</h2>
+<h2>What belongs on a carpet cleaning invoice</h2>
 <p>Clients want to see what was cleaned and what each extra cost. A clear carpet cleaning invoice template includes:</p>
 <ul>
 <li><strong>Your business details:</strong> name, address, phone, email and logo.</li>
@@ -470,7 +470,7 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
 <p>Residential carpet cleaning is normally due on completion. Tell the client when booking which payment methods you accept, so they are ready when you finish. Card readers and payment apps make this easy, and the card receipt plus your invoice marked paid gives the client everything they need. For cash, write the amount received and the date in the notes before you download the PDF.</p>
 <p>Commercial clients, landlords and letting agents usually expect an invoice with terms such as net 15 or net 30. Print the due date clearly and include your bank or payment details. If a client wants regular cleans, such as quarterly office carpets, agree the price per visit in advance and send each invoice on the day of the visit so the paperwork never falls behind. A deposit is rarely needed for a standard clean, but some businesses ask for one on very large commercial jobs or when booking a full day.</p>
 
-<h2>Common carpet cleaning invoice mistakes</h2>
+<h2>Carpet cleaning invoicing mistakes to avoid</h2>
 <ul>
 <li><strong>Single unexplained totals.</strong> List rooms, stairs and add-ons separately so the client can see what each item cost.</li>
 <li><strong>Surprise add-ons.</strong> Pet treatment or protector should be agreed before you apply it, then shown as its own line.</li>
@@ -491,7 +491,7 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
       "Use this flooring invoice template to bill materials and labor for hardwood, tile, LVP and carpet installs, with deposits, change orders and a worked example.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "tile-installation-invoice-template",
       "contractor-invoice-template",
@@ -533,13 +533,13 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A flooring invoice template lists your company details, the client and job address, a unique invoice number, the floor type and area, materials with quantities and unit prices, labor for removal, prep and installation, trim and disposal, any approved change orders, deposits received, tax where it applies and the balance due with payment terms.</p>
+<p>A flooring invoice template lists your company details, the client and job address, a unique invoice number, the floor type and area, materials with quantities and unit prices, labor for removal, prep and installation, trim and disposal, any approved change orders, deposits received, tax where it applies and the balance due with payment terms.</p>
 
 <p>Flooring jobs mix two very different costs: expensive materials ordered for the job, and skilled labor that depends on the subfloor you find when the old floor comes up. If the invoice lumps them together, clients question the total and disputes over extra work become hard to settle. A clear flooring invoice template that separates materials and labor solves most of that.</p>
 
-<p>This guide covers what to include on a flooring installation invoice, pricing models, deposits and progress payments, change orders, a worked example in our free invoice generator, tax, and common mistakes. If you work across trades, our <a href="/blog/contractor-invoice-template">contractor invoice template</a> guide covers general building work too.</p>
+<p>This post covers what to include on a flooring installation invoice, pricing models, deposits and progress payments, change orders, a worked example in our free invoice generator, tax, and common mistakes. If you work across trades, our <a href="/blog/contractor-invoice-template">contractor invoice template</a> guide covers general building work too.</p>
 
-<h2>What a flooring invoice template should include</h2>
+<h2>What to include on a flooring invoice</h2>
 <p>A good flooring invoice template matches the estimate the client signed and adds anything approved along the way. Include:</p>
 <ul>
 <li><strong>Company details:</strong> name, address, phone, email, logo and contractor licence number if your state requires it on paperwork.</li>
@@ -633,7 +633,7 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
 <h3>Warranty and care notes</h3>
 <p>Use the notes area for the information clients will look for later: the product name and colour, batch or lot number, your workmanship warranty period, and basic care instructions such as cleaning products to avoid. If the manufacturer warranty depends on correct installation or maintenance, say so briefly. It turns the invoice into a useful record the homeowner can find years later.</p>
 
-<h2>Common flooring invoice mistakes</h2>
+<h2>Flooring billing errors that delay payment</h2>
 <ul>
 <li><strong>Combining materials and labor.</strong> One total hides what the client is paying for and complicates tax.</li>
 <li><strong>Doing extra work without approval.</strong> Subfloor repairs and leveling need a signed change order first.</li>
@@ -654,7 +654,7 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
       "Use this bookkeeping invoice template to bill monthly retainers, hourly work and catch-up projects, with typical bookkeeper rates, payment terms and a sample.",
     category: "industry-invoices",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "tax-preparer-invoice-template",
       "bookkeeping-rates",
@@ -697,13 +697,13 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
       },
     ],
     content: `
-<p><strong>Quick answer:</strong> A bookkeeping invoice template shows your business details, the client's legal business name, a unique invoice number, the service period, the services provided (monthly bookkeeping, reconciliations, payroll, catch-up work), how the fee is calculated (monthly retainer, hourly or per task), any software passed on, tax where it applies, the total and the payment terms.</p>
+<p>A bookkeeping invoice template shows your business details, the client's legal business name, a unique invoice number, the service period, the services provided (monthly bookkeeping, reconciliations, payroll, catch-up work), how the fee is calculated (monthly retainer, hourly or per task), any software passed on, tax where it applies, the total and the payment terms.</p>
 
 <p>Bookkeepers spend their days chasing other people's paperwork, yet many send loose, inconsistent bills of their own. A tidy bookkeeping invoice template is part of your sales pitch: clients judge your attention to detail by the invoice you send them. It also makes your own records easier, because every client is billed the same way each month.</p>
 
-<p>This guide covers what to include on a bookkeeper invoice, pricing models with typical rates, monthly retainer billing, catch-up projects, a worked example in our free invoice generator, tax, and mistakes to avoid. The same approach works for small accounting services invoices and virtual finance support.</p>
+<p>This article covers what to include on a bookkeeper invoice, pricing models with typical rates, monthly retainer billing, catch-up projects, a worked example in our free invoice generator, tax, and mistakes to avoid. The same approach works for small accounting services invoices and virtual finance support.</p>
 
-<h2>What a bookkeeping invoice template should include</h2>
+<h2>What belongs on a bookkeeping invoice</h2>
 <p>An accounting services invoice should be as precise as the books you keep. Include:</p>
 <ul>
 <li><strong>Your business details:</strong> name, address, email, phone and logo, plus your VAT, tax or registration number where relevant.</li>
@@ -793,7 +793,7 @@ export const INDUSTRY_POSTS_I: PostDraft[] = [
 <h3>Invoicing clients in other countries</h3>
 <p>Many bookkeepers now work remotely for clients abroad. Agree the currency in the engagement letter, show it clearly on every invoice, and state who pays bank or transfer fees. Our generator supports multiple currencies, so you can bill a client in the currency you agreed. Tax treatment of cross-border services differs by country, so check with an adviser before you leave tax off.</p>
 
-<h2>Common bookkeeping invoice mistakes</h2>
+<h2>Where bookkeeping invoices go wrong</h2>
 <ul>
 <li><strong>No service period.</strong> Always state which month or quarter the invoice covers.</li>
 <li><strong>Unclear retainer scope.</strong> Without a defined scope, extra work slips in for free.</li>

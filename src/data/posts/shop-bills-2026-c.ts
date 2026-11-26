@@ -8,7 +8,7 @@ export const SHOP_BILLS_2026_C_POSTS: PostDraft[] = [
       "Teacher invoice template for private classes: fields to include, a filled sample for monthly lessons, cancellation and materials lines, and how to bill parents.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "tuition-fee-receipt",
       "tutoring-invoice-template",
@@ -43,7 +43,7 @@ export const SHOP_BILLS_2026_C_POSTS: PostDraft[] = [
     content: `
 <p>Most private teachers do not lose money because their lessons are bad. They lose it because nobody wrote down that Rahul missed two Tuesdays, that the workbook was paid for out of the teacher's own pocket, or that the October fee never actually arrived. A <strong>teacher invoice template for private classes</strong> fixes that: one clear document per month or term that lists every lesson, every extra cost and the date payment is due.</p>
 
-<p>This guide covers what a private teacher invoice should include, a filled-in sample for a month of one-to-one lessons, how to handle cancellations, materials and group classes, and the mistakes that cause awkward conversations with parents. It works for school teachers who give home tuition, music and language teachers, Quran and art teachers, and anyone running small group classes from home.</p>
+<p>This post covers what a private teacher invoice should include, a filled-in sample for a month of one-to-one lessons, how to handle cancellations, materials and group classes, and the mistakes that cause awkward conversations with parents. It works for school teachers who give home tuition, music and language teachers, Quran and art teachers, and anyone running small group classes from home.</p>
 
 <h2>What is a teacher invoice?</h2>
 
@@ -51,7 +51,7 @@ export const SHOP_BILLS_2026_C_POSTS: PostDraft[] = [
 
 <p>If you already teach under a tutoring brand, our <a href="/blog/tutoring-invoice-template">tutoring invoice template guide</a> covers agency-style billing in more depth. This article focuses on independent teachers who run classes themselves and deal directly with families.</p>
 
-<h2>What to include on a teacher invoice template</h2>
+<h2>Fields every teacher invoice needs</h2>
 
 <table>
 <thead><tr><th>Field</th><th>Example</th><th>Why it matters</th></tr></thead>
@@ -143,7 +143,7 @@ Period: October 2026</p>
 
 <p>Whatever your tax position, numbered invoices and receipts are your record of income. They make your annual return much easier and are exactly what an accountant will ask for.</p>
 
-<h2>Common mistakes on private class invoices</h2>
+<h2>Common private class invoice mistakes</h2>
 
 <ul>
 <li><strong>No lesson dates.</strong> "4 lessons, $180" invites "but she only came three times". List the dates.</li>
@@ -171,7 +171,7 @@ Period: October 2026</p>
       "Babysitting invoice template with a filled sample: hourly rates, extra-child and after-midnight rates, travel, and the details parents need for tax credits.",
     category: "industry-invoices",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "babysitting-rates",
       "weekly-invoice-template",
@@ -202,7 +202,7 @@ Period: October 2026</p>
     content: `
 <p>A <strong>babysitting invoice template</strong> is a short bill that a sitter gives a family after one or more sittings, showing the dates, hours, number of children, rate and total owed. It turns "so, what do we owe you?" into a clear number, and it gives regular sitters and parents a record they can rely on if anyone is ever unsure what was paid.</p>
 
-<p>For a one-off Saturday night paid in cash, you probably do not need one. But once you sit for a family every week, sit for several families, or the parents ask for something "for our records", a simple invoice is worth the two minutes it takes. This guide shows what to include, a filled-in example with extra-child and after-midnight rates, and what parents may need for childcare tax benefits.</p>
+<p>For a one-off Saturday night paid in cash, you probably do not need one. But once you sit for a family every week, sit for several families, or the parents ask for something "for our records", a simple invoice is worth the two minutes it takes. This post shows what to include, a filled-in example with extra-child and after-midnight rates, and what parents may need for childcare tax benefits.</p>
 
 <h2>When a babysitting invoice makes sense</h2>
 
@@ -332,7 +332,7 @@ Bill to: The Johnson family (Mia, 6, and Leo, 3)</p>
       "Electronics shop bill format with a filled GST sample: serial and IMEI numbers, warranty terms, installation lines, HSN codes and rates that changed in 2025.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "mobile-shop-bill-format",
       "gst-invoice-guide",
@@ -502,7 +502,7 @@ Warranty: 1 year manufacturer warranty on TV, claims via brand service centre wi
       "Furniture shop bill format with a filled sample: advance payment, balance on delivery, delivery and assembly lines, custom order specs and warranty terms.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "advance-payment-receipt",
       "furniture-maker-invoice-template",
@@ -533,7 +533,7 @@ Warranty: 1 year manufacturer warranty on TV, claims via brand service centre wi
     content: `
 <p>Selling furniture is rarely a one-step sale. The customer chooses a sofa today, pays an advance, waits three weeks for it to be made or shipped, and pays the rest when it arrives at their door. A <strong>furniture shop bill format</strong> has to handle all of that: detailed product specs, the advance, the balance, delivery and assembly, and a warranty that customers will hold you to.</p>
 
-<p>This guide gives you the fields, a filled-in sample bill with an advance and a balance on delivery, variations for registered and unregistered shops, and the mistakes that lead to disputes when the wrong colour or size arrives.</p>
+<p>This article gives you the fields, a filled-in sample bill with an advance and a balance on delivery, variations for registered and unregistered shops, and the mistakes that lead to disputes when the wrong colour or size arrives.</p>
 
 <h2>Why furniture bills need more detail than most shop bills</h2>
 
@@ -675,7 +675,7 @@ Customer: Mr. Imran Qureshi, DHA Phase 5, Lahore (2nd floor, no lift)</p>
       "Stationery shop bill format with a school bulk-order sample, units like packs and reams, GST rates on notebooks and pencils after 2025, and credit terms.",
     category: "design-templates",
     date: "2026-11-12",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "unit-of-measure-on-invoice",
       "bill-format",

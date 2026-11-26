@@ -8,7 +8,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       "Virtual cards for business explained: how B2B virtual card payments work, what suppliers pay to accept them, spend controls, and when to accept or push for ACH.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "how-to-accept-credit-card-payments",
       "credit-card-surcharge-rules",
@@ -53,7 +53,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `<p><strong>Virtual cards for business</strong> are digital card numbers that a company creates for a specific purchase, supplier or employee, with its own spending limit and expiry date. Buyers use them to pay invoices through the card networks, earn rebates and reduce fraud. Suppliers who accept them get paid fast but usually pay card processing fees of a few percent.</p>
-<p>This guide covers both sides. If you are a buyer, you will see how the cards work and how to set them up sensibly. If you are a freelancer or small supplier, you will see what accepting virtual card payments from customers really costs, and how to negotiate when a big client says "we only pay by card".</p>
+<p>This page covers both sides. If you are a buyer, you will see how the cards work and how to set them up sensibly. If you are a freelancer or small supplier, you will see what accepting virtual card payments from customers really costs, and how to negotiate when a big client says "we only pay by card".</p>
 
 <h2>What virtual cards for business actually are</h2>
 <p>A virtual card has the same three things as a plastic card: a 16-digit number, an expiry date and a security code. The difference is that it exists only as data. A finance team generates it in a bank portal, an expense app or an accounts payable platform, usually in seconds, and can generate as many as it needs.</p>
@@ -172,7 +172,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       "Positive pay explained for US businesses: how check and ACH positive pay work, typical bank costs, current check fraud trends, and a simple setup checklist.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "United States",
     related: [
       "certified-check-vs-cashiers-check",
@@ -220,7 +220,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `<p><strong>Positive pay</strong> is a bank fraud control that matches every check presented against your account to a list of checks you actually issued. Any check that does not match on number, amount or date, or on payee name with payee matching, is flagged as an exception. You decide whether to pay or return it before money leaves the account.</p>
-<p>It is one of the most effective, and least glamorous, tools a US business can use against check fraud. This guide explains how it works, what banks typically charge, how ACH positive pay extends the idea to electronic debits, and why check fraud is still a live problem in 2026.</p>
+<p>It is one of the most effective, and least glamorous, tools a US business can use against check fraud. What follows explains how it works, what banks typically charge, how ACH positive pay extends the idea to electronic debits, and why check fraud is still a live problem in 2026.</p>
 
 <h2>Why check fraud is still a problem</h2>
 <p>Checks feel old-fashioned, yet many US businesses still write them to suppliers, landlords and contractors. That makes them a favorite target. The Association for Financial Professionals' 2025 Payments Fraud and Control Survey reported that 79% of responding organizations experienced attempted or actual payments fraud in 2024, and that checks were the payment method most often targeted, cited by 63% of respondents.</p>
@@ -325,7 +325,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       "UPI international in 2026: where Indians can pay with UPI abroad, NRI and international number limits, UPI-PayNow, and how freelancers receive foreign payments.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     jurisdiction: "India",
     related: ["invoice-international-clients", "foreign-currency-invoice", "wise-vs-payoneer"],
     faqs: [
@@ -367,7 +367,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `<p><strong>UPI international</strong> lets Indians pay merchants abroad with their UPI app, debiting their Indian bank account in rupees. At the time of writing it works in a growing list of countries, including the UAE, Singapore, France, Mauritius, Nepal, Bhutan, Sri Lanka and Qatar. NRIs can also use UPI on Indian accounts with foreign mobile numbers, within daily limits.</p>
-<p>What UPI international does not do, for most people, is let a foreign client pay an Indian freelancer by UPI. This guide covers both sides: paying abroad and receiving money from abroad, with current limits and the rules that matter for invoicing.</p>
+<p>What UPI international does not do, for most people, is let a foreign client pay an Indian freelancer by UPI. This post covers both sides: paying abroad and receiving money from abroad, with current limits and the rules that matter for invoicing.</p>
 
 <h2>How UPI international works</h2>
 <p>UPI is run by the National Payments Corporation of India (NPCI). Its overseas expansion is handled by NPCI International Payments Limited, which signs partnerships with foreign payment networks, acquirers and central banks. There are three main routes:</p>
@@ -488,7 +488,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       "Digital euro in 2026: the ECB's pilot and 2029 issuance target, legislation status, holding limits, merchant acceptance and fees, and how to prepare.",
     category: "payments",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: ["sepa-direct-debit", "stablecoin-invoice-payments", "fednow-vs-rtp-instant-payments"],
     faqs: [
       {
@@ -533,7 +533,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `<p>The <strong>digital euro</strong> is a proposed central bank digital currency that the European Central Bank (ECB) plans to make available across the euro area. At the time of writing in October 2026, the ECB aims to run a pilot from 2027 and be ready for a possible first issuance in 2029, but only if EU legislation is adopted first. That law was still being negotiated.</p>
-<p>For businesses, the questions are practical: when will it arrive, will you have to accept it, what will it cost, and does it change how you invoice and get paid? This guide answers those with the latest official information, and is clear about what is still undecided.</p>
+<p>For businesses, the questions are practical: when will it arrive, will you have to accept it, what will it cost, and does it change how you invoice and get paid? This article answers those with the latest official information, and is clear about what is still undecided.</p>
 
 <h2>What it is, in plain terms</h2>
 <p>Today, the only form of central bank money the public can hold is cash. Money in a bank account is a claim on a commercial bank. The ECB's project would create a digital form of cash: a claim on the central bank itself, held in a wallet run by a bank or payment provider.</p>
@@ -575,7 +575,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
 <li><strong>Online versus offline:</strong> how much priority to give an offline-only or offline-first design.</li>
 <li><strong>Compensation for banks</strong> and payment providers that distribute the wallets.</li>
 </ul>
-<p>Until the final text is published in the EU's Official Journal, details in this guide may change.</p>
+<p>Until the final text is published in the EU's Official Journal, details in this page may change.</p>
 
 <h2>Holding limits and how payments would work</h2>
 <p>To stop large amounts leaving bank deposits, individuals would face a cap on their holdings. The ECB has used around 3,000 euros as a working estimate in its analysis, but the actual limit is not fixed.</p>
@@ -637,7 +637,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
 <li><strong>Keep invoices flexible.</strong> Make sure the payment methods section of your invoices and terms can be updated without reprinting everything.</li>
 <li><strong>Brief your team.</strong> Staff who handle payments and customer questions should know the basics, so they can explain what you accept and how refunds work once it is available.</li>
 </ol>
-<p>This guide is general information about a policy that is still being finalized. For decisions that depend on the final rules, check the adopted text or speak with a qualified adviser.</p>
+<p>This article is general information about a policy that is still being finalized. For decisions that depend on the final rules, check the adopted text or speak with a qualified adviser.</p>
 
 <h2>Conclusion</h2>
 <p>The digital euro is real, funded and planned, but not yet law. The ECB is working toward a 2027 pilot and a possible 2029 launch, subject to EU legislation. When it arrives, many merchants will need to accept it, with capped fees and settlement into their bank accounts. Until then, keep invoicing with clear SEPA payment details. You can create a professional euro invoice with the <a href="/invoice-generator">free invoice generator</a>, or choose a design from our <a href="/invoice-templates">invoice templates</a>, and read more in the <a href="/blog/category/payments">payments guides</a>.</p>`,
@@ -649,7 +649,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       "Revenue-based financing explained: how repayment caps and revenue shares work, a worked cost example, RBF vs loans and invoice factoring, and who it suits.",
     category: "business-finance",
     date: "2026-10-28",
-    author: "Invoice Creator Editorial Team",
+    author: "Shahzeb Satti",
     related: [
       "merchant-cash-advance",
       "invoice-factoring",
@@ -695,7 +695,7 @@ export const PAYMENTS_2026_D_POSTS: PostDraft[] = [
       },
     ],
     content: `<p><strong>Revenue-based financing</strong> (RBF) is funding you repay as a fixed share of your future revenue until you have paid back a set multiple of the amount you received. Repayments rise and fall with your sales, there is no equity to give up, and approval is usually fast. The trade-off is cost: annualized, it is often more expensive than a bank loan.</p>
-<p>This guide explains how it works, shows a worked cost example with real numbers, and compares RBF with bank loans and invoice factoring, so you can tell which fits your business.</p>
+<p>This article explains how it works, shows a worked cost example with real numbers, and compares RBF with bank loans and invoice factoring, so you can tell which fits your business.</p>
 
 <h2>How revenue-based financing works</h2>
 <p>Every RBF deal has three core numbers:</p>
