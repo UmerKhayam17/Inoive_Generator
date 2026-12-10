@@ -2,170 +2,6 @@ import type { PostDraft } from "../blog";
 
 export const PAYMENTS_POSTS: PostDraft[] = [
   {
-    slug: "how-to-accept-credit-card-payments",
-    title: "How to Accept Credit Card Payments as a Small Business (2026)",
-    description:
-      "Learn how to accept credit card payments as a small business in 2026: compare processors, card readers and invoice payment links, fees and security basics.",
-    category: "payments",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "virtual-terminal",
-      "best-payment-methods-for-small-business",
-      "virtual-cards-for-business",
-      "apple-pay-google-pay-business",
-      "add-payment-link-to-invoice",
-      "ach-vs-wire-transfer",
-      "how-to-get-paid-faster",
-    ],
-    faqs: [
-      {
-        q: "How can a small business accept credit card payments without a card machine?",
-        a: "You can accept credit card payments online through a hosted checkout page, a payment link added to each invoice, or a virtual terminal where you key in card details the customer gives you. Most payment providers offer at least one of these without any hardware.",
-      },
-      {
-        q: "How much does it cost to accept credit card payments?",
-        a: "Most providers charge a percentage of each transaction, often plus a small fixed fee, and some add monthly, chargeback or international fees. Rates vary by provider, pricing model, card type and whether the card is present, so compare the total cost on your own typical transaction size.",
-      },
-      {
-        q: "Can I charge customers a fee for paying by credit card?",
-        a: "It depends on where you and your customer are. Some US states restrict surcharges and card networks require disclosure, while the UK and EU broadly ban surcharges on consumer cards. Check local rules and your processor agreement before adding a card fee.",
-      },
-      {
-        q: "Do I need a merchant account to accept credit cards?",
-        a: "Not necessarily. Payment aggregators let you start taking cards quickly under their shared merchant account, while a dedicated merchant account usually suits businesses with higher, steady card volume that want negotiated pricing.",
-      },
-      {
-        q: "How long does it take to receive money from card payments?",
-        a: "Payouts typically arrive in your bank account within one to a few business days, depending on the provider, your account history and the payout schedule you choose. New accounts sometimes have longer holds while the provider reviews them.",
-      },
-      {
-        q: "What is the difference between a payment processor and a payment gateway?",
-        a: "A payment gateway is the technology that securely captures card details online and passes them on, while the processor moves the transaction through the card networks and settles the money to your account. Many all-in-one providers bundle both, so you never see the split. If you use a dedicated merchant account, you may need to choose a gateway separately and connect it to your website or invoicing tool.",
-      },
-      {
-        q: "Can I set a minimum purchase amount for credit card payments?",
-        a: "In the US, Visa's rules let merchants require a minimum of up to $10, but only on credit cards, never on debit or prepaid cards. Outside the US and its territories, Visa generally does not allow minimums at all. Other card networks have their own rules, so check your processor agreement before adding a minimum, and display it clearly so customers know before they pay.",
-      },
-      {
-        q: "How do I protect my business from chargebacks?",
-        a: "Prevention starts before the payment. Use a recognizable business name on card statements, describe the work precisely on the invoice, get written approval of quotes, and keep delivery confirmations and messages. Respond to complaints quickly, because a refund you offer is cheaper than a lost dispute. If a chargeback arrives, reply through your provider before its deadline with your invoice, contract and proof of delivery.",
-      },
-      {
-        q: "Can a sole proprietor accept credit cards without a business bank account?",
-        a: "Often, yes. Many payment providers let sole proprietors sign up with their own name, Social Security number or EIN, and a personal bank account for payouts. A separate business account is still worth having, because it keeps card deposits and fees apart from personal spending and makes bookkeeping and tax time much easier. Check each provider's requirements, as some ask for a business account.",
-      },
-      {
-        q: "Are credit card processing fees tax deductible?",
-        a: "In most tax systems, yes. Card processing fees are a normal cost of doing business, so US sole proprietors generally deduct them on Schedule C, and businesses elsewhere usually treat them as an expense too. Record the full invoice amount as income and the fee as a separate expense, rather than recording only the net deposit. Confirm the treatment with your accountant or tax authority.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> To accept credit card payments as a small business, sign up with a payment processor, connect it to your business bank account, and give customers a way to pay: a card reader in person, a checkout on your website, or a pay-now link on every invoice. You pay a fee on each transaction, usually a percentage plus a small fixed amount, and the money lands in your bank account a few business days later.</p>
-
-<p>This guide explains how card payments work, the main ways a small business can take them, how processing fees are structured, and the security rules you need to follow. It finishes with a setup checklist and shows how to put card payment options on the invoices you create with our <a href="/invoice-generator">free invoice generator</a>.</p>
-
-<h2>How credit card payments work</h2>
-<p>Every card payment involves the same handful of parties, even if you only ever deal with one company:</p>
-<ul>
-<li><strong>The cardholder</strong>: your customer.</li>
-<li><strong>The issuing bank</strong>: the bank that gave the customer their card and approves or declines the charge.</li>
-<li><strong>The card network</strong>: Visa, Mastercard, American Express, Discover and others, which route the transaction and set many of the rules.</li>
-<li><strong>The acquirer or processor</strong>: the company that accepts the payment on your behalf and pays it out to you.</li>
-<li><strong>You, the merchant</strong>: the business being paid.</li>
-</ul>
-<p>When a customer pays, the processor asks the issuing bank to authorize the amount, then captures and settles it. After the processor deducts its fees, the net amount is deposited into your bank account on a payout schedule. Because the customer's bank stands behind the payment, cards are fast and convenient, but they can also be disputed later through a chargeback, which is one reason card payments cost more than a bank transfer.</p>
-
-<h2>Ways to accept credit card payments as a small business</h2>
-<p>You don't need every option. Pick the ones that match how your customers actually buy from you.</p>
-<table><thead><tr><th>Method</th><th>How it works</th><th>Best for</th><th>Watch out for</th></tr></thead><tbody>
-<tr><td>Card reader (in person)</td><td>A tap, chip or swipe reader paired with a phone, tablet or terminal</td><td>Trades, retail, markets, events, on-site services</td><td>Hardware cost and keeping the reader charged</td></tr>
-<tr><td>Invoice payment link</td><td>A pay-now link or button on the invoice opens a secure checkout</td><td>Freelancers, agencies, service businesses that bill after the work</td><td>Make sure the link matches the invoice amount and number</td></tr>
-<tr><td>Website checkout</td><td>A checkout page or plugin on your site</td><td>Online stores, bookings, subscriptions</td><td>Website setup and ongoing maintenance</td></tr>
-<tr><td>Virtual terminal</td><td>You key in card details the customer gives you</td><td>Phone orders and occasional remote payments</td><td>Usually higher fees and higher fraud risk than card-present payments</td></tr>
-<tr><td>Recurring billing</td><td>The customer's card is saved and charged on a schedule with consent</td><td>Retainers, memberships, subscriptions</td><td>Clear consent and easy cancellation</td></tr>
-</tbody></table>
-<p>For most service businesses that bill after delivering work, the simplest starting point is an invoice payment link. Our guide on <a href="/blog/add-payment-link-to-invoice">adding a payment link to an invoice</a> covers how to set one up and where to place the pay-now button.</p>
-
-<h2>Choosing a payment processor</h2>
-<p>Processors fall into two broad groups. Neither is universally better; the right choice depends on your volume and how much paperwork you want.</p>
-
-<h3>Payment aggregators (all-in-one providers)</h3>
-<p>An aggregator lets you sign up online and start accepting cards quickly, often the same day, because you operate under its shared merchant account. Pricing is usually simple and there is often no monthly fee. The trade-off is that aggregators can hold or freeze funds if they spot unusual activity, and per-transaction costs may be higher than negotiated rates once your volume grows.</p>
-
-<h3>Dedicated merchant accounts</h3>
-<p>A merchant account is set up for your business specifically, usually through a bank or a merchant services provider, and paired with a payment gateway for online payments. Approval takes longer and may involve monthly fees and a contract, but businesses with steady, high card volume can often negotiate better pricing and more predictable payouts.</p>
-
-<h3>Questions to ask any provider</h3>
-<ol>
-<li>What is the total cost on my typical transaction size, including fixed fees?</li>
-<li>Are there monthly, setup, PCI compliance, chargeback or cancellation fees?</li>
-<li>How fast are payouts, and can funds be held?</li>
-<li>Which cards, currencies and digital wallets are supported?</li>
-<li>Does it integrate with my invoicing, website or accounting tools?</li>
-<li>What happens when a customer disputes a charge?</li>
-</ol>
-
-<h2>Understanding credit card processing fees</h2>
-<p>Card fees are the biggest ongoing cost of accepting card payments, and they are not standard. They vary by provider, by pricing model, by card type (business, rewards and international cards often cost more), and by whether the card is present or keyed in. Common pricing models include:</p>
-<ul>
-<li><strong>Flat-rate pricing</strong>: one percentage plus a fixed fee for most transactions. Easy to predict, common with aggregators.</li>
-<li><strong>Interchange-plus</strong>: the card network's underlying cost passed through, plus a disclosed markup. More transparent, more complex statements.</li>
-<li><strong>Tiered pricing</strong>: transactions grouped into "qualified" and "non-qualified" bands at different rates. Harder to compare.</li>
-<li><strong>Subscription or membership</strong>: a monthly fee in exchange for a lower per-transaction markup.</li>
-</ul>
-
-<h3>Worked example: what a card payment really costs</h3>
-<p>Suppose you send an invoice for $1,200.00 and, purely for illustration, your provider charges 3% plus $0.30 per online card payment. Your actual rate will differ, so plug in the numbers from your own agreement.</p>
-<table><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody>
-<tr><td>Invoice total paid by card</td><td>$1,200.00</td></tr>
-<tr><td>Percentage fee (3% of $1,200.00)</td><td>$36.00</td></tr>
-<tr><td>Fixed fee</td><td>$0.30</td></tr>
-<tr><td>Total processing cost</td><td>$36.30</td></tr>
-<tr><td>Net deposit to your bank</td><td>$1,163.70</td></tr>
-</tbody></table>
-<p>On large invoices, that percentage adds up. Many businesses accept credit card payments for convenience on smaller amounts but encourage bank transfer on larger ones. If you are weighing those options, compare <a href="/blog/ach-vs-wire-transfer">ACH vs wire transfer</a> for domestic US payments.</p>
-
-<h2>Should you pass card fees on to customers?</h2>
-<p>Adding a surcharge is tempting, but it is regulated. In the United States, card network rules require surcharges to be disclosed and capped, and some states restrict or prohibit them. In the UK and the European Union, surcharges on most consumer cards are banned. Debit cards are often treated differently from credit cards. Rules change, so check your processor agreement and local law before you add any card fee.</p>
-<p>Alternatives that are usually simpler:</p>
-<ul>
-<li>Build expected processing costs into your prices.</li>
-<li>Offer a cheaper payment method, such as bank transfer, and list your <a href="/blog/bank-details-on-invoice">bank details on the invoice</a> alongside the card link.</li>
-<li>Reward fast payment with an <a href="/blog/early-payment-discount">early payment discount</a> instead of penalizing card users.</li>
-</ul>
-
-<h2>Security and compliance basics</h2>
-<p>When you accept credit card payments, you are responsible for handling card data safely. The core rules are straightforward:</p>
-<ul>
-<li><strong>Follow PCI DSS.</strong> The Payment Card Industry Data Security Standard applies to any business that accepts cards. Using a hosted checkout or payment link keeps card numbers off your systems and usually reduces your compliance work to a short self-assessment.</li>
-<li><strong>Never ask for card numbers by email or text.</strong> Unencrypted messages are not a safe place for card details, and storing them creates liability.</li>
-<li><strong>Watch for fraud signals.</strong> Rush orders from new customers, mismatched billing details and requests to refund to a different card are classic warning signs.</li>
-<li><strong>Keep evidence for chargebacks.</strong> Signed quotes, delivery confirmations and the invoice itself help you respond if a customer disputes a charge.</li>
-<li><strong>Protect your payout account.</strong> Turn on two-factor authentication with your provider and be suspicious of any message asking you to change payout bank details.</li>
-</ul>
-
-<h2>How to start accepting card payments in 6 steps</h2>
-<ol>
-<li><strong>Decide where customers pay.</strong> In person, online, on invoices, or a mix.</li>
-<li><strong>Compare two or three providers</strong> using your average invoice size, not their headline rate.</li>
-<li><strong>Sign up and verify your business.</strong> Expect to provide your legal name, tax ID, address, bank account and identity documents.</li>
-<li><strong>Connect your business bank account</strong> and choose a payout schedule.</li>
-<li><strong>Add payment options to your invoices.</strong> Put the payment link, accepted cards and your bank transfer details in the payment section.</li>
-<li><strong>Test a small transaction</strong> end to end, then check the payout and the fee shown in your provider's report.</li>
-</ol>
-
-<h2>Show card payment options clearly on your invoices</h2>
-<p>Customers pay faster when the invoice tells them exactly how. In the payment terms or notes section, list the methods you accept, include a working payment link, and state the due date as a real calendar date. Agree the terms up front; our guide to <a href="/blog/invoice-payment-terms">invoice payment terms</a> explains common options such as Net 15 and Net 30.</p>
-<p>Offering cards is one of several levers for faster payment. For the rest, see <a href="/blog/how-to-get-paid-faster">how to get paid faster</a>. If you bill clients abroad, card payments can avoid wire fees for the customer, but currency conversion costs apply; read <a href="/blog/invoice-international-clients">how to invoice international clients</a> before choosing a method. For a broader view of billing processes, the <a href="/blog/small-business-invoice-guide">small business invoicing guide</a> pulls everything together.</p>
-
-<p>Processor costs vary more than most people expect. Compare <a href="/blog/square-invoice-fees">Square invoice fees</a>, <a href="/blog/stripe-invoicing-guide">Stripe invoicing</a> and <a href="/blog/how-to-send-paypal-invoice">PayPal invoices</a> before you choose.</p>
-
-<h2>Create an invoice that accepts card payments</h2>
-<p>Once your processor is set up, open the <a href="/invoice-generator">invoice generator</a>, choose a clean layout such as the <a href="/invoice-templates/modern">Modern invoice template</a>, and add your payment link and accepted cards to the payment instructions. Download the PDF, send it, and let your customers pay in a couple of clicks.</p>
-`,
-  },
-  {
     slug: "add-payment-link-to-invoice",
     title: "Invoice Payment Link: How to Add a Pay Now Button to Invoices",
     description:
@@ -173,12 +9,7 @@ export const PAYMENTS_POSTS: PostDraft[] = [
     category: "payments",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "how-to-send-invoice-on-whatsapp",
-      "how-to-accept-credit-card-payments",
-      "bank-details-on-invoice",
-      "how-to-send-an-invoice",
-    ],
+    related: [],
     faqs: [
       {
         q: "How do I add a payment link to an invoice?",
@@ -228,7 +59,7 @@ export const PAYMENTS_POSTS: PostDraft[] = [
 
 <h2>What an invoice payment link does</h2>
 <p>Without a link, paying an invoice means the client copies bank details, logs into online banking, types a reference and hopes they got it right. With an invoice payment link, they click, confirm the amount and pay. Removing those steps is why a pay now button is one of the quickest wins for faster payment, especially for small invoices and for clients who approve and pay from a phone.</p>
-<p>A payment link does not replace the invoice. The invoice is still the legal billing document with your details, line items, tax and due date. The link is simply the fastest route to settling it. If you have not set up card payments yet, start with our guide on <a href="/blog/how-to-accept-credit-card-payments">how to accept credit card payments</a>.</p>
+<p>A payment link does not replace the invoice. The invoice is still the legal billing document with your details, line items, tax and due date. The link is simply the fastest route to settling it. If you have not set up card payments yet, start with our guide on how to accept credit card payments.</p>
 
 <h2>Types of invoice payment links</h2>
 <table><thead><tr><th>Link type</th><th>What the client sees</th><th>Pros</th><th>Cons</th></tr></thead><tbody>
@@ -246,7 +77,7 @@ export const PAYMENTS_POSTS: PostDraft[] = [
 <li><strong>Choose accepted methods.</strong> Enable the cards and wallets you are happy to pay fees on. Some providers also let you turn on bank-based methods.</li>
 <li><strong>Paste the link into the invoice.</strong> Add it to the payment instructions or notes field, labeled clearly, for example "Pay online: " followed by the full address.</li>
 <li><strong>Export and test.</strong> Download the PDF, open it on your computer and your phone, and click the link. Check that it loads the right amount and invoice number.</li>
-<li><strong>Mention it in your email.</strong> Repeat the link in the body of the email you send with the invoice; our guide on <a href="/blog/how-to-send-an-invoice">how to send an invoice</a> has templates you can adapt.</li>
+<li><strong>Mention it in your email.</strong> Repeat the link in the body of the email you send with the invoice; our guide on how to send an invoice has templates you can adapt.</li>
 </ol>
 
 <h2>Where to place the pay now button</h2>
@@ -257,7 +88,7 @@ export const PAYMENTS_POSTS: PostDraft[] = [
 <li><strong>Readable as text.</strong> Show the full or shortened address in text, not just the word "Pay", so it still works if printed.</li>
 <li><strong>High contrast.</strong> If your template highlights a box or button, keep it legible in black-and-white print.</li>
 </ul>
-<p>Our <a href="/blog/professional-invoice-design-tips">professional invoice design tips</a> cover hierarchy and spacing in more detail, and the <a href="/blog/invoice-pdf-print-checklist">invoice PDF print checklist</a> helps you confirm links survive export.</p>
+<p>Our professional invoice design tips cover hierarchy and spacing in more detail, and the invoice PDF print checklist helps you confirm links survive export.</p>
 
 <h2>Example: an invoice payment section with a link</h2>
 <p>Here is how the bottom of a service invoice might look. The numbers are illustrative.</p>
@@ -270,7 +101,7 @@ export const PAYMENTS_POSTS: PostDraft[] = [
 1. Pay online by card: pay.example.com/inv-2026-0157<br>
 2. Bank transfer: account details below, reference INV-2026-0157<br>
 Questions? Call 555-0142 before paying if anything on this invoice looks different from usual.</blockquote>
-<p>Offering two options (a quick card link and a lower-cost transfer) gives the client choice. For the transfer option, see what to include in <a href="/blog/bank-details-on-invoice">bank details on an invoice</a>.</p>
+<p>Offering two options (a quick card link and a lower-cost transfer) gives the client choice. For the transfer option, see what to include in bank details on an invoice.</p>
 
 <h2>Keep payment links secure</h2>
 <p>Payment links are also a favorite tool of scammers, who send fake invoices or "updated" links that lead to lookalike pages. Protect your clients, and your reputation, with a few habits:</p>
@@ -313,149 +144,6 @@ Questions? Call 555-0142 before paying if anything on this invoice looks differe
 `,
   },
   {
-    slug: "bank-details-on-invoice",
-    title: "Bank Details on Invoice: IBAN, SWIFT and Routing Number Guide",
-    description:
-      "Which bank details to put on an invoice for US, UK, EU and international clients: routing numbers, sort codes, IBAN and SWIFT, plus tips to prevent fraud.",
-    category: "payments",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "swift-code-vs-iban",
-      "routing-number-vs-account-number",
-      "iso-20022-payments",
-      "ach-vs-wire-transfer",
-      "invoice-international-clients",
-      "add-payment-link-to-invoice",
-    ],
-    faqs: [
-      {
-        q: "Is it safe to put bank details on an invoice?",
-        a: "Generally yes. The details needed to receive a transfer, such as account number and routing number or IBAN, are routinely shared for that purpose. The bigger risk is fraudsters sending fake invoices with their own details, so tell clients to verify any change of bank details by phone.",
-      },
-      {
-        q: "What bank details do I need to receive an international payment?",
-        a: "Typically your account holder name, IBAN or account number, the bank's SWIFT/BIC code, and the bank's name and address. US accounts receiving international wires use the account number, a routing number and the bank's SWIFT code, as US banks do not use IBANs.",
-      },
-      {
-        q: "What is the difference between IBAN and SWIFT code?",
-        a: "An IBAN identifies a specific bank account, including the country and bank, while a SWIFT or BIC code identifies the bank itself. International transfers often need both.",
-      },
-      {
-        q: "Should I put my bank details on every invoice?",
-        a: "Yes, if you accept bank transfers. Putting payment details on the invoice itself saves the client from searching old emails and reduces the risk of them using outdated or fraudulent details.",
-      },
-      {
-        q: "Is the ACH routing number the same as the wire routing number?",
-        a: "Not always. Some US banks use a different routing number for wires than for ACH transfers, so check with your bank and label each number clearly on your invoice.",
-      },
-      {
-        q: "Can someone take money from my account with just my account and routing numbers?",
-        a: "They cannot simply withdraw cash, but in the US criminals sometimes use account and routing numbers to attempt unauthorized ACH debits or counterfeit checks. Consumer accounts have legal protections against unauthorized transfers, while business accounts usually have shorter windows to report problems. Review statements often, report anything unusual quickly, and ask your bank about tools such as ACH debit blocks or positive pay.",
-      },
-      {
-        q: "How do I find my IBAN?",
-        a: "Your IBAN is usually shown in your online banking or banking app, on bank statements, or in your account details on your bank's website. Copy it directly from one of those sources rather than generating it with an online calculator, since one wrong character can send a payment back. Banks in the US and some other countries do not issue IBANs, so use your account and routing numbers instead.",
-      },
-      {
-        q: "Do I need to include an intermediary bank on my invoice?",
-        a: "Only if your bank asks for it. Some banks need incoming international payments, often in US dollars or other foreign currencies, to pass through a named correspondent bank, and they publish its SWIFT code for that purpose. If your bank gives you intermediary instructions, add them under a clear heading for international payers. If not, leave them off to avoid confusing clients who pay domestically.",
-      },
-      {
-        q: "Should I include my bank's address on an invoice?",
-        a: "For international transfers, it helps. Many overseas payers' banks ask for the beneficiary bank's name and address along with the SWIFT/BIC code, and missing details can delay a wire. For domestic payments it's rarely needed, since the routing number, sort code or IBAN already identifies the bank. Put the address in the international section of your payment details so domestic clients can ignore it.",
-      },
-      {
-        q: "Can I put Wise or Payoneer account details on an invoice instead of my bank's?",
-        a: "Yes, if the service gives you receiving account details in your name. Copy the account holder name, account number and routing code, or IBAN and SWIFT/BIC, exactly as the app shows them, and state which currency each account accepts. Clients then pay as if paying a local supplier. Check the provider's receiving fees and limits first, and label the details clearly so nobody mistakes them for a change of bank.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> The bank details on an invoice should include the account holder name, bank name, and the identifiers your client's bank needs: a routing number and account number for US payments, a sort code and account number in the UK, an IBAN and BIC in Europe, and a SWIFT/BIC code plus IBAN or account number for international transfers. Add a payment reference, ideally your invoice number, so the payment can be matched.</p>
-
-<p>This guide lists exactly which details to show by country, explains IBAN, SWIFT and routing numbers in plain English, shows a sample payment block, and covers the fraud risks every business should guard against. You can paste your details into the payment section of any invoice built with our <a href="/invoice-generator">free invoice generator</a>.</p>
-
-<h2>Why bank details belong on the invoice itself</h2>
-<p>Clients pay faster when everything they need is on one page. If your bank details are buried in an old email or a supplier form, the client's accounts team has to go looking, and some will simply wait for you to chase. Putting payment details on every invoice also reduces the chance that a client pays into an outdated account, and it creates a clear record of where you asked to be paid. It is one of the basic fields in our guide to <a href="/blog/how-to-create-an-invoice">how to create an invoice</a>.</p>
-
-<h2>Which bank details to include, by country</h2>
-<table><thead><tr><th>Where the payment is going</th><th>Details to include</th><th>Format example</th></tr></thead><tbody>
-<tr><td>United States (domestic ACH or wire)</td><td>Account name, bank name, routing number (ABA), account number, account type</td><td>Routing: 9 digits</td></tr>
-<tr><td>United Kingdom (domestic)</td><td>Account name, bank name, sort code, account number</td><td>Sort code 12-34-56, account number 8 digits</td></tr>
-<tr><td>Eurozone and SEPA countries</td><td>Account name, IBAN, BIC</td><td>German IBAN: 22 characters starting DE</td></tr>
-<tr><td>United Arab Emirates</td><td>Account name, bank name, IBAN, SWIFT/BIC</td><td>UAE IBAN: 23 characters starting AE</td></tr>
-<tr><td>Pakistan</td><td>Account title, bank name, branch, IBAN, SWIFT/BIC for foreign transfers</td><td>Pakistan IBAN: 24 characters starting PK</td></tr>
-<tr><td>Any international transfer</td><td>Account name, IBAN or account number, SWIFT/BIC, bank name and address; for US accounts, routing number too</td><td>SWIFT/BIC: 8 or 11 characters</td></tr>
-</tbody></table>
-<p>Our country presets set the right currency and tax ID labels: try the <a href="/invoice-generator/usa">USA invoice generator</a>, <a href="/invoice-generator/uk">UK invoice generator</a>, <a href="/invoice-generator/uae">UAE invoice generator</a> or <a href="/invoice-generator/pakistan">Pakistan invoice generator</a>, then add the bank details for that market.</p>
-
-<h2>IBAN, SWIFT, routing number and sort code explained</h2>
-<h3>IBAN</h3>
-<p>The International Bank Account Number identifies one specific account. It starts with a two-letter country code and two check digits, followed by the bank and account identifiers. Length is fixed per country: 22 characters in the UK and Germany, 23 in the UAE, 24 in Pakistan. The check digits let banks catch most typos before money moves.</p>
-<h3>SWIFT / BIC</h3>
-<p>The SWIFT code, also called a BIC (Bank Identifier Code), identifies the bank, not the account. It is 8 or 11 characters: bank code, country code, location and optional branch code. International transfers outside SEPA nearly always need it.</p>
-<h3>Routing number (ABA)</h3>
-<p>US banks use a 9-digit routing number to identify the bank for domestic transfers. Some banks publish a different routing number for wires than for ACH, so label each one clearly. The US does not use IBANs; overseas payers sending money to a US account use the SWIFT code plus your account number.</p>
-<h3>Sort code</h3>
-<p>UK banks use a 6-digit sort code with an 8-digit account number for domestic payments. Overseas payers sending pounds to a UK account will usually need your IBAN and BIC instead.</p>
-
-<h2>Sample bank details block for an invoice</h2>
-<p>Keep the block short, labeled and copy-friendly. Here is an example for a UK business billing both domestic and overseas clients (all numbers are placeholders):</p>
-<blockquote>Payment by bank transfer<br>
-Account name: Northbrook Studio Ltd<br>
-Bank: Example Bank plc<br>
-Sort code: 12-34-56 · Account number: 12345678<br>
-IBAN: GB00 EXMP 1234 5612 3456 78 · BIC: EXMPGB2L<br>
-Reference: INV-2026-0213<br>
-Our bank details will never change by email. If you receive a message saying they have, call us on 020 7946 0000 before paying.</blockquote>
-<p>Using the invoice number as the reference makes reconciliation simple. For a field-by-field look at who pays which transfer charges abroad, see <a href="/blog/invoice-international-clients">how to invoice international clients</a>.</p>
-
-<h2>International transfer charges: OUR, SHA and BEN</h2>
-<p>On international wires, the sender usually chooses who pays the fees. <strong>OUR</strong> means the sender pays all charges, <strong>SHA</strong> means charges are shared, and <strong>BEN</strong> means the recipient pays. With SHA or BEN, intermediary and receiving bank fees can reduce what arrives. If you need the full amount, state on the invoice that bank charges are the payer's responsibility and agree it in your contract. Fees vary by bank and route, so check with your own bank what it charges for incoming transfers. For a comparison of US transfer types, read <a href="/blog/ach-vs-wire-transfer">ACH vs wire transfer</a>.</p>
-
-<h2>Protect clients from invoice fraud</h2>
-<p>The biggest risk with bank details is not that someone sees yours. It is that a fraudster sends your client a fake invoice, or a convincing email, saying your bank details have changed. This is often called invoice redirection fraud or business email compromise, and the money is frequently unrecoverable once sent. Practical safeguards:</p>
-<ol>
-<li><strong>Add a fixed warning line</strong> to every invoice stating that your bank details will not change by email.</li>
-<li><strong>Verify every change by phone</strong> using a number already on file, never a number in the email requesting the change. Encourage your clients to do the same, and do it yourself when a supplier says their details changed.</li>
-<li><strong>Use account-name checks where available.</strong> UK banks offer Confirmation of Payee, and EU payment providers now offer Verification of Payee for euro credit transfers, both of which check the account name against the account number before payment.</li>
-<li><strong>Send a test payment</strong> for large first payments or after a genuine change, and confirm receipt before sending the balance.</li>
-<li><strong>Secure your email account</strong> with strong passwords and two-factor authentication, since compromised mailboxes are the usual starting point.</li>
-<li><strong>Issue a formal notice for real changes.</strong> If you do switch banks, tell clients in advance through more than one channel and update your invoice template on a set date.</li>
-</ol>
-
-<h2>Where to put bank details on the invoice</h2>
-<p>Bank details belong in the payment section, usually at the bottom of the invoice below the totals, or in a clearly labeled box beside the amount due. A few layout habits make them easier to use:</p>
-<ul>
-<li><strong>Give them a heading</strong> such as "How to pay" or "Payment by bank transfer," so they are easy to find at a glance.</li>
-<li><strong>One detail per line</strong> with a label in front of each number. Long strings run together are easy to mistype.</li>
-<li><strong>Group IBANs in blocks of four</strong> characters when displaying them; payers can still enter them without spaces.</li>
-<li><strong>Use selectable text, not an image</strong>, so the client can copy and paste instead of retyping.</li>
-<li><strong>Separate domestic and international details</strong> if you bill both, with a short heading for each.</li>
-<li><strong>Keep the reference instruction prominent.</strong> "Please use INV-2026-0213 as your reference" matters as much as the account number.</li>
-</ul>
-<p>If you bill clients in more than one currency, consider listing a separate account for each currency rather than asking clients to convert. Receiving in the client's currency into a matching account can avoid conversion costs on their side, which tends to mean fewer short payments on yours. Whatever you list, double-check it against a recent bank statement every time you update your template; one transposed digit can send a payment back days later.</p>
-
-<h2>Common mistakes with invoice bank details</h2>
-<ul>
-<li>Account name that does not match the business name on the invoice, which can trigger name-check warnings.</li>
-<li>Missing SWIFT/BIC for overseas clients, or an IBAN with a typo.</li>
-<li>Using the ACH routing number when the client is sending a wire.</li>
-<li>No payment reference, leaving unmatched payments in your account.</li>
-<li>Old bank details left in a saved template after switching banks.</li>
-</ul>
-<p>More billing slip-ups are listed in our guide to <a href="/blog/common-invoice-mistakes">common invoice mistakes</a>.</p>
-
-<h2>Offer a faster option alongside bank transfer</h2>
-<p>Bank transfers are often the cheapest way to get paid, but some clients prefer to pay by card. Listing both gives them a choice. See <a href="/blog/add-payment-link-to-invoice">how to add a payment link to an invoice</a> and our guide to <a href="/blog/how-to-accept-credit-card-payments">accepting credit card payments</a> if you want to add one.</p>
-
-<p>Fraudsters often target exactly these details. Read <a href="/blog/invoice-scams">how to spot invoice scams</a> so you and your clients know how to verify a change of bank account.</p>
-
-<h2>Add your bank details to an invoice now</h2>
-<p>Open the <a href="/invoice-generator">invoice generator</a>, choose a structured layout such as the <a href="/invoice-templates/corporate">Corporate invoice template</a>, and paste your labeled bank details and payment reference into the payment section. Your draft is saved in your browser, so your bank details are ready for the next invoice on the same device.</p>
-`,
-  },
-  {
     slug: "early-payment-discount",
     title: "Early Payment Discount: How 2/10 Net 30 Works (With Examples)",
     description:
@@ -463,15 +151,7 @@ Our bank details will never change by email. If you receive a message saying the
     category: "payments",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "black-friday-ideas-service-business",
-      "2-10-net-30",
-      "discount-on-invoice",
-      "dynamic-discounting",
-      "invoice-payment-terms",
-      "late-payment-fees",
-      "cash-flow-management",
-    ],
+    related: ["discount-on-invoice", "invoice-payment-terms", "late-payment-fees"],
     faqs: [
       {
         q: "What does 2/10 net 30 mean?",
@@ -545,7 +225,7 @@ Our bank details will never change by email. If you receive a message saying the
 <li><strong>1/10 net 30:</strong> 1 ÷ 99 × 365 ÷ 20 ≈ 18.4% a year.</li>
 <li><strong>2/15 net 45:</strong> 2 ÷ 98 × 365 ÷ 30 ≈ 24.8% a year.</li>
 </ul>
-<p>That is why finance teams at larger companies often take every discount they are offered: for them, it is a high return on cash. For you, it may still be worth it if the alternative is a costly overdraft, a missed supplier payment or <a href="/blog/invoice-factoring">invoice factoring</a>, which also charges for early access to money you are owed. Compare it against those real alternatives, not against zero.</p>
+<p>That is why finance teams at larger companies often take every discount they are offered: for them, it is a high return on cash. For you, it may still be worth it if the alternative is a costly overdraft, a missed supplier payment or invoice factoring, which also charges for early access to money you are owed. Compare it against those real alternatives, not against zero.</p>
 
 <h2>Pros and cons of offering an early payment discount</h2>
 <table><thead><tr><th>Pros</th><th>Cons</th></tr></thead><tbody>
@@ -563,7 +243,7 @@ Our bank details will never change by email. If you receive a message saying the
 <li><strong>Seasonal businesses</strong> that need cash before a busy period.</li>
 <li><strong>When your margin can absorb it.</strong> A 2% discount on a 10% margin gives away a fifth of your profit on that job.</li>
 </ul>
-<p>It usually makes less sense for small invoices that clients already pay quickly, or where a simpler fix would work, such as accepting card payments or invoicing on the day the work is approved. For other approaches, see <a href="/blog/how-to-get-paid-faster">how to get paid faster</a> and <a href="/blog/how-to-accept-credit-card-payments">how to accept credit card payments</a>.</p>
+<p>It usually makes less sense for small invoices that clients already pay quickly, or where a simpler fix would work, such as accepting card payments or invoicing on the day the work is approved. For other approaches, see <a href="/blog/how-to-get-paid-faster">how to get paid faster</a> and how to accept credit card payments.</p>
 
 <h2>How to add an early payment discount to an invoice</h2>
 <ol>
@@ -582,7 +262,7 @@ Our bank details will never change by email. If you receive a message saying the
 <ul>
 <li><strong>VAT:</strong> In the UK, VAT on prompt payment discounts is due on the amount the customer actually pays, and the invoice needs to make the discount terms clear. If the discount is not taken, VAT is due on the full price. Our <a href="/blog/vat-invoice-guide">VAT invoice guide</a> covers the required invoice fields; rules elsewhere differ.</li>
 <li><strong>US sales tax:</strong> Whether a cash discount reduces the taxable amount depends on the state. Check your state's guidance before adjusting how you charge tax.</li>
-<li><strong>Bookkeeping:</strong> Most accounting setups record the full invoice as revenue and the discount taken as a separate "sales discounts" line, which keeps your records easy to reconcile and makes the true cost of the discount visible in your <a href="/blog/cash-flow-management">cash flow management</a>.</li>
+<li><strong>Bookkeeping:</strong> Most accounting setups record the full invoice as revenue and the discount taken as a separate "sales discounts" line, which keeps your records easy to reconcile and makes the true cost of the discount visible in your cash flow management.</li>
 </ul>
 
 <h2>Early payment discount vs other ways to speed up payment</h2>
@@ -611,15 +291,7 @@ Our bank details will never change by email. If you receive a message saying the
     category: "payments",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "wire-transfer-fees",
-      "how-long-does-a-wire-transfer-take",
-      "us-paper-checks-phase-out",
-      "sepa-direct-debit",
-      "bank-details-on-invoice",
-      "how-to-accept-credit-card-payments",
-      "invoice-international-clients",
-    ],
+    related: ["invoice-international-clients"],
     faqs: [
       {
         q: "Is ACH or wire transfer faster?",
@@ -706,7 +378,7 @@ Our bank details will never change by email. If you receive a message saying the
 <tr><td>ACH credit on day 28</td><td>Day 29–30</td><td>$0.00</td><td>$0.00</td><td>$18,000.00</td></tr>
 <tr><td>Domestic wire on day 30</td><td>Day 30</td><td>$25.00</td><td>$15.00</td><td>$17,985.00</td></tr>
 </tbody></table>
-<p>For a routine invoice, ACH gets the money in on time at no cost. A wire would make sense if the consultant needed the funds on a specific day, or if the client was abroad. Compared with paying the same invoice by card, both bank options are usually far cheaper; see <a href="/blog/how-to-accept-credit-card-payments">how to accept credit card payments</a> for how card fees are structured.</p>
+<p>For a routine invoice, ACH gets the money in on time at no cost. A wire would make sense if the consultant needed the funds on a specific day, or if the client was abroad. Compared with paying the same invoice by card, both bank options are usually far cheaper; see how to accept credit card payments for how card fees are structured.</p>
 
 <h2>Which should you ask clients to use?</h2>
 <ul>
@@ -725,7 +397,7 @@ ACH routing number: 000000000 · Account number: 0000000000 (checking)<br>
 Wire routing number: 000000000 · SWIFT (international wires): EXMPUS33<br>
 Reference: INV-2026-0311<br>
 Our bank details never change by email. Call 555-0187 to verify before sending any payment.</blockquote>
-<p>Some banks use different routing numbers for ACH and wires, so confirm both with your bank. Our full guide to <a href="/blog/bank-details-on-invoice">bank details on an invoice</a> covers IBAN, SWIFT and sort codes for other countries.</p>
+<p>Some banks use different routing numbers for ACH and wires, so confirm both with your bank. Our full guide to bank details on an invoice covers IBAN, SWIFT and sort codes for other countries.</p>
 
 <h2>Security: protect wire and ACH payments</h2>
 <p>Because wires are hard to recall, criminals often impersonate suppliers and send "updated" bank details, or hack email accounts to intercept real invoices. Simple rules prevent most losses:</p>
@@ -738,7 +410,7 @@ Our bank details never change by email. Call 555-0187 to verify before sending a
 </ol>
 
 <h2>Record payments when they arrive</h2>
-<p>Match each deposit to its invoice using the reference, mark the invoice paid, and send a confirmation. A <a href="/blog/payment-receipt-template">payment receipt template</a> makes that quick. Keeping this routine tight is part of good billing hygiene, covered in our <a href="/blog/small-business-invoice-guide">small business invoicing guide</a>.</p>
+<p>Match each deposit to its invoice using the reference, mark the invoice paid, and send a confirmation. A <a href="/blog/payment-receipt-template">payment receipt template</a> makes that quick. Keeping this routine tight is part of good billing hygiene, covered in our small business invoicing guide.</p>
 
 <p>Business payers often send a <a href="/blog/remittance-advice">remittance advice</a> with an ACH payment so you can match it to the right invoices.</p>
 
@@ -754,16 +426,7 @@ Our bank details never change by email. Call 555-0187 to verify before sending a
     category: "payments",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "receipt-book",
-      "gift-certificate-template",
-      "lien-waiver",
-      "payment-confirmation-email",
-      "rent-receipt-template",
-      "invoice-vs-receipt",
-      "deposit-invoice",
-      "statement-of-account",
-    ],
+    related: ["invoice-vs-receipt", "deposit-invoice", "statement-of-account"],
     faqs: [
       {
         q: "What should a payment receipt include?",
@@ -905,13 +568,13 @@ Thank you for your payment.</blockquote>
 <ul>
 <li><strong>Send receipts promptly</strong>, ideally the same day the payment clears.</li>
 <li><strong>Use the payer's reference</strong> so their accounts team can match it.</li>
-<li><strong>Be careful with card data.</strong> Show only the last four digits of a card number, never the full number. If you take card payments, your provider often emails an automatic receipt; see <a href="/blog/how-to-accept-credit-card-payments">how to accept credit card payments</a>.</li>
+<li><strong>Be careful with card data.</strong> Show only the last four digits of a card number, never the full number. If you take card payments, your provider often emails an automatic receipt; see how to accept credit card payments.</li>
 <li><strong>Correct mistakes with a new document.</strong> If a receipt is wrong, void it and issue a replacement rather than editing the original.</li>
 <li><strong>Handle refunds properly.</strong> If you refund a payment, issue a credit note against the invoice and record the refund, rather than deleting the original receipt.</li>
 <li><strong>Watch for overpayment scams.</strong> Be wary of a new customer who "accidentally" overpays and asks you to send the difference back, especially to a different account. Wait until the original payment has fully cleared and refund only to the source.</li>
 </ul>
 <p>Receipts also help you spot problems early. If a client's receipts show a run of partial payments, or payments that arrive later each month, that is a signal to talk about terms before an invoice becomes seriously overdue. Reviewing receipts alongside open invoices once a week takes a few minutes and keeps your records, and your cash flow, in good order.</p>
-<p>Want to see receipts and invoices side by side in real scenarios? Our <a href="/blog/invoice-examples">invoice examples</a> show how the documents fit together.</p>
+<p>Want to see receipts and invoices side by side in real scenarios? Our invoice examples show how the documents fit together.</p>
 
 <h2>Create your payment receipt now</h2>
 <p>Open the <a href="/invoice-generator">invoice generator</a>, choose a simple layout such as the <a href="/invoice-templates/minimal">Minimal template</a> or the monochrome <a href="/invoice-templates/mono">Mono template</a>, add the payment details and a PAID watermark, and download a professional receipt in minutes.</p>
@@ -925,14 +588,7 @@ Thank you for your payment.</blockquote>
     category: "payments",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "past-due-invoice-letter",
-      "dunning-process",
-      "prompt-payment-act",
-      "payment-reminder-emails",
-      "invoice-collections",
-      "client-not-paying-invoice",
-    ],
+    related: ["prompt-payment-act", "payment-reminder-emails", "invoice-collections", "client-not-paying-invoice"],
     faqs: [
       {
         q: "When is an invoice considered overdue?",
@@ -1073,12 +729,7 @@ Thank you for your payment.</blockquote>
     category: "payments",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "collection-agency-for-unpaid-invoices",
-      "overdue-invoice",
-      "client-not-paying-invoice",
-      "invoice-dispute",
-    ],
+    related: ["overdue-invoice", "client-not-paying-invoice", "invoice-dispute"],
     faqs: [
       {
         q: "When should I send an invoice to collections?",
@@ -1178,7 +829,7 @@ Thank you for your payment.</blockquote>
 <li><strong>Hand over the file</strong> to the agency or lawyer, and route any client contact to them from then on.</li>
 <li><strong>Record the outcome</strong> in your books, including any amount written off.</li>
 </ol>
-<p>Your contract is your strongest tool here. Our <a href="/blog/freelance-contract-template">freelance contract template</a> guide covers clauses for payment terms, late fees and recovery costs, and <a href="/blog/late-payment-fees">late payment fees</a> explains how to apply charges you have agreed.</p>
+<p>Your contract is your strongest tool here. Our freelance contract template guide covers clauses for payment terms, late fees and recovery costs, and <a href="/blog/late-payment-fees">late payment fees</a> explains how to apply charges you have agreed.</p>
 
 <h2>Legal points to keep in mind</h2>
 <ul>
@@ -1225,14 +876,7 @@ Jordan Lee, Lee Analytics LLC</blockquote>
     category: "payments",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "reply-to-invoice-query",
-      "freight-invoice",
-      "how-to-handle-chargebacks",
-      "credit-note-guide",
-      "how-to-correct-an-invoice",
-      "invoice-collections",
-    ],
+    related: ["credit-note-guide", "how-to-correct-an-invoice", "invoice-collections"],
     faqs: [
       {
         q: "What is an invoice dispute?",
@@ -1291,7 +935,7 @@ Jordan Lee, Lee Analytics LLC</blockquote>
 <tr><td>Duplicate invoice</td><td>"We already paid this."</td><td>Check payments; void or credit the duplicate</td></tr>
 <tr><td>Wrong billing entity or tax</td><td>"This is addressed to the wrong company."</td><td>Credit and reissue to the correct entity</td></tr>
 </tbody></table>
-<p>Several of these are simple administrative errors; our list of <a href="/blog/common-invoice-mistakes">common invoice mistakes</a> shows how to avoid them. A missing purchase order is one of the most frequent blockers, explained in <a href="/blog/po-number-on-invoice">what a PO number on an invoice is</a>.</p>
+<p>Several of these are simple administrative errors; our list of <a href="/blog/common-invoice-mistakes">common invoice mistakes</a> shows how to avoid them. A missing purchase order is one of the most frequent blockers, explained in what a PO number on an invoice is.</p>
 
 <h2>How to resolve an invoice dispute in 7 steps</h2>
 <ol>
@@ -1314,7 +958,7 @@ Jordan Lee, Lee Analytics LLC</blockquote>
 <tr><td colspan="3"><strong>Total</strong></td><td><strong>$4,550.00</strong></td></tr>
 </tbody></table>
 <p>The client disputes the copywriting line: only 8 pages were written, because two were dropped from the site map. The studio checks the change log and agrees. It does not edit INV-2026-0207. Instead it issues credit note CN-2026-0012 for 2 pages × $120.00 = $240.00, referencing the original invoice. The amount payable becomes $4,550.00 − $240.00 = $4,310.00, and the client pays the next week.</p>
-<p>Had the client disputed the whole invoice, the studio could still have asked for the undisputed $3,350.00 (design, photos and hosting) to be paid on time. For more on adjustment documents, see the <a href="/blog/credit-note-guide">credit note guide</a> and <a href="/blog/debit-note-vs-credit-note">debit note vs credit note</a>.</p>
+<p>Had the client disputed the whole invoice, the studio could still have asked for the undisputed $3,350.00 (design, photos and hosting) to be paid on time. For more on adjustment documents, see the <a href="/blog/credit-note-guide">credit note guide</a> and debit note vs credit note.</p>
 
 <h2>Fixing errors: credit notes vs reissued invoices</h2>
 <p>Once an invoice is issued, it should stay in your records unchanged. How you correct it depends on the problem:</p>
@@ -1355,10 +999,10 @@ Alex</blockquote>
 
 <h2>How to prevent invoice disputes</h2>
 <ul>
-<li><strong>Agree scope, price and acceptance criteria in writing</strong> before you start. Our <a href="/blog/freelance-contract-template">freelance contract template</a> guide lists the clauses that matter, including a dispute window.</li>
+<li><strong>Agree scope, price and acceptance criteria in writing</strong> before you start. Our freelance contract template guide lists the clauses that matter, including a dispute window.</li>
 <li><strong>Itemize clearly</strong> so each charge can be checked against the agreement.</li>
 <li><strong>Document change requests</strong> and their cost as they happen.</li>
-<li><strong>Send the invoice to the right person</strong> with the right references; see <a href="/blog/how-to-send-an-invoice">how to send an invoice</a>.</li>
+<li><strong>Send the invoice to the right person</strong> with the right references; see how to send an invoice.</li>
 <li><strong>Invoice promptly</strong> while the work is fresh in everyone's mind.</li>
 </ul>
 

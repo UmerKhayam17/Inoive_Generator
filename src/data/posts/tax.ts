@@ -11,15 +11,7 @@ export const TAX_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "United States",
-    related: [
-      "etsy-invoice",
-      "how-to-calculate-sales-tax",
-      "sales-tax-exemption-certificate",
-      "sales-tax-nexus",
-      "tax-id-on-invoice",
-      "tax-invoice-guide",
-      "itemized-invoice",
-    ],
+    related: ["tax-id-on-invoice", "tax-invoice-guide", "itemized-invoice"],
     faqs: [
       {
         q: "Do I have to show sales tax separately on an invoice?",
@@ -137,7 +129,7 @@ export const TAX_POSTS: PostDraft[] = [
 
 <h2>Correcting sales tax on an invoice you already sent</h2>
 <p>If you charged the wrong rate or taxed an exempt item, do not quietly edit and resend the same invoice number. Issue a credit memo that references the original invoice and reverses the incorrect tax, then issue a corrected invoice if needed. Our <a href="/blog/credit-note-guide">credit note guide</a> explains the process. If you collected too much tax from a customer, states often expect it to be refunded to the customer or remitted to the state, so ask your tax adviser how to handle it on your return.</p>
-<p>Keep your business identifiers consistent on every corrected document. Our guide to the <a href="/blog/tax-id-on-invoice">tax ID on an invoice</a> explains which numbers US invoices typically show, and when a client asks for your taxpayer details for year-end reporting, see <a href="/blog/w9-and-1099-for-contractors">W-9 vs 1099 for contractors</a>.</p>
+<p>Keep your business identifiers consistent on every corrected document. Our guide to the <a href="/blog/tax-id-on-invoice">tax ID on an invoice</a> explains which numbers US invoices typically show, and when a client asks for your taxpayer details for year-end reporting, see W-9 vs 1099 for contractors.</p>
 
 <h2>Sales tax on invoices: a final checklist</h2>
 <ul>
@@ -150,162 +142,10 @@ export const TAX_POSTS: PostDraft[] = [
 <li>The ship-to address is on the invoice when it differs from the billing address.</li>
 </ul>
 
-<p>If a customer gives you a tax-inclusive total, our guide to <a href="/blog/reverse-sales-tax-calculation">reverse sales tax calculation</a> shows how to split out the tax.</p>
+<p>If a customer gives you a tax-inclusive total, our guide to reverse sales tax calculation shows how to split out the tax.</p>
 
 <h2>Create your US sales tax invoice now</h2>
 <p>Open the <a href="/invoice-generator/usa">USA invoice generator</a>, which defaults to USD and US-style tax fields, add your line items, set your sales tax rate and download a clean PDF. A structured layout such as the <a href="/invoice-templates/classic">Classic invoice template</a> keeps taxable lines, the tax rate and the total easy to read, and you can browse every option in our <a href="/invoice-templates">invoice templates</a> gallery. Remember to confirm current rates and rules with your state before you send.</p>
-`,
-  },
-  // 56
-  {
-    slug: "w9-and-1099-for-contractors",
-    title: "W-9 vs 1099: What Contractors and Clients Need to Know (2026)",
-    description:
-      "W-9 vs 1099 explained: who fills out each form, when a 1099-NEC is required, the 2026 threshold change and how to keep invoices and tax forms in sync.",
-    category: "tax-compliance",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    jurisdiction: "United States",
-    related: [
-      "how-to-pay-contractors",
-      "how-to-file-1099-nec",
-      "w2-vs-1099",
-      "how-to-get-an-ein",
-      "vendor-onboarding-checklist",
-      "independent-contractor-invoice",
-      "tax-id-on-invoice",
-      "self-employed-tax-deductions",
-    ],
-    faqs: [
-      {
-        q: "Who fills out a W-9 and who fills out a 1099?",
-        a: "The contractor fills out Form W-9 and gives it to the client. The client (the payer) uses that information to prepare a Form 1099-NEC, which goes to both the contractor and the IRS if reporting is required.",
-      },
-      {
-        q: "Do I send my W-9 to the IRS?",
-        a: "No. A W-9 is given to the business that asks for it, and that business keeps it on file. It is never filed with the IRS by the contractor.",
-      },
-      {
-        q: "Is it safe to put my Social Security number on a W-9?",
-        a: "A W-9 legitimately asks for your taxpayer identification number, which can be your SSN if you have no EIN. Many freelancers get a free EIN from the IRS so they can share that instead, and you should only send a W-9 through a secure channel to a client you have verified.",
-      },
-      {
-        q: "Do I still owe tax if I don't receive a 1099?",
-        a: "Yes. All self-employment income is taxable whether or not a 1099 is issued. Your own invoices and payment records are what you use to report income accurately.",
-      },
-      {
-        q: "What is the 1099-NEC deadline?",
-        a: "Form 1099-NEC is generally due to both the recipient and the IRS by January 31 of the year after payment. If January 31 falls on a weekend or holiday, the deadline moves to the next business day.",
-      },
-      {
-        q: "Do I need to issue a 1099-NEC to an LLC?",
-        a: "It depends on how the LLC is taxed, which it states on its W-9. A single-member LLC treated as a disregarded entity, or an LLC taxed as a partnership, generally receives a 1099-NEC if you pay it enough for services. An LLC taxed as a C or S corporation is generally exempt, with exceptions such as payments to attorneys. Collect a W-9 to know which applies.",
-      },
-      {
-        q: "What should I do if a contractor won't give me a W-9?",
-        a: "Explain that you need it to pay them and to meet IRS reporting rules. If they still don't provide a correct taxpayer identification number, you may be required to apply backup withholding, currently 24%, to reportable payments and pay it to the IRS. Request the W-9 before the first payment so the issue never arises, and keep your requests in writing.",
-      },
-      {
-        q: "Does a W-9 expire?",
-        a: "No, a W-9 doesn't have an expiry date. A client can keep using the one on file until something changes, such as your name, business entity, tax classification, address or taxpayer identification number. When anything changes, send an updated W-9 promptly. Some businesses also ask vendors for a fresh form every few years to keep their records current, which is good practice.",
-      },
-      {
-        q: "What should I do if my 1099-NEC shows the wrong amount?",
-        a: "Contact the payer first and ask them to file a corrected form with the IRS and send you a copy. Share your invoices and payment records showing when and how much you were actually paid, since differences often come from timing or card payments. Report your correct income on your return and keep the evidence in case the IRS asks about the mismatch.",
-      },
-      {
-        q: "Can I file Form 1099-NEC online for free?",
-        a: "Yes. The IRS offers the IRIS Taxpayer Portal, a free online service for filing Forms 1099 by manual entry or CSV upload. You need an IRIS Transmitter Control Code first, and the IRS says the application can take up to 45 days, so apply well before January. Businesses filing 10 or more information returns in total are generally required to file electronically.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> In the W-9 vs 1099 question, the W-9 comes first: a contractor completes Form W-9 to give a client their legal name, tax classification and taxpayer identification number. The client then uses that information to file Form 1099-NEC with the IRS and send a copy to the contractor if total payments for the year reach the reporting threshold. The W-9 is collected and kept; the 1099 is filed.</p>
-
-<p>This guide covers what each form does, who is responsible for it, when a 1099-NEC is required, how the 2026 threshold change affects reporting, and how to keep your invoices consistent with your tax forms. If you are billing as a contractor, you can create matching invoices in our <a href="/invoice-generator">free invoice generator</a>.</p>
-
-<p><strong>Important:</strong> This is general information, not tax or legal advice. IRS thresholds, forms and deadlines change, and worker classification depends on your specific facts. Check current IRS instructions or speak with a qualified tax professional before acting.</p>
-
-<h2>W-9 vs 1099 at a glance</h2>
-<table><thead><tr><th>&nbsp;</th><th>Form W-9</th><th>Form 1099-NEC</th></tr></thead><tbody>
-<tr><td>Full name</td><td>Request for Taxpayer Identification Number and Certification</td><td>Nonemployee Compensation</td></tr>
-<tr><td>Completed by</td><td>The contractor (payee)</td><td>The client (payer)</td></tr>
-<tr><td>Sent to</td><td>The client only</td><td>The contractor and the IRS</td></tr>
-<tr><td>When</td><td>Before the first payment, ideally at onboarding</td><td>After year-end, generally by January 31</td></tr>
-<tr><td>Purpose</td><td>Gives the payer the details needed for reporting</td><td>Reports what the payer paid during the year</td></tr>
-<tr><td>Filed with IRS?</td><td>No</td><td>Yes</td></tr>
-</tbody></table>
-
-<h2>What a W-9 is and what it asks for</h2>
-<p>Form W-9 is a one-page IRS form a business uses to collect a payee's tax details. It asks for:</p>
-<ul>
-<li>Your name as shown on your tax return, and a business or disregarded entity name if different.</li>
-<li>Your federal tax classification: individual or sole proprietor, C corporation, S corporation, partnership, trust or estate, or LLC (with its tax classification).</li>
-<li>Any exemption codes, which mostly apply to corporations and certain entities.</li>
-<li>Your address.</li>
-<li>Your taxpayer identification number (TIN): a Social Security number or an Employer Identification Number.</li>
-<li>Your signed certification that the TIN is correct and that you are not subject to backup withholding.</li>
-</ul>
-<p>Many freelancers get an EIN from the IRS, which is free, so they can give clients an EIN instead of their SSN. Whatever you use, the name and TIN on your W-9 should match IRS records, and the name on your invoices should match the W-9. Mismatches can trigger IRS notices for the payer. Our guide to the <a href="/blog/tax-id-on-invoice">tax ID on an invoice</a> explains which identifier belongs where.</p>
-<p>If a payee does not provide a correct TIN, the payer may have to apply backup withholding, currently 24%, to payments. That is a strong incentive for clients to insist on a W-9 before they pay, and for contractors to send one promptly.</p>
-
-<h3>Foreign contractors use a different form</h3>
-<p>A W-9 is for US persons. Non-US contractors are generally asked for a Form W-8BEN (individuals) or W-8BEN-E (entities) instead, and payments to them are not reported on a 1099-NEC. If you work across borders, see our guide on <a href="/blog/invoice-international-clients">invoicing international clients</a>.</p>
-
-<h2>What a 1099-NEC is and when it is required</h2>
-<p>Form 1099-NEC reports nonemployee compensation: payments a business makes, in the course of its trade or business, to someone who is not its employee for services. A client generally files one for each contractor it paid at or above the reporting threshold during the calendar year.</p>
-<p><strong>The threshold changed for 2026.</strong> For payments made in 2025 and earlier, the 1099-NEC threshold was $600. Federal legislation enacted in July 2025 raised it to $2,000 for payments made after December 31, 2025, with inflation adjustments scheduled for later years. That means many 2026 contractor relationships below $2,000 will no longer produce a 1099-NEC. Confirm the current figure in the IRS instructions for the year you are reporting, because this is exactly the kind of number that is adjusted over time.</p>
-<p>Generally, a 1099-NEC is <em>not</em> required for:</p>
-<ul>
-<li>Payments to employees, which go on Form W-2.</li>
-<li>Most payments to C and S corporations, with exceptions such as certain payments to attorneys.</li>
-<li>Personal payments that are not made in the course of the payer's business, such as a homeowner paying a painter.</li>
-<li>Payments made by credit card or through third-party payment networks, which are reported by the payment processor on Form 1099-K instead (that form has its own, separate thresholds).</li>
-</ul>
-<p>Rent, prizes and certain other payments are reported on Form 1099-MISC rather than 1099-NEC.</p>
-
-<h2>Step by step: the W-9 and 1099 workflow</h2>
-<h3>Step 1: Collect the W-9 at onboarding</h3>
-<p>Clients should request a W-9 before the first payment, and contractors should send one with their first invoice if not asked. Collecting it early avoids a January scramble.</p>
-<h3>Step 2: Invoice under the exact W-9 name</h3>
-<p>Each invoice should use the same legal or business name as the W-9, with a unique invoice number. Consistent numbering, which our <a href="/tools/invoice-number-generator">invoice number generator</a> helps you set up, makes it easy to total a client's payments at year-end. Our <a href="/blog/invoice-numbering-system">invoice numbering system</a> guide explains the format.</p>
-<h3>Step 3: Track payments by payment method</h3>
-<p>Clients should separate payments made by check, ACH or wire (potentially reportable on 1099-NEC) from payments by card or third-party network (reported on 1099-K by the processor). Mixing them can lead to the same income being reported twice.</p>
-<h3>Step 4: File and furnish the 1099-NEC</h3>
-<p>The payer sends Copy B to the contractor and files Copy A with the IRS, generally by January 31. Businesses filing 10 or more information returns in total are generally required to file electronically. Some states also require a copy.</p>
-<h3>Step 5: Reconcile against your own invoices</h3>
-<p>Contractors should compare each 1099-NEC to their own records. Differences are common when a December invoice was paid in January, because 1099s follow the date of payment, not the invoice date.</p>
-
-<h2>Worked example: reconciling a 1099-NEC</h2>
-<p>A freelance copywriter billed one client four times in 2026:</p>
-<table><thead><tr><th>Invoice</th><th>Invoice date</th><th>Amount</th><th>Paid</th><th>Method</th></tr></thead><tbody>
-<tr><td>INV-2026-014</td><td>March 3</td><td>$1,800.00</td><td>March 20</td><td>ACH</td></tr>
-<tr><td>INV-2026-031</td><td>June 2</td><td>$2,400.00</td><td>June 18</td><td>ACH</td></tr>
-<tr><td>INV-2026-047</td><td>September 1</td><td>$950.00</td><td>September 15</td><td>Credit card</td></tr>
-<tr><td>INV-2026-062</td><td>December 15</td><td>$1,200.00</td><td>January 9, 2027</td><td>ACH</td></tr>
-</tbody></table>
-<p>Total invoiced in 2026: $6,350.00. But the 1099-NEC for 2026 would show $4,200.00 ($1,800.00 + $2,400.00). The card payment is not included because it is reported through the processor, and the December invoice was paid in 2027, so it belongs on next year's form. A cash-basis freelancer would also report the $1,200.00 as 2027 income. Without clear invoice dates and payment records, this gap would be confusing.</p>
-
-<h2>What contractors should do with a 1099</h2>
-<p>A 1099-NEC does not change what you owe; it only reports what you were paid. As a self-employed person you report business income and expenses on Schedule C, pay self-employment tax on net earnings, and usually make quarterly estimated tax payments because no tax is withheld. The deductions that reduce your net profit are covered in our guide to <a href="/blog/self-employed-tax-deductions">self-employed tax deductions</a>.</p>
-<p>Keep W-9 copies, 1099s and the invoices behind them for the IRS retention period; our guide on <a href="/blog/how-long-to-keep-invoices">how long to keep invoices</a> explains why many businesses keep records longer than the minimum.</p>
-
-<h3>Classification still matters</h3>
-<p>Filing a 1099 does not make someone an independent contractor. Classification depends on the actual working relationship, including control over how the work is done. If a client directs your hours and methods like an employee, the paperwork does not change the legal answer. See our guide to the <a href="/blog/independent-contractor-invoice">independent contractor invoice</a> for how to present yourself as a separate business, and our <a href="/blog/freelancer-invoice-guide">freelancer invoice guide</a> for broader billing habits.</p>
-
-<h2>Common W-9 and 1099 mistakes</h2>
-<ul>
-<li><strong>Name mismatch</strong> between the W-9, invoices and IRS records.</li>
-<li><strong>Waiting until January</strong> to request W-9s from contractors paid all year.</li>
-<li><strong>Reporting card payments on a 1099-NEC</strong> when they are already on a 1099-K.</li>
-<li><strong>Using invoice dates instead of payment dates</strong> to calculate the 1099 total.</li>
-<li><strong>Emailing an unencrypted W-9</strong> to an unverified address. Fraudsters impersonate clients to collect SSNs.</li>
-<li><strong>Applying an outdated threshold.</strong> Check the threshold for the year being reported.</li>
-</ul>
-
-<p>Payments through PayPal, Venmo or Stripe may be reported on a different form. Our guide to the <a href="/blog/1099-k-threshold">1099-K threshold</a> explains when that happens.</p>
-
-<h2>Create your contractor invoice now</h2>
-<p>Keep your paperwork in sync from the first job: open the <a href="/invoice-generator/usa">USA invoice generator</a>, which is preset for USD and EIN fields, enter the same name and EIN you used on your W-9, and download a clean PDF. The <a href="/invoice-templates/minimal">Minimal invoice template</a> keeps your business details, invoice number and dates easy for a client's accounts payable team to match at year-end.</p>
 `,
   },
   // 57
@@ -318,13 +158,7 @@ export const TAX_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "United Kingdom & EU",
-    related: [
-      "vies-vat-number-check",
-      "ireland-vat-invoice-requirements",
-      "vat-invoice-guide",
-      "zero-rated-vs-exempt-vat",
-      "invoice-international-clients",
-    ],
+    related: ["vat-invoice-guide", "zero-rated-vs-exempt-vat", "invoice-international-clients"],
     faqs: [
       {
         q: "What wording should a reverse charge invoice include?",
@@ -438,7 +272,7 @@ export const TAX_POSTS: PostDraft[] = [
 <tr><td>VAT at 20% to be accounted for by the customer</td><td>£1,600.00</td></tr>
 <tr><td><strong>Amount payable (excluding VAT)</strong></td><td><strong>£8,000.00</strong></td></tr>
 </tbody></table>
-<p>The invoice carries the wording "Reverse charge: customer to account for VAT to HMRC". Any CIS deduction is a separate calculation on the labour element and is not the same thing as the reverse charge. Our <a href="/blog/construction-invoice-guide">construction invoice guide</a> covers progress billing and retainage on the same kind of job.</p>
+<p>The invoice carries the wording "Reverse charge: customer to account for VAT to HMRC". Any CIS deduction is a separate calculation on the labour element and is not the same thing as the reverse charge. Our construction invoice guide covers progress billing and retainage on the same kind of job.</p>
 
 <h2>Common reverse charge mistakes</h2>
 <ul>
@@ -465,13 +299,7 @@ export const TAX_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "United Kingdom & EU",
-    related: [
-      "how-to-calculate-vat",
-      "tax-exempt-invoice",
-      "vat-invoice-guide",
-      "reverse-charge-invoice",
-      "uae-vat-invoice-requirements",
-    ],
+    related: ["vat-invoice-guide", "reverse-charge-invoice", "uae-vat-invoice-requirements"],
     faqs: [
       {
         q: "What is the main difference between zero-rated and exempt VAT?",
@@ -631,12 +459,7 @@ export const TAX_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "General",
-    related: [
-      "israel-invoice-allocation-number",
-      "tax-invoice-guide",
-      "invoice-generator-vs-accounting-software",
-      "uae-vat-invoice-requirements",
-    ],
+    related: ["tax-invoice-guide", "invoice-generator-vs-accounting-software", "uae-vat-invoice-requirements"],
     faqs: [
       {
         q: "Is a PDF invoice an e-invoice?",
@@ -760,7 +583,7 @@ export const TAX_POSTS: PostDraft[] = [
 <h2>Where PDF invoices still fit</h2>
 <p>For freelancers and small businesses selling domestically in countries without a mandate, or to consumers, or to clients abroad who accept PDFs, a well-structured PDF remains normal practice. Clear field labels and consistent tax IDs also make your PDFs easier for automated capture tools. Country presets such as the <a href="/invoice-generator/uae">UAE invoice generator</a> and <a href="/invoice-generator/pakistan">Pakistan invoice generator</a> set local tax ID labels, but they produce PDF invoices, not mandated structured e-invoices.</p>
 
-<p>Country rules differ a lot. For the networks and mandates in detail, see <a href="/blog/what-is-peppol">what Peppol is and how it works</a>, the <a href="/blog/zatca-e-invoicing-guide">ZATCA e-invoicing guide</a> for Saudi Arabia, <a href="/blog/france-e-invoicing-reform">the France e-invoicing reform</a> and <a href="/blog/germany-e-invoicing-xrechnung-zugferd">XRechnung vs ZUGFeRD in Germany</a>.</p>
+<p>Country rules differ a lot. For the networks and mandates in detail, see what Peppol is and how it works, the ZATCA e-invoicing guide for Saudi Arabia, the France e-invoicing reform and XRechnung vs ZUGFeRD in Germany.</p>
 
 <h2>Create a clear invoice now</h2>
 <p>If no e-invoicing mandate applies to your sales yet, open the invoice generator and download a clean PDF in minutes. A tidy, structured layout such as the <a href="/invoice-templates/slate">Slate invoice template</a> keeps every field easy to find, and you can browse all <a href="/invoice-templates">invoice templates</a> to match your brand. Check the latest mandate dates with your tax authority before each new year.</p>
@@ -776,14 +599,7 @@ export const TAX_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "General",
-    related: [
-      "lost-receipt",
-      "form-i-9",
-      "invoice-audit-preparation",
-      "bookkeeping-basics",
-      "e-invoicing-guide",
-      "invoice-numbering-system",
-    ],
+    related: ["e-invoicing-guide", "invoice-numbering-system"],
     faqs: [
       {
         q: "How long should a small business keep invoices?",
@@ -869,11 +685,11 @@ export const TAX_POSTS: PostDraft[] = [
 <li>Purchase invoices and receipts that support expenses and input tax claims.</li>
 <li>Bank and payment processor statements showing when invoices were paid.</li>
 <li>Contracts, purchase orders and statements of work behind larger invoices.</li>
-<li>Tax forms such as W-9s and 1099s in the US; see <a href="/blog/w9-and-1099-for-contractors">W-9 vs 1099 for contractors</a>.</li>
+<li>Tax forms such as W-9s and 1099s in the US; see W-9 vs 1099 for contractors.</li>
 <li>Exemption and resale certificates, and evidence supporting zero-rated exports.</li>
 <li>Records of assets for as long as you own them, plus the retention period after disposal.</li>
 </ul>
-<p>Expense records are particularly important for the self-employed, whose deductions depend on them; see our guide to <a href="/blog/self-employed-tax-deductions">self-employed tax deductions</a>.</p>
+<p>Expense records are particularly important for the self-employed, whose deductions depend on them; see our guide to self-employed tax deductions.</p>
 
 <h2>Storing invoices digitally</h2>
 <p>Most tax authorities accept electronic records, but they expect them to be complete, readable, secure and retrievable for the whole period. A practical setup looks like this:</p>
@@ -882,7 +698,7 @@ export const TAX_POSTS: PostDraft[] = [
 <li><strong>Use a consistent file name</strong>, such as <code>2026/INV-2026-0042-ClientName.pdf</code>, built around your invoice number. Our <a href="/blog/invoice-numbering-system">invoice numbering system</a> guide and <a href="/tools/invoice-number-generator">invoice number generator</a> make this easy.</li>
 <li><strong>Store files in at least two places</strong>, for example cloud storage plus an offline backup.</li>
 <li><strong>Keep folders by tax year</strong> so you can find and later dispose of a whole year at once.</li>
-<li><strong>Check legibility</strong>: scans and PDFs should print clearly. Our <a href="/blog/invoice-pdf-print-checklist">invoice PDF print checklist</a> helps.</li>
+<li><strong>Check legibility</strong>: scans and PDFs should print clearly. Our invoice PDF print checklist helps.</li>
 <li><strong>Export before you switch software.</strong> If a subscription ends, you still need the records.</li>
 </ol>
 <p>Where structured e-invoicing is mandatory, the XML file is usually the legal original and must be stored in its original form; see our <a href="/blog/e-invoicing-guide">e-invoicing guide</a>. Some countries also set conditions for scanning paper invoices and destroying the originals, so check before you shred.</p>
@@ -903,7 +719,7 @@ export const TAX_POSTS: PostDraft[] = [
 <li>Keep asset and property records for as long as you own the asset plus that period.</li>
 <li>Once a year, after confirming no inquiries are open, securely delete or shred the year that has passed its retention period.</li>
 </ul>
-<p>Good retention is part of everyday <a href="/blog/bookkeeping-basics">bookkeeping for small business</a>, not a once-a-year job.</p>
+<p>Good retention is part of everyday bookkeeping for small business, not a once-a-year job.</p>
 
 <h2>Create and archive your next invoice</h2>
 <p>Open the invoice generator, create your invoice, download the PDF and file it in this year's folder straight away. A clean, print-friendly layout such as the <a href="/invoice-templates/mono">Mono invoice template</a> stays legible years later, even in black-and-white.</p>
@@ -919,14 +735,7 @@ export const TAX_POSTS: PostDraft[] = [
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "General",
-    related: [
-      "invoice-header-and-footer",
-      "japan-qualified-invoice-system",
-      "invoice-requirements-by-country",
-      "tax-invoice-guide",
-      "w9-and-1099-for-contractors",
-      "reverse-charge-invoice",
-    ],
+    related: ["tax-invoice-guide", "reverse-charge-invoice"],
     faqs: [
       {
         q: "Is a tax ID required on an invoice?",
@@ -990,7 +799,7 @@ export const TAX_POSTS: PostDraft[] = [
 </tbody></table>
 
 <h2>United States: EIN and sales tax permits</h2>
-<p>An EIN is a nine-digit federal tax ID issued free by the IRS to businesses, including many sole proprietors who want one. There is generally no federal requirement to print an EIN on an invoice, and many small businesses do not. Others include it because business clients find it useful for vendor setup. The usual route for a client to get your tax details for reporting is Form W-9, not the invoice; see <a href="/blog/w9-and-1099-for-contractors">W-9 vs 1099 for contractors</a>.</p>
+<p>An EIN is a nine-digit federal tax ID issued free by the IRS to businesses, including many sole proprietors who want one. There is generally no federal requirement to print an EIN on an invoice, and many small businesses do not. Others include it because business clients find it useful for vendor setup. The usual route for a client to get your tax details for reporting is Form W-9, not the invoice; see W-9 vs 1099 for contractors.</p>
 <p>Never print a Social Security number on an invoice. Invoices are forwarded, stored and emailed widely, and an SSN on them creates identity theft risk.</p>
 <p>If you collect sales tax, some states expect or allow your sales tax permit number on invoices, and buyers claiming an exemption will give you their certificate or permit numbers. See <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices in the US</a>. The <a href="/invoice-generator/usa">USA invoice generator</a> labels the field "EIN" by default.</p>
 
@@ -1044,161 +853,6 @@ export const TAX_POSTS: PostDraft[] = [
 
 <h2>Add your tax ID to your next invoice</h2>
 <p>Open the invoice generator, enter your tax ID and your client's in the labelled fields, and download a PDF. The <a href="/invoice-templates/corporate">Corporate invoice template</a> puts registration numbers where accounts payable teams expect to find them. Check the exact requirement with your tax authority before your first invoice in a new country.</p>
-`,
-  },
-  // 62
-  {
-    slug: "self-employed-tax-deductions",
-    title: "Self-Employed Tax Deductions: 2026 Guide for Freelancers (US)",
-    description:
-      "The self-employed tax deductions US freelancers most often claim, from home office and mileage to health insurance and retirement, with a worked example.",
-    category: "tax-compliance",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    jurisdiction: "United States",
-    related: [
-      "amended-tax-return-1040-x",
-      "startup-costs",
-      "irs-mileage-rate-2026",
-      "home-office-deduction",
-      "ai-tax-preparation",
-      "how-to-calculate-depreciation",
-      "how-to-track-business-expenses",
-      "w9-and-1099-for-contractors",
-      "bookkeeping-basics",
-      "freelancer-invoice-guide",
-    ],
-    faqs: [
-      {
-        q: "What can I write off as self-employed?",
-        a: "You can generally deduct ordinary and necessary business expenses, such as software, equipment, a qualifying home office, business mileage, professional fees, advertising and payment processing fees. Personal expenses are not deductible, and mixed-use costs must be split.",
-      },
-      {
-        q: "Can I deduct unpaid invoices?",
-        a: "If you use the cash method, as most freelancers do, you generally cannot deduct an unpaid invoice as a bad debt because the income was never reported. Accrual-method businesses that already reported the income may be able to deduct a genuine bad debt.",
-      },
-      {
-        q: "Is the self-employment tax deductible?",
-        a: "Half of your self-employment tax is deductible as an adjustment to income. It reduces your income tax, but it does not reduce the self-employment tax itself.",
-      },
-      {
-        q: "Can I deduct my commute?",
-        a: "No. Travel between your home and a regular work location is generally a nondeductible commute. Travel from a qualifying home office to client sites, or between work locations, can be deductible.",
-      },
-      {
-        q: "Do I need receipts for every deduction?",
-        a: "You need records that prove the amount, date, place and business purpose of each expense. Receipts, invoices, bank statements and a mileage log are the usual evidence, and you should keep them for the IRS retention period.",
-      },
-      {
-        q: "What is the simplified home office deduction?",
-        a: "The simplified method lets you deduct $5 per square foot of qualifying home office space, up to 300 square feet, for a maximum of $1,500. The space must be used regularly and exclusively for business.",
-      },
-      {
-        q: "What is the 2026 IRS standard mileage rate?",
-        a: "At the time of writing, the IRS business rate for 2026 is 72.5 cents per mile for driving from January 1 to June 30, and 76 cents per mile from July 1, 2026, after a mid-year increase the IRS made because of rising fuel prices. Use the rate for the period when each trip took place, and keep a log of dates, destinations, purposes and miles.",
-      },
-      {
-        q: "Can I deduct expenses from before my business started?",
-        a: "Partly. US rules generally let you deduct up to $5,000 of startup costs in the year your business begins, reduced once total startup costs pass $50,000, and amortize the rest over 180 months. Costs such as market research, pre-launch advertising and training can qualify. Keep receipts showing what you spent and the date your business actually began operating.",
-      },
-      {
-        q: "Can a self-employed loss reduce my other income?",
-        a: "Often, yes. A genuine Schedule C loss can generally offset other income, such as wages from a job, which lowers your total taxable income. Limits apply, including the at-risk rules, passive activity rules and the excess business loss limit, and the IRS may treat an activity as a hobby if there's no real profit motive. Keep records showing you run it like a business.",
-      },
-      {
-        q: "Can I deduct meals I eat alone while working?",
-        a: "Generally not. Everyday meals are personal expenses, even if you eat at your desk or in a cafe while working. Meals can be partly deductible when you're traveling away from home overnight for business, or when you meet a client or business contact and the meal has a clear business purpose, usually at 50%. Keep the receipt and note who attended and why.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> Self-employed tax deductions are the ordinary and necessary business expenses US freelancers and sole proprietors subtract from their income, mostly on Schedule C. Common ones include a qualifying home office, business mileage, software and equipment, phone and internet (business share), professional fees, advertising, and payment processing fees, plus adjustments for half of self-employment tax, self-employed health insurance and retirement contributions. Every deduction needs records that prove it.</p>
-
-<p>This guide lists the deductions freelancers most often use, the rules that trip people up, and a worked example showing how deductions reduce both income tax and self-employment tax. Good deductions start with good records, and that starts with sending clean, numbered invoices from our <a href="/invoice-generator">free invoice generator</a> so your income side is complete.</p>
-
-<p><strong>Important:</strong> This is general information, not tax advice. Deduction rules, limits and rates are set by the IRS and Congress and change often, including through 2025 legislation. Check current IRS publications and instructions, or work with a CPA or enrolled agent, before claiming any deduction.</p>
-
-<h2>How self-employed deductions work</h2>
-<p>If you are self-employed, you report business income and expenses on Schedule C (Profit or Loss From Business). Your net profit is subject to two taxes: federal income tax and self-employment tax, which funds Social Security and Medicare. The self-employment tax rate is 15.3% (12.4% Social Security, up to an annual wage base, plus 2.9% Medicare), calculated on 92.35% of your net earnings.</p>
-<p>That is why business expenses are so valuable: a Schedule C deduction reduces your net profit, which lowers both taxes. A deductible expense must be <strong>ordinary</strong> (common and accepted in your trade) and <strong>necessary</strong> (helpful and appropriate for the business). It does not have to be indispensable.</p>
-<p>Income comes first, though. All self-employment income is taxable whether or not a client sends you a 1099; see <a href="/blog/w9-and-1099-for-contractors">W-9 vs 1099 for contractors</a>.</p>
-
-<h2>Common self-employed tax deductions</h2>
-<table><thead><tr><th>Deduction</th><th>What it covers</th><th>Key rule</th></tr></thead><tbody>
-<tr><td>Home office</td><td>Part of rent or mortgage interest, utilities, insurance, repairs</td><td>Regular and exclusive business use; simplified method $5/sq ft up to 300 sq ft</td></tr>
-<tr><td>Vehicle</td><td>Business driving</td><td>Standard mileage rate or actual expenses; commuting excluded; keep a log</td></tr>
-<tr><td>Software and subscriptions</td><td>Design, accounting, cloud storage, project tools</td><td>Business-use share only</td></tr>
-<tr><td>Equipment</td><td>Computers, cameras, tools, furniture</td><td>Depreciate, or expense under de minimis, Section 179 or bonus rules where eligible</td></tr>
-<tr><td>Phone and internet</td><td>Monthly bills</td><td>Deduct the business percentage</td></tr>
-<tr><td>Payment processing and bank fees</td><td>Card fees, transfer fees, business account fees</td><td>Fully deductible business costs</td></tr>
-<tr><td>Contract labor</td><td>Subcontractors and freelancers you hire</td><td>May trigger 1099 reporting on your side</td></tr>
-<tr><td>Professional fees</td><td>Accountant, attorney, tax preparation for the business</td><td>Business portion only</td></tr>
-<tr><td>Advertising and marketing</td><td>Website, ads, portfolio hosting, business cards</td><td>Generally fully deductible</td></tr>
-<tr><td>Travel</td><td>Airfare, lodging and transport for business trips away from home</td><td>Primarily business purpose; personal days excluded</td></tr>
-<tr><td>Business meals</td><td>Meals with clients or while traveling for business</td><td>Generally 50% deductible; entertainment is not deductible</td></tr>
-<tr><td>Education</td><td>Courses that maintain or improve skills in your current business</td><td>Not for qualifying for a new trade</td></tr>
-</tbody></table>
-
-<h3>Home office deduction</h3>
-<p>You can deduct a home office if part of your home is used regularly and exclusively as your principal place of business, or to meet clients. A spare room used only for work usually qualifies; the kitchen table usually does not. The simplified method allows $5 per square foot up to 300 square feet, a maximum of $1,500. The regular method allocates actual home expenses by the percentage of floor space used, and involves depreciation that can matter when you sell the home.</p>
-
-<h3>Vehicle and mileage</h3>
-<p>Choose the IRS standard mileage rate or your actual vehicle expenses (business share of fuel, insurance, repairs, depreciation). The standard rate was 70 cents per mile for 2025; the IRS sets a new rate each year, so check the current figure. Either way, keep a contemporaneous log of dates, destinations, purposes and miles. Driving from home to a regular office is commuting and is not deductible.</p>
-
-<h3>Equipment and the de minimis safe harbor</h3>
-<p>Larger purchases are normally depreciated over several years, but you may be able to deduct them immediately. The de minimis safe harbor lets many small businesses without audited financial statements expense items costing up to $2,500 each (per item or invoice) if they make the annual election. Section 179 and bonus depreciation can cover larger amounts, and 2025 legislation changed the bonus depreciation rules, so confirm current limits with your preparer.</p>
-
-<h3>Expenses that are not deductible</h3>
-<p>Some costs look business-related but are not deductible: everyday clothing (even if you only wear it to client meetings), commuting, fines and penalties paid to a government, political contributions, and the personal share of anything you also use privately. If an expense is partly personal, deduct only the business share and keep a note of how you worked it out, because that calculation is what an examiner will ask to see.</p>
-
-<h2>Deductions that are not on Schedule C</h2>
-<p>Some important tax breaks for the self-employed are claimed elsewhere on your return:</p>
-<ul>
-<li><strong>Half of self-employment tax</strong>, deducted as an adjustment to income.</li>
-<li><strong>Self-employed health insurance</strong> premiums for you, your spouse and dependents, if you were not eligible for an employer-subsidized plan, limited to your net self-employment earnings.</li>
-<li><strong>Retirement contributions</strong> to a SEP IRA, solo 401(k) or SIMPLE IRA. Contribution limits are set annually and depend on your net earnings.</li>
-<li><strong>Qualified business income (QBI) deduction</strong> under Section 199A, generally up to 20% of qualified business income, subject to income-based limits and restrictions for some service businesses. Legislation in 2025 extended this deduction beyond its original 2025 expiry.</li>
-</ul>
-
-<h2>Worked example: a freelance designer's deductions</h2>
-<p>A freelance designer using the cash method collects $85,000 from clients in the year and has the following expenses (mileage uses the 2025 standard rate purely for illustration):</p>
-<table><thead><tr><th>Expense</th><th>Calculation</th><th>Deduction</th></tr></thead><tbody>
-<tr><td>Software subscriptions</td><td>12 × $100</td><td>$1,200</td></tr>
-<tr><td>Home office (simplified)</td><td>200 sq ft × $5</td><td>$1,000</td></tr>
-<tr><td>Business mileage</td><td>3,000 miles × $0.70</td><td>$2,100</td></tr>
-<tr><td>Phone (50% business)</td><td>50% × $960</td><td>$480</td></tr>
-<tr><td>Payment processing fees</td><td>Per statements</td><td>$2,400</td></tr>
-<tr><td>Contract illustrator</td><td>Two projects</td><td>$4,000</td></tr>
-<tr><td>Laptop (de minimis election)</td><td>One item under $2,500</td><td>$1,800</td></tr>
-<tr><td>Accountant fees</td><td>Business return</td><td>$700</td></tr>
-<tr><td>Website and ads</td><td>Per invoices</td><td>$1,320</td></tr>
-<tr><td><strong>Total expenses</strong></td><td>&nbsp;</td><td><strong>$15,000</strong></td></tr>
-</tbody></table>
-<ul>
-<li>Net profit: $85,000 − $15,000 = <strong>$70,000</strong></li>
-<li>Earnings subject to self-employment tax: $70,000 × 92.35% = $64,645</li>
-<li>Self-employment tax: $64,645 × 15.3% ≈ <strong>$9,890.69</strong></li>
-<li>Deductible half of self-employment tax: ≈ $4,945.34</li>
-</ul>
-<p>Without the $15,000 of expenses, self-employment tax alone would have been about $12,010.12 ($85,000 × 92.35% × 15.3%), roughly $2,119 more, before counting the income tax saving. This simplified example ignores the QBI deduction, health insurance and retirement contributions, which could reduce income tax further.</p>
-
-<h2>Unpaid invoices are not a deduction for most freelancers</h2>
-<p>Freelancers often ask whether a client who never paid can be written off. If you use the cash method, you only report income when you are paid, so an unpaid invoice was never income and there is nothing to deduct. Accrual-method businesses that already reported the income may be able to claim a business bad debt. Our comparison of <a href="/blog/cash-vs-accrual-accounting">cash vs accrual accounting</a> explains the difference. The better strategy is to get paid in the first place; see <a href="/blog/how-to-get-paid-faster">how to get paid faster</a>.</p>
-
-<h2>Records that support your deductions</h2>
-<ol>
-<li>Keep every receipt and supplier invoice, digitally if possible.</li>
-<li>Use a separate business bank account so business and personal spending are not mixed.</li>
-<li>Keep a mileage log and a note of how you calculated home office and phone percentages.</li>
-<li>Number and file your own invoices so income reconciles to bank deposits; our <a href="/blog/freelancer-invoice-guide">freelancer invoice guide</a> covers the habits.</li>
-<li>Reconcile monthly rather than once a year; see <a href="/blog/bookkeeping-basics">bookkeeping for small business</a>.</li>
-<li>Keep records for the IRS retention period; see <a href="/blog/how-long-to-keep-invoices">how long to keep invoices</a>.</li>
-</ol>
-<p>Because no tax is withheld from self-employment income, most freelancers also make quarterly estimated payments, generally due in mid-April, mid-June, mid-September and mid-January. Setting aside a fixed share of each payment you receive makes those dates far less painful. For running the wider business side, our <a href="/blog/small-business-invoice-guide">small business invoicing guide</a> is a good companion.</p>
-
-<p>Deductions lower the bill, but you usually still pay during the year. See <a href="/blog/quarterly-estimated-taxes-freelancers">quarterly estimated taxes for freelancers</a> for the due dates and the safe harbor rules.</p>
-
-<h2>Start with clean invoices</h2>
-<p>Accurate deductions depend on accurate books, and accurate books start with every invoice you send. Use the <a href="/invoice-generator/usa">USA invoice generator</a> to create numbered, dated invoices in USD, and choose a simple layout such as the <a href="/invoice-templates/startup">Startup invoice template</a>, or browse all <a href="/invoice-templates">invoice templates</a>. Then talk to a tax professional about which deductions apply to you this year.</p>
 `,
   },
 ];

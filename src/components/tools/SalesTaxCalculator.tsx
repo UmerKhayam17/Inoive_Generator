@@ -1,8 +1,16 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { LOCALES } from "@/data/locales";
+
+/** Standard rates already used by the country invoice generators (US rates vary by state). */
+const RATE_PRESETS = LOCALES.filter((l) => l.defaultTaxRate > 0).map((l) => ({
+  label: `${l.country} ${l.taxRateLabel.replace(/\s*\(%\)\s*$/, "").split(" / ")[0]} ${l.defaultTaxRate}%`,
+  rate: l.defaultTaxRate,
+}));
 
 function money(n: number) {
   if (!Number.isFinite(n)) return "—";
@@ -41,8 +49,8 @@ export function SalesTaxCalculatorTool() {
             value={mode}
             onChange={(e) => setMode(e.target.value as "exclusive" | "inclusive")}
           >
-            <option value="exclusive">Amount before tax (add tax)</option>
-            <option value="inclusive">Amount includes tax (extract tax)</option>
+            <option value="exclusive">Add tax / VAT to a net amount</option>
+            <option value="inclusive">Remove tax / VAT from a total that includes it</option>
           </select>
         </div>
         <div className="space-y-2">
@@ -66,6 +74,23 @@ export function SalesTaxCalculatorTool() {
             value={rate}
             onChange={(e) => setRate(Number(e.target.value) || 0)}
           />
+          <div className="flex flex-wrap gap-2 pt-1" role="group" aria-label="Standard rate shortcuts">
+            {RATE_PRESETS.map((p) => (
+              <Button
+                key={p.label}
+                type="button"
+                size="sm"
+                variant={rate === p.rate ? "default" : "outline"}
+                onClick={() => setRate(p.rate)}
+              >
+                {p.label}
+              </Button>
+            ))}
+          </div>
+          <p className="text-xs text-muted-foreground">
+            Shortcuts use each country&apos;s standard rate. Reduced, zero and exempt rates apply to
+            some goods and services.
+          </p>
         </div>
         <p className="text-xs text-muted-foreground leading-relaxed">
           Rates vary by country, state and product type. This calculator does not look up live rates
@@ -91,6 +116,11 @@ export function SalesTaxCalculatorTool() {
             <dd className="font-bold tabular-nums">{money(result.gross)}</dd>
           </div>
         </dl>
+        <p className="mt-4 rounded-md border border-border bg-background p-3 text-xs text-muted-foreground tabular-nums">
+          {mode === "exclusive"
+            ? `Tax = ${money(result.net)} × ${rate}% = ${money(result.tax)}`
+            : `Net = ${money(result.gross)} ÷ (1 + ${rate}%) = ${money(result.net)}; tax = ${money(result.gross)} − ${money(result.net)} = ${money(result.tax)}`}
+        </p>
         <p className="mt-4 text-xs text-muted-foreground leading-relaxed">
           Transfer these figures into your invoice line items or tax field in the{" "}
           <a href="/invoice-generator" className="underline">

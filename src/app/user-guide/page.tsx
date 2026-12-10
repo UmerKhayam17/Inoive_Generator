@@ -276,7 +276,7 @@ export default function UserGuidePage() {
                 </p>
                 <ul>
                   <li>
-                    <strong>Logo</strong>: click Upload, choose PNG, JPG, or SVG (max 1.5 MB)
+                    <strong>Logo</strong>: click Upload, choose PNG, JPG, or SVG (max 10 MB; large images are resized automatically)
                   </li>
                   <li>
                     <strong>Signature</strong>: upload an image of your signature the same way
@@ -473,13 +473,19 @@ export default function UserGuidePage() {
                     <strong>Draft restored. We picked up where you left off.</strong>
                   </li>
                   <li>
-                    <strong>Reset</strong> clears the draft and restores sample defaults for that
-                    page
+                    <strong>New</strong> starts a fresh document with the next number and your
+                    business details from your last saved document (Undo is offered for 10 seconds)
+                  </li>
+                  <li>
+                    <strong>Save</strong> (or downloading the PDF) keeps the document in{" "}
+                    <Link href="/my-documents">My documents</Link>, where you can reopen it, mark it
+                    sent or paid, duplicate it, and reuse saved clients and items
                   </li>
                 </ul>
                 <p>
-                  Clearing site data, using another browser, or another device starts a blank draft.
-                  Keep a downloaded PDF if you need a permanent copy.
+                  Clearing site data, using another browser, or another device starts a blank draft
+                  and an empty My documents. Use <strong>Backup</strong> in My documents to download
+                  a copy of everything, and keep the PDFs you send.
                 </p>
               </section>
 
@@ -490,7 +496,7 @@ export default function UserGuidePage() {
                     Switch between <strong>Edit</strong> and <strong>Preview</strong> tabs
                   </li>
                   <li>
-                    The bottom bar shows balance due, autosave status, <strong>Reset</strong>, and{" "}
+                    The bottom bar shows balance due, autosave status, <strong>New</strong>, <strong>Save</strong>, and{" "}
                     <strong>PDF</strong>
                   </li>
                   <li>
@@ -510,7 +516,7 @@ export default function UserGuidePage() {
                     <strong>Due date error</strong>: due date cannot be before the issue date
                   </li>
                   <li>
-                    <strong>Image upload failed</strong>: use PNG, JPG, or SVG under 1.5 MB
+                    <strong>Image upload failed</strong>: use PNG, JPG, or SVG under 10 MB (SVGs must be under about 900 KB)
                   </li>
                   <li>
                     <strong>Wrong currency symbol</strong>: change Currency in Invoice details (or

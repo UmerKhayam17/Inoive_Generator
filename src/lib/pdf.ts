@@ -44,6 +44,9 @@ async function rasterizeInvoice(element: HTMLElement): Promise<HTMLCanvasElement
   clone.style.margin = "0";
   clone.style.width = `${width}px`;
   idoc.body.appendChild(clone);
+  // The source may be hidden (mobile "Edit" tab), giving a 1px height above;
+  // size the frame from the clone, which always has a real layout here.
+  iframe.style.height = `${Math.max(clone.scrollHeight, height) + 40}px`;
 
   // Let the iframe finish layout before capturing.
   await new Promise<void>((resolve) => {
@@ -123,11 +126,11 @@ export async function exportInvoicePdf(element: HTMLElement, fileName: string) {
   pdf.save(fileName.endsWith(".pdf") ? fileName : `${fileName}.pdf`);
 }
 
-export function safeFileName(invoiceNumber: string, client: string) {
+export function safeFileName(invoiceNumber: string, client: string, stem = "invoice") {
   const clean = (v: string) =>
     v
       .trim()
       .replace(/[^a-z0-9-_]+/gi, "-")
       .replace(/^-|-$/g, "");
-  return `invoice-${clean(invoiceNumber) || "draft"}${client ? `-${clean(client)}` : ""}.pdf`.toLowerCase();
+  return `${stem}-${clean(invoiceNumber) || "draft"}${client ? `-${clean(client)}` : ""}.pdf`.toLowerCase();
 }

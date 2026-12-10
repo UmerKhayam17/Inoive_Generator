@@ -18,7 +18,136 @@ export interface Party {
   taxIdSecondary: string;
 }
 
+/* -------------------------------- document types ------------------------------- */
+
+/** The same editor, preview and PDF export power every document tool. */
+export type DocumentType = "invoice" | "quote" | "receipt" | "credit-note";
+
+export interface DocumentCopy {
+  /** Heading printed on the document, e.g. "Quotation" */
+  title: string;
+  /** Short label next to the number, e.g. "Quote #" */
+  numberLabel: string;
+  /** Editor field label, e.g. "Quote number" */
+  numberField: string;
+  /** Section heading in the editor, e.g. "Quote details" */
+  detailsHeading: string;
+  issueLabel: string;
+  /** Second date (due / valid until); null when the document has none. */
+  dueLabel: string | null;
+  dueField: string | null;
+  /** Label for the free reference field stored in `poNumber`. */
+  referenceLabel: string;
+  referenceField: string;
+  referenceRequired: boolean;
+  toLabel: string;
+  toField: string;
+  totalLabel: string;
+  /** Only invoices track deposits / amount paid / balance due. */
+  tracksPayments: boolean;
+  showPaymentMethod: boolean;
+  termsField: string;
+  /** Prefix for the default number and the PDF file name. */
+  prefix: string;
+  fileStem: string;
+}
+
+export const DOCUMENT_COPY: Record<DocumentType, DocumentCopy> = {
+  invoice: {
+    title: "Invoice",
+    numberLabel: "Invoice #",
+    numberField: "Invoice number",
+    detailsHeading: "Invoice details",
+    issueLabel: "Issued",
+    dueLabel: "Due",
+    dueField: "Due date",
+    referenceLabel: "PO number",
+    referenceField: "PO number",
+    referenceRequired: false,
+    toLabel: "Bill to",
+    toField: "Bill to (client)",
+    totalLabel: "Total",
+    tracksPayments: true,
+    showPaymentMethod: false,
+    termsField: "Payment terms",
+    prefix: "",
+    fileStem: "invoice",
+  },
+  quote: {
+    title: "Quotation",
+    numberLabel: "Quote #",
+    numberField: "Quote number",
+    detailsHeading: "Quote details",
+    issueLabel: "Date",
+    dueLabel: "Valid until",
+    dueField: "Valid until",
+    referenceLabel: "Reference",
+    referenceField: "Reference / project",
+    referenceRequired: false,
+    toLabel: "Prepared for",
+    toField: "Prepared for (client)",
+    totalLabel: "Quote total",
+    tracksPayments: false,
+    showPaymentMethod: false,
+    termsField: "Quote terms",
+    prefix: "QUO",
+    fileStem: "quote",
+  },
+  receipt: {
+    title: "Receipt",
+    numberLabel: "Receipt #",
+    numberField: "Receipt number",
+    detailsHeading: "Receipt details",
+    issueLabel: "Payment date",
+    dueLabel: null,
+    dueField: null,
+    referenceLabel: "For invoice",
+    referenceField: "Invoice number paid (optional)",
+    referenceRequired: false,
+    toLabel: "Received from",
+    toField: "Received from (customer)",
+    totalLabel: "Amount received",
+    tracksPayments: false,
+    showPaymentMethod: true,
+    termsField: "Terms",
+    prefix: "RCT",
+    fileStem: "receipt",
+  },
+  "credit-note": {
+    title: "Credit note",
+    numberLabel: "Credit note #",
+    numberField: "Credit note number",
+    detailsHeading: "Credit note details",
+    issueLabel: "Issued",
+    dueLabel: null,
+    dueField: null,
+    referenceLabel: "Original invoice",
+    referenceField: "Original invoice number",
+    referenceRequired: true,
+    toLabel: "Credit to",
+    toField: "Credit to (client)",
+    totalLabel: "Total credit",
+    tracksPayments: false,
+    showPaymentMethod: false,
+    termsField: "Terms",
+    prefix: "CN",
+    fileStem: "credit-note",
+  },
+};
+
+export const docCopy = (type: DocumentType | undefined) =>
+  DOCUMENT_COPY[type ?? "invoice"] ?? DOCUMENT_COPY.invoice;
+
+export const isDocumentType = (v: unknown): v is DocumentType =>
+  typeof v === "string" && v in DOCUMENT_COPY;
+
 export interface InvoiceData {
+  /** Which document this is. Older saved drafts have no value and are invoices. */
+  documentType: DocumentType;
+  /** Receipts only: how the customer paid (cash, bank transfer, card…). */
+  paymentMethod: string;
+  /** Id of the "My documents" record this draft is linked to; null until saved there. */
+  libraryId?: string | null;
   templateSlug: string;
   /** Country preset such as "pakistan". Drives NTN/STRN labels in preview + PDF. */
   localeSlug: string | null;
@@ -212,9 +341,15 @@ export const CURRENCIES = [
 
 export const uid = () => Math.random().toString(36).slice(2, 10);
 
-const today = () => new Date().toISOString().slice(0, 10);
-const inDays = (days: number) =>
-  new Date(Date.now() + days * 86_400_000).toISOString().slice(0, 10);
+/** YYYY-MM-DD in the visitor's local calendar (toISOString would use UTC). */
+const localIsoDate = (d: Date) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const today = () => localIsoDate(new Date());
+const inDays = (days: number) => {
+  const d = new Date();
+  d.setDate(d.getDate() + days);
+  return localIsoDate(d);
+};
 
 function emptyParty(partial: Partial<Party> = {}): Party {
   return {
@@ -228,9 +363,76 @@ function emptyParty(partial: Partial<Party> = {}): Party {
   };
 }
 
-export function createDefaultInvoice(localeSlug?: string | null): InvoiceData {
+/** Sample content for the non-invoice documents (invoices keep the locale samples). */
+const DOCUMENT_SAMPLES: Record<
+  Exclude<DocumentType, "invoice">,
+  {
+    dueInDays: number | null;
+    poNumber: string;
+    paymentMethod: string;
+    items: { description: string; quantity: number; rate: number }[];
+    notes: string;
+    terms: string;
+  }
+> = {
+  quote: {
+    dueInDays: 30,
+    poNumber: "",
+    paymentMethod: "",
+    items: [
+      { description: "Website design: discovery & wireframes", quantity: 1, rate: 1200 },
+      { description: "Frontend development (estimated hours)", quantity: 18, rate: 85 },
+    ],
+    notes: "Thank you for the opportunity. Happy to adjust the scope before you accept.",
+    terms:
+      "Prices valid until the date above. 50% deposit to start, balance on completion. Work outside the listed scope is quoted separately.",
+  },
+  receipt: {
+    dueInDays: null,
+    poNumber: "",
+    paymentMethod: "Bank transfer",
+    items: [{ description: "Website design project: final payment", quantity: 1, rate: 1530 }],
+    notes: "Payment received with thanks.",
+    terms: "",
+  },
+  "credit-note": {
+    dueInDays: null,
+    poNumber: `${new Date().getFullYear()}-0001`,
+    paymentMethod: "",
+    items: [{ description: "Credit for 2 hours billed in error", quantity: 2, rate: 85 }],
+    notes: "Reason: hours invoiced twice on the original invoice.",
+    terms: "This credit will be refunded to your original payment method or applied to your next invoice.",
+  },
+};
+
+export function createDefaultInvoice(
+  localeSlug?: string | null,
+  documentType: DocumentType = "invoice",
+): InvoiceData {
   const locale: InvoiceLocale | undefined = getLocale(localeSlug ?? undefined);
+  const base = createInvoiceDefaults(locale);
+  if (documentType === "invoice") return base;
+
+  const sample = DOCUMENT_SAMPLES[documentType];
+  const copy = DOCUMENT_COPY[documentType];
   return {
+    ...base,
+    documentType,
+    invoiceNumber: `${copy.prefix}-${new Date().getFullYear()}-0001`,
+    // Documents without a second date keep it equal to the issue date so validation stays simple.
+    dueDate: sample.dueInDays === null ? base.issueDate : inDays(sample.dueInDays),
+    poNumber: sample.poNumber,
+    paymentMethod: sample.paymentMethod,
+    items: sample.items.map((item) => ({ id: uid(), ...item })),
+    notes: sample.notes,
+    terms: sample.terms,
+  };
+}
+
+function createInvoiceDefaults(locale: InvoiceLocale | undefined): InvoiceData {
+  return {
+    documentType: "invoice",
+    paymentMethod: "",
     templateSlug: "modern",
     localeSlug: locale?.slug ?? null,
     accentColor: null,
@@ -290,13 +492,15 @@ export function computeTotals(d: InvoiceData): Totals {
   const taxAmount = (taxable * (Number(d.taxRate) || 0)) / 100;
   const shipping = Number(d.shipping) || 0;
   const total = taxable + taxAmount + shipping;
+  // Deposits / amount paid only apply to invoices; other documents show their full total.
+  const paid = docCopy(d.documentType).tracksPayments ? Number(d.amountPaid) || 0 : 0;
   return {
     subtotal,
     discountAmount,
     taxAmount,
     shipping,
     total,
-    balanceDue: total - (Number(d.amountPaid) || 0),
+    balanceDue: total - paid,
   };
 }
 
@@ -329,13 +533,11 @@ const partySchema = (who: string) =>
 
 export const invoiceSchema = z
   .object({
-    invoiceNumber: z
-      .string()
-      .trim()
-      .min(1, "Add an invoice number. Accounts teams reject invoices without one.")
-      .max(40, "Invoice number must be 40 characters or fewer."),
-    issueDate: z.string().min(1, "Choose an issue date."),
-    dueDate: z.string().min(1, "Choose a due date."),
+    documentType: z.string().optional(),
+    invoiceNumber: z.string().trim().max(40, "The number must be 40 characters or fewer."),
+    poNumber: z.string().optional().default(""),
+    issueDate: z.string().min(1, "Choose a date."),
+    dueDate: z.string(),
     from: partySchema("Your business"),
     to: partySchema("Client"),
     items: z
@@ -353,11 +555,34 @@ export const invoiceSchema = z
     amountPaid: z.number().min(0, "Amount paid cannot be negative."),
   })
   .superRefine((d, ctx) => {
-    if (d.issueDate && d.dueDate && d.dueDate < d.issueDate) {
+    const copy = docCopy(isDocumentType(d.documentType) ? d.documentType : "invoice");
+    if (!d.invoiceNumber) {
       ctx.addIssue({
         code: z.ZodIssueCode.custom,
-        path: ["dueDate"],
-        message: "The due date cannot be before the issue date.",
+        path: ["invoiceNumber"],
+        message: `Add a ${copy.numberField.toLowerCase()}. Accounts teams reject documents without one.`,
+      });
+    }
+    if (copy.dueLabel) {
+      if (!d.dueDate) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ["dueDate"],
+          message: `Choose a ${copy.dueField?.toLowerCase() ?? "due"} date.`,
+        });
+      } else if (d.issueDate && d.dueDate < d.issueDate) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ["dueDate"],
+          message: `The ${copy.dueField?.toLowerCase() ?? "due"} date cannot be before the issue date.`,
+        });
+      }
+    }
+    if (copy.referenceRequired && !d.poNumber.trim()) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["poNumber"],
+        message: "Add the number of the invoice this credit note corrects.",
       });
     }
     if (d.items.every((i) => i.description.trim() === "")) {
@@ -386,24 +611,47 @@ export function validateInvoice(d: InvoiceData): Record<string, string> {
 export const DRAFT_KEY = "invoicecreator:draft:v1";
 const LEGACY_DRAFT_KEY = "invoiceforge:draft:v1";
 
-export function draftStorageKey(localeSlug?: string | null) {
+/**
+ * One draft per document type. Invoices keep their original keys (plain or
+ * per-country) so existing visitors' drafts still load.
+ */
+export function draftStorageKey(
+  localeSlug?: string | null,
+  documentType: DocumentType = "invoice",
+) {
+  if (documentType !== "invoice") return `${DRAFT_KEY}:${documentType}`;
   return localeSlug ? `${DRAFT_KEY}:${localeSlug}` : DRAFT_KEY;
 }
 
-export function loadDraft(localeSlug?: string | null): InvoiceData | null {
+export function hasDraft(localeSlug?: string | null, documentType: DocumentType = "invoice") {
+  try {
+    return window.localStorage.getItem(draftStorageKey(localeSlug, documentType)) !== null;
+  } catch {
+    return false;
+  }
+}
+
+export function loadDraft(
+  localeSlug?: string | null,
+  documentType: DocumentType = "invoice",
+): InvoiceData | null {
   if (typeof window === "undefined") return null;
   try {
-    const key = draftStorageKey(localeSlug);
-    const raw = localeSlug
-      ? window.localStorage.getItem(key)
-      : (window.localStorage.getItem(DRAFT_KEY) ??
-        window.localStorage.getItem(LEGACY_DRAFT_KEY));
+    const key = draftStorageKey(localeSlug, documentType);
+    const raw =
+      localeSlug || documentType !== "invoice"
+        ? window.localStorage.getItem(key)
+        : (window.localStorage.getItem(DRAFT_KEY) ??
+          window.localStorage.getItem(LEGACY_DRAFT_KEY));
     if (!raw) return null;
     const parsed = JSON.parse(raw) as Partial<InvoiceData>;
-    const base = createDefaultInvoice(localeSlug);
+    const base = createDefaultInvoice(localeSlug, documentType);
     return {
       ...base,
       ...parsed,
+      documentType,
+      paymentMethod: typeof parsed.paymentMethod === "string" ? parsed.paymentMethod : base.paymentMethod,
+      libraryId: typeof parsed.libraryId === "string" ? parsed.libraryId : null,
       from: { ...base.from, ...(parsed.from ?? {}) },
       to: { ...base.to, ...(parsed.to ?? {}) },
       watermarkEnabled: Boolean(parsed.watermarkEnabled),
@@ -436,17 +684,20 @@ export function loadDraft(localeSlug?: string | null): InvoiceData | null {
 
 export function saveDraft(data: InvoiceData) {
   try {
-    window.localStorage.setItem(draftStorageKey(data.localeSlug), JSON.stringify(data));
+    window.localStorage.setItem(
+      draftStorageKey(data.localeSlug, data.documentType ?? "invoice"),
+      JSON.stringify(data),
+    );
     return true;
   } catch {
     return false;
   }
 }
 
-export function clearDraft(localeSlug?: string | null) {
+export function clearDraft(localeSlug?: string | null, documentType: DocumentType = "invoice") {
   try {
-    window.localStorage.removeItem(draftStorageKey(localeSlug));
-    if (!localeSlug) window.localStorage.removeItem(LEGACY_DRAFT_KEY);
+    window.localStorage.removeItem(draftStorageKey(localeSlug, documentType));
+    if (!localeSlug && documentType === "invoice") window.localStorage.removeItem(LEGACY_DRAFT_KEY);
   } catch {
     /* ignore */
   }

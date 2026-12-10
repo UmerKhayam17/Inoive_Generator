@@ -10,12 +10,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
     date: "2026-10-24",
     author: "Invoice Creator Editorial Team",
     jurisdiction: "European Union",
-    related: [
-      "romania-e-factura",
-      "e-invoice-vs-pdf-invoice",
-      "how-to-send-peppol-invoice",
-      "germany-e-invoicing-xrechnung-zugferd",
-    ],
+    related: [],
     faqs: [
       {
         q: "Is EN 16931 a file format?",
@@ -85,7 +80,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <tr><td>BT-23</td><td>Business process type</td><td>Optional in the core model, mandatory in Peppol</td></tr>
 <tr><td>BT-24</td><td>Specification identifier</td><td>Identifies the specification the invoice follows (fixed value per format)</td></tr>
 </tbody></table>
-<p>Strongly recommended or conditional header terms include BT-9 Payment due date, BT-10 Buyer reference (mandatory in XRechnung, where it carries the Leitweg-ID for German public buyers), BT-13 Purchase order reference, BT-20 Payment terms, BT-22 Invoice note and BT-25 Preceding invoice reference for credit notes. BT-7 Value added tax point date and BT-8 its code are mutually exclusive. If your numbering needs work, our <a href="/blog/invoice-numbering-system">invoice numbering system guide</a> covers sequences that never break, and <a href="/blog/invoice-reference-number">invoice reference number</a> explains how BT-1 differs from a payment reference.</p>
+<p>Strongly recommended or conditional header terms include BT-9 Payment due date, BT-10 Buyer reference (mandatory in XRechnung, where it carries the Leitweg-ID for German public buyers), BT-13 Purchase order reference, BT-20 Payment terms, BT-22 Invoice note and BT-25 Preceding invoice reference for credit notes. BT-7 Value added tax point date and BT-8 its code are mutually exclusive. If your numbering needs work, our <a href="/blog/invoice-numbering-system">invoice numbering system guide</a> covers sequences that never break, and invoice reference number explains how BT-1 differs from a payment reference.</p>
 
 <h2>Seller and buyer fields (BG-4 and BG-7)</h2>
 <table><thead><tr><th>Seller</th><th>Buyer</th><th>Notes</th></tr></thead><tbody>
@@ -146,7 +141,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <p>Note that the same category code (S) appears twice because the rates differ: the breakdown is per category <em>and</em> rate. If the client were a VAT-registered business in France and the service fell under the general B2B place-of-supply rule, the lines would instead use category AE at 0%, the VAT total would be 0.00, and the buyer's VAT number (BT-48) plus a reverse charge note would be required. Our <a href="/blog/reverse-charge-invoice">reverse charge invoice guide</a> covers the wording.</p>
 
 <h2>How mandatory invoice fields in EU VAT law relate to EN 16931</h2>
-<p>Do not confuse two sets of rules. Article 226 of the EU VAT Directive (2006/112/EC) lists the details every VAT invoice must show, paper or electronic: date, sequential number, supplier and customer VAT numbers where relevant, names and addresses, quantity and nature of goods or services, date of supply, taxable amount per rate, rate, VAT payable, and exemption or reverse charge references. EN 16931 covers all of those and adds structure so software can read them. A paper or PDF invoice can meet Article 226 without being an e-invoice. Our <a href="/blog/vat-invoice-guide">VAT invoice guide</a> covers the legal content, and <a href="/blog/e-invoice-vs-pdf-invoice">e-invoice vs PDF invoice</a> explains why a PDF is not a structured e-invoice under the new mandates.</p>
+<p>Do not confuse two sets of rules. Article 226 of the EU VAT Directive (2006/112/EC) lists the details every VAT invoice must show, paper or electronic: date, sequential number, supplier and customer VAT numbers where relevant, names and addresses, quantity and nature of goods or services, date of supply, taxable amount per rate, rate, VAT payable, and exemption or reverse charge references. EN 16931 covers all of those and adds structure so software can read them. A paper or PDF invoice can meet Article 226 without being an e-invoice. Our <a href="/blog/vat-invoice-guide">VAT invoice guide</a> covers the legal content, and e-invoice vs PDF invoice explains why a PDF is not a structured e-invoice under the new mandates.</p>
 
 <h2>EN 16931 formats: XRechnung, ZUGFeRD, Factur-X and Peppol BIS</h2>
 <table><thead><tr><th>Format</th><th>Syntax</th><th>Where it is used</th></tr></thead><tbody>
@@ -154,7 +149,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <tr><td>XRechnung</td><td>UBL or CII</td><td>German public sector and B2B</td></tr>
 <tr><td>ZUGFeRD 2.x / Factur-X (EN 16931 profile and above)</td><td>CII XML embedded in a PDF/A-3</td><td>Germany and France; the Minimum and Basic WL profiles do not meet EN 16931</td></tr>
 </tbody></table>
-<p>The Peppol specification and its validation rules are public on the <a href="https://docs.peppol.eu/poacc/billing/3.0/bis/" target="_blank" rel="noopener noreferrer">Peppol BIS Billing 3.0 documentation</a>. For the German formats, see <a href="/blog/germany-e-invoicing-xrechnung-zugferd">XRechnung vs ZUGFeRD</a>, and for sending, <a href="/blog/how-to-send-peppol-invoice">how to send a Peppol invoice</a>.</p>
+<p>The Peppol specification and its validation rules are public on the <a href="https://docs.peppol.eu/poacc/billing/3.0/bis/" target="_blank" rel="noopener noreferrer">Peppol BIS Billing 3.0 documentation</a>. For the German formats, see XRechnung vs ZUGFeRD, and for sending, how to send a Peppol invoice.</p>
 
 <h2>How to design a PDF template that mirrors EN 16931</h2>
 <p>Even if you still send PDFs to some clients, building your template around the EN 16931 field list makes the switch easier and reduces queries:</p>
@@ -164,7 +159,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <li><strong>Give every line a quantity, unit, unit price, VAT rate and net amount.</strong> Avoid lines like "Services: €940".</li>
 <li><strong>Add a VAT summary table per rate</strong> under the lines, matching BG-23.</li>
 <li><strong>Show totals in the EN 16931 order</strong>: net, VAT, gross, paid, amount due.</li>
-<li><strong>Put IBAN and BIC in a payment block</strong> (BT-84 Payment account identifier and BT-86 Payment service provider identifier). See <a href="/blog/bank-details-on-invoice">bank details on an invoice</a>.</li>
+<li><strong>Put IBAN and BIC in a payment block</strong> (BT-84 Payment account identifier and BT-86 Payment service provider identifier). See bank details on an invoice.</li>
 <li><strong>Use ISO codes</strong> for currency and country.</li>
 </ol>
 
@@ -204,12 +199,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
     category: "design-templates",
     date: "2026-10-24",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "invoice-terms-and-conditions",
-      "invoice-payment-terms",
-      "late-payment-fees",
-      "professional-invoice-design-tips",
-    ],
+    related: ["invoice-terms-and-conditions", "invoice-payment-terms", "late-payment-fees"],
     faqs: [
       {
         q: "What is the difference between invoice notes and terms and conditions?",
@@ -296,7 +286,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <li>International clients: please choose "OUR" charges so the full amount arrives, or add [amount] for bank fees.</li>
 <li>Please send remittance advice to [email] when you pay so we can match your payment.</li>
 </ol>
-<p>Payment details are covered in depth in <a href="/blog/bank-details-on-invoice">bank details on an invoice</a> and <a href="/blog/add-payment-link-to-invoice">how to add a payment link to an invoice</a>. Note that this generator does not process payments: it prints the details you enter.</p>
+<p>Payment details are covered in depth in bank details on an invoice and <a href="/blog/add-payment-link-to-invoice">how to add a payment link to an invoice</a>. Note that this generator does not process payments: it prints the details you enter.</p>
 
 <h2>Late payment notes</h2>
 <ol start="17">
@@ -325,7 +315,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <li>This invoice replaces invoice [INV-0000], which has been cancelled by credit note [CN-0000].</li>
 <li>Usage rights for the delivered files transfer on receipt of full payment.</li>
 </ol>
-<p>A <a href="/blog/po-number-on-invoice">PO number on the invoice</a> is often the single thing that decides whether a larger client pays on time, because their accounts payable team cannot match the invoice without it.</p>
+<p>A PO number on the invoice is often the single thing that decides whether a larger client pays on time, because their accounts payable team cannot match the invoice without it.</p>
 
 <h2>Invoice terms and conditions examples</h2>
 <p>If you summarise your terms on the invoice, keep them to a few short lines that match your contract. Examples you can adapt:</p>
@@ -336,7 +326,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <li>Cancellations within 48 hours of the booked date are charged at 50% of the fee.</li>
 <li>Prices are in USD and exclude bank or card fees, which are the payer's responsibility.</li>
 </ul>
-<p>These are summaries, not a substitute for a signed agreement. The <a href="/blog/freelance-contract-template">freelance contract template</a> lists the clauses worth agreeing upfront.</p>
+<p>These are summaries, not a substitute for a signed agreement. The freelance contract template lists the clauses worth agreeing upfront.</p>
 
 <h2>Invoice footer examples</h2>
 <p>The footer holds details that are the same on every invoice. Many jurisdictions require some of them on business documents. A typical footer for each type of business:</p>
@@ -355,7 +345,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 <li><strong>Payment block:</strong> bank details, payment link, reference instructions.</li>
 <li><strong>Footer:</strong> legal and registration details, contact information.</li>
 </ul>
-<p>Design matters here. Notes in 7-point grey text get missed. Our <a href="/blog/professional-invoice-design-tips">professional invoice design tips</a> cover hierarchy and type size, and the <a href="/invoice-templates/minimal">Minimal template</a> leaves a clean notes area below the totals.</p>
+<p>Design matters here. Notes in 7-point grey text get missed. Our professional invoice design tips cover hierarchy and type size, and the <a href="/invoice-templates/minimal">Minimal template</a> leaves a clean notes area below the totals.</p>
 
 <h2>Worked example: notes on a real invoice</h2>
 <p>A freelance copywriter bills $2,400 for a website rewrite: 16 hours at $150. The client paid a $600 deposit. The balance is $2,400 - $600 = $1,800, due Net 15 from an invoice dated 1 November 2026, so the due date is 16 November 2026. The notes area reads:</p>
@@ -385,347 +375,7 @@ export const DESIGN_INDUSTRY_2026_POSTS: PostDraft[] = [
 </ul>
 
 <h2>Next step</h2>
-<p>Pick three or four notes from this list, edit them for your business, and save them as your standard wording. Open the <a href="/invoice-generator">invoice generator</a>, paste them into the Notes field, and download a PDF. When you send it, a clear <a href="/blog/invoice-email-subject-lines">invoice email subject line</a> helps the invoice get opened and paid.</p>
-`,
-  },
-  {
-    slug: "personal-trainer-invoice-template",
-    title: "Personal Trainer Invoice Template: Sessions and Packages",
-    description:
-      "A personal trainer invoice template guide: bill single sessions, packages and memberships, track sessions used, handle no-shows and tax, with an example.",
-    category: "industry-invoices",
-    date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "gym-membership-invoice-template",
-      "massage-therapy-invoice-template",
-      "recurring-invoices-guide",
-      "deposit-invoice",
-      "salon-invoice-template",
-    ],
-    faqs: [
-      {
-        q: "Should personal trainers charge per session or by package?",
-        a: "Many trainers do both: a single-session rate for trial or occasional clients and discounted packages of 5, 10 or 20 sessions paid upfront. Packages improve cash flow and commitment, while single sessions keep the door open for new clients. Monthly memberships or recurring billing suit clients who train on a fixed weekly schedule.",
-      },
-      {
-        q: "How do I invoice a client for a missed session?",
-        a: "Only charge for no-shows if your written policy says so, for example a late cancellation within 24 hours is charged in full. Bill it as a separate line, such as Late cancellation, Tuesday 14 October, with the agreed fee, or deduct one session from their package and show that on the session log. Keep the policy on every invoice.",
-      },
-      {
-        q: "Do personal trainers charge sales tax?",
-        a: "It depends on where you work. Most US states do not tax personal training services, but a few tax fitness or gym services in some form, and local rules differ. In the UK, you only charge VAT once registered, which is compulsory above the VAT registration threshold. Check with your state revenue department or HMRC.",
-      },
-      {
-        q: "Can trainers deduct tips under the no tax on tips rule?",
-        a: "Reporting on the 2025 US law lists fitness occupations such as personal trainers among the jobs where qualified tips can be deducted, for tax years 2025 to 2028, subject to income limits. Only voluntary tips qualify, not mandatory charges. Confirm your occupation is on the IRS list and read our no tax on tips guide before relying on it.",
-      },
-      {
-        q: "What happens to unused sessions in a package?",
-        a: "That is up to your terms, within consumer law. Many trainers set an expiry date, such as 10 sessions to be used within 3 months, and some allow pauses for illness. Some places restrict expiry on prepaid services or require refunds in certain cases, so check local consumer rules and state the policy clearly before the client pays.",
-      },
-      {
-        q: "Do I need to give a receipt when a client pays in cash?",
-        a: "It is good practice, even where the law does not require it. A receipt with the date, amount, what it covers and sessions remaining protects both of you if there is a dispute later. It also gives you a record of cash income for your taxes, which is easy to lose track of. Number your receipts or link each one to its invoice.",
-      },
-      {
-        q: "When should I send an invoice for personal training?",
-        a: "Send package and membership invoices before the first session or period, so payment arrives in advance. For pay-as-you-go clients, many trainers ask for payment before or at each session, or invoice weekly. Corporate and wellness program clients usually expect an invoice after the class block with Net 30 terms. Whatever you choose, put the timing in your written terms.",
-      },
-      {
-        q: "Can I raise my prices for clients partway through a package?",
-        a: "Not for sessions already paid for. A prepaid package should be honored at the price the client paid until it is used or expires under your terms. You can apply a new rate to the next package or membership period, but give clients reasonable notice in writing, such as 30 days, so the change does not come as a surprise on their next invoice.",
-      },
-      {
-        q: "Can clients pay for personal training with an HSA or FSA?",
-        a: "Usually not. Under IRS rules, general fitness costs such as gym memberships and personal training are not medical expenses. An exception can apply when training treats a specific diagnosed condition, often supported by a letter of medical necessity from a doctor. The client's plan administrator decides, so tell clients to check with them and show the dates and services clearly on your invoice.",
-      },
-      {
-        q: "What business expenses can a self-employed personal trainer deduct?",
-        a: "In the US, common deductible costs include certifications and continuing education, liability insurance, equipment, gym or studio rental fees, booking and payment app fees, marketing, and business mileage between client locations. Expenses must be ordinary and necessary for your business and supported by receipts. Rules differ in other countries, so check with your tax authority or an accountant before claiming.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> A personal trainer invoice template should show your business and client details, the service type (single session, package or membership), the session dates or package size, the rate, any discount, sessions used and remaining, your cancellation policy, payment terms and how to pay. Bill packages upfront and attach a session log so clients can see what they used.</p>
-
-<p>Personal trainers often get paid by bank app, cash or card at the gym, with nothing written down. That works until a client disputes how many sessions are left, or you need records for your taxes. A simple, consistent invoice fixes both. This guide covers what to include, how to bill sessions, packages and memberships, how to handle no-shows and tax, and a worked example. You can create your invoice in the <a href="/invoice-generator?template=bold">free invoice generator with the Bold template</a>, or the <a href="/invoice-templates/modern">Modern template</a> if you prefer a lighter look.</p>
-
-<h2>What should a personal trainer invoice template include?</h2>
-<ul>
-<li><strong>Your details:</strong> name or business name, phone, email, and certification if you list it in your marketing.</li>
-<li><strong>Client details:</strong> name and email. Add the company name if an employer or wellness program is paying.</li>
-<li><strong>Invoice number and date</strong>, from a simple sequence (see the <a href="/tools/invoice-number-generator">invoice number generator</a>).</li>
-<li><strong>Service description:</strong> "1:1 personal training, 60 min" or "10-session package".</li>
-<li><strong>Dates</strong> of the sessions, or the period covered for memberships.</li>
-<li><strong>Quantity, rate and amount</strong> for each line.</li>
-<li><strong>Discounts</strong>, shown as a separate line so the full rate stays visible.</li>
-<li><strong>Sessions used and remaining</strong> on package invoices.</li>
-<li><strong>Location or venue fee</strong>, if the client pays for gym access or travel.</li>
-<li><strong>Cancellation policy, payment terms and how to pay.</strong></li>
-</ul>
-
-<h2>Session pricing: how trainers structure fitness invoices</h2>
-<table><thead><tr><th>Model</th><th>How it is billed</th><th>Best for</th></tr></thead><tbody>
-<tr><td>Single session</td><td>Per session, after or before each one</td><td>Trial clients, occasional bookings</td></tr>
-<tr><td>Session package</td><td>Upfront for 5, 10 or 20 sessions at a lower per-session rate</td><td>Committed clients, better cash flow</td></tr>
-<tr><td>Monthly membership</td><td>Fixed monthly fee for a set number of sessions or unlimited coaching</td><td>Clients on a regular schedule</td></tr>
-<tr><td>Small group or semi-private</td><td>Per person per session, or a package per person</td><td>Couples, friends, small classes</td></tr>
-<tr><td>Online coaching</td><td>Monthly fee for programming and check-ins</td><td>Remote clients</td></tr>
-<tr><td>Corporate or bootcamp</td><td>Per class or per term, invoiced to the company</td><td>Workplace wellness</td></tr>
-</tbody></table>
-<p>Rates vary widely by city, experience, specialism and whether you rent space or train at a client's home. Rather than copy a number from the internet, work out what you need to earn and how many sessions you can realistically deliver each week. The method in <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a> works well for trainers. Packages commonly carry a modest per-session discount compared with the single rate, and that discount should be visible on the invoice.</p>
-
-<h2>How to bill training packages</h2>
-<p>Packages are the most common source of disputes, because the money is paid upfront and the service is delivered over weeks. Treat a package like a <a href="/blog/deposit-invoice">deposit invoice</a> for future work:</p>
-<ol>
-<li><strong>Invoice the package upfront</strong> with the number of sessions, the per-session rate, the discount and the expiry date.</li>
-<li><strong>Record each session</strong> in a simple log: date, duration, what was covered.</li>
-<li><strong>Send a statement or updated session log</strong> each month, showing sessions used and remaining.</li>
-<li><strong>Invoice the next package</strong> when two or three sessions remain, so there is no gap.</li>
-</ol>
-<p>A <a href="/blog/statement-of-account">statement of account</a> works well for clients who buy several packages a year, and a <a href="/blog/payment-receipt-template">payment receipt</a> confirms the money arrived.</p>
-
-<h2>Worked example: a 10-session package invoice</h2>
-<p>A trainer charges $80 for a single 60-minute session and offers 10 sessions for $720, which is $72 per session, a 10% discount. The client also adds a nutrition plan for $60. The invoice reads:</p>
-<table><thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
-<tr><td>1:1 personal training, 60 min (single rate)</td><td>10</td><td>$80.00</td><td>$800.00</td></tr>
-<tr><td>Package discount, 10 sessions (10%)</td><td>1</td><td>-$80.00</td><td>-$80.00</td></tr>
-<tr><td>Nutrition plan, 4 weeks</td><td>1</td><td>$60.00</td><td>$60.00</td></tr>
-<tr><td colspan="3"><strong>Total due</strong></td><td><strong>$780.00</strong></td></tr>
-</tbody></table>
-<p>Check the maths: 10 x $80 = $800; 10% of $800 = $80; $800 - $80 + $60 = $780. The notes say: "10 sessions to be used by 31 January 2027. Sessions cancelled with less than 24 hours' notice count as used. Payment due before the first session."</p>
-<p>Six weeks later the session log shows 7 of 10 used, which is 3 remaining. At $72 per session, the unused value is 3 x $72 = $216. That figure matters if your terms allow a refund or transfer when a client moves away.</p>
-
-<h2>How to track sessions used on a package</h2>
-<p>Attach a short session log to each package invoice or monthly statement. It takes a minute to update and ends most "I thought I had more sessions" conversations.</p>
-<table><thead><tr><th>#</th><th>Date</th><th>Session</th><th>Remaining</th></tr></thead><tbody>
-<tr><td>1</td><td>3 Nov 2026</td><td>Strength assessment, 60 min</td><td>9</td></tr>
-<tr><td>2</td><td>6 Nov 2026</td><td>Lower body, 60 min</td><td>8</td></tr>
-<tr><td>3</td><td>10 Nov 2026</td><td>Late cancellation (under 24 hours), counted per policy</td><td>7</td></tr>
-<tr><td>4</td><td>13 Nov 2026</td><td>Upper body and conditioning, 60 min</td><td>6</td></tr>
-</tbody></table>
-<p>Record late cancellations in the log as well, with the reason, so the count is transparent. If you use a booking app, export its history instead of keeping two records.</p>
-
-<h2>Invoicing small group and semi-private training</h2>
-<p>Semi-private sessions are usually priced per person at a lower rate than one-to-one training. Decide upfront whether one person pays for the group or each person is invoiced separately. Separate invoices are cleaner, because each client then has their own record and package balance.</p>
-<p>Example: three friends train together twice a week at $35 per person per session. A four-week block is 8 sessions, so each person's invoice is 8 x $35 = $280, and the trainer bills 3 x $280 = $840 for the block. If one person misses a session, the policy decides whether it is charged; the other two invoices are unaffected. For bootcamps or classes invoiced to an employer, list the class dates and the headcount instead.</p>
-
-<h2>Recurring billing for memberships and online coaching</h2>
-<p>For a fixed monthly fee, send the invoice on the same date each month with the period covered, such as "Coaching, 1-30 November 2026". Our <a href="/blog/recurring-invoices-guide">recurring invoices guide</a> covers scheduling and wording. This generator does not send invoices automatically, so if you have many monthly clients you may want a payment platform with subscriptions, and use invoices for clients who prefer bank transfer.</p>
-
-<h2>No-shows, late cancellations and refunds</h2>
-<ul>
-<li><strong>Write the policy down before the first session</strong>: for example, 24 hours' notice to reschedule, otherwise the session is charged or deducted.</li>
-<li><strong>Repeat it on every invoice</strong> in the notes.</li>
-<li><strong>Show charged no-shows on their own line</strong>: "Late cancellation, Tue 14 Oct (policy: under 24 hours)".</li>
-<li><strong>Decide on illness and injury</strong> exceptions in advance, and apply them consistently.</li>
-<li><strong>State package expiry and refund rules</strong>, and check local consumer protection law, which in some places limits expiry on prepaid services.</li>
-</ul>
-
-<h2>Taxes for personal trainers</h2>
-<h3>Sales tax and VAT</h3>
-<p>In most US states personal training is not subject to sales tax, but a few states tax fitness or health club services in some form, so check with your state revenue department. Products you sell, such as supplements or equipment, are more likely to be taxable. If you need to add tax, the <a href="/tools/sales-tax-calculator">sales tax calculator</a> works out the line. In the UK, you only charge VAT once you are VAT-registered; see <a href="https://www.gov.uk/vat-registration" target="_blank" rel="noopener noreferrer">GOV.UK VAT registration</a> for the current threshold.</p>
-<h3>Income tax and tips</h3>
-<p>Self-employed trainers in the US report income on Schedule C and usually pay quarterly estimated tax. Clients who pay through an app may generate a Form 1099-K for you if you cross the reporting threshold, but all income is taxable whether or not a form is issued. Tips from clients may qualify for the federal deduction for qualified tips if your occupation is on the IRS list; see <a href="/blog/no-tax-on-tips-self-employed">no tax on tips for the self-employed</a>. Keep invoices and receipts as your records. The <a href="https://www.irs.gov/businesses/small-businesses-self-employed" target="_blank" rel="noopener noreferrer">IRS self-employed hub</a> covers the basics.</p>
-
-<h2>Corporate and wellness program invoices</h2>
-<p>When an employer or a wellness program pays, invoice the company, not the individual. Ask for a PO number or cost center, list the participants or class dates, and expect longer terms such as Net 30. Corporate clients often need a W-9 from you before they pay (see <a href="/blog/w9-and-1099-for-contractors">W-9 vs 1099</a>).</p>
-
-<h2>Common personal trainer invoice mistakes</h2>
-<ul>
-<li>No session log, so the client disputes how many sessions are left.</li>
-<li>Package discount hidden in a lower rate, which makes later price increases look bigger.</li>
-<li>No written cancellation policy, then charging a no-show anyway.</li>
-<li>Mixing products and services in one line, which complicates tax.</li>
-<li>No invoice at all for cash payments, leaving gaps in your income records.</li>
-</ul>
-
-<h2>Personal trainer invoice checklist</h2>
-<ul>
-<li>Your name, contact details and invoice number</li>
-<li>Client name, and company for corporate work</li>
-<li>Service type, duration and dates</li>
-<li>Rate, quantity, discount line and total</li>
-<li>Sessions used and remaining, with expiry date</li>
-<li>Cancellation and refund policy</li>
-<li>Payment terms and methods</li>
-</ul>
-
-<h2>Next step</h2>
-<p>Open the <a href="/invoice-generator?template=bold">invoice generator</a>, add your package as a line at the single rate, add the discount as a second line, and paste your cancellation policy into the notes. Download the PDF and send it before the first session. Drafts save in your browser, so you can reuse the same layout for your next client.</p>
-`,
-  },
-  {
-    slug: "videographer-invoice-template",
-    title: "Videographer Invoice Template: Shoot Days and Licensing",
-    description:
-      "A videographer invoice template guide: bill shoot days, crew, editing, licensing fees, music, travel and revisions, with a worked video production example.",
-    category: "industry-invoices",
-    date: "2026-10-24",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "photography-pricing-guide",
-      "photography-invoice-template",
-      "kill-fee",
-      "scope-creep-change-order",
-    ],
-    faqs: [
-      {
-        q: "Do videographers charge by the hour or by the day?",
-        a: "Production is usually billed by the day or half day, because a shoot blocks your calendar and equipment regardless of hours filmed. Editing is billed per hour, per finished minute or as a flat package. Weddings and events are often sold as packages. Whatever you sell, break the invoice into shoot, crew, equipment, editing and licensing so the client can see the cost of each.",
-      },
-      {
-        q: "Should raw footage be included in the price?",
-        a: "Many videographers do not include raw footage by default, because it shows unedited work and can be reused without licensing. If a client wants it, quote it as a separate line with a delivery method and any usage limits. Make clear in your contract whether raw files are delivered, archived or deleted after a set period.",
-      },
-      {
-        q: "Who pays for music licensing on a client video?",
-        a: "Usually the client, either directly or through you. If you license a track for the project, bill the licence as a line item at cost or with a stated handling fee, and name the track, the library and the licence type. Make sure the licence covers the client's intended use, such as paid social ads or broadcast.",
-      },
-      {
-        q: "Can I charge for extra revisions?",
-        a: "Yes, if your contract limits the number of revision rounds. A common approach is two rounds included, then extra rounds billed hourly or at a set fee. When a client asks for changes beyond scope, send a short change order with the extra cost before doing the work, then invoice it as a separate line.",
-      },
-      {
-        q: "Should videographers charge sales tax?",
-        a: "It depends on the state and on what you deliver. Some US states tax video production or the transfer of finished video, others exempt services, and some distinguish between digital delivery and physical media. Equipment rental passed through to clients can also be taxable. Check with your state revenue department and use a sales tax calculator if tax applies.",
-      },
-      {
-        q: "How much deposit should a videographer ask for?",
-        a: "Many videographers ask for 25% to 50% of the quoted price to book the date, with the balance due on delivery or before the event. A larger deposit makes sense when you must hire crew or equipment early. State in the contract whether the deposit is refundable, and check local consumer law, which can limit non-refundable deposits for consumer clients.",
-      },
-      {
-        q: "Should I charge for travel days?",
-        a: "Yes, if travel stops you taking other work. Many videographers charge a reduced day rate or half-day rate for travel days, plus mileage, flights, accommodation and per diems at cost. List each as a separate line and attach receipts for larger items. Agree the travel policy in the quote so the client is not surprised by a travel day on the final invoice.",
-      },
-      {
-        q: "Should I deliver final files before the client pays?",
-        a: "Many videographers share watermarked or low-resolution previews for approval and release the final high-resolution files once the balance is paid. If you do deliver first, make the usage licence conditional on full payment, and say so on the invoice. That gives you leverage and a clear position if the client uses the video without paying.",
-      },
-      {
-        q: "Can I use a client's video in my portfolio?",
-        a: "Only if your contract allows it. Many videographers include a clause permitting portfolio and showreel use, often after the client has published the video. Some corporate and advertising clients ask for confidentiality or exclusivity, which may cost extra or rule out portfolio use. Agree it in writing before the shoot and mention any restriction in the licence summary on the invoice.",
-      },
-      {
-        q: "How do I invoice for drone footage?",
-        a: "Show drone work as its own line, priced per day, per flight or per deliverable, separately from the main camera package. In the US, commercial drone flights generally require an FAA Part 107 remote pilot certificate, and other countries have their own aviation rules and permissions. Add any permit or location fees as separate lines, and note who holds the required licence.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> A videographer invoice template should break the job into pre-production, shoot days (full or half), crew, equipment, editing (hours or per finished minute), music and stock licences, usage or licensing fees for the final video, travel, and revisions. Show the deposit paid, the balance due, the deliverables and who owns or may use the footage.</p>
-
-<p>Video jobs mix labor, gear, post-production and intellectual property, so a single "Video: $4,500" line invites questions. A clear, itemized invoice shows the client what they are paying for and protects you when they want more edits, more formats or wider usage. This guide covers the fields to include, how to price shoot days, editing and licensing, a worked example, and common mistakes. You can build it in the <a href="/invoice-generator?template=dark">free invoice generator with the Dark template</a>, which suits creative work, or the <a href="/invoice-templates/creative">Creative template</a>.</p>
-
-<h2>What should a videographer invoice template include?</h2>
-<ul>
-<li><strong>Your business details</strong> and the client's, including a contact in accounts payable for corporate clients.</li>
-<li><strong>Invoice number, date, due date</strong> and the client's PO number if they gave one.</li>
-<li><strong>Project name and shoot dates</strong>, plus location.</li>
-<li><strong>Line items</strong> grouped by pre-production, production, post-production, licensing and expenses.</li>
-<li><strong>Deliverables</strong>: number of videos, lengths, aspect ratios (16:9, 9:16, 1:1), resolution and file format.</li>
-<li><strong>Usage and licensing terms</strong>: where, how long and in which territories the client may use the video.</li>
-<li><strong>Deposit received and balance due.</strong></li>
-<li><strong>Revision policy</strong> and how extra rounds are billed.</li>
-<li><strong>Payment terms and methods.</strong></li>
-</ul>
-<p>Many of these points overlap with photography, so the <a href="/blog/photography-invoice-template">photography invoice template guide</a> is a useful companion, especially for usage rights.</p>
-
-<h2>How to price video production on an invoice</h2>
-<table><thead><tr><th>Item</th><th>Usual unit</th><th>Notes</th></tr></thead><tbody>
-<tr><td>Pre-production (concept, script, shot list, location scouting)</td><td>Flat or hourly</td><td>Often underbilled; list it so the client sees the work</td></tr>
-<tr><td>Shoot day</td><td>Full day (often 8 to 10 hours) or half day</td><td>State the hours included and the overtime rate</td></tr>
-<tr><td>Crew (second shooter, audio, gaffer, assistant)</td><td>Per person per day</td><td>Pass through at cost or with a markup you disclose</td></tr>
-<tr><td>Equipment (camera package, lighting, drone, gimbal)</td><td>Per day</td><td>Even if you own it, it has a rental value</td></tr>
-<tr><td>Editing</td><td>Per hour, per finished minute, or per video</td><td>Say how many revision rounds are included</td></tr>
-<tr><td>Color grading, motion graphics, captions</td><td>Per hour or per video</td><td>Separate from the basic edit</td></tr>
-<tr><td>Music and stock licences</td><td>Per licence</td><td>Name the track and licence type</td></tr>
-<tr><td>Usage or licensing fee</td><td>Per use, term or territory</td><td>For commercial and advertising use</td></tr>
-<tr><td>Travel, accommodation, permits, location fees</td><td>At cost or per mile</td><td>Attach receipts for large items</td></tr>
-<tr><td>Rush fee</td><td>Percentage or flat</td><td>For faster-than-standard turnaround</td></tr>
-</tbody></table>
-<p>Day rates and editing rates vary widely with market, experience, crew size and client type. Corporate and advertising work is commonly priced higher than event or wedding work, and agencies often expect a separate usage fee. Work out your own base rate from your costs and target income using <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a>, rather than copying a figure.</p>
-
-<h2>Editing rates: hourly, per finished minute or flat</h2>
-<p>Editing is where scope grows quietly. Three common models:</p>
-<ul>
-<li><strong>Hourly:</strong> fair for both sides, but the client cannot predict the total. Attach a time log, as in <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a>.</li>
-<li><strong>Per finished minute:</strong> easy to quote for simple edits, risky for complex ones with heavy graphics.</li>
-<li><strong>Flat per deliverable:</strong> "One 90-second brand film plus three 15-second cutdowns, two revision rounds." Predictable, and easiest to defend when you bill extras.</li>
-</ul>
-
-<h2>Licensing fees and usage rights</h2>
-<p>For commercial work, the price of making the video and the price of using it can be separate. Licensing fees reflect how widely and how long the client uses the finished work:</p>
-<ul>
-<li><strong>Media:</strong> organic social, paid social ads, website, TV or broadcast, cinema, out-of-home screens.</li>
-<li><strong>Term:</strong> 1 year, 2 years or perpetual.</li>
-<li><strong>Territory:</strong> one country, a region or worldwide.</li>
-<li><strong>Exclusivity:</strong> whether you may show it in your portfolio or license similar work elsewhere.</li>
-</ul>
-<p>Put the grant in your contract and summarise it on the invoice: "Licence: paid and organic social, North America, 12 months from delivery, non-exclusive. Licence is effective on receipt of full payment." The <a href="/blog/freelance-contract-template">freelance contract template</a> covers IP and usage clauses. If the client is a brand hiring creator-style content, our <a href="/blog/ugc-creator-invoice">UGC invoice template</a> explains usage and whitelisting fees.</p>
-
-<h2>Worked example: a corporate video invoice</h2>
-<p>A videographer produces a brand film for a software company: one 2-minute video plus three 30-second social cutdowns. The client paid a 50% deposit when booking. The rates below are illustrative.</p>
-<table><thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
-<tr><td>Pre-production: concept, script, shot list</td><td>1</td><td>$600.00</td><td>$600.00</td></tr>
-<tr><td>Shoot day, 10 hours, Austin office</td><td>1 day</td><td>$1,400.00</td><td>$1,400.00</td></tr>
-<tr><td>Audio technician</td><td>1 day</td><td>$450.00</td><td>$450.00</td></tr>
-<tr><td>Camera, lighting and audio package</td><td>1 day</td><td>$350.00</td><td>$350.00</td></tr>
-<tr><td>Editing and color grade, 2-min film (2 revision rounds)</td><td>1</td><td>$1,200.00</td><td>$1,200.00</td></tr>
-<tr><td>Social cutdowns, 30 sec, 9:16</td><td>3</td><td>$150.00</td><td>$450.00</td></tr>
-<tr><td>Music licence: "Track name", standard web licence</td><td>1</td><td>$80.00</td><td>$80.00</td></tr>
-<tr><td>Usage licence: paid social and web, US, 12 months</td><td>1</td><td>$500.00</td><td>$500.00</td></tr>
-<tr><td>Change order CO-1: third revision round</td><td>2 hrs</td><td>$95.00</td><td>$190.00</td></tr>
-<tr><td colspan="3"><strong>Total</strong></td><td><strong>$5,220.00</strong></td></tr>
-<tr><td colspan="3">Less deposit received 3 October 2026</td><td>-$2,515.00</td></tr>
-<tr><td colspan="3"><strong>Balance due</strong></td><td><strong>$2,705.00</strong></td></tr>
-</tbody></table>
-<p>Check the maths: $600 + $1,400 + $450 + $350 + $1,200 + $450 + $80 + $500 = $5,030 originally quoted, and the deposit was 50% of that, $2,515. The change order adds $190, so the total is $5,030 + $190 = $5,220, and the balance is $5,220 - $2,515 = $2,705.</p>
-
-<h2>Deposits, milestones and kill fees</h2>
-<p>Video work commits your calendar and often your crew, so most videographers take a deposit to book the date and bill the balance on delivery. Larger productions use <a href="/blog/milestone-payments">milestone payments</a>: for example, deposit, after the shoot, and on final delivery. See <a href="/blog/deposit-invoice">how to write a deposit invoice</a> for the booking invoice. If the client cancels after pre-production or the shoot, a <a href="/blog/kill-fee">kill fee</a> clause decides what you are owed, and you invoice it as a separate document referencing the contract.</p>
-
-<h2>Revisions and scope creep</h2>
-<p>Extra revision rounds, new cutdowns and "one more version for LinkedIn" add up. Agree the number of rounds in writing. When a request falls outside it, send a short change order with the price and get approval before starting. Our guide to <a href="/blog/scope-creep-change-order">scope creep and change orders</a> includes wording. On the invoice, show each change order as its own numbered line, as in the example.</p>
-
-<h2>Wedding and event videography invoices</h2>
-<p>Wedding and event clients are consumers rather than businesses, so invoices tend to be package-based and spread over several months. A typical pattern:</p>
-<ol>
-<li><strong>Booking retainer</strong> to hold the date, invoiced when the contract is signed.</li>
-<li><strong>Interim payment</strong> a set number of weeks before the event.</li>
-<li><strong>Final balance</strong> before or on the event day, or on delivery of the film, depending on your terms.</li>
-</ol>
-<p>Example: a package priced at $3,600 with a $900 retainer and the balance split into two payments. After the retainer, $3,600 - $900 = $2,700 remains, so each of the two later invoices is $1,350. Each invoice should show the package total, all payments received so far and the remaining balance. Add-ons such as a second shooter, a drone, a highlight reel or same-day edit go on their own lines. Our guide to <a href="/blog/partial-payment-invoice">partial payment invoices</a> shows how to present the running balance.</p>
-
-<h2>Raw footage, archiving and file delivery</h2>
-<p>Decide in your contract what happens to files after the project. Common choices: final edits only, raw footage for an extra fee, and archiving for a set period (for example, 12 months) after which files may be deleted. If you offer extended archiving or re-exports in new formats later, price those as separate services. On the invoice, list the delivery method (download link, drive) and the archive period so there is no confusion a year later when the client asks for a new version.</p>
-
-<h2>Sales tax on video production</h2>
-<p>Sales tax treatment of video production varies a lot by US state. Some states tax the sale of finished video or production services, some tax only physical media, and others exempt services entirely. Equipment rentals passed through to the client may also be taxable. Check with your state revenue department, and use the <a href="/tools/sales-tax-calculator">sales tax calculator</a> if you need to add tax. The guide to <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices</a> shows how to display it. In the UK and EU, VAT applies once you are registered.</p>
-
-<h2>Common videographer invoice mistakes</h2>
-<ul>
-<li>One lump-sum line, which makes every extra look like a surprise.</li>
-<li>No usage terms, so the client assumes unlimited, worldwide, perpetual rights.</li>
-<li>Delivering final files before payment without a licence condition.</li>
-<li>Forgetting overtime when the shoot runs long.</li>
-<li>Not billing music, stock or permit costs that you paid.</li>
-<li>Revision rounds not capped in the contract.</li>
-</ul>
-
-<h2>Videographer invoice checklist</h2>
-<ul>
-<li>Project name, shoot dates and location</li>
-<li>Pre-production, shoot, crew and equipment lines</li>
-<li>Editing and post-production with revision rounds stated</li>
-<li>Music, stock and other licences named</li>
-<li>Usage licence: media, term, territory</li>
-<li>Travel and expenses</li>
-<li>Change orders as separate lines</li>
-<li>Deposit received, balance due, due date and how to pay</li>
-</ul>
-
-<h2>Next step</h2>
-<p>Open the <a href="/invoice-generator?template=dark">invoice generator</a>, group your lines into production, post-production and licensing, subtract the deposit, and add your usage terms to the notes. Download the PDF and send it with the final delivery link. Drafts save in your browser, so you can add a change order line later without starting again.</p>
+<p>Pick three or four notes from this list, edit them for your business, and save them as your standard wording. Open the <a href="/invoice-generator">invoice generator</a>, paste them into the Notes field, and download a PDF. When you send it, a clear invoice email subject line helps the invoice get opened and paid.</p>
 `,
   },
 ];

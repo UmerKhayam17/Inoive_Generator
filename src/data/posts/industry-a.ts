@@ -9,14 +9,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "construction-quotation-format",
-      "excavation-invoice-template",
-      "concrete-invoice-template",
-      "construction-invoice-guide",
-      "deposit-invoice",
-      "independent-contractor-invoice",
-    ],
+    related: ["deposit-invoice"],
     faqs: [
       {
         q: "What should a contractor invoice include?",
@@ -62,7 +55,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     content: `
 <p><strong>Quick answer:</strong> A contractor invoice template is a ready-made layout for billing construction, renovation or repair work. It should show your business and license details, the client and job site, a unique invoice number and due date, separate lines for labor, materials, subcontractors and permits, any tax, deposits already paid, and the balance due. Fill it in, download it as a PDF, and send it as soon as the work or milestone is complete.</p>
 
-<p>This guide covers what belongs on a contractor invoice, how pricing usually works in the trades, how to handle deposits and change orders, and a fully worked example you can copy. You can build the invoice in minutes with our <a href="/invoice-generator">free invoice generator</a>, no sign-up, no watermark. For large multi-month projects with progress billing and retainage, also read our <a href="/blog/construction-invoice-guide">construction invoice guide</a>.</p>
+<p>This guide covers what belongs on a contractor invoice, how pricing usually works in the trades, how to handle deposits and change orders, and a fully worked example you can copy. You can build the invoice in minutes with our <a href="/invoice-generator">free invoice generator</a>, no sign-up, no watermark. For large multi-month projects with progress billing and retainage, also read our construction invoice guide.</p>
 
 <h2>What a contractor invoice template must include</h2>
 <p>Homeowners, property managers and general contractors all pay faster when the invoice answers every question before they ask it. A solid contractor invoice template has these fields:</p>
@@ -72,7 +65,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li><strong>Job site address:</strong> often different from the billing address, especially for landlords and property managers.</li>
 <li><strong>Invoice number:</strong> unique and sequential. Our <a href="/tools/invoice-number-generator">invoice number generator</a> can set up a format such as <code>JOB-2026-118</code>.</li>
 <li><strong>Issue date and due date:</strong> a real calendar date, not just "due on receipt". See <a href="/blog/invoice-payment-terms">invoice payment terms</a>.</li>
-<li><strong>Reference numbers:</strong> the estimate or contract number, and the client's <a href="/blog/po-number-on-invoice">PO number</a> if they issued one.</li>
+<li><strong>Reference numbers:</strong> the estimate or contract number, and the client's PO number if they issued one.</li>
 <li><strong>Itemized lines:</strong> labor, materials, equipment rental, subcontractors, disposal and permits on separate lines.</li>
 <li><strong>Tax, deposits and balance:</strong> sales tax where it applies, payments already received, and the amount still due.</li>
 <li><strong>Payment instructions:</strong> accepted methods, bank or payment link, and any late-fee terms from your contract.</li>
@@ -95,7 +88,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <h3>Materials</h3>
 <p>Itemize major materials (cabinets, flooring, fixtures, lumber packages) and group small consumables into a single "fasteners, adhesives and consumables" line. Keep supplier receipts in case the client asks.</p>
 <h3>Subcontractors</h3>
-<p>If you bring in a licensed electrician or plumber, show their work as its own line. Our guides to the <a href="/blog/electrician-invoice-template">electrician invoice template</a> and <a href="/blog/plumbing-invoice-template">plumbing invoice template</a> show how those trades bill you, which helps you pass costs through accurately.</p>
+<p>If you bring in a licensed electrician or plumber, show their work as its own line. Our guides to the <a href="/blog/electrician-invoice-template">electrician invoice template</a> and plumbing invoice template show how those trades bill you, which helps you pass costs through accurately.</p>
 <h3>Permits, disposal and equipment</h3>
 <p>Permit and inspection fees, dumpster or haul-away charges and equipment rental are easy to forget. List them separately so the client can see they are real costs rather than padding.</p>
 
@@ -151,7 +144,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li><strong>No due date or late-fee terms.</strong> If your contract allows <a href="/blog/late-payment-fees">late payment fees</a>, say so on the invoice.</li>
 <li><strong>Waiting until the end of a long job.</strong> Stage payments protect your cash flow and reduce your exposure if a client stops paying.</li>
 </ul>
-<p>If you work as a sole operator for a general contractor rather than for homeowners, your invoice looks more like a freelancer's. See the <a href="/blog/independent-contractor-invoice">independent contractor invoice</a> guide.</p>
+<p>If you work as a sole operator for a general contractor rather than for homeowners, your invoice looks more like a freelancer's. See the independent contractor invoice guide.</p>
 
 <p>Specialist trades have their own line items. See our <a href="/blog/roofing-invoice-template">roofing</a> and <a href="/blog/painting-invoice-template">painting</a> invoice guides for worked examples.</p>
 
@@ -167,15 +160,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "photography-quotation-template",
-      "model-invoice-template",
-      "photography-pricing-guide",
-      "drone-services-invoice-template",
-      "deposit-invoice",
-      "freelance-invoice-template",
-      "graphic-design-invoice-template",
-    ],
+    related: ["deposit-invoice", "graphic-design-invoice-template"],
     faqs: [
       {
         q: "What should a photography invoice include?",
@@ -235,7 +220,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li>Retainer or deposit already received, and the remaining balance.</li>
 <li>Payment methods and your cancellation or late-payment terms.</li>
 </ul>
-<p>If you are just starting out, our <a href="/blog/freelance-invoice-template">freelance invoice template</a> guide covers the fundamentals that apply to every creative business.</p>
+<p>If you are just starting out, our freelance invoice template guide covers the fundamentals that apply to every creative business.</p>
 
 <h2>How photographers price their work</h2>
 <p>Pricing in photography is usually a mix of time, deliverables and rights. The main models are:</p>
@@ -246,7 +231,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <tr><td>Commercial and product</td><td>Creative fee plus usage license</td><td>Creative fee, per-image fee, license, props, studio rental, retouching</td></tr>
 <tr><td>Real estate</td><td>Per property or per package</td><td>Photo package, drone, floor plan, twilight shots</td></tr>
 </tbody></table>
-<p>Whatever model you use, the photography invoice should match the package or quote the client accepted. Our article on <a href="/blog/invoice-vs-quotation">invoice vs quotation</a> explains how to move cleanly from one to the other.</p>
+<p>Whatever model you use, the photography invoice should match the package or quote the client accepted. Our article on invoice vs quotation explains how to move cleanly from one to the other.</p>
 
 <h2>Retainers and payment schedules</h2>
 <p>Wedding and event photographers commonly take a booking retainer when the contract is signed, then invoice the balance before the event. The retainer secures the date, and your contract should say whether it is refundable and what happens if the event is cancelled or postponed.</p>
@@ -330,16 +315,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "cleaning-quote-template",
-      "janitorial-invoice-template",
-      "window-cleaning-invoice-template",
-      "carpet-cleaning-invoice-template",
-      "pest-control-invoice-template",
-      "recurring-invoices-guide",
-      "landscaping-invoice-template",
-      "small-business-invoice-guide",
-    ],
+    related: ["landscaping-invoice-template"],
     faqs: [
       {
         q: "How do I make an invoice for cleaning services?",
@@ -418,7 +394,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li><strong>Show skipped visits.</strong> If a visit was cancelled by the client, list it with a zero amount or a cancellation fee per your agreement, so the gap is explained.</li>
 <li><strong>Offer automatic payment.</strong> Card on file or direct debit removes the monthly chase.</li>
 </ul>
-<p>Our <a href="/blog/recurring-invoices-guide">recurring invoices guide</a> walks through setting up a reliable billing rhythm, and the <a href="/blog/how-to-accept-credit-card-payments">guide to accepting credit card payments</a> covers the costs and options for card-on-file billing.</p>
+<p>Our recurring invoices guide walks through setting up a reliable billing rhythm, and the guide to accepting credit card payments covers the costs and options for card-on-file billing.</p>
 
 <h2>Supplies, keys and other extras</h2>
 <p>Decide up front whether your rate includes cleaning products and equipment. If the client supplies them, note it on the quote. If you restock items they keep (paper towels, toilet tissue, hand soap, trash liners), bill them on a separate supplies line, ideally at a price agreed in advance.</p>
@@ -470,7 +446,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 </ul>
 <p>Outdoor maintenance businesses use a very similar recurring model. See our <a href="/blog/landscaping-invoice-template">landscaping invoice template</a> guide for a comparison.</p>
 
-<p>Offer exterior work too? The <a href="/blog/pressure-washing-invoice-template">pressure washing invoice template</a> covers per-square-foot pricing and add-ons.</p>
+<p>Offer exterior work too? The pressure washing invoice template covers per-square-foot pricing and add-ons.</p>
 
 <h2>Create your cleaning invoice now</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, pick the Emerald template or browse all <a href="/invoice-templates">invoice templates</a>, add your visits and extras, and download a professional cleaning invoice as a PDF in minutes.</p>
@@ -484,13 +460,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "speaker-invoice-template",
-      "life-coach-invoice-template",
-      "retainer-invoice",
-      "how-to-invoice-for-hourly-work",
-      "milestone-payments",
-    ],
+    related: ["retainer-invoice", "how-to-invoice-for-hourly-work", "milestone-payments"],
     faqs: [
       {
         q: "What should a consulting invoice include?",
@@ -543,7 +513,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <ul>
 <li><strong>Your details:</strong> name or firm name, address, email and tax ID if you have one (EIN, VAT number and so on).</li>
 <li><strong>Client details:</strong> the legal entity named in your engagement letter, its billing address and the AP email address.</li>
-<li><strong>References:</strong> the engagement or statement-of-work number and the client's <a href="/blog/po-number-on-invoice">PO number</a>. Missing POs are one of the most common reasons consulting invoices are rejected.</li>
+<li><strong>References:</strong> the engagement or statement-of-work number and the client's PO number. Missing POs are one of the most common reasons consulting invoices are rejected.</li>
 <li><strong>Invoice number and dates:</strong> a unique number, the issue date, the service period and a clear due date.</li>
 <li><strong>Itemized fees:</strong> what you did, when, and how it was priced.</li>
 <li><strong>Expenses:</strong> reimbursables listed separately from professional fees.</li>
@@ -559,7 +529,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <tr><td>Retainer</td><td>Monthly fee for access or a set number of hours</td><td>One retainer line per period, plus any overage</td></tr>
 <tr><td>Success or value-based fee</td><td>Fee linked to an outcome</td><td>Base fee plus a separately invoiced success fee once triggered</td></tr>
 </tbody></table>
-<p>If you are still deciding what to charge, our guide on <a href="/blog/how-to-set-freelance-rates">how to set freelance rates</a> walks through the numbers. For pure time billing, see <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a>.</p>
+<p>If you are still deciding what to charge, our guide on how to set freelance rates walks through the numbers. For pure time billing, see <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a>.</p>
 
 <h2>Billing retainers and milestones</h2>
 <h3>Retainers</h3>
@@ -610,7 +580,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 
 <h2>Consulting for clients in other countries</h2>
 <p>Cross-border consulting raises currency, tax and banking questions. Agree the invoice currency in advance, state who pays transfer fees, and include full international bank details. In the UK and EU, business-to-business services may fall under reverse-charge rules, which change what you must print on the invoice. Our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a> covers the practicalities, and the <a href="/invoice-generator/uk">UK invoice generator</a> includes GBP and VAT number fields if you consult from the UK.</p>
-<p>If you work alone and bill US companies, they will usually ask for a W-9 before paying you. The <a href="/blog/independent-contractor-invoice">independent contractor invoice</a> guide explains what US clients expect from solo consultants.</p>
+<p>If you work alone and bill US companies, they will usually ask for a W-9 before paying you. The independent contractor invoice guide explains what US clients expect from solo consultants.</p>
 
 <h2>Common consulting invoice mistakes</h2>
 <ul>
@@ -633,14 +603,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "motion-graphics-invoice-template",
-      "graphic-design-pricing",
-      "interior-design-invoice-template",
-      "freelance-invoice-template",
-      "deposit-invoice",
-      "freelancer-invoice-guide",
-    ],
+    related: ["deposit-invoice", "freelancer-invoice-guide"],
     faqs: [
       {
         q: "What should a graphic design invoice include?",
@@ -749,7 +712,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li>In the notes, state when rights transfer and how to pay.</li>
 <li>Download the PDF and send it with the final file handover email, or hold the final files until payment, if your contract says so.</li>
 </ol>
-<p>Our <a href="/blog/professional-invoice-design-tips">professional invoice design tips</a> explain how to keep a branded invoice readable for finance teams.</p>
+<p>Our professional invoice design tips explain how to keep a branded invoice readable for finance teams.</p>
 
 <h2>Pass-through costs: stock, fonts and printing</h2>
 <p>Design projects often involve buying things on the client's behalf. Treat each purchase as a pass-through cost with its own line, and decide in your proposal whether you bill at cost or add a small handling fee to cover your time sourcing and managing it.</p>
@@ -763,155 +726,10 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 
 <h2>Usage rights and file handover</h2>
 <p>Clients often assume they own everything once the work is delivered. Your contract decides what they actually receive: full copyright assignment, an exclusive license, or a limited license for named uses. Make the invoice consistent with it by adding a line in the notes such as "On payment in full, client receives full ownership of the final logo files. Unused concepts remain the property of the designer."</p>
-<p>Many designers deliver low-resolution or watermarked previews for approval and release final source files once the invoice is paid. That is common practice and fair to both sides, provided it is stated in your agreement up front. If you need help with the contract side, see our <a href="/blog/freelance-contract-template">freelance contract template</a> overview.</p>
+<p>Many designers deliver low-resolution or watermarked previews for approval and release final source files once the invoice is paid. That is common practice and fair to both sides, provided it is stated in your agreement up front. If you need help with the contract side, see our freelance contract template overview.</p>
 
 <h2>Create your graphic design invoice now</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Creative or Agency template, list your deliverables and extras, deduct your deposit and download a professional graphic design invoice in minutes. You can also browse all <a href="/invoice-templates">invoice templates</a> to find one that matches your brand. For general freelance billing advice, read <a href="/blog/freelancer-invoice-guide">the freelancer's invoice guide</a>.</p>
-`,
-  },
-  {
-    slug: "plumbing-invoice-template",
-    title: "Plumbing Invoice Template: Free Guide for Plumbers (2026)",
-    description:
-      "Free plumbing invoice template guide for plumbers: service call fees, flat-rate vs hourly pricing, parts, permits and emergency rates, plus a worked example.",
-    category: "industry-invoices",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "plumbing-estimate-template",
-      "septic-pumping-invoice-template",
-      "hvac-invoice-template",
-      "electrician-invoice-template",
-      "contractor-invoice-template",
-    ],
-    faqs: [
-      {
-        q: "What should be on a plumbing invoice?",
-        a: "Your business name, plumbing license number where required, contact details, the customer's name and service address, a unique invoice number and date, a description of the problem and work done, itemized labor, parts and fees, tax where it applies, the total, payment terms and any warranty.",
-      },
-      {
-        q: "Do plumbers charge a service call fee?",
-        a: "Many plumbers charge a service call or trip fee to cover travel and diagnosis. Some waive or credit it if the customer goes ahead with the repair. Whatever your policy, tell the customer before the visit and show the fee on its own line.",
-      },
-      {
-        q: "Is flat-rate or hourly pricing better for plumbing?",
-        a: "Flat-rate pricing gives customers a fixed price per task before work starts and is popular for common repairs, while hourly pricing suits diagnostic work and jobs with unknowns. Many plumbers use flat rates for standard jobs and hourly billing for everything else.",
-      },
-      {
-        q: "Do I charge sales tax on plumbing parts?",
-        a: "In many US states, parts and materials are taxable while labor on repairs may be treated differently, but the rules vary widely and can differ between repairs and new construction. Check your state's guidance or ask an accountant.",
-      },
-      {
-        q: "Should I include a warranty on a plumbing invoice?",
-        a: "It is good practice to state your workmanship warranty and note that manufacturer warranties apply to parts. Include the warranty period and any conditions, so the customer has it in writing on the same document as the work performed.",
-      },
-      {
-        q: "How much should a plumber charge per hour?",
-        a: "Rates vary widely by region, license level and whether the call is routine or an emergency, so there is no reliable national figure. To set yours, add up wages, vehicle, insurance, tools, licensing and overhead, divide by the hours you can realistically bill in a year, and add your profit margin. Compare with local competitors and set a higher rate for nights, weekends and holidays.",
-      },
-      {
-        q: "Can a plumber charge for a call-out if nothing was fixed?",
-        a: "Yes, if the customer agreed to a service call or diagnostic fee before the visit. That fee pays for travel and the time spent diagnosing the problem, even if the customer decides not to go ahead or the job needs a specialist. Explain the fee when booking, show it as its own invoice line and describe what you found, so the customer sees what they paid for.",
-      },
-      {
-        q: "Should a plumbing invoice include photos?",
-        a: "It is not required, but photos are very useful. A picture of the failed part, the leak or the finished installation helps homeowners who were not present, landlords approving tenant call-outs and insurers handling water damage claims. Attach them to the email with the PDF invoice or note that photos are available, and keep copies in the job file in case the work is questioned later.",
-      },
-      {
-        q: "What should I write on a plumbing invoice for an insurance claim?",
-        a: "Give a clear, factual account: the date of the call, the cause you found, such as a burst supply line, its location, the work done and the parts used. Keep emergency work to stop the damage separate from permanent repairs, because insurers often assess them differently. Avoid comments about coverage. The homeowner deals with the insurer, but a precise invoice and photos make their claim easier.",
-      },
-      {
-        q: "Should I bill the tenant or the landlord for a plumbing repair?",
-        a: "Bill whoever booked the job and agreed to pay for it. For rental properties that is usually the landlord or property manager, even if the tenant let you in, unless the tenant arranged and agreed to pay for the work. Confirm the bill-to party before you start, put the service address and unit number on the invoice, and quote the work order number if the manager issued one.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> A plumbing invoice template is a billing layout for plumbers that records the service call fee, a description of the problem and fix, labor time or flat-rate task prices, parts used, permit fees, any emergency surcharge, tax where it applies and the total due. Most residential plumbing invoices are issued and paid on the day of the job, so the template should be quick to complete on site.</p>
-
-<p>This guide explains what to include on a plumbing invoice, how plumbers price service calls and installations, how to handle parts, permits and after-hours work, and walks through a water heater replacement invoice with correct totals. You can create and send one from your phone using our <a href="/invoice-generator">free invoice generator</a> before you leave the driveway.</p>
-
-<h2>What to include on a plumbing invoice template</h2>
-<ul>
-<li><strong>Business details:</strong> company name, logo, phone, email and your plumbing license number where your state or city requires it on paperwork.</li>
-<li><strong>Customer and site:</strong> customer name, billing address and the service address if different (common for landlords).</li>
-<li><strong>Invoice number and date:</strong> plus the job or work order number.</li>
-<li><strong>Problem and diagnosis:</strong> a short description, for example "Water heater leaking from tank base; tank failure confirmed."</li>
-<li><strong>Work performed:</strong> what you did, in plain language.</li>
-<li><strong>Labor:</strong> hours and rate, or flat-rate task prices.</li>
-<li><strong>Parts:</strong> each significant part with quantity and price, and small consumables grouped.</li>
-<li><strong>Fees:</strong> service call, permit, disposal and any emergency surcharge.</li>
-<li><strong>Tax, total and payment:</strong> tax where it applies, total due, payment methods and terms.</li>
-<li><strong>Warranty:</strong> your workmanship warranty and a note on manufacturer warranties.</li>
-</ul>
-
-<h2>How plumbers price their work</h2>
-<table><thead><tr><th>Pricing method</th><th>How it works</th><th>Typical use</th></tr></thead><tbody>
-<tr><td>Service call fee</td><td>Fixed fee to attend and diagnose</td><td>Every visit; sometimes credited against the repair</td></tr>
-<tr><td>Hourly labor</td><td>Rate per hour, often with a minimum and then billed in increments</td><td>Diagnostics, leaks behind walls, older homes with unknowns</td></tr>
-<tr><td>Flat-rate pricing</td><td>Fixed price per task from a price book</td><td>Faucet replacement, toilet rebuild, drain clearing</td></tr>
-<tr><td>Installation quote</td><td>Fixed price for equipment plus install</td><td>Water heaters, repiping, fixture packages</td></tr>
-<tr><td>Emergency or after-hours rate</td><td>Higher rate or surcharge outside normal hours</td><td>Nights, weekends, holidays, burst pipes</td></tr>
-</tbody></table>
-<p>Flat-rate pricing tends to reduce arguments because the customer agrees the price before you start. Hourly billing is fairer when you cannot see the problem yet. Whichever you use, your plumbing invoice should match what you told the customer. Our guide on <a href="/blog/invoice-vs-estimate">invoice vs estimate</a> explains how to move from a quoted price to the final bill.</p>
-
-<h2>Parts, materials and markup</h2>
-<p>Parts are usually the largest variable on a plumbing invoice. List major parts individually (a water heater, a pressure-reducing valve, a toilet) and group fittings, solder, tape and sealant into one consumables line. Most plumbing businesses price parts above their supply-house cost to cover sourcing, stocking, returns and warranty handling. That is normal; just be consistent and make sure it matches what you quoted.</p>
-<p>If a customer supplies their own fixture or part, note "Customer-supplied part: labor only" on the invoice. It makes clear that your workmanship warranty covers the installation but not the product itself, which avoids an awkward call if a cheap faucet cartridge fails a few months later.</p>
-<p>Sales tax on parts and labor varies a lot by state, and rules for repair work can differ from new construction. Show tax as its own line on the right base, and use our <a href="/tools/sales-tax-calculator">sales tax calculator</a> to check the figure. Our guide to <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices in the US</a> explains the general principles.</p>
-
-<h2>Permits, inspections and emergency calls</h2>
-<p>Water heater replacements, gas line work, repiping and sewer line repairs often need a permit. List the permit fee as a separate line so the customer sees it is a pass-through cost, and note the permit number in the description where practical. If an inspection visit is needed, say whether it is included or billed separately.</p>
-<p>For emergency calls, state the after-hours rate or surcharge before you dispatch, then show it clearly: "After-hours labor, Sat 18 Oct 2026, 1.5 hrs at $187.50 (1.5× standard rate)". Customers in an emergency remember what they were told on the phone, and an invoice that matches it gets paid without complaint.</p>
-
-<h2>Worked example: water heater replacement invoice</h2>
-<p>This sample plumbing invoice replaces a failed 50-gallon gas water heater. The 8% tax on parts is an example rate only; your state may tax a different base or rate.</p>
-<table><thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
-<tr><td>Service call and diagnosis</td><td>1</td><td>$89.00</td><td>$89.00</td></tr>
-<tr><td>50-gal gas water heater, 6-yr manufacturer warranty</td><td>1</td><td>$1,150.00</td><td>$1,150.00</td></tr>
-<tr><td>Install kit: flex connectors, gas valve, expansion tank</td><td>1</td><td>$185.00</td><td>$185.00</td></tr>
-<tr><td>Labor: licensed plumber, remove and install</td><td>3.5 hrs</td><td>$125.00</td><td>$437.50</td></tr>
-<tr><td>Old unit removal and disposal</td><td>1</td><td>$75.00</td><td>$75.00</td></tr>
-<tr><td>Plumbing permit fee</td><td>1</td><td>$120.00</td><td>$120.00</td></tr>
-<tr><td colspan="3"><strong>Subtotal</strong></td><td><strong>$2,056.50</strong></td></tr>
-<tr><td colspan="3">Sales tax 8% on parts ($1,335.00)</td><td>$106.80</td></tr>
-<tr><td colspan="3"><strong>Total due on completion</strong></td><td><strong>$2,163.30</strong></td></tr>
-</tbody></table>
-<p>Check the maths: 3.5 × $125 = $437.50; the lines add up to $2,056.50; tax is 8% of $1,150 + $185 = $1,335, which is $106.80; the total is $2,163.30. Add a note such as "1-year workmanship warranty; manufacturer warranty registered to customer" to finish the invoice.</p>
-
-<h2>How to fill in a plumbing invoice on the job</h2>
-<ol>
-<li>Open the generator on your phone and choose a clear layout: the <a href="/invoice-templates/blue">Blue invoice template</a> is easy to read on small screens.</li>
-<li>Your business details are saved in your browser from last time; check them.</li>
-<li>Add the customer and service address, and set the invoice number using your <a href="/blog/invoice-numbering-system">invoice numbering system</a>.</li>
-<li>Describe the problem and the fix in one or two sentences.</li>
-<li>Add the service call, labor, parts, permit and disposal lines.</li>
-<li>Apply tax to the correct base and add your warranty note.</li>
-<li>Download the PDF, email or text it to the customer, and take payment before you leave.</li>
-</ol>
-<p>Our guide on <a href="/blog/how-to-make-an-invoice-on-your-phone">how to make an invoice on your phone</a> has more tips for invoicing from the van.</p>
-
-<h2>Writing job descriptions customers trust</h2>
-<p>The description on a plumbing invoice does more work than most plumbers realize. A homeowner who was not at home during the repair, a <a href="/blog/rent-invoice-template">landlord</a> reviewing a tenant's call-out, or an insurer looking at water damage will all judge the invoice by how clearly it explains what happened. A strong description has three parts:</p>
-<ol>
-<li><strong>What you found:</strong> "Pinhole leak in 3/4 in copper supply line above basement ceiling, approx. 2 ft from water heater."</li>
-<li><strong>What you did:</strong> "Cut out damaged section, replaced with 18 in of new copper and two couplings, pressure tested."</li>
-<li><strong>What you recommend:</strong> "Remaining copper shows corrosion; recommend repiping quote."</li>
-</ol>
-<p>That last point matters. Recording your recommendation on the invoice protects you if the same pipe fails next month and shows the customer you are looking out for them, which is how a one-off service call turns into a larger job. If the customer declines recommended work, note that too, for example "Customer declined replacement of corroded shut-off valve at this time."</p>
-<p>For property managers and landlords, also note the tenant's name or unit number and the time on site. Many management companies cross-check contractor invoices against tenant requests, and missing details are the main reason these invoices sit unpaid.</p>
-
-<h2>Getting paid for plumbing work</h2>
-<ul>
-<li><strong>Collect on completion for homeowners.</strong> Card, payment link or check on the day is standard for residential service work.</li>
-<li><strong>Use net terms for commercial and property management accounts</strong> only once they are approved, and quote their work order number on every invoice.</li>
-<li><strong>Take a deposit on big installs.</strong> For repiping or a tankless upgrade, a deposit covers equipment you order in advance.</li>
-<li><strong>Chase promptly.</strong> If an invoice is unpaid, a polite reminder the day after the due date works better than waiting weeks. See <a href="/blog/how-to-get-paid-faster">how to get paid faster</a>.</li>
-</ul>
-<p>Plumbers who also work on heating systems can compare billing practices in our <a href="/blog/hvac-invoice-template">HVAC invoice template</a> guide, and those working as subcontractors on renovations should read the <a href="/blog/contractor-invoice-template">contractor invoice template</a> guide.</p>
-
-<h2>Create your plumbing invoice now</h2>
-<p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Blue template or browse all <a href="/invoice-templates">invoice templates</a>, add your service call, labor and parts, and download a professional plumbing invoice in minutes.</p>
 `,
   },
   {
@@ -922,14 +740,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "electrical-estimate-template",
-      "ev-charger-installation-invoice-template",
-      "solar-installation-invoice-template",
-      "contractor-invoice-template",
-      "plumbing-invoice-template",
-      "hvac-invoice-template",
-    ],
+    related: ["contractor-invoice-template"],
     faqs: [
       {
         q: "What should an electrician invoice include?",
@@ -1008,7 +819,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 
 <h2>Permits, inspections and code compliance</h2>
 <p>Panel upgrades, new circuits, service changes, EV chargers and generator installs commonly require an electrical permit and inspection. Put the permit fee on its own line and note the permit number in the description. If the utility has to disconnect and reconnect service, list any coordination time or utility fee separately.</p>
-<p>After a passed inspection, add a note such as "Final inspection passed 20 Oct 2026". For commercial clients and landlords, that line is often what releases payment. If you work as a subcontractor for a general contractor, they may also need it for their own progress billing. See our <a href="/blog/construction-invoice-guide">construction invoice guide</a> for how progress billing and retainage work.</p>
+<p>After a passed inspection, add a note such as "Final inspection passed 20 Oct 2026". For commercial clients and landlords, that line is often what releases payment. If you work as a subcontractor for a general contractor, they may also need it for their own progress billing. See our construction invoice guide for how progress billing and retainage work.</p>
 
 <h2>Worked example: 200-amp panel upgrade invoice</h2>
 <p>This sample electrician invoice covers a residential panel upgrade from 100 to 200 amps. The customer paid a $900 deposit to cover materials. Tax is applied to materials only at an example rate of 7%; your state may tax a different base, so check with your <a href="/tools/sales-tax-calculator">sales tax calculator</a> and local rules.</p>
@@ -1056,7 +867,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <p>Our list of <a href="/blog/common-invoice-mistakes">common invoice mistakes</a> covers the general errors that apply to every trade.</p>
 
 <h2>Electrical work alongside other trades</h2>
-<p>Electricians often work next to other trades on renovations, so it helps to know how they bill. If you subcontract to a general contractor, they will pass your invoice into their own. The <a href="/blog/contractor-invoice-template">contractor invoice template</a> guide shows how. If you install controls or circuits for heating and cooling equipment, compare with the <a href="/blog/hvac-invoice-template">HVAC invoice template</a>. Once you have been paid, send a receipt if the customer asks for one; our <a href="/blog/payment-receipt-template">payment receipt template</a> guide explains what it should show.</p>
+<p>Electricians often work next to other trades on renovations, so it helps to know how they bill. If you subcontract to a general contractor, they will pass your invoice into their own. The <a href="/blog/contractor-invoice-template">contractor invoice template</a> guide shows how. If you install controls or circuits for heating and cooling equipment, compare with the HVAC invoice template. Once you have been paid, send a receipt if the customer asks for one; our <a href="/blog/payment-receipt-template">payment receipt template</a> guide explains what it should show.</p>
 
 <h2>Create your electrician invoice now</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, pick the Bold template or browse all <a href="/invoice-templates">invoice templates</a>, add your materials, labor and permit fees, and download a professional electrical invoice as a PDF in minutes.</p>
@@ -1070,16 +881,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
     category: "industry-invoices",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "landscaping-estimate-template",
-      "lawn-care-invoice-template",
-      "fencing-invoice-template",
-      "tree-service-invoice-template",
-      "snow-removal-invoice-template",
-      "recurring-invoices-guide",
-      "cleaning-service-invoice-template",
-      "deposit-invoice",
-    ],
+    related: ["cleaning-service-invoice-template", "deposit-invoice"],
     faqs: [
       {
         q: "What should a landscaping invoice include?",
@@ -1149,7 +951,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <tr><td>Design and installation</td><td>Project quote with materials and labor</td><td>Front bed renovation per quote Q-2026-033</td></tr>
 <tr><td>Hardscaping</td><td>Per square foot or project price</td><td>Paver patio, 240 sq ft</td></tr>
 </tbody></table>
-<p>Per-visit billing is the most transparent, but many landscapers prefer a fixed seasonal contract divided into equal monthly invoices. The client gets predictable bills and you get steady cash flow even in slow weeks. Our <a href="/blog/recurring-invoices-guide">recurring invoices guide</a> shows how to run a monthly cycle without missing anyone.</p>
+<p>Per-visit billing is the most transparent, but many landscapers prefer a fixed seasonal contract divided into equal monthly invoices. The client gets predictable bills and you get steady cash flow even in slow weeks. Our recurring invoices guide shows how to run a monthly cycle without missing anyone.</p>
 
 <h2>Billing materials: mulch, plants, sod and stone</h2>
 <p>Materials are where landscaping invoices most often go wrong. Use the unit you bought in and quoted in, so the client can compare: mulch and topsoil by the cubic yard, gravel and stone by the ton or cubic yard, sod by the square foot or pallet, and plants by container size and count ("3-gallon boxwood × 12"). Include delivery charges as their own line if your supplier charges you for them.</p>
@@ -1209,159 +1011,10 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li><strong>Pause service on unpaid accounts</strong> if your agreement allows it, and follow our advice on handling an <a href="/blog/overdue-invoice">overdue invoice</a>.</li>
 <li><strong>Plan for winter.</strong> If revenue drops off-season, sell snow removal, holiday lighting or prepaid spring contracts so invoicing continues year-round.</li>
 </ul>
-<p>Cleaning companies run a very similar recurring model; compare notes in our <a href="/blog/cleaning-service-invoice-template">cleaning invoice template</a> guide. For broader advice on running billing as a small business, see the <a href="/blog/small-business-invoice-guide">small business invoicing guide</a>.</p>
+<p>Cleaning companies run a very similar recurring model; compare notes in our <a href="/blog/cleaning-service-invoice-template">cleaning invoice template</a> guide. For broader advice on running billing as a small business, see the small business invoicing guide.</p>
 
 <h2>Create your landscaping invoice now</h2>
 <p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Emerald template or browse all <a href="/invoice-templates">invoice templates</a>, add your visits, materials and labor, and download a professional landscaping invoice as a PDF in minutes.</p>
-`,
-  },
-  {
-    slug: "handyman-invoice-template",
-    title: "Handyman Invoice Template: Free Guide, Rates and Example",
-    description:
-      "Free handyman invoice template guide: bill hourly and flat-rate jobs, trip charges, minimums and materials correctly, with a multi-task worked example.",
-    category: "industry-invoices",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "garage-door-repair-invoice-template",
-      "junk-removal-invoice-template",
-      "flooring-invoice-template",
-      "contractor-invoice-template",
-      "itemized-invoice",
-      "how-to-invoice-for-hourly-work",
-    ],
-    faqs: [
-      {
-        q: "What should a handyman invoice include?",
-        a: "Your name or business name, contact details and any license number your state requires, the customer's name and address, a unique invoice number and date, each task with its hours or flat price, materials with receipts where needed, any trip charge, tax where it applies, the total due and how to pay.",
-      },
-      {
-        q: "How do handymen charge for jobs?",
-        a: "Most handymen charge an hourly rate with a minimum, such as one or two hours, or a flat rate per task for common jobs like mounting a TV or hanging a door. Many also add a trip charge and bill materials separately.",
-      },
-      {
-        q: "Should I charge for materials separately as a handyman?",
-        a: "Yes. Listing materials separately from labor makes the invoice easier to understand and lets you apply sales tax correctly where materials are taxable. Keep store receipts in case the customer wants to see them.",
-      },
-      {
-        q: "Do handymen need a license to invoice for work?",
-        a: "You can invoice for work without a special license in many places, but many states and cities require a contractor license for jobs above a certain value or for electrical, plumbing and structural work. Check your local rules before quoting larger jobs.",
-      },
-      {
-        q: "Can I charge a minimum fee for small handyman jobs?",
-        a: "Yes, a minimum charge is common because travel and setup take time even for a five-minute fix. Tell the customer about the minimum when booking and show it clearly on the invoice.",
-      },
-      {
-        q: "How much should a handyman charge per hour?",
-        a: "There is no fixed national rate, so work it out from your costs and local market. Total your yearly expenses, including insurance, vehicle, tools, phone and taxes, add the income you want, and divide by the hours you can realistically bill, which is usually far fewer than the hours you work. Then compare with local handymen and adjust for specialist skills and travel distance.",
-      },
-      {
-        q: "Should a handyman charge for time spent buying materials?",
-        a: "Many do, because shopping and returns take real time. Common approaches are a materials pickup fee, a small markup on materials, or billing shopping time at your hourly rate. Pick one, tell the customer when quoting, and show it on the invoice as its own line, such as 'Materials pickup and return trip'. Avoid charging both a markup and full shopping time without explaining it.",
-      },
-      {
-        q: "Should I give a warranty on handyman work?",
-        a: "Offering a short workmanship guarantee, such as 30 or 90 days, builds trust and is common, but it is your choice unless local law requires one. State the period and what it covers in the invoice notes, and exclude customer-supplied materials and damage from misuse. Manufacturer warranties cover products such as faucets or locks, so tell the customer to keep the receipt.",
-      },
-      {
-        q: "Can I charge more if a quoted handyman job takes longer than expected?",
-        a: "Only if your quote allows for it. A fixed-price quote usually means you absorb extra time unless the scope changed or you found a hidden problem and the customer approved the extra work. For hourly jobs, bill actual time, but warn the customer as soon as it starts running over. Note any approved changes on the invoice with the date they were agreed.",
-      },
-      {
-        q: "Should I invoice before or after finishing a handyman job?",
-        a: "For most single-visit jobs, finish the work, walk the customer through it, then present the invoice and take payment on the spot. For multi-day jobs or ones needing expensive materials, invoice a deposit before you start and the balance on completion. Our free invoice generator works in your phone's browser, so you can create and download the PDF before you leave.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> A handyman invoice template is a simple billing layout for odd jobs and small repairs. It should list each task with either hours worked or a flat price, any trip charge or minimum fee, materials on separate lines, tax where it applies and the total due. Because most handyman jobs are small and done in one visit, the invoice is usually issued and paid on the same day.</p>
-
-<p>Below you will find what to put on a handyman invoice, the common ways handymen price their work, how to bill materials and minimums fairly, and a worked example of a multi-task visit with correct totals. Use our <a href="/invoice-generator">free invoice generator</a> to fill it in on your phone and send a PDF before you pack up your tools.</p>
-
-<h2>What to include on a handyman invoice template</h2>
-<ul>
-<li><strong>Your details:</strong> name or business name, logo, phone and email, and any license or registration number your state requires.</li>
-<li><strong>Customer details:</strong> name and address of the customer, and the job address if different.</li>
-<li><strong>Invoice number and date:</strong> unique and sequential. Our <a href="/tools/invoice-number-generator">invoice number generator</a> creates a simple series such as <code>HM-0137</code>.</li>
-<li><strong>Task list:</strong> each job on its own line, so the customer can see what they paid for.</li>
-<li><strong>Labor:</strong> hours and rate, or a flat price per task.</li>
-<li><strong>Trip charge or minimum:</strong> shown clearly if you use one.</li>
-<li><strong>Materials:</strong> each item or a grouped line, with receipts available.</li>
-<li><strong>Tax and total:</strong> tax only where it applies, then the amount due.</li>
-<li><strong>Payment methods:</strong> card, payment link, bank transfer or check.</li>
-</ul>
-<p>The more itemized the invoice, the fewer questions you get. Our guide to the <a href="/blog/itemized-invoice">itemized invoice</a> explains why separate lines speed up payment.</p>
-
-<h2>How handymen price their work</h2>
-<table><thead><tr><th>Pricing method</th><th>How it works</th><th>Best for</th></tr></thead><tbody>
-<tr><td>Hourly with minimum</td><td>Hourly rate with a one- or two-hour minimum</td><td>Repairs where the time is hard to predict</td></tr>
-<tr><td>Flat rate per task</td><td>Fixed price for a defined job</td><td>TV mounting, furniture assembly, faucet swaps, door hardware</td></tr>
-<tr><td>Half-day or full-day rate</td><td>Fixed price for a block of time</td><td>"Honey-do" lists with many small tasks</td></tr>
-<tr><td>Trip charge</td><td>Fixed fee to cover travel and setup</td><td>Small jobs, or customers outside your normal area</td></tr>
-<tr><td>Project quote</td><td>Fixed price for a larger defined job</td><td>Deck repairs, fence sections, small remodels</td></tr>
-</tbody></table>
-<p>Flat rates reward you for working efficiently and give customers certainty. Hourly billing protects you when a "quick fix" turns out to involve rotten framing behind the drywall. A blend works well for most handymen: flat rates for common tasks, hourly for the unknowns. For tips on presenting time, see <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a>.</p>
-
-<h2>Minimums, trip charges and materials</h2>
-<h3>Minimum charges</h3>
-<p>A one-hour or two-hour minimum is common because travel, setup and cleanup take time regardless of the job size. State it when the customer books, and on the invoice write "Labor, 1-hour minimum" rather than billing 20 minutes and absorbing the rest.</p>
-<h3>Trip charges</h3>
-<p>Some handymen charge a trip fee on every visit; others charge one only outside a set radius or for very small jobs. Either way, show it as its own line.</p>
-<h3>Materials</h3>
-<p>If you pick up materials, list them separately from labor. Many handymen add a small markup to cover the time spent shopping and returning items, or charge a separate "materials pickup" line. Keep store receipts: some customers will want to see them, and they support your own bookkeeping. If the customer supplied the parts, note "Customer-supplied materials" so there is no confusion if something fails later.</p>
-
-<h2>Worked example: multi-task handyman invoice</h2>
-<p>A homeowner booked a half-day visit with several small jobs. Flat rates were quoted for the TV mount and door hardware, and the drywall repair was billed hourly. Tax is applied to materials at an example rate of 7%; your state's treatment may differ, so check with our <a href="/tools/sales-tax-calculator">sales tax calculator</a> and local rules.</p>
-<table><thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
-<tr><td>Trip charge</td><td>1</td><td>$45.00</td><td>$45.00</td></tr>
-<tr><td>Mount 65 in TV on drywall, studs located, cables tidied (flat rate)</td><td>1</td><td>$120.00</td><td>$120.00</td></tr>
-<tr><td>Replace interior door hardware (flat rate per door)</td><td>4</td><td>$25.00</td><td>$100.00</td></tr>
-<tr><td>Drywall patch, sand and paint, hallway</td><td>2.5 hrs</td><td>$70.00</td><td>$175.00</td></tr>
-<tr><td>Materials: interior door levers, satin nickel</td><td>4</td><td>$32.00</td><td>$128.00</td></tr>
-<tr><td>Materials: joint compound, mesh tape, primer, paint sample</td><td>1</td><td>$46.80</td><td>$46.80</td></tr>
-<tr><td colspan="3"><strong>Subtotal</strong></td><td><strong>$614.80</strong></td></tr>
-<tr><td colspan="3">Sales tax 7% on materials ($174.80)</td><td>$12.24</td></tr>
-<tr><td colspan="3"><strong>Total due on completion</strong></td><td><strong>$627.04</strong></td></tr>
-</tbody></table>
-<p>Check the maths: 4 × $25 = $100; 2.5 × $70 = $175; 4 × $32 = $128; the lines add up to $614.80. Materials total $128 + $46.80 = $174.80, and 7% of that is $12.236, rounded to $12.24. The total is $627.04.</p>
-
-<h2>How to create a handyman invoice step by step</h2>
-<ol>
-<li>Open the generator on your phone and choose a clean layout: the <a href="/invoice-templates/minimal">Minimal invoice template</a> reads well on small screens. Our guide on <a href="/blog/how-to-make-an-invoice-on-your-phone">how to make an invoice on your phone</a> has more tips.</li>
-<li>Check your saved business details.</li>
-<li>Enter the customer's name and address.</li>
-<li>Add each task as its own line with hours or a flat price.</li>
-<li>Add materials and any trip charge, then apply tax where it applies.</li>
-<li>Add your payment methods and a thank-you note.</li>
-<li>Download the PDF, send it, and take payment before you leave.</li>
-</ol>
-<p>Once paid, the same document can serve as the customer's record, or you can send a separate receipt. See <a href="/blog/invoice-vs-receipt">invoice vs receipt</a> for the difference.</p>
-
-<h2>Quotes, approvals and scope creep</h2>
-<p>Handyman visits have a habit of growing. You arrive to fix a sticking door and leave having also replaced a toilet flapper, re-caulked the tub and hung three shelves. That is good business, as long as the invoice reflects it and the customer agreed to it.</p>
-<ol>
-<li><strong>Start with a written task list.</strong> A short text or email confirming the jobs and prices before the visit is enough for small work.</li>
-<li><strong>Confirm additions on the spot.</strong> When the customer asks for "one more thing", tell them the price or estimated time before you start, and get a quick yes in writing if you can.</li>
-<li><strong>Flag surprises early.</strong> If a repair turns out to be bigger than expected (water damage behind tiles, rotten subfloor), stop, explain, and agree how to proceed before running up hours.</li>
-<li><strong>Label additions on the invoice.</strong> A line such as "Added on site at customer request: hang 3 floating shelves" removes any doubt later.</li>
-</ol>
-<p>For anything beyond a single visit, give a written estimate first. It sets expectations, and it means the final invoice is a confirmation rather than a surprise.</p>
-
-<h2>Know where handyman work ends</h2>
-<p>Many states and cities limit what you can do without a contractor license, often by job value, and almost always for electrical, plumbing, gas and structural work. The thresholds and rules vary, so check with your state licensing board before quoting larger jobs. When a job is beyond your scope, refer it to a licensed tradesperson; our <a href="/blog/electrician-invoice-template">electrician invoice template</a> and <a href="/blog/contractor-invoice-template">contractor invoice template</a> guides show how those businesses bill.</p>
-<p>Staying within your scope also protects your invoice. A customer who discovers that unlicensed work needs redoing is unlikely to pay for it, and your insurance may not cover it.</p>
-
-<h2>Handyman invoicing mistakes to avoid</h2>
-<ul>
-<li><strong>One line for the whole visit.</strong> "Odd jobs: $627" invites a haggle. List every task.</li>
-<li><strong>Not mentioning the minimum or trip charge up front.</strong> Surprise fees are the top cause of handyman disputes.</li>
-<li><strong>Losing material receipts.</strong> You need them for the customer and for your own tax deductions.</li>
-<li><strong>Waiting to invoice.</strong> Send it before you leave, while the work is fresh and the customer is happy.</li>
-<li><strong>Reusing invoice numbers.</strong> Keep one continuous series. Our list of <a href="/blog/common-invoice-mistakes">common invoice mistakes</a> explains why.</li>
-</ul>
-
-<h2>Create your handyman invoice now</h2>
-<p>Open the <a href="/invoice-generator">free invoice generator</a>, choose the Minimal template or browse all <a href="/invoice-templates">invoice templates</a>, list your tasks, materials and trip charge, and download a professional handyman invoice in minutes.</p>
 `,
   },
 ];

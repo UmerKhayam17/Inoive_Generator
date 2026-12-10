@@ -1,232 +1,38 @@
 import { INDUSTRY_POSTS_A } from "./posts/industry-a";
 import { INDUSTRY_POSTS_B } from "./posts/industry-b";
-import { HOW_TO_POSTS_A } from "./posts/how-to-a";
 import { HOW_TO_POSTS_B } from "./posts/how-to-b";
 import { FREELANCING_POSTS } from "./posts/freelancing";
 import { PAYMENTS_POSTS } from "./posts/payments";
 import { TAX_POSTS } from "./posts/tax";
 import { COMPARISON_FINANCE_POSTS } from "./posts/comparisons-finance";
-import { EINVOICING_POSTS } from "./posts/e-invoicing";
 import { FORMAT_TEMPLATE_POSTS } from "./posts/formats-templates";
 import { PLATFORM_SOFTWARE_POSTS } from "./posts/platforms-software";
 import { INDUSTRY_POSTS_C } from "./posts/industry-c";
 import { FINANCE_ADVANCED_POSTS } from "./posts/finance-advanced";
-import { TAX_US_UK_2026_POSTS } from "./posts/tax-us-uk-2026";
-import { TAX_ASIA_2026_POSTS } from "./posts/tax-asia-2026";
 import { EINVOICING_2027_POSTS } from "./posts/e-invoicing-2027";
 import { PAYMENTS_2026_POSTS } from "./posts/payments-2026";
-import { FREELANCING_2026_POSTS } from "./posts/freelancing-2026";
-import { FINANCE_2026_POSTS } from "./posts/finance-2026";
 import { BASICS_2026_POSTS } from "./posts/basics-2026";
-import { GUIDES_2026_POSTS } from "./posts/guides-2026";
 import { DESIGN_INDUSTRY_2026_POSTS } from "./posts/design-industry-2026";
 import { AP_AUTOMATION_2026_POSTS } from "./posts/ap-automation-2026";
-import { FINANCE_TRENDS_2027_POSTS } from "./posts/finance-trends-2027";
 import { TAX_COMPLIANCE_2026_POSTS } from "./posts/tax-compliance-2026";
 import { INDUSTRY_POSTS_D } from "./posts/industry-d";
 import { FINANCE_METRICS_2026_POSTS } from "./posts/finance-metrics-2026";
 import { RECEIVABLES_2026_POSTS } from "./posts/receivables-2026";
-import { PROCUREMENT_TRADE_2026_POSTS } from "./posts/procurement-trade-2026";
-import { INDUSTRY_POSTS_E } from "./posts/industry-e";
 import { FREELANCE_CREATIVE_2026_POSTS } from "./posts/freelance-creative-2026";
-import { TAX_COUNTRIES_2026_POSTS } from "./posts/tax-countries-2026";
 import { TEMPLATES_2026_POSTS } from "./posts/templates-2026";
 import { BASICS_COMPARISONS_2026_POSTS } from "./posts/basics-comparisons-2026";
-import { SMALL_BUSINESS_FINANCE_2026_POSTS } from "./posts/small-business-finance-2026";
-import { PAYMENTS_GUIDES_2026_POSTS } from "./posts/payments-guides-2026";
-import { TAX_US_UK_2026_B_POSTS } from "./posts/tax-us-uk-2026-b";
-import { TAX_ASIA_ME_2026_POSTS } from "./posts/tax-asia-me-2026";
-import { FREELANCING_GROWTH_2026_POSTS } from "./posts/freelancing-growth-2026";
-import { INDUSTRY_POSTS_F } from "./posts/industry-f";
 import { TEMPLATES_BASICS_2026_B_POSTS } from "./posts/templates-basics-2026-b";
-import { COMPARISONS_2026_B_POSTS } from "./posts/comparisons-2026-b";
-import { COMPARISONS_2026_C_POSTS } from "./posts/comparisons-2026-c";
-import { ACCOUNTING_BASICS_2026_POSTS } from "./posts/accounting-basics-2026";
-import { BUSINESS_GROWTH_2026_POSTS } from "./posts/business-growth-2026";
-import { TAX_FILING_2026_POSTS } from "./posts/tax-filing-2026";
-import { TAX_PK_IN_2026_POSTS } from "./posts/tax-pk-in-2026";
-import { PAYMENTS_FREELANCE_2026_B_POSTS } from "./posts/payments-freelance-2026-b";
-import { INDUSTRY_POSTS_G } from "./posts/industry-g";
-import { AI_FINANCE_2026_POSTS } from "./posts/ai-finance-2026";
-import { AI_GUIDES_2026_POSTS } from "./posts/ai-guides-2026";
-import { AI_PAYMENTS_TAX_2026_POSTS } from "./posts/ai-payments-tax-2026";
-import { AI_FREELANCE_2026_POSTS } from "./posts/ai-freelance-2026";
-import { US_TAX_2026_B_POSTS } from "./posts/us-tax-2026-b";
-import { TRADE_TARIFFS_2026_POSTS } from "./posts/trade-tariffs-2026";
-import { UK_2026_B_POSTS } from "./posts/uk-2026-b";
-import { TAX_GLOBAL_2026_B_POSTS } from "./posts/tax-global-2026-b";
-import { PAYMENTS_2026_C_POSTS } from "./posts/payments-2026-c";
-import { PAYMENTS_2026_D_POSTS } from "./posts/payments-2026-d";
-import { FINANCE_METRICS_2026_B_POSTS } from "./posts/finance-metrics-2026-b";
-import { COMPARISONS_2026_D_POSTS } from "./posts/comparisons-2026-d";
-import { FREELANCE_TEMPLATES_2026_C_POSTS } from "./posts/freelance-templates-2026-c";
-import { INDUSTRY_POSTS_H } from "./posts/industry-h";
-import { US_TAX_2026_C_POSTS } from "./posts/us-tax-2026-c";
-import { UK_EU_TAX_2026_C_POSTS } from "./posts/uk-eu-tax-2026-c";
-import { TAX_GCC_ASIA_2026_POSTS } from "./posts/tax-gcc-asia-2026";
-import { TAX_PK_IN_2026_B_POSTS } from "./posts/tax-pk-in-2026-b";
-import { BASICS_2026_C_POSTS } from "./posts/basics-2026-c";
-import { PAYMENTS_2026_E_POSTS } from "./posts/payments-2026-e";
-import { BUSINESS_FINANCE_2026_C_POSTS } from "./posts/business-finance-2026-c";
-import { ACCOUNTING_GUIDES_2026_B_POSTS } from "./posts/accounting-guides-2026-b";
-import { FREELANCING_2026_D_POSTS } from "./posts/freelancing-2026-d";
-import { INDUSTRY_POSTS_I } from "./posts/industry-i";
-import { INDUSTRY_POSTS_J } from "./posts/industry-j";
-import { INDUSTRY_POSTS_K } from "./posts/industry-k";
-import { INDUSTRY_POSTS_L } from "./posts/industry-l";
-import { INDUSTRY_POSTS_M } from "./posts/industry-m";
-import { PRICING_GUIDES_2026_POSTS } from "./posts/pricing-guides-2026";
-import { PRICING_GUIDES_2026_B_POSTS } from "./posts/pricing-guides-2026-b";
-import { START_BUSINESS_2026_POSTS } from "./posts/start-business-2026";
-import { START_BUSINESS_2026_B_POSTS } from "./posts/start-business-2026-b";
-import { US_TAX_2026_D_POSTS } from "./posts/us-tax-2026-d";
 import { US_TAX_2026_E_POSTS } from "./posts/us-tax-2026-e";
-import { UK_TAX_2026_D_POSTS } from "./posts/uk-tax-2026-d";
-import { PK_TAX_2026_C_POSTS } from "./posts/pk-tax-2026-c";
-import { INDIA_GST_2026_POSTS } from "./posts/india-gst-2026";
-import { UAE_GLOBAL_TAX_2026_POSTS } from "./posts/uae-global-tax-2026";
-import { EINVOICING_2027_B_POSTS } from "./posts/e-invoicing-2027-b";
 import { PAYMENTS_2026_F_POSTS } from "./posts/payments-2026-f";
-import { PAYMENTS_2026_G_POSTS } from "./posts/payments-2026-g";
-import { ACCOUNTING_BASICS_2026_C_POSTS } from "./posts/accounting-basics-2026-c";
-import { COMPARISONS_2026_E_POSTS } from "./posts/comparisons-2026-e";
-import { COLLECTIONS_LEGAL_2026_POSTS } from "./posts/collections-legal-2026";
-import { INDUSTRY_POSTS_N } from "./posts/industry-n";
-import { INDUSTRY_POSTS_O } from "./posts/industry-o";
-import { INDUSTRY_POSTS_P } from "./posts/industry-p";
-import { PRICING_GUIDES_2026_C_POSTS } from "./posts/pricing-guides-2026-c";
-import { PRICING_GUIDES_2026_D_POSTS } from "./posts/pricing-guides-2026-d";
-import { START_BUSINESS_2026_C_POSTS } from "./posts/start-business-2026-c";
-import { START_BUSINESS_2026_D_POSTS } from "./posts/start-business-2026-d";
-import { FREELANCING_2026_E_POSTS } from "./posts/freelancing-2026-e";
-import { US_LLC_2026_POSTS } from "./posts/us-llc-2026";
-import { BUSINESS_FINANCE_2026_D_POSTS } from "./posts/business-finance-2026-d";
-import { ACCOUNTING_2026_D_POSTS } from "./posts/accounting-2026-d";
-import { ACCOUNTING_2026_E_POSTS } from "./posts/accounting-2026-e";
 import { INVOICING_BASICS_2026_D_POSTS } from "./posts/invoicing-basics-2026-d";
-import { EINVOICING_2027_C_POSTS } from "./posts/e-invoicing-2027-c";
-import { PAYMENTS_2026_H_POSTS } from "./posts/payments-2026-h";
-import { PAYMENTS_2026_I_POSTS } from "./posts/payments-2026-i";
-import { UK_BUSINESS_2026_POSTS } from "./posts/uk-business-2026";
-import { UK_BUSINESS_2026_B_POSTS } from "./posts/uk-business-2026-b";
-import { PK_IN_2026_C_POSTS } from "./posts/pk-in-2026-c";
-import { IN_GCC_2026_POSTS } from "./posts/in-gcc-2026";
-import { INDUSTRY_POSTS_Q } from "./posts/industry-q";
-import { INDUSTRY_POSTS_R } from "./posts/industry-r";
-import { INDUSTRY_POSTS_S } from "./posts/industry-s";
-import { INDUSTRY_POSTS_T } from "./posts/industry-t";
-import { INDUSTRY_POSTS_U } from "./posts/industry-u";
-import { INDUSTRY_POSTS_V } from "./posts/industry-v";
 import { INVOICING_BASICS_2026_E_POSTS } from "./posts/invoicing-basics-2026-e";
 import { INVOICING_BASICS_2026_F_POSTS } from "./posts/invoicing-basics-2026-f";
 import { INVOICING_BASICS_2026_G_POSTS } from "./posts/invoicing-basics-2026-g";
-import { GUIDES_2026_C_POSTS } from "./posts/guides-2026-c";
-import { GUIDES_2026_D_POSTS } from "./posts/guides-2026-d";
-import { COMPARISONS_2026_F_POSTS } from "./posts/comparisons-2026-f";
-import { COMPARISONS_2026_G_POSTS } from "./posts/comparisons-2026-g";
-import { COMPARISONS_2026_H_POSTS } from "./posts/comparisons-2026-h";
-import { PAYMENTS_2026_J_POSTS } from "./posts/payments-2026-j";
-import { PAYMENTS_2026_K_POSTS } from "./posts/payments-2026-k";
-import { PAYMENTS_2026_L_POSTS } from "./posts/payments-2026-l";
-import { US_TAX_2026_F_POSTS } from "./posts/us-tax-2026-f";
-import { US_TAX_2026_G_POSTS } from "./posts/us-tax-2026-g";
-import { UK_EU_TAX_2026_D_POSTS } from "./posts/uk-eu-tax-2026-d";
-import { TAX_GLOBAL_2026_C_POSTS } from "./posts/tax-global-2026-c";
-import { BUSINESS_FINANCE_2026_E_POSTS } from "./posts/business-finance-2026-e";
-import { BUSINESS_FINANCE_2026_F_POSTS } from "./posts/business-finance-2026-f";
-import { START_BUSINESS_2026_E_POSTS } from "./posts/start-business-2026-e";
-import { START_BUSINESS_2026_F_POSTS } from "./posts/start-business-2026-f";
 import { TEMPLATES_2026_C_POSTS } from "./posts/templates-2026-c";
-import { TEMPLATES_2026_D_POSTS } from "./posts/templates-2026-d";
-import { FREELANCING_2026_F_POSTS } from "./posts/freelancing-2026-f";
-import { PRICING_GUIDES_2026_E_POSTS } from "./posts/pricing-guides-2026-e";
-import { PRICING_GUIDES_2026_F_POSTS } from "./posts/pricing-guides-2026-f";
-import { INDUSTRY_POSTS_W } from "./posts/industry-w";
-import { INDUSTRY_POSTS_X } from "./posts/industry-x";
-import { INDUSTRY_POSTS_Y } from "./posts/industry-y";
-import { INDUSTRY_POSTS_Z } from "./posts/industry-z";
-import { INDUSTRY_POSTS_AA } from "./posts/industry-aa";
-import { INDUSTRY_POSTS_AB } from "./posts/industry-ab";
-import { INDUSTRY_POSTS_AC } from "./posts/industry-ac";
-import { INDUSTRY_POSTS_AD } from "./posts/industry-ad";
-import { INVOICING_BASICS_2026_H_POSTS } from "./posts/invoicing-basics-2026-h";
-import { GUIDES_2026_E_POSTS } from "./posts/guides-2026-e";
-import { COMPARISONS_2026_I_POSTS } from "./posts/comparisons-2026-i";
-import { START_BUSINESS_2026_G_POSTS } from "./posts/start-business-2026-g";
-import { START_BUSINESS_2026_H_POSTS } from "./posts/start-business-2026-h";
-import { US_TAX_2026_H_POSTS } from "./posts/us-tax-2026-h";
-import { BUSINESS_FINANCE_2026_G_POSTS } from "./posts/business-finance-2026-g";
-import { PAYMENTS_2026_M_POSTS } from "./posts/payments-2026-m";
-import { TAX_LIMITS_2027_POSTS } from "./posts/tax-limits-2027";
-import { PAYROLL_HR_2026_POSTS } from "./posts/payroll-hr-2026";
-import { YEAR_END_2026_POSTS } from "./posts/year-end-2026";
-import { US_TAX_FORMS_2026_POSTS } from "./posts/us-tax-forms-2026";
-import { US_TAX_FORMS_2026_B_POSTS } from "./posts/us-tax-forms-2026-b";
-import { STATE_BUSINESS_TAX_2026_POSTS } from "./posts/state-business-tax-2026";
-import { ENTITY_SETUP_2026_POSTS } from "./posts/entity-setup-2026";
-import { GIG_TAXES_2026_POSTS } from "./posts/gig-taxes-2026";
-import { CREATOR_INCOME_2026_POSTS } from "./posts/creator-income-2026";
-import { HR_DOCUMENTS_2026_POSTS } from "./posts/hr-documents-2026";
-import { BUSINESS_NAMING_2026_POSTS } from "./posts/business-naming-2026";
-import { GOVERNMENT_CONTRACTING_2026_POSTS } from "./posts/government-contracting-2026";
-import { BUSINESS_AGREEMENTS_2026_POSTS } from "./posts/business-agreements-2026";
-import { BUSINESS_PLANNING_2026_POSTS } from "./posts/business-planning-2026";
-import { START_BUSINESS_2026_I_POSTS } from "./posts/start-business-2026-i";
-import { LOCAL_MARKETING_2026_POSTS } from "./posts/local-marketing-2026";
-import { MARKETING_GROWTH_2026_POSTS } from "./posts/marketing-growth-2026";
-import { SALES_METRICS_2026_POSTS } from "./posts/sales-metrics-2026";
-import { PRICING_PROFIT_2026_POSTS } from "./posts/pricing-profit-2026";
-import { FREELANCE_PRODUCTIVITY_2026_POSTS } from "./posts/freelance-productivity-2026";
-import { INTL_FREELANCERS_2026_POSTS } from "./posts/intl-freelancers-2026";
-import { INTL_TAX_2026_POSTS } from "./posts/intl-tax-2026";
-import { US_TAX_FORMS_2026_C_POSTS } from "./posts/us-tax-forms-2026-c";
-import { US_TAX_FORMS_2026_D_POSTS } from "./posts/us-tax-forms-2026-d";
-import { TAX_STRATEGIES_2026_POSTS } from "./posts/tax-strategies-2026";
-import { TAX_CHANGES_2026_POSTS } from "./posts/tax-changes-2026";
-import { PAYMENTS_2026_N_POSTS } from "./posts/payments-2026-n";
-import { BANKING_CARDS_2026_POSTS } from "./posts/banking-cards-2026";
-import { COST_ACCOUNTING_2026_POSTS } from "./posts/cost-accounting-2026";
-import { FINANCIAL_STATEMENTS_2026_POSTS } from "./posts/financial-statements-2026";
-import { FRAUD_LEGAL_2026_POSTS } from "./posts/fraud-legal-2026";
-import { CONTRACTS_IP_2026_POSTS } from "./posts/contracts-ip-2026";
-import { MARKETING_2026_C_POSTS } from "./posts/marketing-2026-c";
-import { MARKETING_2026_D_POSTS } from "./posts/marketing-2026-d";
-import { MARKETING_TOOLS_2026_POSTS } from "./posts/marketing-tools-2026";
-import { START_BUSINESS_2026_J_POSTS } from "./posts/start-business-2026-j";
-import { START_BUSINESS_2026_K_POSTS } from "./posts/start-business-2026-k";
-import { START_BUSINESS_2026_L_POSTS } from "./posts/start-business-2026-l";
-import { HR_POLICIES_2026_POSTS } from "./posts/hr-policies-2026";
-import { HR_COMPLIANCE_2026_POSTS } from "./posts/hr-compliance-2026";
 import { INVOICE_BASICS_2026_A_POSTS } from "./posts/invoice-basics-2026-a";
-import { INVOICE_BASICS_2026_B_POSTS } from "./posts/invoice-basics-2026-b";
 import { INVOICE_BASICS_2026_C_POSTS } from "./posts/invoice-basics-2026-c";
 import { INVOICE_BASICS_2026_D_POSTS } from "./posts/invoice-basics-2026-d";
-import { INVOICE_FORMATS_2026_A_POSTS } from "./posts/invoice-formats-2026-a";
-import { INVOICE_FORMATS_2026_B_POSTS } from "./posts/invoice-formats-2026-b";
-import { INVOICE_FORMATS_2026_C_POSTS } from "./posts/invoice-formats-2026-c";
 import { RECEIPT_FORMATS_2026_A_POSTS } from "./posts/receipt-formats-2026-a";
-import { RECEIPT_FORMATS_2026_B_POSTS } from "./posts/receipt-formats-2026-b";
-import { RECEIPT_FORMATS_2026_C_POSTS } from "./posts/receipt-formats-2026-c";
-import { SHOP_BILLS_2026_A_POSTS } from "./posts/shop-bills-2026-a";
-import { SHOP_BILLS_2026_B_POSTS } from "./posts/shop-bills-2026-b";
-import { SHOP_BILLS_2026_C_POSTS } from "./posts/shop-bills-2026-c";
-import { SHOP_BILLS_2026_D_POSTS } from "./posts/shop-bills-2026-d";
-import { INDUSTRY_INVOICES_2026_W_POSTS } from "./posts/industry-invoices-2026-w";
-import { INDUSTRY_INVOICES_2026_X_POSTS } from "./posts/industry-invoices-2026-x";
-import { QUOTATIONS_2026_A_POSTS } from "./posts/quotations-2026-a";
-import { QUOTATIONS_2026_B_POSTS } from "./posts/quotations-2026-b";
-import { QUOTATIONS_2026_C_POSTS } from "./posts/quotations-2026-c";
-import { QUOTATIONS_2026_D_POSTS } from "./posts/quotations-2026-d";
-import { QUOTATIONS_2026_E_POSTS } from "./posts/quotations-2026-e";
-import { QUOTATIONS_2026_F_POSTS } from "./posts/quotations-2026-f";
-import { ORDERS_RECORDS_2026_A_POSTS } from "./posts/orders-records-2026-a";
-import { ORDERS_RECORDS_2026_B_POSTS } from "./posts/orders-records-2026-b";
-import { INVOICE_EMAILS_2026_A_POSTS } from "./posts/invoice-emails-2026-a";
-import { INVOICE_EMAILS_2026_B_POSTS } from "./posts/invoice-emails-2026-b";
-import { PAYMENT_TERMS_2026_A_POSTS } from "./posts/payment-terms-2026-a";
-import { PAYMENT_TERMS_2026_B_POSTS } from "./posts/payment-terms-2026-b";
-import { INVOICE_TOOLS_2026_A_POSTS } from "./posts/invoice-tools-2026-a";
-import { INVOICE_TOOLS_2026_B_POSTS } from "./posts/invoice-tools-2026-b";
 
 export interface Post {
   slug: string;
@@ -319,167 +125,6 @@ export type PostDraft = Omit<Post, "readingTime">;
 
 const CORE_POSTS: PostDraft[] = [
   {
-    slug: "how-to-generate-an-invoice",
-    title: "How to Generate an Invoice Online: Free Step-by-Step Guide",
-    description:
-      "Learn how to generate an invoice online for free: compare invoice generators, Word, Excel and accounting software, then create a PDF invoice in minutes.",
-    category: "guides",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "How long does it take to generate an invoice online?",
-        a: "Most people generate a simple invoice in about five minutes once their business details are saved. Your first invoice takes a little longer because you enter your name, address, tax ID and logo from scratch. After that, the main work is adding the client, the line items and the due date, then checking the preview before you download the PDF.",
-      },
-      {
-        q: "Is it safe to enter my business details into an online invoice generator?",
-        a: "It depends on the tool, so check where it stores your data. Our generator builds the PDF in your browser and saves your draft in your browser's local storage on that device, with no account required. That also means clearing your browser data or switching devices removes the draft, so keep a copy of every PDF you send in your own files.",
-      },
-      {
-        q: "Can I generate an invoice in a currency other than my own?",
-        a: "Yes. Choose the currency before you add line items so every amount, tax line and total uses the same one. Show the three-letter code, such as USD, EUR or GBP, because symbols like $ are shared by several currencies. Agree the currency with your client first, and record the exchange rate you used if your accounts are kept in your home currency.",
-      },
-      {
-        q: "What should I do if I find a mistake after sending an invoice?",
-        a: "Don't edit the PDF and resend it under the same number. If the error is minor and the client hasn't processed it, ask whether they can disregard it, then issue a corrected invoice with a new number. If it has already been recorded, issue a credit note that cancels the original and send a new, correct invoice. This keeps a clean audit trail for both sides.",
-      },
-      {
-        q: "Can I generate recurring invoices automatically?",
-        a: "Not with a simple browser-based generator: it creates one invoice at a time and does not schedule or send invoices for you. For a handful of retainer clients, reuse your saved details, update the number, dates and period, and send on the same day each month. If you bill many clients on a schedule, billing or accounting software with recurring invoices is the better fit.",
-      },
-      {
-        q: "Is a PDF invoice from a generator legally valid?",
-        a: "In many countries a PDF invoice is acceptable as long as it contains the details local law requires, such as a unique number, dates, both parties and any tax information. Some countries, however, require certain businesses to issue structured e-invoices through an approved system, for example Saudi Arabia, India for larger GST taxpayers, and an increasing number of EU countries. Check your tax authority's rules.",
-      },
-      {
-        q: "How should I store copies of the invoices I generate?",
-        a: "Save every PDF in one dedicated folder, named with the invoice number and client, and back it up to cloud storage. Keep a simple log of numbers, dates, amounts and payment status alongside it. Retention periods vary by country, often several years, so check what your tax authority expects, for example the IRS in the US or HMRC in the UK.",
-      },
-      {
-        q: "Can clients pay by card directly from a generated invoice?",
-        a: "Only if you add a way to pay. An invoice is a document, so it cannot take payments on its own. If you use a payment provider, create a payment link there and paste it into the notes or payment instructions, next to your bank details. Make sure the link shows the same amount and invoice number so the payment is easy to match.",
-      },
-      {
-        q: "Can I generate an invoice for work I did months ago?",
-        a: "Yes, you can bill for past work, but date the invoice honestly. The issue date should be the day you actually create and send it, while the description or a supply date field shows when the work was done. Backdating the issue date can cause problems with tax records and numbering, and the due date should run from the real issue date.",
-      },
-      {
-        q: "How do I generate an invoice when the client has already paid a deposit?",
-        a: "List the full value of the work as usual, then record the deposit so the invoice shows what is still owed. In our generator, enter the deposit in the amount paid field and the balance due is calculated for you. Mention the deposit invoice number in the notes, for example Deposit received on INV-2026-0040, so the client's finance team can reconcile both documents.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> To generate an invoice, open a free online invoice generator, add your business details and your client's billing details, set a unique invoice number, issue date and due date, list each product or service with its quantity and rate, apply any tax or discount, add payment instructions, and then download the invoice as a PDF and email it to your client. With a good invoice maker, this takes about five minutes and you don't need any accounting software.</p>
-
-<p>This guide covers the four common ways to generate an invoice, which one suits which business, and a step-by-step walkthrough using our <a href="/invoice-generator">free invoice generator</a>. If you want a field-by-field explanation of what an invoice must contain, read our companion guide on <a href="/blog/how-to-create-an-invoice">how to create an invoice</a>.</p>
-
-<h2>What "generating an invoice" actually means</h2>
-<p>Generating an invoice means producing a finished, sendable billing document (usually a PDF) from your business details, your client's details and the work you delivered. The difference between <em>creating</em> an invoice by hand and <em>generating</em> one is automation: a generator calculates line totals, subtotals, tax and the amount due for you, formats the layout, and exports a clean file you can send straight away.</p>
-<p>Whatever tool you use, the output has to work for the person paying it. Accounts payable teams need to see who you are, who you are billing, what you delivered, how much is due, how to pay and by when. If any of those is missing, the invoice gets queried instead of paid. See <a href="/blog/what-is-an-invoice">what is an invoice</a> if you are new to billing.</p>
-
-<h2>4 ways to generate an invoice (compared)</h2>
-<table><thead><tr><th>Method</th><th>Cost</th><th>Speed</th><th>Automatic maths</th><th>Best for</th></tr></thead><tbody>
-<tr><td>Online invoice generator</td><td>Free</td><td>Fast: a few minutes</td><td>Yes</td><td>Freelancers, contractors, small businesses, one-off invoices</td></tr>
-<tr><td>Word or Google Docs template</td><td>Free</td><td>Slow</td><td>No</td><td>Very occasional invoices with simple lines</td></tr>
-<tr><td>Excel or Google Sheets template</td><td>Free</td><td>Medium</td><td>Only if formulas are set up correctly</td><td>People comfortable maintaining spreadsheets</td></tr>
-<tr><td>Accounting or billing software</td><td>Monthly subscription</td><td>Fast after setup</td><td>Yes</td><td>Businesses with high volume, inventory or bookkeeping needs</td></tr>
-</tbody></table>
-
-<h3>1. Online invoice generator</h3>
-<p>An online invoice generator (also called an invoice maker or bill generator) is a web form with a live preview. You type your details, the tool does the calculations, and you download a professional PDF. There is nothing to install, and good generators don't make you sign up or put a watermark on your invoice. For most freelancers and small businesses, this is the fastest way to generate an invoice that looks professional.</p>
-
-<h3>2. Word or Google Docs</h3>
-<p>Word-processor templates look fine, but every number is typed by hand. Totals don't update when you change a quantity, which is one of the most common sources of <a href="/blog/common-invoice-mistakes">invoice mistakes</a>. Always export to PDF before sending. Never send an editable .docx as your invoice of record.</p>
-
-<h3>3. Excel or Google Sheets</h3>
-<p>A spreadsheet can calculate totals, but only if every formula is correct and stays correct as you add rows. Spreadsheets also make invoice numbering easy to break when you copy last month's file. If you go this route, lock the formula cells and keep a separate log of issued numbers. Our <a href="/blog/invoice-numbering-system">invoice numbering guide</a> explains how.</p>
-
-<h3>4. Accounting software</h3>
-<p>Accounting platforms generate invoices from customer records, track payments and send automatic reminders. They make sense once you issue many invoices a month or need bookkeeping, inventory and reporting in one place. For a freelancer sending a handful of invoices, a paid subscription is often more than you need.</p>
-
-<h2>How to generate an invoice online in 8 steps</h2>
-<p>These steps follow the fields in our <a href="/invoice-generator">invoice generator</a>, but they apply to any good invoice tool.</p>
-
-<h3>Step 1: Choose your invoice template</h3>
-<p>Pick a layout that suits the client. <a href="/invoice-templates/corporate">Corporate</a> and <a href="/invoice-templates/classic">Classic</a> work well for enterprise finance teams; <a href="/invoice-templates/modern">Modern</a>, <a href="/invoice-templates/creative">Creative</a> and <a href="/invoice-templates/agency">Agency</a> suit design and marketing work; <a href="/invoice-templates/minimal">Minimal</a> keeps things quiet and clear. You can browse all <a href="/invoice-templates">invoice templates</a> and switch at any time without retyping anything.</p>
-
-<h3>Step 2: Add your business details and logo</h3>
-<p>Enter your legal business name, address, email, phone number and tax ID if you are registered. Upload your logo so the invoice is recognisable in a busy inbox. Use the same details on every invoice so your client's finance team can match you to the right supplier record.</p>
-
-<h3>Step 3: Add your client's billing details</h3>
-<p>Bill the legal entity named in your contract or purchase order, not just the person you work with day to day. Add their billing address, their tax ID where required, and their <a href="/blog/po-number-on-invoice">PO number</a> if they use purchase orders. A missing PO is one of the fastest ways to get an invoice sent back.</p>
-
-<h3>Step 4: Set the invoice number, date and due date</h3>
-<p>Every invoice needs a unique, sequential number. If you don't have a system yet, our <a href="/tools/invoice-number-generator">invoice number generator</a> builds a consistent format for you, such as <code>INV-2026-0042</code>. Then set the issue date and a due date that matches your <a href="/blog/invoice-payment-terms">payment terms</a>, for example "Net 14, due 5 November 2026" rather than "Net 14" on its own.</p>
-
-<h3>Step 5: List your products or services</h3>
-<p>Add one line item for each product or service, with a clear description, quantity and rate. The generator multiplies quantity by rate and adds up the subtotal automatically. Write descriptions your client can approve without asking a question: "Logo design: 3 concepts, 2 revision rounds" beats "Design work". If you bill by the hour, see <a href="/blog/how-to-invoice-for-hourly-work">how to invoice for hourly work</a>.</p>
-
-<h3>Step 6: Add tax, discounts and shipping</h3>
-<p>Choose your currency, then apply any discount, tax rate and shipping charges. Show tax as its own line so the client can reclaim it where they are entitled to. If you are not sure what rate applies, our <a href="/tools/sales-tax-calculator">sales tax calculator</a> helps you check the numbers, and our <a href="/blog/vat-invoice-guide">VAT</a>, <a href="/blog/gst-invoice-guide">GST</a> and <a href="/blog/tax-invoice-guide">tax invoice</a> guides cover the required fields. If you are not registered for tax, don't charge it.</p>
-
-<h3>Step 7: Add payment terms, notes and a signature</h3>
-<p>Put your bank details or payment link on the invoice itself, along with accepted payment methods and any late-payment terms you agreed in your contract. A short thank-you note and an optional signature make the invoice feel personal. You can also add a watermark such as "PAID" or "DRAFT" when you need to.</p>
-
-<h3>Step 8: Download the PDF and send it</h3>
-<p>Check the live preview one last time, then download your invoice as a PDF. Name the file clearly (for example <code>Invoice-INV-2026-0042-ClientName.pdf</code>) and email it to the client's accounts payable address with the invoice number and due date in the subject line. Our guide on <a href="/blog/how-to-send-an-invoice">how to send an invoice</a> includes ready-to-use email templates.</p>
-
-<h2>Generate a country-specific invoice</h2>
-<p>Tax ID labels, currencies and required fields vary by country. Our country presets fill in the right defaults so your invoice matches local expectations:</p>
-<ul>
-<li><a href="/invoice-generator/usa">USA invoice generator</a>: USD, EIN and US sales tax.</li>
-<li><a href="/invoice-generator/uk">UK invoice generator</a>: GBP and VAT registration number (see <a href="/blog/sole-trader-invoice-uk">invoicing as a UK sole trader</a>).</li>
-<li><a href="/invoice-generator/uae">UAE invoice generator</a>: AED and TRN (see <a href="/blog/uae-vat-invoice-requirements">UAE VAT invoice requirements</a>).</li>
-<li><a href="/invoice-generator/pakistan">Pakistan invoice generator</a>: PKR, NTN and STRN (see <a href="/blog/sales-tax-invoice-pakistan">sales tax invoices in Pakistan</a>).</li>
-</ul>
-<p>Billing a client abroad? Read <a href="/blog/invoice-international-clients">how to invoice international clients</a> for currency and payment tips.</p>
-
-<h2>How to generate invoices faster every month</h2>
-<ul>
-<li><strong>Reuse your saved draft.</strong> Our generator saves your draft in your browser, so your business details are already filled in next time you open it on the same device.</li>
-<li><strong>Keep one numbering series.</strong> Never restart or reuse numbers. Gaps and duplicates cause problems in audits.</li>
-<li><strong>Set up recurring billing habits.</strong> For retainers and subscriptions, invoice on the same day each period. Our <a href="/blog/recurring-invoices-guide">recurring invoices guide</a> explains how.</li>
-<li><strong>Invoice as soon as work is approved.</strong> Every day you wait to invoice is a day added to when you get paid. More tactics are in <a href="/blog/how-to-get-paid-faster">how to get paid faster</a>.</li>
-<li><strong>Follow up on time.</strong> Have <a href="/blog/payment-reminder-emails">payment reminder emails</a> ready before the due date arrives.</li>
-</ul>
-
-<h2>Checklist before you generate the final PDF</h2>
-<ul>
-<li>Your business name, address and tax ID are correct.</li>
-<li>The client's legal name and billing address match the contract or PO.</li>
-<li>The invoice number is unique and follows your sequence.</li>
-<li>The due date is a real calendar date.</li>
-<li>Every line item has a clear description, quantity and rate.</li>
-<li>Tax, discount and shipping lines are correct, and the total adds up.</li>
-<li>Bank details or a payment link are on the invoice itself.</li>
-<li>The PDF reads clearly on a phone and in black-and-white print. See our <a href="/blog/invoice-pdf-print-checklist">invoice PDF print checklist</a>.</li>
-</ul>
-
-<h2>Frequently asked questions</h2>
-
-<h3>Can I generate an invoice for free?</h3>
-<p>Yes. Our <a href="/invoice-generator">invoice generator</a> is free to use, with no sign-up and no watermark unless you add one yourself. You can generate and download as many PDF invoices as you need.</p>
-
-<h3>How do I generate an invoice without accounting software?</h3>
-<p>Use an online invoice generator. Fill in your details, your client's details and your line items, then download the PDF. You get automatic calculations and a professional layout without paying for or learning accounting software.</p>
-
-<h3>Can I generate an invoice on my phone?</h3>
-<p>Yes. A browser-based invoice maker works on mobile, so you can generate and send an invoice from your phone right after finishing a job. Check the preview before downloading so long names and totals display correctly.</p>
-
-<h3>What is the best format to send an invoice in?</h3>
-<p>PDF. It looks the same on every device, can't be edited by accident, and is what most accounts payable teams expect. Avoid sending Word or Excel files as your final invoice.</p>
-
-<h3>Do I need to be a registered business to generate an invoice?</h3>
-<p>In many countries, freelancers and sole traders can issue invoices under their own name. You may need to show tax registration numbers and charge tax only once you are registered. Rules vary, so check with your local tax authority or an accountant.</p>
-
-<h3>What is the difference between an invoice, an estimate and a receipt?</h3>
-<p>An estimate or quote prices work before it starts, an invoice requests payment once it's done, and a receipt confirms payment was received. See <a href="/blog/invoice-vs-estimate">invoice vs estimate</a> and <a href="/blog/invoice-vs-receipt">invoice vs receipt</a> for details.</p>
-
-<h2>Generate your invoice now</h2>
-<p>You now know how to generate an invoice that is accurate, professional and quick to approve. Open the <a href="/invoice-generator">free invoice generator</a>, pick a template, fill in your details and download your PDF invoice in minutes.</p>
-`,
-  },
-  {
     slug: "sales-tax-invoice-pakistan",
     title: "Sales Tax Invoice in Pakistan: Required Fields, NTN, STRN and a Sample Layout",
     description:
@@ -487,11 +132,7 @@ const CORE_POSTS: PostDraft[] = [
     category: "tax-compliance",
     date: "2026-10-08",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "pra-sales-tax-on-services",
-      "withholding-tax-rates-pakistan",
-      "strn-registration-pakistan",
-    ],
+    related: [],
     jurisdiction: "Pakistan",
     faqs: [
       {
@@ -586,7 +227,7 @@ const CORE_POSTS: PostDraft[] = [
 <h2>Freelancers exporting services</h2>
 <p>Pakistani freelancers who invoice foreign clients are usually exporting services. These invoices are typically issued in USD or another foreign currency and normally do not include Pakistani sales tax, but the treatment depends on the service and your registration. Show your NTN, state the currency clearly, and keep proof of the foreign remittance. Our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a> covers the practical side.</p>
 
-<p>If you are a sales-tax registered business, check whether FBR's digital invoicing rules apply to you as well. Our guide to <a href="/blog/fbr-e-invoicing-pakistan">FBR e-invoicing in Pakistan</a> explains who must integrate.</p>
+<p>If you are a sales-tax registered business, check whether FBR's digital invoicing rules apply to you as well. Our guide to FBR e-invoicing in Pakistan explains who must integrate.</p>
 
 <h2>Create a PKR invoice</h2>
 <p>Our <a href="/invoice-generator/pakistan">Pakistan invoice generator</a> is preset with PKR, NTN and STRN fields so both parties' registration numbers appear on the PDF. Adjust the tax rate to match your supply, and confirm requirements with your tax adviser before relying on any template for compliance.</p>
@@ -600,7 +241,7 @@ const CORE_POSTS: PostDraft[] = [
     category: "tax-compliance",
     date: "2026-10-07",
     author: "Invoice Creator Editorial Team",
-    related: ["uae-vat-registration", "uae-vat-changes-2026", "trn-number-uae"],
+    related: [],
     jurisdiction: "United Arab Emirates",
     faqs: [
       {
@@ -695,7 +336,7 @@ const CORE_POSTS: PostDraft[] = [
 <li>Gaps or duplicates in invoice numbering</li>
 </ul>
 
-<p>The UAE is also moving to mandatory structured e-invoicing. Our guide to <a href="/blog/uae-e-invoicing-2027">UAE e-invoicing in 2027</a> covers the timeline and the accredited service provider requirement.</p>
+<p>The UAE is also moving to mandatory structured e-invoicing. Our guide to UAE e-invoicing in 2027 covers the timeline and the accredited service provider requirement.</p>
 
 <h2>Create a UAE invoice</h2>
 <p>Our <a href="/invoice-generator/uae">UAE invoice generator</a> is preset with AED and a TRN field and calculates 5% VAT automatically; you can change the rate for zero-rated lines. For general background on VAT invoicing in other countries, see our <a href="/blog/vat-invoice-guide">VAT invoice guide</a>.</p>
@@ -709,12 +350,7 @@ const CORE_POSTS: PostDraft[] = [
     category: "tax-compliance",
     date: "2026-10-06",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "how-to-get-utr-number",
-      "ir35-off-payroll-rules",
-      "sole-trader-vs-limited-company",
-      "self-assessment-tax-return-uk",
-    ],
+    related: [],
     jurisdiction: "United Kingdom",
     faqs: [
       {
@@ -826,12 +462,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-10-03",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "time-management-for-freelancers",
-      "carpentry-invoice-template",
-      "security-services-invoice-template",
-      "timesheet-template",
-    ],
+    related: ["timesheet-template"],
     faqs: [
       {
         q: "How do I convert minutes to decimal hours on an invoice?",
@@ -876,7 +507,7 @@ jane@smithdesign.example</p>
     ],
     content: `
 <h2>When hourly billing makes sense</h2>
-<p>Hourly billing suits work where the scope is hard to predict: <a href="/blog/consulting-invoice-template">consulting</a>, support, maintenance, <a href="/blog/legal-invoice-template">legal</a> or bookkeeping work, <a href="/blog/tutoring-invoice-template">tutoring</a> and many trades. It protects you from unlimited scope creep, and clients pay only for time actually spent. The trade-off is that clients need to trust your time records, so the invoice must make your hours easy to understand and verify.</p>
+<p>Hourly billing suits work where the scope is hard to predict: <a href="/blog/consulting-invoice-template">consulting</a>, support, maintenance, legal or bookkeeping work, <a href="/blog/tutoring-invoice-template">tutoring</a> and many trades. It protects you from unlimited scope creep, and clients pay only for time actually spent. The trade-off is that clients need to trust your time records, so the invoice must make your hours easy to understand and verify.</p>
 
 <h2>Step 1: Track time as you work</h2>
 <p>Record time on the day you do it, not from memory at month end. For each entry, note the date, start and end time (or duration), the task, and the project or client. A spreadsheet is enough; a time-tracking app is helpful if you work across many clients.</p>
@@ -919,7 +550,7 @@ jane@smithdesign.example</p>
 <p>Bill expenses as separate lines, ideally with receipts. If you charge for travel time, say whether it is billed at your full rate, a reduced rate, or not at all, and agree this before you travel.</p>
 
 <h2>Caps and estimates</h2>
-<p>Clients often ask for an estimate of hours. If you give one, track progress against it and warn the client before you go over: "We're at 18 of the estimated 20 hours; finishing will take about 6 more." Surprises at invoice time cause most hourly-billing disputes. See <a href="/blog/invoice-vs-estimate">invoice vs estimate</a> for how estimates relate to final invoices.</p>
+<p>Clients often ask for an estimate of hours. If you give one, track progress against it and warn the client before you go over: "We're at 18 of the estimated 20 hours; finishing will take about 6 more." Surprises at invoice time cause most hourly-billing disputes. See invoice vs estimate for how estimates relate to final invoices.</p>
 
 <h2>How often to invoice</h2>
 <p>For ongoing hourly work, invoice weekly, every two weeks or monthly. Shorter cycles mean smaller invoices that are easier to approve, and less money at risk if a client stops paying. Choose one cycle per client and keep to it.</p>
@@ -944,12 +575,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-10-01",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "lut-under-gst",
-      "upi-international-payments",
-      "billing-address-vs-shipping-address",
-      "incoterms-on-invoice",
-    ],
+    related: [],
     faqs: [
       {
         q: "Do I need to register for VAT or sales tax in my client's country?",
@@ -1013,7 +639,7 @@ jane@smithdesign.example</p>
 <ul>
 <li><strong>Exported services to businesses</strong> are often outside the scope of your local VAT or <a href="/blog/zero-rated-vs-exempt-vat">zero-rated</a>, sometimes with the client accounting for tax under a <em>reverse charge</em>.</li>
 <li><strong>Digital services sold to consumers</strong> abroad can create a tax obligation in the customer's country.</li>
-<li><strong>Goods</strong> crossing borders involve customs and import duties, usually paid by the importer, and travel with a <a href="/blog/commercial-invoice-template">commercial invoice for customs</a>.</li>
+<li><strong>Goods</strong> crossing borders involve customs and import duties, usually paid by the importer, and travel with a commercial invoice for customs.</li>
 </ul>
 <p>If a reverse charge applies, your invoice usually needs the client's tax number and a note such as "Reverse charge: customer to account for VAT". Ask an accountant once and build the answer into your template. See our <a href="/blog/vat-invoice-guide">VAT</a> and <a href="/blog/tax-invoice-guide">tax invoice</a> guides for background.</p>
 
@@ -1038,7 +664,7 @@ jane@smithdesign.example</p>
 <h2>7. Language and format</h2>
 <p>English is widely accepted for B2B invoices, but some countries require local-language invoices for tax purposes. If your client asks for a bilingual invoice or specific fields, add them. It's cheaper than a rejected invoice.</p>
 
-<p>For the payment side, compare <a href="/blog/wise-vs-payoneer">Wise vs Payoneer</a>. If you are based in Pakistan, see <a href="/blog/receive-payment-from-abroad-pakistan">how to receive payment from abroad in Pakistan</a>.</p>
+<p>For the payment side, compare Wise vs Payoneer. If you are based in Pakistan, see how to receive payment from abroad in Pakistan.</p>
 
 <h2>Checklist for international invoices</h2>
 <ul>
@@ -1050,316 +676,6 @@ jane@smithdesign.example</p>
 <li>Dates written in words</li>
 </ul>
 <p>Country-specific presets are available for <a href="/invoice-generator/usa">the USA</a>, <a href="/invoice-generator/uk">the UK</a>, <a href="/invoice-generator/uae">the UAE</a> and <a href="/invoice-generator/pakistan">Pakistan</a>.</p>
-`,
-  },
-  {
-    slug: "po-number-on-invoice",
-    title: "What Is a PO Number on an Invoice? (And Why Missing It Delays Payment)",
-    description:
-      "A purchase order number links your invoice to the buyer's approved purchase. Learn what it is, where to put it, and what to do if a client doesn't give you one.",
-    category: "invoicing-basics",
-    date: "2026-09-29",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "Is a PO number legally required on an invoice?",
-        a: "Generally, no. Tax and invoicing laws rarely require a purchase order number, so it is usually a contractual or procedural requirement set by the buyer. In practice, that can be just as important: many larger organizations will not pay an invoice without a valid PO number. If your client uses purchase orders, treat the PO number as mandatory for that client.",
-      },
-      {
-        q: "What does a PO number usually look like?",
-        a: "There is no standard format. PO numbers are generated by the buyer's procurement or accounting system, so they may be purely numeric, include letters, or carry a prefix such as PO- or a department code. Copy the number exactly as it appears on the purchase order, including any leading zeros or prefixes, because a small difference can prevent automatic matching.",
-      },
-      {
-        q: "What is the difference between a purchase order and a quote?",
-        a: "A quote is your offer to the buyer, showing what you will supply and at what price. A purchase order is the buyer's formal acceptance and commitment to buy, usually raised after they approve your quote. When the PO is issued, check that its items, quantities, prices and terms match your quote, and raise any differences before you start work.",
-      },
-      {
-        q: "What is a blanket purchase order?",
-        a: "A blanket purchase order covers repeated purchases over a set period, often with a maximum value, instead of a new PO for every order. You quote the same PO number on each invoice raised against it. Track how much of the blanket PO you have already billed, because invoices that would take the total over its limit or past its end date are often rejected.",
-      },
-      {
-        q: "Can I start work before I receive a PO number?",
-        a: "You can, but it is risky with organizations that use purchase orders. Without a PO, the purchase may not be approved in their system, and your invoice may be held until someone raises one. If the work is urgent, get written confirmation from an authorized person that a PO is coming, and ask for the number before you invoice.",
-      },
-      {
-        q: "What is three-way matching?",
-        a: "Three-way matching is a check accounts payable runs before paying: it compares the purchase order, the goods receipt or delivery record, and your invoice. Quantities, prices and items should agree across all three. If you invoice for more than was received or at a different price, the invoice is held. Two-way matching compares only the PO and the invoice.",
-      },
-      {
-        q: "What happens if I put the wrong PO number on an invoice?",
-        a: "The invoice will usually fail matching and be rejected or put on hold. Contact accounts payable to ask how they want it fixed. Many will ask you to cancel the original with a credit note and issue a new invoice with the correct PO number. Don't edit and resend the same invoice number with different details, as that confuses both sets of records.",
-      },
-      {
-        q: "Do government clients always require a PO number?",
-        a: "Public sector bodies very often use purchase orders and may refuse to pay without one, but requirements vary by country and organization. Many government buyers also require invoices to be submitted through a specific e-invoicing or procurement portal. Ask during onboarding what they need on the invoice and where to send it, and follow their instructions exactly.",
-      },
-      {
-        q: "What is the difference between a supplier number and a PO number?",
-        a: "A supplier or vendor number identifies you in the buyer's system and stays the same across all your orders. A PO number identifies one specific approved purchase. Some buyers ask you to show both on every invoice. Your supplier number is usually assigned when you complete their new supplier setup, so ask for it if you haven't received one.",
-      },
-      {
-        q: "Can I split one PO across several invoices?",
-        a: "Yes, partial invoicing against one PO is common for phased projects or staggered deliveries. Quote the same PO number on each invoice and describe which part of the order it covers, such as Phase 2 of 3. Make sure the combined total of your invoices never exceeds the PO value, and keep a running record of what has been billed.",
-      },
-    ],
-    content: `
-<h2>The short answer</h2>
-<p>A PO (purchase order) number is a reference created by the <em>buyer</em> when they approve a purchase. When you put that number on your invoice, the buyer's accounts-payable team can match your invoice to the approved order and pay it. Without it, many organisations cannot process the invoice at all.</p>
-
-<h2>How purchase orders work</h2>
-<ol>
-<li>The buyer decides to purchase goods or services from you.</li>
-<li>Their procurement system issues a purchase order with a unique PO number, listing what is being bought, quantities, prices and terms.</li>
-<li>You deliver the goods or complete the work.</li>
-<li>You send an invoice quoting the PO number.</li>
-<li>Accounts payable matches the invoice to the PO (and often to a delivery receipt) and approves payment.</li>
-</ol>
-<p>This matching process (often called two-way or three-way matching) is how larger organisations control spending. If your invoice doesn't match the PO, it is held until someone resolves the difference.</p>
-
-<h2>Where to put the PO number</h2>
-<p>Put it near the top of the invoice, close to the invoice number and dates, labelled clearly: "PO number: 4500012345". Many templates have a dedicated field for it. Our <a href="/invoice-generator">invoice generator</a> includes a PO number field that appears in the invoice header and on the PDF.</p>
-<p>If one invoice covers several purchase orders, list the PO number on each line item instead.</p>
-
-<h2>Invoice number vs PO number</h2>
-<table><thead><tr><th></th><th>Invoice number</th><th>PO number</th></tr></thead><tbody>
-<tr><td>Created by</td><td>Seller (you)</td><td>Buyer (your client)</td></tr>
-<tr><td>Created when</td><td>When you bill</td><td>When the purchase is approved</td></tr>
-<tr><td>Purpose</td><td>Identify your invoice</td><td>Identify the buyer's approved order</td></tr>
-<tr><td>Required?</td><td>Always</td><td>Only if the buyer uses purchase orders</td></tr>
-</tbody></table>
-<p>Read more about creating your own numbering scheme in <a href="/blog/invoice-numbering-system">invoice numbering</a>.</p>
-
-<h2>Making your invoice match the PO</h2>
-<ul>
-<li>Use the same item descriptions as the PO wherever possible.</li>
-<li>Bill the same quantities and unit prices. If something changed, ask the client to amend the PO <em>before</em> invoicing.</li>
-<li>Don't invoice more than the PO value. The excess will usually be rejected.</li>
-<li>Bill the legal entity named on the PO, not the person who emailed you.</li>
-<li>Send the invoice to the address the PO specifies, which is often a central accounts-payable inbox.</li>
-</ul>
-
-<h2>What if the client doesn't give you a PO number?</h2>
-<p>Ask at the start of the project: "Will you be issuing a purchase order for this work?" Small businesses and individuals usually don't use POs, and that's fine: leave the field blank. But if a larger organisation hasn't given you one, it often means the purchase hasn't been approved in their system yet. Chasing the PO before you start work is far easier than chasing payment afterwards.</p>
-
-<h2>Common PO problems</h2>
-<ul>
-<li><strong>Expired PO.</strong> Some POs cover a fixed period or amount. For long projects, check that the PO still has funds before invoicing.</li>
-<li><strong>Typos.</strong> One wrong digit means no match. Copy and paste the number rather than retyping it.</li>
-<li><strong>Multiple POs.</strong> Never combine work from different POs into one line.</li>
-</ul>
-<p>Missing references are one of the most frequent reasons invoices are rejected; see <a href="/blog/common-invoice-mistakes">common invoice mistakes</a> for the others.</p>
-`,
-  },
-  {
-    slug: "construction-invoice-guide",
-    title: "Construction & Contractor Invoices: Progress Billing, Retainage and Materials",
-    description:
-      "How contractors and tradespeople should invoice: deposits, progress payments, retainage, materials and labour lines, change orders and final invoices.",
-    category: "guides",
-    date: "2026-09-26",
-    author: "Invoice Creator Editorial Team",
-    related: ["bill-of-quantities-format", "equipment-rental-invoice-template", "architect-invoice-template"],
-    faqs: [
-      {
-        q: "What is an AIA G702 pay application?",
-        a: "The AIA G702 is a standard Application and Certificate for Payment form used on many US commercial construction projects, usually paired with the G703 continuation sheet. Together they show the contract sum, work completed to date, stored materials, retainage and the amount due. If your contract calls for AIA forms, a simple invoice may not be accepted on its own.",
-      },
-      {
-        q: "What is a lien waiver and when do I need one?",
-        a: "In the US, a lien waiver is a document in which a contractor or supplier gives up some or all of their right to file a mechanics lien, usually in exchange for payment. Conditional waivers take effect only once payment clears, while unconditional waivers take effect immediately. Some states require specific statutory forms, so check your state's rules before signing.",
-      },
-      {
-        q: "What is a schedule of values?",
-        a: "A schedule of values breaks the total contract price into line items, such as site work, foundations, framing and electrical, each with its own value. It is agreed at the start of the job and used to calculate progress billing, because each invoice claims the percentage completed on each line. A clear schedule makes progress invoices faster to approve.",
-      },
-      {
-        q: "Can I invoice for materials stored on site but not yet installed?",
-        a: "Sometimes. Many commercial contracts allow you to bill for materials delivered and stored on site, or in an approved off-site location, before installation. The client usually asks for supplier invoices, proof of delivery and insurance. Check your contract before billing, and list stored materials on their own line so they are not confused with completed work.",
-      },
-      {
-        q: "How does the Construction Industry Scheme affect my invoices in the UK?",
-        a: "Under CIS, contractors deduct money from subcontractors' payments and pass it to HMRC: 20% for registered subcontractors, 30% for unregistered ones, or nothing if you hold gross payment status. Deductions apply to labour, not to materials, so show labour and materials separately on your invoice. The contractor should give you a statement showing what was deducted.",
-      },
-      {
-        q: "What is the UK VAT domestic reverse charge for construction?",
-        a: "Since 1 March 2021, many supplies of construction services between VAT and CIS registered businesses use the domestic reverse charge. The subcontractor's invoice shows the VAT rate and amount that would apply but does not add it to the total, and states that the customer must account for the VAT to HMRC. It does not apply to end users, so check HMRC guidance.",
-      },
-      {
-        q: "Is there a limit on how much deposit a contractor can take?",
-        a: "In some places, yes. Several US states limit deposits on home improvement contracts. California, for example, generally caps the down payment at 10% of the contract price or $1,000, whichever is less. Commercial work and other countries often have no fixed cap, so the contract governs. Check your state or local licensing rules before setting deposit terms.",
-      },
-      {
-        q: "What is the difference between retainage and a deposit?",
-        a: "A deposit is money the client pays you before work starts, while retainage is money the client holds back from your progress payments until the job is finished. A deposit improves your cash flow, and retainage delays part of it. Show them differently: deduct the deposit from later invoices as a payment received, and show retainage as a held amount you will invoice for release.",
-      },
-      {
-        q: "How do I invoice a time and materials job compared with a fixed-price job?",
-        a: "On a time and materials job, bill labour hours at the agreed rates plus materials at cost or with an agreed markup, ideally with timesheets and receipts. On a fixed-price job, bill agreed milestones or percentages of the contract value, regardless of hours spent. Some contracts set a not-to-exceed cap on time and materials work, so track costs against it.",
-      },
-      {
-        q: "How long can a client hold retainage?",
-        a: "It depends on the contract and local law. Retainage is usually released at substantial completion or after a defects period, often in two stages. Many US states have prompt payment laws that limit the retainage percentage on some projects or require release within a set time. In the UK, retention terms are mainly set by the contract, so read the release conditions before signing.",
-      },
-    ],
-    content: `
-<h2>Why construction invoicing is different</h2>
-<p>Construction and trade jobs often run for weeks or months, involve large material costs up front, and change as work progresses. A single invoice at the end would leave the contractor financing the whole job. Instead, the industry uses deposits, progress billing and, on larger projects, retainage. Clear invoices protect your cash flow and reduce disputes with clients and main contractors.</p>
-
-<h2>Common invoice types on a job</h2>
-<table><thead><tr><th>Invoice</th><th>When</th><th>Purpose</th></tr></thead><tbody>
-<tr><td>Deposit</td><td>Before work starts</td><td>Secure the booking; fund materials</td></tr>
-<tr><td>Progress invoice</td><td>At milestones or monthly</td><td>Bill for work completed to date</td></tr>
-<tr><td>Change order invoice</td><td>When scope changes</td><td>Bill for agreed extra work</td></tr>
-<tr><td>Final invoice</td><td>At practical completion</td><td>Bill the remaining balance</td></tr>
-<tr><td>Retainage release</td><td>After the retention period</td><td>Collect amounts held back</td></tr>
-</tbody></table>
-
-<h2>Separating labour and materials</h2>
-<p>Show labour and materials as separate lines. Clients understand the job better, tax treatment can differ between them in some places, and it is much easier to justify price changes if material costs rise. For example:</p>
-<ul>
-<li>"Labour: kitchen tiling, 2 tilers × 3 days"</li>
-<li>"Materials: porcelain tiles 24 m², adhesive and grout (receipts attached)"</li>
-<li>"Skip hire: 1 week"</li>
-</ul>
-<p>If you add a markup to materials, be consistent and make sure your contract allows it.</p>
-
-<h2>Progress billing</h2>
-<p>Progress billing means invoicing for the portion of work completed so far. There are two common methods:</p>
-<ul>
-<li><strong>Milestone billing:</strong> a fixed amount when each stage is complete, for example 30% at foundations, 30% at roof, 30% at first fix, 10% at completion.</li>
-<li><strong>Percentage of completion:</strong> each month you bill the percentage of each contract item completed, minus what was billed before.</li>
-</ul>
-<p>Each progress invoice should show the contract value, amount completed to date, amounts previously invoiced, and the amount due now. This "running total" format lets the client check the maths instantly.</p>
-
-<h2>Retainage (retention)</h2>
-<p>On many commercial projects, the client holds back a percentage of each payment (often around 5% to 10%) until the job is finished and any defects are fixed. This is called retainage in the US and retention in the UK. Show it clearly on every progress invoice:</p>
-<table><thead><tr><th>Line</th><th>Amount</th></tr></thead><tbody>
-<tr><td>Work completed this period</td><td>20,000.00</td></tr>
-<tr><td>Less retainage (5%)</td><td>−1,000.00</td></tr>
-<tr><td><strong>Amount due this invoice</strong></td><td><strong>19,000.00</strong></td></tr>
-</tbody></table>
-<p>Keep a running total of retainage held, and invoice for its release when the contract allows. Rules on retention and payment timing vary by country and state, so check the contract and local law.</p>
-
-<h2>Change orders</h2>
-<p>Never start extra work on a verbal request alone. Get a written change order with a description and price, then invoice it as a separate, referenced line: "Change order #3: additional socket outlets ×6, approved 12 Sep". Unapproved extras are the most common source of construction payment disputes.</p>
-
-<h2>What every contractor invoice should include</h2>
-<ul>
-<li>Your business name, address, licence or registration number where applicable</li>
-<li>Client name and the site address (not just the billing address)</li>
-<li>Job or contract reference and PO number if provided (see <a href="/blog/po-number-on-invoice">PO numbers</a>)</li>
-<li>Invoice number, date and due date</li>
-<li>Itemised labour, materials and other costs</li>
-<li>Tax as required in your jurisdiction</li>
-<li>Retainage, previous payments and balance due</li>
-<li>Payment terms and bank details</li>
-</ul>
-
-<p>For trade-specific layouts, see the <a href="/blog/roofing-invoice-template">roofing invoice template</a> and the <a href="/blog/painting-invoice-template">painting invoice template</a>.</p>
-
-<h2>Tips for getting paid on site work</h2>
-<ul>
-<li>Take a deposit before ordering custom materials.</li>
-<li>Invoice the same day each milestone is reached.</li>
-<li>Attach photos of completed work for remote clients.</li>
-<li>Keep signed change orders with each invoice.</li>
-<li>Use <a href="/blog/payment-reminder-emails">reminder templates</a> as soon as a payment is late.</li>
-</ul>
-<p>Our <a href="/invoice-generator">invoice generator</a> handles deposits through the "amount paid" field and supports shipping or other extra charges, so the balance due is always calculated for you. For a structured, formal look, try the <a href="/invoice-templates/corporate">Corporate</a> or <a href="/invoice-templates/classic">Classic</a> templates.</p>
-`,
-  },
-  {
-    slug: "invoice-vs-bill",
-    title: "Invoice vs Bill: Is There a Difference?",
-    description:
-      "Invoice and bill often describe the same document from different sides. Learn when each word is used, how accountants treat them, and how they relate to receipts and statements.",
-    category: "comparisons",
-    date: "2026-09-24",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "Is a bill the same as a receipt?",
-        a: "No. A bill asks for payment, while a receipt confirms that payment has been made. At a restaurant, you get the bill first, pay it, and may then get a receipt. In business, the invoice or bill comes before payment and the receipt follows it. Keep both, because the receipt is your proof that the bill was paid.",
-      },
-      {
-        q: "Is a bill of sale the same as a bill?",
-        a: "No. A bill of sale is a document that transfers ownership of an item, such as a vehicle, boat or equipment, from seller to buyer. It records the transaction and the price but does not request payment like an invoice does. You might issue both: an invoice to request payment, and a bill of sale to record the change of ownership.",
-      },
-      {
-        q: "What is a bill of lading?",
-        a: "A bill of lading is a shipping document issued by a carrier when it receives goods for transport. It acts as a receipt for the goods, sets out the terms of carriage and, in some forms, serves as a document of title. Despite the name, it is not a request for payment. International shipments often need a bill of lading and a commercial invoice.",
-      },
-      {
-        q: "What is the difference between billing and invoicing?",
-        a: "The terms overlap, but invoicing usually means creating and sending invoices, while billing describes the whole process of charging customers, including pricing, issuing invoices or bills, taking payments and following up. A billing system might also handle subscriptions and card payments. For a small business, the core task is the same: send a clear, accurate request for payment.",
-      },
-      {
-        q: "How do I record a bill I receive in my accounts?",
-        a: "Enter it as a bill or supplier invoice in accounts payable, with the supplier, date, amount, tax and due date. That records what you owe and can let you reclaim eligible tax. When you pay, record the payment against that bill so it shows as settled. Keep the original document as your evidence for the expense.",
-      },
-      {
-        q: "Should I pay from a statement or from the invoice?",
-        a: "Pay from the invoices. A statement summarizes every invoice, payment and credit on your account over a period, so it is useful for spotting missing or unpaid items, but it is not usually a request for a new payment. Paying from a statement can lead to paying an invoice twice. Match each payment to an invoice number.",
-      },
-      {
-        q: "Is a utility bill an invoice?",
-        a: "Functionally, yes: a utility bill is a request for payment for services you used, just called a bill in everyday language. Whether it can support a business tax claim depends on what it shows. For VAT, for example, it generally needs the supplier's details and VAT number, and should be addressed to your business. Check your tax authority's rules.",
-      },
-      {
-        q: "What is a debit note and how does it relate to a bill?",
-        a: "A debit note is a document that adjusts an amount owed, typically to increase it. A seller may issue one to charge for something left off the original invoice, and in some countries a buyer issues one to request a reduction, for example for returned goods. It references the original invoice or bill rather than replacing it.",
-      },
-      {
-        q: "Is a bill or invoice legally binding?",
-        a: "On its own, an invoice or bill is usually evidence of a debt rather than the source of it. The obligation to pay generally comes from the agreement between the parties, such as a contract, an accepted quote or the order itself. A clear invoice that matches what was agreed makes the debt much easier to prove if you ever need to recover it.",
-      },
-      {
-        q: "What do Bill To and Ship To mean on an invoice?",
-        a: "Bill To is the customer responsible for paying, usually the legal entity named in the contract or purchase order. Ship To is where the goods are delivered, which can be a warehouse, site or different branch. They are often different for larger companies. Getting the Bill To details right is especially important, because invoices addressed to the wrong entity are often rejected.",
-      },
-    ],
-    content: `
-<h2>The short answer</h2>
-<p>An invoice and a bill are usually the <strong>same document seen from opposite sides</strong>. The seller sends an <em>invoice</em> to request payment. The buyer receives it and records it as a <em>bill</em> to pay. In accounting software, "invoices" are money coming in (accounts receivable) and "bills" are money going out (accounts payable).</p>
-
-<h2>How the words are used in practice</h2>
-<table><thead><tr><th></th><th>Invoice</th><th>Bill</th></tr></thead><tbody>
-<tr><td>Point of view</td><td>Seller's</td><td>Buyer's</td></tr>
-<tr><td>Accounting side</td><td>Accounts receivable</td><td>Accounts payable</td></tr>
-<tr><td>Typical setting</td><td>B2B services and goods on credit</td><td>Utilities, restaurants, consumer services</td></tr>
-<tr><td>Payment timing</td><td>Often on terms (e.g. Net 14)</td><td>Often immediate or by a fixed date</td></tr>
-<tr><td>Level of detail</td><td>Itemised, with tax and references</td><td>Can be brief (e.g. a restaurant bill)</td></tr>
-</tbody></table>
-<p>In everyday speech, "bill" is more common for consumer situations: a phone bill, an electricity bill, the bill at a restaurant. "Invoice" is the standard term between businesses. Both are requests for payment.</p>
-
-<h2>Regional differences</h2>
-<p>Usage varies by country. In some places, "bill" is used for almost any request for payment, including business invoices; in others, "invoice" is preferred in all commercial settings. Tax law usually uses specific terms such as "tax invoice" or "VAT invoice", and those documents have defined content requirements. See our <a href="/blog/tax-invoice-guide">tax invoice guide</a>.</p>
-
-<h2>How they relate to other documents</h2>
-<ul>
-<li><strong>Quote or estimate</strong>: comes before the sale; an offer, not a request for payment. See <a href="/blog/invoice-vs-quotation">invoice vs quotation</a> and <a href="/blog/invoice-vs-estimate">invoice vs estimate</a>.</li>
-<li><strong>Invoice / bill</strong>: requests payment after (or at) the sale.</li>
-<li><strong>Receipt</strong>: confirms payment was made. See <a href="/blog/invoice-vs-receipt">invoice vs receipt</a>.</li>
-<li><strong>Statement</strong>: summarises all invoices and payments on an account over a period.</li>
-<li><strong>Credit note</strong>: reduces an invoice already issued. See our <a href="/blog/credit-note-guide">credit note guide</a>.</li>
-</ul>
-
-<h2>Which word should you use?</h2>
-<p>If you run a business and sell to other businesses, title your document <strong>"Invoice"</strong> (or "Tax Invoice" / "VAT Invoice" where your registration requires it). Accounts-payable teams look for that word, and it signals a formal commercial document with a number, date and payment terms. Using "bill" on a B2B document isn't wrong, but it can look informal.</p>
-<p>If you run a consumer business (a restaurant, salon or repair shop), "bill" is natural at the point of sale, though you may still need to issue a tax-compliant invoice or receipt depending on local rules.</p>
-
-<p>For a ready-to-copy layout for shops and small services, see our <a href="/blog/bill-format">simple bill format</a> guide.</p>
-
-<h2>What both should contain</h2>
-<ul>
-<li>Seller's name and contact details</li>
-<li>Buyer's name (for business transactions)</li>
-<li>A unique number and the date</li>
-<li>What was supplied, with quantities and prices</li>
-<li>Taxes, discounts and the total due</li>
-<li>When and how to pay</li>
-</ul>
-<p>For a full checklist, read <a href="/blog/what-is-an-invoice">what is an invoice</a>, then create one with our <a href="/invoice-generator">free invoice generator</a>.</p>
 `,
   },
   {
@@ -1431,7 +747,7 @@ jane@smithdesign.example</p>
 <h3>5. Use short, specific due dates</h3>
 <p>"Due 14 March 2026" is clearer than "Net 30": the client does not have to calculate anything. Many small businesses find Net 14 is accepted without pushback, especially when it was agreed in the contract.</p>
 <h3>6. Write line items a stranger can approve</h3>
-<p>The person who approves your invoice is often not the person who hired you. "Website work: £2,400" invites a query. "Homepage redesign, 3 templates, delivered 2 March (PO 4471): £2,400" gets approved. See our <a href="/blog/invoice-examples">invoice examples</a> for well-written descriptions.</p>
+<p>The person who approves your invoice is often not the person who hired you. "Website work: £2,400" invites a query. "Homepage redesign, 3 templates, delivered 2 March (PO 4471): £2,400" gets approved. See our invoice examples for well-written descriptions.</p>
 <h3>7. Make paying effortless</h3>
 <p>Print full bank details, a payment link, or both, in a clearly separated block. Include the invoice number as the payment reference so you can match the transfer. Every extra step (logging in somewhere, requesting bank details by email) is a chance for the invoice to slip to next week.</p>
 <h3>8. Send a PDF, not an editable file</h3>
@@ -1590,7 +906,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-09-08",
     author: "Invoice Creator Editorial Team",
-    related: ["sales-register-format", "limited-company-invoice-requirements"],
+    related: [],
     faqs: [
       {
         q: "Can my first invoice number start somewhere other than 0001?",
@@ -1662,7 +978,7 @@ jane@smithdesign.example</p>
 <h2>Different document types</h2>
 <p>Quotes, estimates, invoices, credit notes and receipts are different documents and should have their own prefixes so they are never confused:</p>
 <ul>
-<li><code>QT-2026-0012</code>: quotation (see <a href="/blog/invoice-vs-quotation">invoice vs quotation</a>)</li>
+<li><code>QT-2026-0012</code>: quotation (see invoice vs quotation)</li>
 <li><code>INV-2026-0041</code>: invoice</li>
 <li><code>CN-2026-0003</code>: credit note (see our <a href="/blog/credit-note-guide">credit note guide</a>)</li>
 <li><code>PF-2026-0005</code>: proforma invoice</li>
@@ -1705,7 +1021,7 @@ jane@smithdesign.example</p>
     category: "invoicing-basics",
     date: "2026-09-01",
     author: "Invoice Creator Editorial Team",
-    related: ["credit-memo-vs-credit-note", "gstr-1-vs-gstr-3b", "journal-entries"],
+    related: [],
     faqs: [
       {
         q: "Can I issue a credit note after the client has already paid the invoice?",
@@ -1812,220 +1128,6 @@ jane@smithdesign.example</p>
 `,
   },
   {
-    slug: "proforma-invoice-guide",
-    title: "Proforma Invoice vs Commercial Invoice: What's the Difference?",
-    description:
-      "A proforma invoice is a preliminary bill sent before goods ship or work starts. Learn how it differs from a commercial invoice, when to use each, and what to include.",
-    category: "comparisons",
-    date: "2026-08-25",
-    author: "Invoice Creator Editorial Team",
-    related: ["proforma-invoice-vs-quotation", "proforma-invoice-for-customs", "hs-code-on-commercial-invoice"],
-    faqs: [
-      {
-        q: "Is a proforma invoice legally binding?",
-        a: "Generally, a proforma invoice is not a binding demand for payment on its own. It is a good-faith statement of the terms you intend to invoice. However, if the buyer accepts it in writing or pays against it, the prices and terms it shows can become part of your agreement. Treat every proforma as carefully as a contract offer, and include a validity date so old prices cannot be held against you later.",
-      },
-      {
-        q: "Can a buyer pay against a proforma invoice?",
-        a: "Yes. Paying against a proforma invoice is one of its main uses, especially when you require payment before you ship goods or start work. Put your bank details, the proforma number to use as a payment reference and the validity date on the document. Once payment arrives and the supply happens, issue the final commercial invoice and reference the proforma number and payment date on it.",
-      },
-      {
-        q: "Should I charge VAT or GST on a proforma invoice?",
-        a: "You should show any tax the buyer will be charged, so the total they pay is accurate. Showing it does not usually create a tax liability by itself, because a proforma is not a tax invoice. However, receiving an advance payment can create a tax point in many VAT systems, including the UK's, which may mean you must issue a proper tax invoice and account for tax at that moment. Check your tax authority's rules.",
-      },
-      {
-        q: "Can a proforma invoice be used for customs clearance?",
-        a: "Sometimes. Customs authorities in many countries accept a proforma invoice when no commercial invoice exists, for example for free samples, replacements or goods not being sold. US Customs and Border Protection, for instance, has a set format for pro forma invoices in its regulations. Rules differ by country and shipment type, so confirm with your freight forwarder or customs broker before relying on a proforma instead of a commercial invoice.",
-      },
-      {
-        q: "What should I do if prices change after I have sent a proforma invoice?",
-        a: "Issue a revised proforma invoice with a new reference or version number, such as PF-2026-0005-v2, and tell the buyer what changed and why. You do not need a credit note, because a proforma is not recorded as a sale. If the buyer has already paid or opened a letter of credit based on the old figures, agree the change with them in writing before you ship.",
-      },
-      {
-        q: "Is a proforma invoice the same as a sales order or order confirmation?",
-        a: "They are close but not identical. An order confirmation or sales order confirms that you have accepted the buyer's order and will supply it. A proforma invoice looks like the final invoice and is mainly used so the buyer can pay in advance, get internal approval or arrange import paperwork. Some businesses send both; others use the proforma as the confirmation. Label each document clearly to avoid confusion.",
-      },
-      {
-        q: "Does a proforma invoice need a signature or company stamp?",
-        a: "Most commercial dealings do not require one. However, banks processing letters of credit, import licensing offices and some customs authorities may ask for a signed or stamped proforma, so check what the buyer's bank or importing country expects. Adding an authorized signature costs little and can prevent a rejected application. Make sure the details match the final commercial invoice exactly.",
-      },
-      {
-        q: "What is the difference between a proforma invoice and a deposit invoice?",
-        a: "A proforma invoice previews the final bill and is not recorded as a sale. A deposit or advance invoice is a real invoice from your main sequence that asks for part of the price up front and is recorded in your books. Where an advance payment triggers a tax obligation, some businesses issue a deposit invoice instead of a proforma so the tax paperwork is in place from the start.",
-      },
-      {
-        q: "What happens if the buyer pays a proforma invoice and then cancels the order?",
-        a: "You normally refund the prepayment, minus any cancellation charges your terms allow. Because no sale was recorded, there is usually no invoice to correct. If you issued a tax invoice when the advance payment arrived, you will also need a credit note to reverse it and adjust your tax records. Put your cancellation and refund policy on the proforma so both sides know the rules beforehand.",
-      },
-      {
-        q: "Is it spelled proforma, pro forma or pro-forma?",
-        a: 'All three spellings are widely used and mean the same thing. The term comes from the Latin pro forma, meaning "as a matter of form". Pro forma (two words) is common in dictionaries, while proforma (one word) is popular in international trade documents. Whichever you choose, use it consistently in the document title, your numbering prefix and your emails so the buyer knows it is not a final invoice.',
-      },
-    ],
-    content: `
-<h2>The short answer</h2>
-<p>A <strong>proforma invoice</strong> is a preliminary document sent <em>before</em> a sale is completed. It tells the buyer exactly what they will be billed (items, prices, taxes, shipping and terms) so they can arrange payment, approvals or import paperwork. It is not a demand for payment in the accounting sense and is not usually recorded as a sale.</p>
-<p>A <strong>commercial invoice</strong> (or simply "invoice") is issued once goods are shipped or services delivered. It is the legal request for payment and the record of the sale used for accounting and tax. For exports, it is also the customs document. See our <a href="/blog/commercial-invoice-template">commercial invoice template</a> for the fields customs brokers expect.</p>
-
-<h2>Side-by-side comparison</h2>
-<table><thead><tr><th></th><th>Proforma invoice</th><th>Commercial invoice</th></tr></thead><tbody>
-<tr><td>When issued</td><td>Before delivery or shipment</td><td>At or after delivery</td></tr>
-<tr><td>Purpose</td><td>Show final terms; enable prepayment or approvals</td><td>Request payment; record the sale</td></tr>
-<tr><td>Recorded as revenue?</td><td>No</td><td>Yes</td></tr>
-<tr><td>Valid for tax credit?</td><td>Generally no</td><td>Yes, if it meets local rules</td></tr>
-<tr><td>Numbering</td><td>Separate series (e.g. PF-2026-0005)</td><td>Main invoice sequence</td></tr>
-<tr><td>Can change?</td><td>Yes, until the sale is confirmed</td><td>No, corrected only with a credit note</td></tr>
-</tbody></table>
-
-<h2>When to use a proforma invoice</h2>
-<ul>
-<li><strong>Advance payment.</strong> The buyer must pay before you ship or start work, and their finance team needs a formal document to release funds.</li>
-<li><strong>International trade.</strong> Importers often need a proforma to apply for import licences, open a letter of credit, or arrange foreign currency.</li>
-<li><strong>Internal approvals.</strong> A buyer's procurement process may require a document showing exact costs before a purchase order can be raised.</li>
-<li><strong>Customs pre-clearance.</strong> Some shipments travel with a proforma when no sale is involved (for example samples or replacement parts), though rules vary by country.</li>
-</ul>
-
-<h2>How it differs from a quote or estimate</h2>
-<p>A <a href="/blog/invoice-vs-quotation">quotation</a> or <a href="/blog/invoice-vs-estimate">estimate</a> is an offer: the buyer has not committed yet. A proforma invoice usually comes after the buyer has agreed in principle; it confirms what the final invoice will look like. In practice the line is sometimes blurred, but the proforma is typically more detailed and closer to the final document, including shipping, packaging and payment instructions.</p>
-
-<h2>What to include on a proforma invoice</h2>
-<ul>
-<li>The title "Proforma Invoice", clearly, so it cannot be mistaken for a tax invoice</li>
-<li>A proforma reference number and date</li>
-<li>Seller and buyer details, including addresses and tax IDs where relevant</li>
-<li>Detailed description of goods or services, quantities and unit prices</li>
-<li>For goods: weights, dimensions, country of origin and product codes (such as HS codes) where known</li>
-<li>Currency, taxes, shipping and insurance costs</li>
-<li>Delivery terms (for international sales, the agreed Incoterm)</li>
-<li>Payment terms and bank details</li>
-<li>A validity date, for example "Prices valid for 30 days"</li>
-</ul>
-
-<h2>What happens after payment</h2>
-<p>Once the goods ship or the work is delivered, issue a proper commercial invoice with a number from your main invoice sequence. If the buyer has already paid in full against the proforma, mark the invoice as paid and reference the proforma number and payment date. Your accounting records and tax reports are based on the final invoice, not the proforma.</p>
-<p>In some jurisdictions, receiving an advance payment can itself create a tax obligation and may require an invoice at that point. If you take prepayments regularly, confirm the rules with an accountant. See our <a href="/blog/tax-invoice-guide">tax invoice guide</a> for background.</p>
-
-<h2>Common mistakes</h2>
-<ul>
-<li>Leaving the word "Invoice" alone on the title, so the buyer books it as a real invoice</li>
-<li>Using the main invoice numbering series for proformas</li>
-<li>Forgetting a validity period, then honouring old prices months later</li>
-<li>Never issuing the final commercial invoice after payment</li>
-</ul>
-
-<h2>Creating one quickly</h2>
-<p>Because a proforma has the same structure as an invoice, you can draft the content (line items, totals, terms and validity date) in our <a href="/invoice-generator">invoice generator</a> and reuse it later. Make sure the final document is clearly titled "Proforma Invoice" and uses a proforma number (such as <code>PF-2026-0005</code>), then, when the sale completes, issue a standard invoice with your next invoice number.</p>
-`,
-  },
-  {
-    slug: "recurring-invoices-guide",
-    title: "Recurring Invoices: A Complete Guide for Retainers and Subscriptions",
-    description:
-      "How to set up recurring invoices for retainers, maintenance plans and subscriptions: billing dates, line descriptions, price changes, and handling missed payments.",
-    category: "guides",
-    date: "2026-08-18",
-    author: "Invoice Creator Editorial Team",
-    related: ["monthly-invoice-template", "monthly-recurring-revenue", "music-lesson-invoice-template"],
-    faqs: [
-      {
-        q: "What is the difference between a recurring invoice and automatic payment?",
-        a: "A recurring invoice is a request for payment sent on a schedule; the client still has to pay it. Automatic payment means you collect the money yourself on each due date, for example by card on file, direct debit or ACH, with the client's authorization. Many businesses combine both: the invoice documents the charge and the automatic payment settles it, so the client receives a record without having to act.",
-      },
-      {
-        q: "Can I ask a retainer client to pay by standing order or direct debit?",
-        a: "Yes. With a standing order or recurring bank transfer, the client sets up a fixed payment from their side, which works well for unchanging retainers. With a direct debit or ACH debit, you pull the payment under a signed mandate, which handles varying amounts. Either way, keep sending a numbered invoice each period if the client needs it for their records or tax reclaim.",
-      },
-      {
-        q: "What happens if a retainer client uses fewer hours than they paid for?",
-        a: 'It depends entirely on your agreement, so decide before you start. Common options are use-it-or-lose-it hours, a limited rollover into the next period, or a credit against future work. Whatever you choose, state it in the contract and show it on the invoice, for example "8 of 10 hours used; 2 hours roll over to November". Unclear rules on unused time are a frequent source of retainer disputes.',
-      },
-      {
-        q: "Do I need a written contract for recurring billing?",
-        a: "It is strongly advisable. A short written agreement should state the amount, the billing schedule, whether you bill in advance or arrears, what is included, how extra work is charged, the notice period for price changes and how either side can cancel. Without it, each recurring invoice depends on memory and goodwill. Some payment methods, such as card-on-file or direct debit, also require the client's documented authorization.",
-      },
-      {
-        q: "How do I end a recurring billing arrangement properly?",
-        a: "Give or accept notice as your contract requires, confirm the end date in writing, and send a final invoice for the last period, pro-rated if it ends mid-cycle. If the client paid in advance for time you will not deliver, refund or credit it. Cancel any automatic payments or scheduled invoices in your software so nothing is charged after the agreement ends.",
-      },
-      {
-        q: "Can I send one invoice that covers several months?",
-        a: 'Yes. Billing quarterly or annually in advance is common and reduces paperwork for both sides. List the full service period, such as "Maintenance plan: January to March 2027", and consider showing the monthly breakdown so the client can match it to their budget. Some businesses offer a small discount for upfront payment. Make sure your contract covers what happens if the client cancels part way through.',
-      },
-      {
-        q: "How should I handle a tax rate change on recurring invoices?",
-        a: "Apply the tax rate that is in force for each supply under your local rules, which may depend on the invoice date, the payment date or the period of service. Update your template or software settings on the effective date, and check any invoices already scheduled. If a period straddles the change, you may need to split the charge. Confirm the transitional rules with your tax authority or accountant.",
-      },
-      {
-        q: "Can I use the free invoice generator for recurring invoices?",
-        a: "Yes, but manually. The generator creates PDF invoices in your browser and saves your draft in local storage, so you can reopen it each period, update the invoice number, date and service period, and download a fresh PDF. It does not schedule, send or charge recurring invoices automatically, so you will need to email each one yourself or use accounting software if you want full automation.",
-      },
-      {
-        q: "Should I send retainer clients a statement of account?",
-        a: "A statement is helpful when a client has several open invoices or has paid some periods late. It lists every invoice, payment and credit over a period and shows the running balance, so their finance team can see exactly what is outstanding. It does not replace individual invoices. Many businesses send one monthly or quarterly to recurring clients, or whenever an overdue balance needs to be discussed.",
-      },
-      {
-        q: "How do invoices billed in advance affect my accounts?",
-        a: "Under accrual accounting, money billed for a future period is usually recorded as deferred income at first, then recognized as revenue as you deliver the service. For example, an annual plan billed in January is earned month by month across the year. Under cash accounting, you generally record income when you receive payment. Ask your accountant which method and rules apply to your business.",
-      },
-    ],
-    content: `
-<h2>What a recurring invoice is</h2>
-<p>A recurring invoice bills the same client for the same (or similar) service on a regular schedule: weekly, monthly, quarterly or yearly. Typical examples include design or marketing retainers, <a href="/blog/web-development-invoice-template">website maintenance plans</a>, bookkeeping services, equipment rental, coaching packages, cleaning contracts and software subscriptions.</p>
-<p>Recurring revenue is the most predictable income a small business can have. But it only stays predictable if the invoicing is consistent: the same day, the same format, the same clear description, every period.</p>
-
-<h2>Choosing the billing schedule</h2>
-<table><thead><tr><th>Schedule</th><th>Good for</th><th>Notes</th></tr></thead><tbody>
-<tr><td>Monthly in advance</td><td>Retainers, subscriptions</td><td>Most common; protects your cash flow</td></tr>
-<tr><td>Monthly in arrears</td><td>Usage-based or variable work</td><td>Bill after the month for actual usage</td></tr>
-<tr><td>Quarterly</td><td>Maintenance, compliance services</td><td>Fewer invoices; larger amounts</td></tr>
-<tr><td>Annually</td><td>Licences, memberships</td><td>Send a reminder before renewal</td></tr>
-</tbody></table>
-<p>Billing <strong>in advance</strong> means the client pays for the coming period before you do the work. It is standard for retainers and greatly reduces the risk of unpaid work. Billing <strong>in arrears</strong> suits work where the amount is only known afterwards, such as hourly support.</p>
-
-<h2>Pick a fixed billing day</h2>
-<p>Choose a date and never move it: the 1st of the month, or the anniversary of the contract start. Clients' finance teams build your invoice into their routine, and you can forecast cash flow accurately. If the client has a monthly payment run, ask its date and set your invoice date a week or so before.</p>
-
-<h2>Write descriptions that show the period</h2>
-<p>Every recurring invoice should make the service period obvious, so it can never be mistaken for a duplicate:</p>
-<ul>
-<li>"Website maintenance plan: October 2026 (1–31 Oct)"</li>
-<li>"Social media retainer: 12 posts + reporting, Q4 2026"</li>
-<li>"Bookkeeping, standard package, period ending 30 Sep 2026"</li>
-</ul>
-<p>Without the period, an AP clerk who sees two invoices for the same amount may hold one as a suspected duplicate.</p>
-
-<h2>Handling extras and variable work</h2>
-<p>When you do work outside the retainer, add it as separate, clearly labelled lines rather than changing the main retainer line: "Additional: landing page design (outside retainer scope): 6 hours". This keeps the recurring amount stable and makes it easy for the client to see what is extra and why.</p>
-
-<h2>Price changes</h2>
-<p>Give written notice before a price change: 30 days is a common courtesy, and your contract may set a specific period. State the effective date and the new amount. On the first invoice at the new price, add a short note: "Monthly rate updated from 1 November 2026 as notified on 1 October." Surprises on a recurring invoice are the fastest way to lose a retainer.</p>
-
-<h2>Partial periods and pro-rating</h2>
-<p>If a client starts or ends mid-period, pro-rate fairly and show the maths. For example, a 900 monthly retainer starting on 11 September (20 days remaining out of 30) would be 900 × 20 ÷ 30 = 600. Write the dates on the line so the calculation is clear.</p>
-
-<h2>Automation vs manual sending</h2>
-<p>Accounting software can create and send recurring invoices automatically. That saves time, but review automated invoices periodically: client contacts change, PO numbers expire, and tax rates update. For a small number of clients, preparing each invoice yourself from the same template in our <a href="/invoice-generator">invoice generator</a> takes a couple of minutes and lets you catch changes.</p>
-
-<h2>When a recurring payment is missed</h2>
-<ol>
-<li>Send a reminder promptly, as recurring clients usually pay quickly once prompted. See <a href="/blog/payment-reminder-emails">payment reminder emails</a>.</li>
-<li>If the next period begins while the previous invoice is still unpaid, mention the outstanding balance on the new invoice.</li>
-<li>Your contract should say whether services pause when payment is overdue. Apply that rule calmly and consistently.</li>
-</ol>
-
-<h2>Checklist for every recurring invoice</h2>
-<ul>
-<li>Same invoice date each period</li>
-<li>New, sequential invoice number every time (see <a href="/blog/invoice-numbering-system">invoice numbering</a>)</li>
-<li>Service period written in the description</li>
-<li>Extras on separate lines</li>
-<li>Current PO number and billing contact</li>
-<li>Any price change noted with its effective date</li>
-</ul>
-<p>Choose a calm, consistent layout from our <a href="/invoice-templates">invoice templates</a> and use it for every period, so your client's finance team recognises your invoices instantly.</p>
-`,
-  },
-  {
     slug: "payment-reminder-emails",
     title: "Payment Reminder Emails: 6 Templates From Friendly to Final Notice",
     description:
@@ -2033,7 +1135,7 @@ jane@smithdesign.example</p>
     category: "guides",
     date: "2026-08-11",
     author: "Invoice Creator Editorial Team",
-    related: ["quote-follow-up-email", "final-notice-before-legal-action", "ai-payment-reminder-emails"],
+    related: [],
     faqs: [
       {
         q: "Is it rude to send a payment reminder before the invoice is due?",
@@ -2140,7 +1242,7 @@ jane@smithdesign.example</p>
     category: "invoicing-basics",
     date: "2026-08-04",
     author: "Invoice Creator Editorial Team",
-    related: ["net-30-vendor-accounts", "due-upon-receipt"],
+    related: ["due-upon-receipt"],
     faqs: [
       {
         q: "Does Net 30 mean 30 calendar days or 30 business days?",
@@ -2313,7 +1415,7 @@ jane@smithdesign.example</p>
 
 <h2>Why the details matter</h2>
 <p>Accounts-payable teams reject invoices for surprisingly small reasons: a missing PO number, an ambiguous due date, a total that does not match the sum of the lines, or billing the wrong legal entity after a company rename. Every rejection adds days or weeks to your payment cycle because the invoice re-enters the approval queue from the start.</p>
-<p>A structured template removes much of that risk. When fields always appear in the same place, both you and the client know where to look. That is why tools like our <a href="/invoice-generator">free invoice generator</a> (see <a href="/blog/how-to-generate-an-invoice">how to generate an invoice online</a>) and ready-made <a href="/invoice-templates">invoice templates</a> outperform ad-hoc Word documents for anyone who invoices more than occasionally.</p>
+<p>A structured template removes much of that risk. When fields always appear in the same place, both you and the client know where to look. That is why tools like our <a href="/invoice-generator">free invoice generator</a> (see how to generate an invoice online) and ready-made <a href="/invoice-templates">invoice templates</a> outperform ad-hoc Word documents for anyone who invoices more than occasionally.</p>
 
 <h2>Invoice numbering that survives an audit</h2>
 <p>Use a predictable scheme such as <code>2026-0041</code> or <code>ACME-0041</code>. Prefixing with the year makes year-end filing obvious. Never restart numbering mid-year, never skip numbers without a logged void, and never issue two invoices with the same number. Auditors treat duplicates as a red flag.</p>
@@ -2328,7 +1430,7 @@ jane@smithdesign.example</p>
 <p>Organise files by year and client name so you can retrieve any document in seconds. Pair each paid invoice with its receipt or bank reference when you reconcile.</p>
 
 <h2>Invoice vs related documents</h2>
-<p>If you are unsure whether you need an invoice, a receipt, an estimate, or a quotation, read the comparison guides: <a href="/blog/invoice-vs-receipt">invoice vs receipt</a>, <a href="/blog/invoice-vs-estimate">invoice vs estimate</a>, and <a href="/blog/invoice-vs-quotation">invoice vs quotation</a>. Using the wrong label creates confusion about whether payment is still owed.</p>
+<p>If you are unsure whether you need an invoice, a receipt, an estimate, or a quotation, read the comparison guides: <a href="/blog/invoice-vs-receipt">invoice vs receipt</a>, invoice vs estimate, and invoice vs quotation. Using the wrong label creates confusion about whether payment is still owed.</p>
 
 
 <h2>Who uses invoices and why</h2>
@@ -2424,7 +1526,7 @@ jane@smithdesign.example</p>
 <li>For retainers, name the month or period explicitly.</li>
 <li>For milestones, state "Phase 2 of 3: 40% of contract value" and what remains.</li>
 </ul>
-<p>Real-world layouts for these scenarios are covered in our <a href="/blog/invoice-examples">invoice examples</a> guide.</p>
+<p>Real-world layouts for these scenarios are covered in our invoice examples guide.</p>
 
 <h2>Step 6: Apply tax, discounts and shipping</h2>
 <p>Apply discounts before tax unless local rules say otherwise, then apply the correct tax rate to the taxable amount. Show tax as its own line (or lines, if multiple rates apply). If you are not registered for tax, say so explicitly so the client does not try to reclaim an amount that was never charged.</p>
@@ -2436,7 +1538,7 @@ jane@smithdesign.example</p>
 
 <h2>Step 8: Download and send</h2>
 <p>Export as PDF, never an editable spreadsheet or word-processor file as your document of record. Name the file <code>Invoice-2026-0041-ClientName.pdf</code>. Email it to accounts payable with the invoice number and due date in the subject line, and CC your day-to-day contact so they can push approval internally.</p>
-<p>For subject lines, reminders, and escalation wording, use our companion guide: <a href="/blog/how-to-send-an-invoice">how to send an invoice</a>.</p>
+<p>For subject lines, reminders, and escalation wording, use our companion guide: how to send an invoice.</p>
 
 <h2>Common pitfalls at creation time</h2>
 <ul>
@@ -2470,12 +1572,7 @@ jane@smithdesign.example</p>
     date: "2026-07-15",
     updated: "2026-09-25",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "sales-receipt-template",
-      "paid-invoice-template",
-      "donation-receipt-template",
-      "ecommerce-invoice-shopify-woocommerce",
-    ],
+    related: ["paid-invoice-template", "ecommerce-invoice-shopify-woocommerce"],
     faqs: [
       {
         q: "Is a business legally required to give a receipt?",
@@ -2590,526 +1687,7 @@ jane@smithdesign.example</p>
 <li>When payment clears, mark the invoice paid and send a receipt referencing that number.</li>
 <li>Store both PDFs together by year and client.</li>
 </ol>
-<p>For related distinctions, see <a href="/blog/invoice-vs-estimate">invoice vs estimate</a> and <a href="/blog/invoice-vs-quotation">invoice vs quotation</a>. To create the unpaid document correctly the first time, use the <a href="/invoice-generator">free invoice generator</a>.</p>
-`,
-  },
-  {
-    slug: "invoice-vs-estimate",
-    title: "Invoice vs Estimate: Which Document Should You Send?",
-    description:
-      "Estimates are informed projections; invoices are binding requests for payment. Learn when to send each and how to convert one into the other.",
-    category: "comparisons",
-    date: "2026-07-08",
-    updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
-    related: ["estimate-template"],
-    faqs: [
-      {
-        q: "Is an estimate legally binding?",
-        a: "Generally, an estimate is not a fixed price; it is a reasoned projection. However, consumer protection laws in some places limit how far a final bill can exceed a written estimate without the customer's consent, for example for auto repairs in some US states. Clients may also rely on your estimate when deciding to hire you. Keep estimates realistic, state assumptions, and get approval before going significantly over.",
-      },
-      {
-        q: "Should I charge for preparing an estimate?",
-        a: "It depends on your industry and the effort involved. Simple estimates are usually free, as they help win work. When an estimate needs a site visit, diagnosis, survey or detailed design work, many businesses charge a fee and credit it against the final invoice if the client goes ahead. Tell the client about any fee before you start, and state whether it will be deducted later.",
-      },
-      {
-        q: "Can I convert an estimate into an invoice automatically?",
-        a: "Many accounting and invoicing tools can turn an approved estimate into an invoice with one click, copying the line items. If you prepare documents manually, start from the same line items and update quantities to actuals. Either way, the invoice needs its own number from your invoice sequence, an issue date and a due date, and it should reference the estimate number for easy comparison.",
-      },
-      {
-        q: "What if the client refuses to pay because the invoice is higher than the estimate?",
-        a: "Explain the difference line by line and show any written approvals for extra work or changed scope. If the increase falls within the variance you stated on the estimate, point to that. If you went over without approval, consider a compromise, such as a partial credit note. To prevent this, pause and get written approval as soon as you see costs heading above the estimate.",
-      },
-      {
-        q: "Should an estimate include tax?",
-        a: "Yes, it should at least say how tax will be treated. Either show the expected tax as a separate line or state clearly that prices exclude tax. Consumers in particular tend to read an estimate total as the full amount they will pay, so leaving tax unclear can cause friction when the invoice arrives. Use the same tax treatment on the estimate and the final invoice.",
-      },
-      {
-        q: "Should estimates be numbered?",
-        a: "Yes. Give each estimate a unique number from its own series, such as EST-2026-012, and a version number if you revise it. Numbering makes it easy to refer to the right version in emails, link the final invoice to the approved estimate and find documents quickly in a dispute. Keep estimate numbers separate from your invoice sequence, since estimates are not sales records.",
-      },
-      {
-        q: "What is the difference between an estimate, a bid and a proposal?",
-        a: "An estimate is an approximate cost for a job. A bid is a price submitted in competition with other suppliers, often in response to a tender, and may be firm. A proposal is a broader sales document that explains your approach, timeline and value, and usually includes pricing as one section. Use the term your client asked for, and make clear whether the price is fixed.",
-      },
-      {
-        q: "What should I do if the job costs less than the estimate?",
-        a: "Invoice the actual amount. Billing the lower figure, with a short note that the job came in under estimate, builds trust and makes clients more likely to hire you again. The exception is a fixed-price quotation, where the agreed price applies regardless of actual cost. That is one more reason to label documents accurately as an estimate or a quotation.",
-      },
-      {
-        q: "Is a verbal estimate enough?",
-        a: "A verbal estimate can work for tiny jobs, but it is risky. Memories differ, and without a record you cannot show what assumptions or ranges you gave. Follow up any verbal figure with a short written estimate or email that states the price range, what is included and how long it is valid. That written record protects you if the final invoice is questioned.",
-      },
-      {
-        q: "Does a client need to sign an estimate?",
-        a: "A signature is not usually required, but written approval is very useful. Ask the client to confirm by email or signature that they accept the estimate and its assumptions before you schedule the work. That approval shows the client agreed to go ahead on that basis, which helps if the final invoice is questioned. For larger jobs, convert the approved estimate into a quotation or contract.",
-      },
-    ],
-    content: `
-<h2>Definitions</h2>
-<p>An <strong>estimate</strong> is a good-faith projection of what a job will cost. It is not a fixed contract price. It usually carries a validity window and, ideally, a stated variance range (for example, "±10% depending on site conditions"). An <strong>invoice</strong> is a definite request for a specific amount, issued once work is delivered or a milestone is met.</p>
-<p>Clients often use "estimate", "quote", and "proposal" interchangeably in conversation. On paper, keep the labels precise. If you mean a firm price, send a quotation. If you mean a projection, send an estimate. If you mean "please pay this", send an invoice. See also <a href="/blog/invoice-vs-quotation">invoice vs quotation</a>.</p>
-
-<h2>When an estimate is the right call</h2>
-<ul>
-<li>Scope is not fully defined yet: discovery is incomplete.</li>
-<li>Costs depend on site conditions, third-party pricing, or actual hours worked.</li>
-<li>The client is comparing suppliers and needs a ballpark quickly.</li>
-<li>Materials prices are volatile and you cannot lock a supplier quote yet.</li>
-</ul>
-<p>Estimates help you win conversations without locking yourself into an underpriced fixed fee. They also help clients budget before they ask for a formal quote.</p>
-
-<h2>When you should skip the estimate</h2>
-<p>If the scope is clear, materials are locked, and the client wants a price they can accept as a contract, send a quotation instead. Repeatedly sending "estimates" that you treat as fixed prices trains clients to expect immovable totals while you still absorb overruns.</p>
-<p>For simple retail or catalogue sales with published prices, you may go straight to order confirmation and invoice without an estimate at all.</p>
-
-<h2>Protecting yourself on estimates</h2>
-<p>Always include three protective elements:</p>
-<ol>
-<li><strong>Validity period</strong>: for example, "Valid for 30 days from the date above."</li>
-<li><strong>Assumptions list</strong>: what you assumed about access, materials, round trips, revisions, or third-party licences.</li>
-<li><strong>Variation rule</strong>: how extras will be priced ("additional hours at £X; materials at cost + 15%").</li>
-</ol>
-<p>Without those lines, many clients treat estimates as fixed prices and argue when the final invoice is higher. State clearly that the estimate is not an invoice and does not request payment.</p>
-
-<h2>Converting an estimate into an invoice</h2>
-<p>When the job is done (or a billable milestone is reached):</p>
-<ol>
-<li>Keep the same line-item structure so the client can compare estimate and invoice side by side.</li>
-<li>Add a unique invoice number, issue date, and due date.</li>
-<li>Replace projected quantities with actuals where they differ.</li>
-<li>Show variations as their own clearly labelled lines, never as a silent increase to an existing line.</li>
-<li>Reference the estimate number in the notes: "Based on estimate EST-2026-012, approved 3 March 2026."</li>
-</ol>
-<p>If the final total is within the stated variance, say so. If it exceeds the variance, attach or cite the written approval for the change before you send the invoice.</p>
-
-<h2>Deposits and progress billing</h2>
-<p>You can invoice a deposit against an accepted estimate or quote before work starts. Label it clearly as a deposit invoice and state how it will be applied to the final bill. Progress invoices should name the milestone and the percentage of contract value they represent.</p>
-<p>Never send a document labelled "estimate" that includes bank details and a due date as if payment were already owed. That confuses filing systems and clients alike.</p>
-
-<h2>Communication tips</h2>
-<ul>
-<li>In email, say "I've attached an estimate (not an invoice)" when that distinction matters.</li>
-<li>Ask the client to confirm assumptions in writing before you schedule the work.</li>
-<li>Update the estimate if scope changes mid-discussion, and do not silently carry an outdated PDF forward.</li>
-</ul>
-
-
-<h2>Language that keeps estimates from becoming fake quotes</h2>
-<p>Write "This is an estimate, not a fixed quotation" near the total. Add that the final invoice may vary based on actual hours and approved extras. Those sentences feel cautious, but they prevent angry threads when reality diverges from the first sketch of scope.</p>
-<p>If a client says they need something so finance can reserve budget, an estimate is perfect. If they need a price they can raise a <a href="/blog/invoice-vs-purchase-order">purchase order</a> against, escalate to a quotation with firm scope. Matching document type to the buyer's internal process is part of getting paid later without drama.</p>
-<h2>Range estimates and capped estimates</h2>
-<p>A range communicates uncertainty honestly. A capped estimate that will not be exceeded without written approval protects the client while giving you a stop point for conversation. Either approach beats a single fake-precise number you cannot defend when conditions change.</p>
-<p>When you invoice inside a cap, show actuals and remaining headroom. When you need to exceed a cap, pause and get approval before continuing, then invoice the approved overrun as a clearly labelled variation line rather than quietly inflating an existing one.</p>
-<h2>Estimates in competitive bids</h2>
-<p>Buyers comparing suppliers often ask for estimates first. Keep formatting comparable: same categories of cost, clear exclusions, and validity dates. After you win, convert promptly to a quotation or order confirmation so the working relationship rests on a firm baseline rather than an informal message thread that nobody can find later.</p>
-<p>Archive every estimate you send with its version date. Mid-negotiation edits are normal; showing an outdated PDF as if it were current is how distrust starts before work even begins.</p>
-<h2>Related reading and next steps</h2>
-<p>For the payment request itself, follow <a href="/blog/how-to-create-an-invoice">how to create an invoice</a>. For freelancers who live on estimates-then-invoices, see the <a href="/blog/freelancer-invoice-guide">freelancer's invoice guide</a>.</p>
-<p>When the job is done, produce the final document with our <a href="/invoice-generator">invoice generator</a> and a clean layout such as <a href="/invoice-templates/modern">Modern</a> or <a href="/invoice-templates/classic">Classic</a>.</p>
-`,
-  },
-  {
-    slug: "invoice-vs-quotation",
-    title: "Invoice vs Quotation: The Difference Explained",
-    description:
-      "A quotation is a fixed-price offer; an invoice is a request for payment. Understand the legal and practical differences before you send either.",
-    category: "comparisons",
-    date: "2026-07-01",
-    updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "Can I withdraw a quotation after sending it?",
-        a: "In many legal systems, you can withdraw a quotation before the client accepts it, as long as you tell them clearly. Once accepted, it usually becomes binding. The position can differ if you promised to keep the offer open for a set period, or under some countries' laws, so check locally. A clear validity date and a statement that prices are subject to availability give you more flexibility.",
-      },
-      {
-        q: "Is a quotation the same as a proforma invoice?",
-        a: "No. A quotation is an offer made before the client has agreed to buy. A proforma invoice usually comes after the client has agreed in principle and shows exactly what the final invoice will look like, often so they can pay in advance or arrange import paperwork. Neither is a demand for payment recorded as a sale; that is the role of the final invoice.",
-      },
-      {
-        q: "Can a client negotiate a quotation?",
-        a: "Yes. If the client proposes different prices or terms, that is usually treated as a counteroffer rather than acceptance. If you agree to the changes, issue a revised quotation with a new version number, such as Q-2026-018-v2, and ask the client to accept that version in writing. That way your invoice can reference the exact version both sides agreed.",
-      },
-      {
-        q: "What if my costs go up after the client accepts a fixed quotation?",
-        a: "In general, you bear the extra cost, because a quotation is a firm price for the defined scope. You can only raise the price if the client agrees, if the scope changed, or if your quotation included a price adjustment clause, for example for material costs or exchange rates. For long or volatile projects, include such a clause and keep validity periods short.",
-      },
-      {
-        q: "Does a client have to sign a quotation for it to be accepted?",
-        a: 'Not always. In many places, a clear written acceptance, such as an email saying "We accept quotation Q-2026-018", is enough to form an agreement, and sometimes conduct, like asking you to start work, can count too. A signature is stronger evidence and some clients require one. To avoid doubt, state on the quotation how it should be accepted.',
-      },
-      {
-        q: "Can I invoice the full quoted amount if the client cancels part way through?",
-        a: "Usually only if your terms allow it. Without a cancellation clause, you can normally invoice for work completed and costs already incurred, but not the full price. Many quotations include a cancellation clause that sets fees for cancelling at each stage, or make deposits non-refundable. Put those terms on the quotation so they form part of the accepted agreement.",
-      },
-      {
-        q: "What is an RFQ?",
-        a: "RFQ stands for request for quotation. It is a document a buyer sends to suppliers asking them to quote for specific goods or services, usually so it can compare prices on the same basis. Respond in the format and by the deadline the buyer sets, answer every question, and include your validity period and terms. If you win, the buyer may issue a purchase order that references your quote.",
-      },
-      {
-        q: "Can I send an invoice without sending a quotation first?",
-        a: "Yes. Many small or routine jobs are agreed verbally or by email at published prices, and the invoice is the first formal document. A quotation is most useful when the job is large, custom or likely to be disputed. If you skip it, make sure the price and scope were clearly agreed beforehand, so the invoice does not come as a surprise.",
-      },
-      {
-        q: "Does a quotation turn into a purchase order?",
-        a: "Not directly. The quotation is your offer as the seller. If the client accepts, their purchasing team may issue a purchase order, which is the buyer's own document confirming the order and the price, often referencing your quotation number. You then put the PO number on your invoice. Many large clients will not pay an invoice that does not show a valid PO number.",
-      },
-      {
-        q: "Do I charge tax on a quotation?",
-        a: "No tax is charged on a quotation itself, because no sale has happened yet. The quotation should simply show how tax will apply, either as a separate estimated line or with a clear statement that prices exclude or include tax. Tax becomes due under your local rules when the supply happens, an invoice is issued or payment is received, depending on your tax system.",
-      },
-    ],
-    content: `
-<h2>A quotation is an offer</h2>
-<p>Unlike an estimate, a quotation is a firm price for a defined scope. Once the client accepts it in writing, most legal systems treat that acceptance as forming (or confirming) a contract. You generally cannot raise the price later without agreement. That precision is exactly why quotations must be written carefully: vague scope plus a firm number is how disputes start.</p>
-<p>An estimate says "we think it will cost about this." A quotation says "we will do this for this price." An invoice says "please pay this amount for what was supplied."</p>
-
-<h2>An invoice is a demand for payment</h2>
-<p>The invoice comes after acceptance and delivery (or at an agreed milestone). It should mirror the accepted quotation line for line wherever possible. If the totals differ, explain why on the invoice itself and reference an approved change request or variation order. Silent increases destroy trust and slow approval.</p>
-<p>Invoices carry due dates and payment instructions. Quotations carry validity periods and acceptance blocks. Do not merge the two into one ambiguous PDF.</p>
-
-<h2>Quotation checklist</h2>
-<ul>
-<li>Quotation number and date</li>
-<li>Your legal business details and the client's legal details</li>
-<li>Detailed scope of work and explicit exclusions</li>
-<li>Fixed price with tax treatment stated (inclusive vs exclusive)</li>
-<li>Validity period (for example, 14 or 30 days)</li>
-<li>Payment schedule (deposit, milestones, balance)</li>
-<li>Assumptions and dependencies (client assets, access, third-party costs)</li>
-<li>Acceptance signature or written acceptance instruction</li>
-</ul>
-<p>Exclusions matter as much as inclusions. If hosting, stock photography, travel, or print are not included, say so. Clients fill silence with optimistic assumptions.</p>
-
-<h2>Estimate vs quotation vs invoice</h2>
-<table><thead><tr><th>Document</th><th>Price nature</th><th>Typical timing</th><th>Asks for money?</th></tr></thead><tbody>
-<tr><td>Estimate</td><td>Projection / range</td><td>Early scoping</td><td>No</td></tr>
-<tr><td>Quotation</td><td>Firm offer</td><td>Before work starts</td><td>No (until accepted and invoiced)</td></tr>
-<tr><td>Invoice</td><td>Amount due</td><td>After supply / milestone</td><td>Yes</td></tr>
-</tbody></table>
-<p>For the estimate distinction in more depth, read <a href="/blog/invoice-vs-estimate">invoice vs estimate</a>.</p>
-
-<h2>Practical workflow</h2>
-<ol>
-<li><strong>Quotation</strong>: send a firm, numbered offer with a validity window.</li>
-<li><strong>Written acceptance</strong>: email confirmation or signed acceptance block.</li>
-<li><strong>Deposit invoice</strong>: if your terms require one before work begins.</li>
-<li><strong>Work</strong>: deliver against the accepted scope.</li>
-<li><strong>Final (or milestone) invoice</strong>: mirror the quote; list variations separately.</li>
-<li><strong>Receipt</strong>: confirm payment when funds clear.</li>
-</ol>
-<p>Skipping the acceptance step is the single most common cause of scope disputes. A verbal "sounds good" is not enough when money and deadlines are involved. Ask for a short written "We accept quotation Q-2026-018" reply.</p>
-
-<h2>Handling changes after acceptance</h2>
-<p>When the client asks for extras, issue a short written variation (or updated quotation for the delta) and get acceptance again before doing the work. Then invoice the variation as its own line: "Variation V-03: additional landing page, as approved 12 May 2026."</p>
-<p>Do not absorb unlimited "small tweaks" without a process. Small tweaks accumulate into unpaid days. Your quotation's revision limit (for example, "two rounds of revisions included") should be visible and enforced politely.</p>
-
-<h2>Payment schedules on quotations</h2>
-<p>Spell out deposits and milestones on the quotation so nobody is surprised when invoices arrive. Example: "40% deposit on acceptance, 40% on design approval, 20% on launch." Each tranche then gets its own invoice with a clear label.</p>
-<p>For freelancers, deposits also filter unserious enquiries. The <a href="/blog/freelancer-invoice-guide">freelancer's invoice guide</a> covers deposit and chase tactics in more detail.</p>
-
-
-<h2>Legal flavour without the lawyer voice</h2>
-<p>You do not need theatrical contract language on a quotation, but you do need identifiable parties, a description of what is included, a price, a validity window, and a way to accept. Those elements are what turn a PDF into something a mediator can recognise as an offer that was accepted. Keep tone human; keep structure complete.</p>
-<p>If your work involves intellectual property assignment, confidentiality, or limitation of liability, point to a master services agreement rather than cramming a novel into the quotation footer. The quotation should stay readable for the person who signs it.</p>
-<h2>Unit-price quotations vs lump sums</h2>
-<p>Unit-price quotes such as rate cards, per-page, or per-seat pricing scale with quantity and need a stated estimate of units plus the rule for true-ups. Lump-sum quotes need crisp scope boundaries. Mixing both without labelling which lines are fixed and which are variable is a classic dispute pattern that surfaces only at invoice time.</p>
-<p>When you invoice a unit-price job, show actual quantities. When you invoice a lump sum, show the deliverable names from the quote. Familiarity between the two documents speeds approval inside the client's organisation.</p>
-<h2>Multi-currency quotations</h2>
-<p>If you quote in one currency and might invoice in another, say how foreign exchange will be handled. Prefer quoting and invoicing in the same currency whenever possible. Mid-project currency switches create unreadable variance between quote and invoice totals even when both parties acted in good faith.</p>
-<p>State whether prices are tax-inclusive or tax-exclusive on the quotation so the first invoice does not surprise anyone. Surprises at billing time are rarely forgiven quickly.</p>
-
-<h2>When a quotation should expire</h2>
-<p>Material prices, exchange rates, and your own utilisation change. A 14- or 30-day validity window is not unfriendly. It is honest. When a client accepts after expiry, re-issue or confirm the old price in writing before you schedule work. Honouring expired quotes silently trains late decisions and eats margin.</p>
-<p>Put the expiry date near the total where it will be seen, not only in fine print at the bottom of page two.</p>
-<p>If you need a ready layout for the quote itself, our <a href="/blog/quotation-format">quotation format guide</a> walks through every field with a worked sample.</p>
-
-<h2>Create the documents cleanly</h2>
-<p>Keep quotation and invoice numbering in separate series if that helps your filing (Q-2026-018 vs INV-2026-0041), and cross-reference them in notes. When it is time to request payment, build the invoice in the <a href="/invoice-generator">free invoice generator</a> using a layout such as <a href="/invoice-templates/corporate">Corporate</a> for formal buyers or <a href="/invoice-templates/elegant">Elegant</a> for premium services.</p>
-`,
-  },
-  {
-    slug: "best-invoice-templates",
-    title: "The 18 Best Invoice Templates and When to Use Each",
-    description:
-      "A practical tour of all 18 invoice layouts (Modern, Minimal, Corporate, Nordic, Emerald and more) with guidance on which industry each fits.",
-    category: "design-templates",
-    date: "2026-06-24",
-    updated: "2026-10-12",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "Are these invoice templates free to use, and can I match them to my brand?",
-        a: "Yes. All 18 templates are free to use in our invoice generator with no account and no watermark on the PDF. You can upload your logo and signature, and pick a custom accent color so the template matches your brand. Your draft is saved in your browser's local storage, so you can come back and reuse your details on the same device.",
-      },
-      {
-        q: "Can I switch to a different template after I have filled in my invoice?",
-        a: "Yes. In our generator, your business details, client details, line items and totals stay in place when you switch templates, so you can compare layouts in the live preview before downloading. Choosing a new template resets the accent color to that template's default, so reapply your brand color afterwards if you had customized it.",
-      },
-      {
-        q: "Which invoice template is best for printing in black and white?",
-        a: "Layouts with white backgrounds, dark text and little color, such as Classic, Minimal or Mono, usually print most cleanly in grayscale. Templates with dark or heavily colored headers can still work, but test a printout first to check the totals, due date and bank details stay readable. If your client archives invoices on paper or grayscale scans, choose a light layout.",
-      },
-      {
-        q: "Does using a professional template make my invoice legally valid?",
-        a: "Not on its own. A template only controls the layout; legal validity depends on the content, such as the required seller and buyer details, invoice number, dates and tax information for your country. Some countries also require structured e-invoices in certain cases, which a PDF template cannot provide. Check your tax authority's rules for what your invoices must include.",
-      },
-      {
-        q: "Should I use a Word or Excel invoice template or an online generator?",
-        a: "Word and Excel templates are flexible and work offline, but you must update numbers and formulas by hand, which invites errors. An online generator calculates totals, tax and discounts automatically and keeps the layout consistent, then exports a PDF. Accounting software adds tracking, reminders and payments. Choose based on how many invoices you send and how much automation you need.",
-      },
-      {
-        q: "Does the template design affect how quickly clients pay?",
-        a: "Design alone will not guarantee faster payment, but clarity removes common reasons for delay. A layout that makes the amount due, due date, invoice number, PO number and payment details easy to find helps accounts teams approve it without questions. Decorative designs that hide key figures can slow things down. Choose for readability first and brand personality second.",
-      },
-      {
-        q: "Can I use an invoice template for a quote, estimate or receipt?",
-        a: 'You can adapt the layout, but the document must be correctly labeled and contain the right fields. A quote needs a validity date and acceptance terms instead of a due date; a receipt needs the payment date and method. Never send a document titled "Invoice" when you mean a quote or receipt, because clients may pay early, pay twice or record it incorrectly.',
-      },
-      {
-        q: "Do I need a logo on my invoice template?",
-        a: "No, a logo is optional. Invoices are valid without one, and a clean text header with your business name works well for many freelancers. A logo does help clients recognize your invoices quickly and supports a consistent brand across quotes, invoices and receipts. If you add one, keep it small so the amount due and payment details remain the focus.",
-      },
-      {
-        q: "Should my invoice template use A4 or US Letter paper size?",
-        a: "Use the paper size your clients use. A4 is the standard in most countries, while US Letter is standard in the United States and Canada. The two sizes differ slightly in width and height, so a layout designed for one can lose margins or spill onto a second page when printed on the other. Check a test print or PDF preview before sending invoices abroad.",
-      },
-      {
-        q: "Can I design my own invoice template from scratch?",
-        a: "Yes, as long as it includes the essentials: the word Invoice, a unique number, issue and due dates, your details and the client's, itemized lines, tax, the total due and payment instructions. Design tools like Canva or word processors give you full creative control, but you must handle numbering and calculations yourself. Test your design on screen, on a phone and in a grayscale printout.",
-      },
-    ],
-    content: `
-<h2>Why the template matters</h2>
-<p>An invoice is often the last document a client reads before deciding how quickly to pay you. Clarity beats decoration: the amount due, the due date, and the payment method should be findable in under three seconds. A good template is an information hierarchy problem solved once, then reused on every job.</p>
-<p>Brand personality still matters, especially for agencies and creatives, but never at the expense of scannability. Accounts payable staff process dozens of PDFs a day. They reward documents that look familiar and complete.</p>
-
-<h2>What every strong template shares</h2>
-<ul>
-<li>Clear "Invoice" label and prominent invoice number</li>
-<li>Seller and buyer blocks that are easy to parse</li>
-<li>A readable item table with aligned numeric columns</li>
-<li>Totals that stand out without shouting</li>
-<li>A dedicated payment-instructions area</li>
-<li>Enough whitespace to print cleanly in greyscale</li>
-</ul>
-<p>If a layout fails any of those tests, it is art, not an invoice. For design principles beyond templates, see <a href="/blog/professional-invoice-design-tips">professional invoice design tips</a>. Browse the full set on the <a href="/invoice-templates">invoice templates</a> page.</p>
-
-<h2>All 18 layouts</h2>
-<ol>
-<li><strong><a href="/invoice-templates/modern">Modern</a> · Freelance</strong>: Clean header, balanced type, flexible for most industries. The safe default when you are unsure.</li>
-<li><strong><a href="/invoice-templates/minimal">Minimal</a> · Design</strong>: Typography-led with little ornament. Ideal for solo creatives, writers, and consultants who want quiet professionalism.</li>
-<li><strong><a href="/invoice-templates/corporate">Corporate</a> · Enterprise</strong>: Dense reference fields (PO, project, tax IDs) that AP teams expect. Best for enterprise and government-adjacent work.</li>
-<li><strong><a href="/invoice-templates/elegant">Elegant</a> · Luxury</strong>: Serif headings and restrained spacing for premium services: interior design, events, high-end photography.</li>
-<li><strong><a href="/invoice-templates/blue">Blue</a> · Small Business</strong>: Familiar colour cue associated with trust and finance. Works well for trades, retail and consumer-facing services.</li>
-<li><strong><a href="/invoice-templates/dark">Dark</a> · Tech</strong>: High-contrast header that stands out in a crowded inbox preview and as a PDF thumbnail. Use when brand guidelines already favour dark UI.</li>
-<li><strong><a href="/invoice-templates/startup">Startup</a> · SaaS</strong>: Brand-forward and friendly without losing structure. Suits SaaS services, retainers, and productised freelance offers.</li>
-<li><strong><a href="/invoice-templates/agency">Agency</a> · Marketing</strong>: Side rail and strong sectioning keep long multi-line item lists readable across multi-page invoices.</li>
-<li><strong><a href="/invoice-templates/creative">Creative</a> · Creative Arts</strong>: Oversized total and colour-blocked header. Good for design studios billing other creatives who appreciate visual confidence.</li>
-<li><strong><a href="/invoice-templates/classic">Classic</a> · Accounting</strong>: Traditional ruled bookkeeping feel. Comfortable for wholesalers, accountants and clients who still print everything.</li>
-<li><strong><a href="/invoice-templates/nordic">Nordic</a> · Architecture</strong>: Thin colour band and calm whitespace for architects, product designers and craft-led studios.</li>
-<li><strong><a href="/invoice-templates/emerald">Emerald</a> · Healthcare</strong>: Fresh green bar for clinics, coaches and wellness brands that need to feel trustworthy.</li>
-<li><strong><a href="/invoice-templates/sunset">Sunset</a> · Hospitality</strong>: Warm stacked header for restaurants, hotels and event hosts.</li>
-<li><strong><a href="/invoice-templates/slate">Slate</a> · Legal</strong>: Restrained split layout for law firms, advisors and formal professional services.</li>
-<li><strong><a href="/invoice-templates/bold">Bold</a> · Sales</strong>: Corner accent that stands out in busy inboxes, useful for sales teams and course creators.</li>
-<li><strong><a href="/invoice-templates/lavender">Lavender</a> · Beauty</strong>: Soft stacked header for beauty studios, coaches and educators.</li>
-<li><strong><a href="/invoice-templates/ocean">Ocean</a> · Consulting</strong>: Teal side rail that leaves full width for long project descriptions.</li>
-<li><strong><a href="/invoice-templates/mono">Mono</a> · Software</strong>: Stark black-and-white band for developers, engineers and SaaS billing.</li>
-</ol>
-
-<h2>Choosing quickly by client type</h2>
-<table><thead><tr><th>You mostly bill…</th><th>Start with</th></tr></thead><tbody>
-<tr><td>Enterprises / formal AP teams</td><td>Corporate or Slate</td></tr>
-<tr><td>Other creatives / studios</td><td>Minimal, Creative or Lavender</td></tr>
-<tr><td>Consumers / local clients</td><td>Blue or Classic</td></tr>
-<tr><td>Premium service buyers</td><td>Elegant</td></tr>
-<tr><td>Startups / retainers</td><td>Startup, Modern or Ocean</td></tr>
-<tr><td>Long item lists / retainers + extras</td><td>Agency or Ocean</td></tr>
-<tr><td>Healthcare / wellness</td><td>Emerald</td></tr>
-<tr><td>Hospitality / events</td><td>Sunset</td></tr>
-<tr><td>Architecture / product design</td><td>Nordic</td></tr>
-<tr><td>Software / engineering</td><td>Mono or Dark</td></tr>
-<tr><td>Everything else</td><td>Modern</td></tr>
-</tbody></table>
-<p>Not sure which applies? Our guide on <a href="/blog/choose-invoice-template-by-client">choosing an invoice template based on who pays you</a> walks through the decision.</p>
-
-<h2>Invoice templates by industry</h2>
-<p>Each trade has its own line items, deposit habits and compliance quirks. These industry guides show what to include and a worked example for each:</p>
-<ul>
-<li><strong>Trades and home services:</strong> <a href="/blog/contractor-invoice-template">contractor invoice template</a>, <a href="/blog/plumbing-invoice-template">plumbing invoice template</a>, <a href="/blog/electrician-invoice-template">electrician invoice template</a>, <a href="/blog/hvac-invoice-template">HVAC invoice template</a>, <a href="/blog/handyman-invoice-template">handyman invoice template</a>, <a href="/blog/landscaping-invoice-template">landscaping invoice template</a>, <a href="/blog/cleaning-service-invoice-template">cleaning service invoice template</a> and <a href="/blog/auto-repair-invoice-template">auto repair invoice template</a>.</li>
-<li><strong>Creative and digital work:</strong> <a href="/blog/photography-invoice-template">photography invoice template</a>, <a href="/blog/graphic-design-invoice-template">graphic design invoice template</a> and <a href="/blog/web-development-invoice-template">web development invoice template</a>.</li>
-<li><strong>Professional services:</strong> <a href="/blog/consulting-invoice-template">consulting invoice template</a>, <a href="/blog/legal-invoice-template">legal invoice template</a>, <a href="/blog/medical-invoice-template">medical invoice template</a> and <a href="/blog/tutoring-invoice-template">tutoring invoice template</a>.</li>
-<li><strong>Property, food and logistics:</strong> <a href="/blog/rent-invoice-template">rent invoice template</a> for landlords, <a href="/blog/catering-invoice-template">catering invoice template</a> and <a href="/blog/trucking-invoice-template">trucking invoice template</a>.</li>
-</ul>
-<p>Prefer to start from scratch? Use a <a href="/blog/blank-invoice-template">blank invoice template</a> or a <a href="/blog/freelance-invoice-template">freelance invoice template</a>.</p>
-
-<h2>Matching template to content density</h2>
-<p>Short freelance invoices (three to five lines) look best on Minimal, Elegant, or Creative: sparse layouts that celebrate whitespace. Product invoices with SKUs, shipping, and tax columns need Corporate, Agency, or Classic so columns stay aligned. International invoices with IBAN/SWIFT notes benefit from Corporate or Modern, where the notes block is easy to find.</p>
-<p>If you regularly mix invoice types, pick one primary template for brand consistency and only switch when the buyer's process demands it. Consistency helps clients recognise your PDFs instantly.</p>
-
-<h2>Practical setup tips</h2>
-<ul>
-<li>Save your business profile once so every template starts complete.</li>
-<li>Test a sample PDF printed in greyscale before you commit to a dark or colourful header.</li>
-<li>Keep logos small; the amount due is the hero, not the mark.</li>
-<li>Put payment details in the same region of the page on every invoice you send.</li>
-</ul>
-
-
-<h2>Accessibility and print behaviour</h2>
-<p>Design for greyscale laser printers and for people who magnify PDFs. Low-contrast grey body text fails both groups. Aim for strong contrast on critical data: totals, due dates, and bank details. If you use a dark header, keep the body on white with dark text so printing does not devour toner or hide numbers.</p>
-<p>Avoid placing essential payment digits in decorative sidebars that disappear when a client prints "content only" or when an accessibility tool linearises the page oddly. Payment blocks belong in the main flow.</p>
-<h2>Multi-page invoices</h2>
-<p>Long agency invoices and wholesale goods lists often spill onto a second page. Repeat the invoice number and client name in the header of continued pages. Keep the grand total on the final page with a short reminder of how to pay. Splitting a totals table across pages is a common way to confuse busy approvers.</p>
-<p>The <a href="/invoice-templates/agency">Agency</a> layout is built with longer lists in mind; <a href="/invoice-templates/corporate">Corporate</a> keeps reference fields visible when AP needs them on page one.</p>
-<h2>Brand consistency across the client journey</h2>
-<p>Your quotation, invoice, and receipt do not need identical decoration, but seller details, accent colour, and logo treatment should feel like one organisation. Clients notice when invoice PDFs look like they came from a different company than the proposal they approved.</p>
-<p>Save one primary template as your default and only switch when a buyer's process demands denser fields. Consistency also makes your own filing easier because every PDF shares a familiar visual map.</p>
-
-<h2>Testing before you standardise</h2>
-<p>Before locking a company-wide default, send yourself three sample PDFs: a short three-line invoice, a two-page item list, and an international invoice with long bank details. Open each on desktop and phone, then print one page. Any template that fails one of those tests should not become your default, however attractive it looks empty.</p>
-<p>Also ask one client whether their AP system prefers colour or can only archive greyscale cleanly. Buyer constraints beat personal taste.</p>
-<p>Thinking about designing your own? Read the honest pros and cons of a <a href="/blog/canva-invoice-template">Canva invoice template</a>, or start from a <a href="/blog/service-invoice-template">service invoice template</a> if you bill for time rather than products.</p>
-
-<h2>Preview and create</h2>
-<p>Preview every layout instantly inside the <a href="/invoice-generator">invoice generator</a>, then download a PDF when the fields are complete. For scenario-based line items to drop into these layouts, see <a href="/blog/invoice-examples">invoice examples</a>. For small-business process around templates (numbering, batching, reminders), read the <a href="/blog/small-business-invoice-guide">small business invoicing guide</a>.</p>
-`,
-  },
-  {
-    slug: "invoice-examples",
-    title: "Invoice Examples: 6 Real-World Scenarios Broken Down",
-    description:
-      "See how freelance, agency, product, hourly, milestone and international invoices differ, with the exact lines and notes to use.",
-    category: "guides",
-    date: "2026-06-17",
-    updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "What does a deposit invoice look like?",
-        a: 'A deposit invoice usually has one line, such as "Deposit: 40% of quotation Q-2026-021", plus the amount, due date and payment details. Give it its own invoice number. When you send the final invoice, list the full project value and then show the deposit already paid as a deduction, so the client can see exactly how the balance due was calculated.',
-      },
-      {
-        q: "How do I show a partial payment on an invoice?",
-        a: 'List the full invoice total, then add an "Amount paid" line with the date and amount received, and finish with a clear "Balance due". Keep the original invoice number so the client\'s accounts team can match both payments. If the remaining balance has a new due date agreed in writing, put that calendar date beside the balance due.',
-      },
-      {
-        q: "How do I add a late fee to an invoice?",
-        a: 'Add the late fee as a separate line, such as "Late payment charge per agreement section 6", instead of quietly raising the original amount. Reference the overdue invoice number and the date it was due. Only charge fees or interest your contract or local law allows, and note that rules on late charges vary by country and, in the US, by state.',
-      },
-      {
-        q: "How do I invoice for a cancelled project or kill fee?",
-        a: 'Invoice the cancellation fee your contract specifies, with a line like "Cancellation fee: 25% of contract value per clause 9", plus any completed work or non-refundable costs already incurred. Credit any deposit the client paid. If your contract has no cancellation clause, agree the amount in writing with the client before you send the invoice, so it is not disputed on arrival.',
-      },
-      {
-        q: "What should an invoice look like if I am not registered for tax?",
-        a: "Leave the tax lines out entirely and do not show a tax rate, tax amount or tax number you do not hold. Your invoice still needs your name, the client's details, an invoice number, the date, line items, a total and payment instructions. Some countries expect a short note explaining why no tax is charged, so check with your local tax authority.",
-      },
-      {
-        q: "Can one invoice cover several purchase orders?",
-        a: "It is usually better to send one invoice per purchase order. Many accounts-payable systems match each invoice against a single PO, and an invoice that mixes several can be rejected or held for manual checking. If a client explicitly asks for a combined invoice, group the lines under a heading for each PO number and show a subtotal for each group.",
-      },
-      {
-        q: "How do I invoice for travel or mileage?",
-        a: "Put travel on separate expense lines below your fees, with the date, route or purpose, and the cost. For mileage, show the distance as the quantity and the agreed rate per mile or kilometer as the unit price. Keep receipts and logs available on request, and only bill travel your quotation or contract says the client will cover.",
-      },
-      {
-        q: "What is the difference between an invoice example and an invoice template?",
-        a: "A template is the empty layout: header, client block, item table, totals and payment section. An example is a template filled in for a particular situation, such as a retainer or a goods sale, showing the kind of wording and lines that fit. Use examples to decide what to write, and a template to make every invoice look consistent.",
-      },
-      {
-        q: "Can I copy these examples into a free invoice generator?",
-        a: "Yes. You can recreate any of these scenarios in the free invoice generator by entering the line items, notes and terms, then choosing a template and currency. It calculates tax, discount, shipping, amount paid and balance due, and downloads a PDF in your browser without an account. You then attach and send the PDF yourself, because the generator does not email invoices.",
-      },
-      {
-        q: "How should I write the date range for a service period?",
-        a: 'Write the period in the line description using unambiguous dates, such as "Support services: 1–31 August 2026" or "Week of 4–8 Aug 2026". Spelling out the month avoids confusion between day-first and month-first date formats used in different countries. A clear period helps the client match the charge to their budget month and stops duplicate-billing questions.',
-      },
-    ],
-    content: `
-<h2>How to use these examples</h2>
-<p>Each scenario below shows the line-item pattern, the notes that prevent disputes, and the terms that usually fit. Copy the structure, not the dollar amounts. Always match the legal names and tax treatment that apply to your contract.</p>
-<p>Build any of these in the <a href="/invoice-generator">free invoice generator</a> by switching template and currency. For layout choice, see <a href="/blog/best-invoice-templates">best invoice templates</a>.</p>
-
-<h2>1. Freelance project invoice</h2>
-<p><strong>Pattern:</strong> one line per deliverable, fixed fee, Net 14 terms. Reference the accepted proposal or quotation number in the notes.</p>
-<ul>
-<li>Line: "Brand identity package: logo, colour system, basic guidelines"</li>
-<li>Line: "Social template set: 8 editable posts"</li>
-<li>Notes: "Per quotation Q-2026-014 accepted 2 June 2026. Includes two revision rounds."</li>
-<li>Terms: Net 14; deposit already paid shown as a credit line if applicable</li>
-</ul>
-<p>Keep descriptions specific enough that a manager who never met you can approve the bill. Vague "design services" lines invite clarification emails and delay.</p>
-
-<h2>2. Hourly invoice</h2>
-<p><strong>Pattern:</strong> quantity = hours, unit price = rate. Summarise the period and tasks; attach or embed a timesheet when the client asks.</p>
-<ul>
-<li>Line: "Consulting: week of 4–8 Aug 2026 (strategy calls + research)": 6.5 hours × rate</li>
-<li>Line: "Implementation support: 11–12 Aug 2026": 3 hours × rate</li>
-<li>Notes: "Timesheet available on request. Rounded to nearest 0.25 hour."</li>
-</ul>
-<p>Clients dispute hours far less when dates and task themes are visible. If you have a weekly cap in the contract, mention remaining hours in the notes.</p>
-
-<h2>3. Agency retainer invoice</h2>
-<p><strong>Pattern:</strong> a single retainer line for the month, plus separate lines for out-of-scope work. Show the retainer period explicitly.</p>
-<ul>
-<li>Line: "Retainer: August 2026, content + light design (up to 20 hours)"</li>
-<li>Line: "Out of scope: landing page illustration pack (approved 19 Aug)"</li>
-<li>Notes: "Unused retainer hours do not roll over unless stated in MSA section 4."</li>
-</ul>
-<p>Separating out-of-scope work prevents the retainer from becoming an unlimited bucket. Use a structured layout such as <a href="/invoice-templates/agency">Agency</a> when lists get long.</p>
-
-<h2>4. Product / goods invoice</h2>
-<p><strong>Pattern:</strong> SKU, quantity, unit price, shipping, and tax. Add the delivery address if it differs from billing.</p>
-<ul>
-<li>Line: "SKU-4412: Ceramic planter (large), qty 12"</li>
-<li>Line: "SKU-4418: Ceramic planter (small), qty 24"</li>
-<li>Line: "Shipping: tracked freight to warehouse B"</li>
-<li>Tax line(s) as required by your registration</li>
-</ul>
-<p>Warehouse and wholesale buyers reconcile by SKU. Omitting codes is a common reason goods invoices bounce. For tax presentation, see the <a href="/blog/tax-invoice-guide">tax invoice guide</a>.</p>
-
-<h2>5. Milestone invoice</h2>
-<p><strong>Pattern:</strong> name the phase, the percentage of contract value, and what remains so the client can forecast cash.</p>
-<ul>
-<li>Line: "Phase 2 of 3: development complete, 40% of contract value (£8,000)"</li>
-<li>Notes: "Phase 1 invoice INV-2026-0033 paid. Phase 3 (final 20%) due on launch acceptance."</li>
-</ul>
-<p>Milestone invoices work best when the underlying quotation already defined the schedule. Cross-reference that quote number every time.</p>
-
-<h2>6. International invoice</h2>
-<p><strong>Pattern:</strong> state currency in the totals, add IBAN/SWIFT (or local equivalent), note who pays the transfer fee, and include reverse-charge wording where applicable.</p>
-<ul>
-<li>Currency: clearly "USD" or "EUR" beside every total</li>
-<li>Bank block: account name, IBAN, BIC/SWIFT, bank address</li>
-<li>Notes: "Client bears intermediary bank fees. Reverse charge: customer to account for VAT." (only when true)</li>
-</ul>
-<p>Wrong fee assumptions ("I thought you'd receive the full amount") create awkward balance chases. Spell fee responsibility out once on the invoice. VAT/GST cross-border rules differ, so confirm with your accountant and skim our <a href="/blog/vat-invoice-guide">VAT</a> and <a href="/blog/gst-invoice-guide">GST</a> guides.</p>
-
-
-<h2>Hybrid example: fixed fee plus expenses</h2>
-<p>Many real projects mix a fixed creative fee with pass-through expenses. Keep them visually separate: fee lines first, then an expenses subheading with receipts available on request. Mark up policy should already live in the quotation. Restate it briefly in the invoice notes so AP is not guessing.</p>
-<p>Example lines might include a project fee, then travel, stock licences, and courier costs as individual expense lines. Totals should show fees subtotal, expenses subtotal, tax treatment per local rules, and amount due. Bundling expenses into the fee after the fact is a trust problem waiting to happen.</p>
-<h2>Subscription and seat-based billing</h2>
-<p>For software-style or membership billing, name the plan, seat count, and period. If seats changed mid-cycle, show the proration math in plain language. Clients accept proration when they can see it; they dispute it when it appears as a mysterious delta.</p>
-<p>Include the renewal date in notes if the invoice is also the reminder that the next cycle is coming. That reduces surprise cancellations and support tickets.</p>
-<h2>What good examples share</h2>
-<p>Across all six scenarios, the winning pattern is the same: specific descriptions, explicit periods, cross-references to quotes or POs, and payment instructions on the PDF. Templates change the clothes; those habits are the body. Pair any example with the send discipline in <a href="/blog/how-to-send-an-invoice">how to send an invoice</a> so a perfect PDF does not die in the wrong inbox.</p>
-
-<h2>Nonprofit and grant-style billing</h2>
-<p>When billing a grant office or nonprofit, reference the grant or cost centre code as diligently as a PO. Break labour and materials the way their budget categories are written, even if your internal jobs are organised differently. Mapping to their categories on the invoice prevents recoding delays that stall payment for weeks.</p>
-<p>Attach or offer timesheets when labour is cost-reimbursable. Anticipate their audit pack rather than reacting to it.</p>
-<h2>Checklist before you send any example</h2>
-<ol>
-<li>Legal buyer name matches the contract</li>
-<li>PO / reference included if required</li>
-<li>Lines sum to the total</li>
-<li>Due date is a calendar date</li>
-<li>Payment instructions are on the PDF</li>
-<li>File named <code>Invoice-NUMBER-Client.pdf</code></li>
-</ol>
-<p>For sending and reminder templates, continue with <a href="/blog/how-to-send-an-invoice">how to send an invoice</a>.</p>
+<p>For related distinctions, see invoice vs estimate and invoice vs quotation. To create the unpaid document correctly the first time, use the <a href="/invoice-generator">free invoice generator</a>.</p>
 `,
   },
   {
@@ -3121,11 +1699,7 @@ jane@smithdesign.example</p>
     date: "2026-06-10",
     updated: "2026-09-25",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "kenya-etims-invoice",
-      "business-bank-account-for-freelancers",
-      "how-to-get-clients-as-a-freelancer",
-    ],
+    related: [],
     faqs: [
       {
         q: "Do I need a registered business to send invoices as a freelancer?",
@@ -3175,7 +1749,7 @@ jane@smithdesign.example</p>
 
 <h2>Price for payment reality, not optimism</h2>
 <p>Build your rate assuming some invoices will land late. That does not mean padding dishonestly. It means knowing your floor, your target, and when a project is not worth the cash-flow risk. Prefer clients who accept deposits and Net 14 over those who insist on Net 60 with no PO process.</p>
-<p>For fixed-fee work, break large jobs into milestones so you are never financing two months of unpaid labour. Examples of milestone lines appear in <a href="/blog/invoice-examples">invoice examples</a>.</p>
+<p>For fixed-fee work, break large jobs into milestones so you are never financing two months of unpaid labour. Examples of milestone lines appear in invoice examples.</p>
 
 <h2>Ask for a deposit</h2>
 <p>A 30–50% deposit filters out clients who were never going to pay and covers your opportunity cost. Invoice the deposit as its own document with a clear label ("Deposit invoice: 40% of Q-2026-021"). Do not start substantial work until it clears, unless you have a long trusted relationship.</p>
@@ -3203,7 +1777,7 @@ jane@smithdesign.example</p>
 <li><strong>Day 14:</strong> firm note referencing late-payment terms; request a specific payment date</li>
 <li><strong>Day 30:</strong> pause ongoing work; escalate to the economic buyer if you have only spoken to a project manager</li>
 </ol>
-<p>Copy-ready wording lives in <a href="/blog/how-to-send-an-invoice">how to send an invoice</a>. Stay factual and brief. Emotion rarely speeds payment; clarity does.</p>
+<p>Copy-ready wording lives in how to send an invoice. Stay factual and brief. Emotion rarely speeds payment; clarity does.</p>
 
 <h2>Late fees and pausing work</h2>
 <p>Late interest only helps if it was in the contract the client accepted. Mention it on the invoice footer as a reminder, not a surprise. Pausing work on overdue accounts is often more effective than fees, especially for retainers, but announce the pause in writing with a clear reactivation condition ("work resumes when INV-2026-0041 is paid").</p>
@@ -3224,7 +1798,7 @@ jane@smithdesign.example</p>
 <p>Define unused-hour policy in the agreement and restate it annually. Roll-over ambiguity is one of the most common retainer disputes and it often surfaces only when someone cancels.</p>
 <h2>Tools without complexity addiction</h2>
 <p>You need a PDF generator, a way to track sent versus paid, and a calendar for reminders. You do not need five overlapping apps. Start with the <a href="/invoice-generator">invoice generator</a> and a simple spreadsheet; graduate to accounting software when volume or tax complexity demands it. Complexity that delays sending invoices is working against you.</p>
-<p>Working through a marketplace? See <a href="/blog/fiverr-upwork-invoice">how to get Fiverr and Upwork invoices</a>. Remote support work has its own guide, the <a href="/blog/virtual-assistant-invoice-template">virtual assistant invoice template</a>.</p>
+<p>Working through a marketplace? See how to get Fiverr and Upwork invoices. Remote support work has its own guide, the virtual assistant invoice template.</p>
 
 <h2>Common freelancer payment killers</h2>
 <ul>
@@ -3234,245 +1808,6 @@ jane@smithdesign.example</p>
 <li>No follow-up system after the due date</li>
 </ul>
 <p>More failure modes are listed in <a href="/blog/common-invoice-mistakes">common invoice mistakes</a>. Fix the process once; every future invoice gets faster.</p>
-`,
-  },
-  {
-    slug: "small-business-invoice-guide",
-    title: "Small Business Invoicing Guide: Process, Terms and Cash Flow",
-    description:
-      "Build a repeatable invoicing process for your small business: numbering, approvals, terms, reminders and reconciliation.",
-    category: "guides",
-    date: "2026-06-03",
-    updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "When should a small business move from templates to accounting software?",
-        a: "Consider switching when invoicing takes hours each week, when you need recurring invoices or automatic reminders, or when matching payments to invoices becomes error-prone. Growth in staff, tax registration or multiple currencies are also good triggers. Templates and a tracker work well for low volume. Software earns its cost once it saves more time than it takes to run.",
-      },
-      {
-        q: "Is it a problem to have gaps in my invoice numbers?",
-        a: "Occasional gaps are usually fine if you can explain them, for example with a void log showing which numbers were cancelled and why. Unexplained gaps can raise questions during a tax audit, especially in VAT and GST countries that expect sequential numbering. Never delete a cancelled invoice from your records, and never reuse its number for a different sale.",
-      },
-      {
-        q: "How should I handle a customer who disputes part of an invoice?",
-        a: "Ask the customer to pay the undisputed amount now while you resolve the rest. Get the dispute in writing, check it against the quotation, delivery records and contract, and respond with facts. If you agree to reduce the bill, issue a credit note referencing the original invoice instead of editing it, so both sets of records stay aligned.",
-      },
-      {
-        q: "What is days sales outstanding and how do I calculate it?",
-        a: "Days sales outstanding (DSO) is the average number of days it takes customers to pay you. A common formula is accounts receivable divided by credit sales for the period, multiplied by the number of days in that period. If DSO rises month after month, look at your payment terms, reminder schedule and how quickly invoices go out.",
-      },
-      {
-        q: "Is a 2/10 Net 30 early payment discount worth offering?",
-        a: "It can be, but it is expensive. Giving 2% to be paid 20 days early works out to an annualized cost of roughly 37%, so it only makes sense when cash now matters more than margin. Make the discount terms clear on the invoice, and decide in advance how you will handle customers who take the discount after the deadline.",
-      },
-      {
-        q: "Should a small business accept card payments for invoices?",
-        a: "Card payments and payment links often get invoices paid faster, but processors charge fees on each transaction. If you want to pass fees on as a surcharge, check the rules first, because surcharging is restricted in some places, including on many consumer card payments in the UK. Record fees separately so your books show the net cash you actually received.",
-      },
-      {
-        q: "How do I write off an invoice that will never be paid?",
-        a: "First document your collection attempts. Then record the amount as a bad debt in your accounts, usually with a journal entry or a write-off feature in your software, and keep the original invoice. Whether you can claim tax relief on the bad debt, or recover tax already paid on that sale, depends on your country's rules, so ask your accountant.",
-      },
-      {
-        q: "How can I protect customers from fake invoices sent in my name?",
-        a: "Keep your bank details identical on every invoice, and tell customers you will never change them by email alone. Ask them to confirm any change by phone using a number they already have. Send invoices from a consistent business email address. If a customer reports a suspicious invoice using your name, warn your other customers and report it to your bank.",
-      },
-      {
-        q: "What is invoice factoring and should my small business use it?",
-        a: "Invoice factoring means selling unpaid invoices to a finance company for an immediate advance, minus fees. A related option, invoice financing, lets you borrow against invoices while keeping control of collection. Both can ease cash gaps, but the fees reduce your margin and some arrangements tell your customers. Compare total costs carefully and fix slow invoicing habits first.",
-      },
-      {
-        q: "Can a free invoice generator work for a small business team?",
-        a: "It can for low to moderate volume. A browser-based generator like ours gives everyone the same templates, consistent totals and PDF downloads without accounts. Drafts are saved in each person's own browser, though, so you will still need a shared folder and a tracker for numbering and payment status. It does not send invoices, reminders or recurring bills automatically.",
-      },
-    ],
-    content: `
-<h2>Design the process, not just the document</h2>
-<p>Most small businesses have a template but no process. Decide who raises invoices, when they go out, who chases overdue balances, and where PDFs are stored. A mediocre template with a reliable weekly rhythm outperforms a beautiful PDF sent whenever someone remembers.</p>
-<p>Write the process down in half a page: triggers (delivery, month-end retainer, milestone sign-off), owner, checklist, and reminder schedule. New staff should be able to invoice correctly on day three.</p>
-
-<h2>Numbering and records</h2>
-<p>Use a year-prefixed sequential number (<code>2026-0001</code>, <code>2026-0002</code>…) and never reuse one. If you void an invoice, keep the number in a void log. Store a PDF of every invoice in a single folder structure by year and client, alongside credit notes and receipts.</p>
-<p>Cloud accounting tools help, but still export or save the PDFs you actually sent. Those are the artefacts clients and auditors recognise. For field basics, see <a href="/blog/what-is-an-invoice">what is an invoice</a>.</p>
-
-<h2>Choosing payment terms</h2>
-<table><thead><tr><th>Terms</th><th>Meaning</th><th>Best for</th></tr></thead><tbody>
-<tr><td>Due on receipt</td><td>Pay immediately</td><td>New or one-off clients</td></tr>
-<tr><td>Net 14</td><td>Within 14 days</td><td>Small businesses, freelancers, local B2B</td></tr>
-<tr><td>Net 30</td><td>Within 30 days</td><td>Corporate clients with formal AP cycles</td></tr>
-<tr><td>2/10 Net 30</td><td>2% discount if paid in 10 days</td><td>Encouraging early payment on larger bills</td></tr>
-</tbody></table>
-<p>Publish default terms on proposals and contracts. Offering Net 30 to every new micro-client because "that's what corporations do" quietly damages your cash position. Match terms to buyer size and trust level.</p>
-
-<h2>Batching vs invoicing on delivery</h2>
-<p>Weekly batching (for example, every Friday) reduces context-switching if you issue many small invoices. Invoicing on delivery is better for large one-offs and anything with a tight cash need. Hybrid approaches work: retainers on a fixed monthly date, project work on delivery.</p>
-<p>What fails is "we'll invoice whenever we have time." That habit creates silent receivables you discover only when rent is due.</p>
-
-<h2>Approvals and internal controls</h2>
-<p>Even in a five-person company, separate creation from approval when amounts are material. A second pair of eyes catches wrong rates, missing POs, and transposed bank details: errors that are expensive after the email is sent.</p>
-<p>Maintain a short pre-send checklist: legal entity, PO, maths, tax, due date, payment block, filename. Many items overlap with <a href="/blog/common-invoice-mistakes">common invoice mistakes</a>.</p>
-
-<h2>Reminders without awkwardness</h2>
-<p>Automate or diary a standard cadence: polite note the day after due, firmer note at seven days, escalation at fourteen. Always re-attach the PDF. Ask for a specific payment date rather than "any update?". Full email patterns are in <a href="/blog/how-to-send-an-invoice">how to send an invoice</a>.</p>
-<p>Assign an owner for chasing. When "everyone" owns receivables, nobody does.</p>
-
-<h2>Reconciliation</h2>
-<p>Match every incoming payment to an invoice number at least weekly. Unmatched payments are how businesses accidentally chase clients who already paid, and how duplicates slip through. Record partial payments explicitly against the open balance.</p>
-<p>If you take card payments or payment links, reconcile fees so your books show net cash accurately.</p>
-
-<h2>Cash-flow tips that actually move the needle</h2>
-<ul>
-<li>Invoice on delivery for project work, not only at month end</li>
-<li>Split large projects into deposits and milestones</li>
-<li>Charge late interest only if it was contracted, and mention it before you need it</li>
-<li>Offer a small early-payment discount when accelerating cash matters more than margin</li>
-<li>Review the aged-receivables list every Monday</li>
-</ul>
-
-<h2>Templates and consistency</h2>
-<p>Pick one primary layout for brand recognition (<a href="/invoice-templates/corporate">Corporate</a> for formal B2B, <a href="/invoice-templates/blue">Blue</a> or <a href="/invoice-templates/classic">Classic</a> for general small business) and keep seller details identical across every PDF. Generate documents with the <a href="/invoice-generator">free invoice generator</a> so totals and structure stay consistent when different people send invoices.</p>
-<p>For tax-registered businesses, standardise how tax lines appear and train staff using the <a href="/blog/tax-invoice-guide">tax invoice guide</a>. Inconsistency here causes reclaim problems for your customers and support tickets for you.</p>
-
-
-<h2>Roles as you grow past one founder</h2>
-<p>When a second person starts invoicing, ambiguity explodes. Define who may edit bank details, who approves write-offs, and who sends reminder three. Put bank-detail changes behind a dual check. Invoice fraud via altered PDFs is rare but devastating, and simple process beats expensive tools here.</p>
-<p>Give each role access to the same template and client profiles so invoices do not drift into personal formatting experiments. Brand and field consistency are internal controls, not vanity.</p>
-<h2>Handling partial payments and payment plans</h2>
-<p>Partial payments should update the open balance on your tracker the same day. Send a brief acknowledgment stating amount received, invoice referenced, and amount remaining. If you agree a payment plan, confirm dates in writing and invoice or schedule reminders accordingly. Verbal plans evaporate.</p>
-<p>Do not keep sending full-balance reminders after a partial lands without acknowledging it; that single mistake creates unnecessary conflict with clients who believe they are cooperating.</p>
-<h2>Metrics worth glancing at monthly</h2>
-<p>Watch average days sales outstanding, percentage of invoices paid after reminder one, and the count of invoices waiting on missing POs. Those three numbers tell you whether the problem is terms, chasing, or intake quality. Fix the largest bucket first rather than buying new software as a substitute for process.</p>
-
-<h2>Seasonality and cash buffers</h2>
-<p>If your sales peak in one season, tighten terms before the quiet months and chase harder while cash is still incoming. Waiting until the quiet month to discover slow payers is a common small-business trap. Build a simple cash buffer target equal to a few weeks of fixed costs and watch receivables as closely as sales.</p>
-<h2>Grow the system deliberately</h2>
-<p>As volume rises, add: saved client profiles, recurring retainer drafts, and a shared tracker with statuses (draft, sent, overdue, paid). Do not wait for a crisis month to invent the process. The goal is boring reliability: invoices that leave on time, look the same, and get followed up without drama.</p>
-`,
-  },
-  {
-    slug: "how-to-send-an-invoice",
-    title: "How to Send an Invoice (Email Templates Included)",
-    description:
-      "The right file format, subject line, recipient and follow-up cadence for invoices that actually get processed by accounts payable.",
-    category: "guides",
-    date: "2026-05-27",
-    updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "Can I send an invoice by text message or WhatsApp?",
-        a: "You can send a quick heads-up or a PDF by text or messaging app, and some small clients prefer it. For business clients, still email the PDF or upload it to their portal, because accounts teams need a formal copy they can file and approve. Messaging apps are hard to search later and are rarely treated as the official send.",
-      },
-      {
-        q: "Should I send an invoice before or after the work is done?",
-        a: "It depends on your agreement. Send deposit or retainer invoices before work begins, milestone invoices when each phase is signed off, and final invoices on the day you deliver. Sending promptly matters more than the exact moment, because every day you wait moves you into a later payment cycle. Agree the billing schedule in your quotation.",
-      },
-      {
-        q: "How do I confirm my client actually received the invoice?",
-        a: "For large invoices, ask in the email for a one-line confirmation that it reached accounts payable. If the client uses a supplier portal, check its status screen for receipt or approval. Email read receipts are unreliable because many systems block them. If you hear nothing within a few business days, send a short follow-up asking whether anything is needed for approval.",
-      },
-      {
-        q: "Is it unprofessional to send invoices from a personal Gmail address?",
-        a: "It is acceptable for many sole traders, but an address on your own domain looks more established and is less likely to be flagged as suspicious by corporate filters. Whatever address you use, keep it consistent so clients recognize genuine invoices. If you trade as a company, make sure the invoice shows the company's legal name, not just your personal name.",
-      },
-      {
-        q: "Can I send an invoice directly from the free invoice generator?",
-        a: "No. The generator creates and downloads your invoice as a PDF in your browser, but it does not send emails. Download the PDF, name it with the invoice number and client name, and attach it to an email from your own account, or upload it to the client's portal. Keeping sending in your own inbox also gives you a record of when it went.",
-      },
-      {
-        q: "Should I mail a paper invoice?",
-        a: "Only when a client specifically asks for one, which still happens with some government bodies, older firms and individual customers. Print from the same PDF you keep on file so both copies match, and consider including a tear-off remittance slip with the invoice number. Note the posting date in your tracker, and allow extra days for delivery before the due date.",
-      },
-      {
-        q: "What should I do if my invoice email bounces or goes to spam?",
-        a: "If it bounces, check the address with your contact and resend immediately, noting the original send date. To reduce spam filtering, use a plain subject line with the invoice number, keep the attachment small, avoid link-heavy emails and send from a consistent address. For important invoices, ask the client to confirm receipt rather than assuming it arrived.",
-      },
-      {
-        q: "How do I submit an invoice through a client's supplier portal?",
-        a: "Complete the client's supplier onboarding first, including bank and tax details, because portals often reject invoices from unregistered suppliers. Then enter the invoice exactly as the portal asks, matching the PO number, line amounts and tax to your PDF. Upload the PDF if the portal allows it, and record the portal reference number in your tracker.",
-      },
-      {
-        q: "Should I password-protect my invoice PDF?",
-        a: "Usually not. Password-protected PDFs often fail in accounts-payable tools that read invoices automatically, and staff may not have the password when your contact is away. Instead, send to the confirmed accounts-payable address and avoid putting sensitive personal data on the invoice. If a client's policy requires encryption, follow their preferred secure upload method.",
-      },
-      {
-        q: "What is a customer statement and when should I send one?",
-        a: "A customer statement lists all invoices, payments and credit notes for one client over a period, ending with the total balance owed. It is useful for clients with several open invoices, often sent monthly. A statement is not a replacement for invoices, but it helps both sides spot missing payments, duplicates or invoices that never arrived.",
-      },
-    ],
-    content: `
-<h2>Send a PDF, always</h2>
-<p>PDFs render identically on every device and cannot be edited accidentally. Never send a spreadsheet or word-processor file as your invoice of record. Those formats break layouts, invite accidental edits, and sometimes get blocked by corporate email filters.</p>
-<p>Create the PDF from a proper template first. The <a href="/invoice-generator">invoice generator</a> exports a clean file you can attach immediately.</p>
-
-<h2>Name the file properly</h2>
-<p>Use a pattern like <code>Invoice-2026-0041-AcmeLtd.pdf</code>. Accounts-payable teams handle hundreds of files a week; a descriptive name gets yours filed instead of lost in a pile of <code>invoice(3).pdf</code> downloads. Include the client name as they know themselves, not your internal nickname for them.</p>
-
-<h2>Send it to the right person</h2>
-<p>Ask for the accounts-payable address at kickoff, not after the work is done. CC your day-to-day contact so they can approve internally. If the client uses a portal, follow their portal rules and still keep a PDF copy for your records.</p>
-<p>Wrong inbox is one of the top reasons "we never got it" appears three weeks late. Confirm receipt with a one-line ask if the invoice is large: "Please confirm it landed with AP."</p>
-
-<h2>Subject lines that get opened and filed</h2>
-<p>Put the invoice number, client name, and due date in the subject. Avoid cute marketing language. Examples:</p>
-<ul>
-<li><code>Invoice 2026-0041 | Acme Ltd | due 14 Aug 2026</code></li>
-<li><code>Invoice 2026-0041 | £2,400 | PO 77821</code></li>
-</ul>
-<p>When chasing, keep the same number visible: <code>Reminder: invoice 2026-0041 due today</code>.</p>
-
-<h2>Email template: first send</h2>
-<p><em>Subject: Invoice 2026-0041 | Acme Ltd | due 14 Aug 2026</em></p>
-<p>Hi Sam,</p>
-<p>Please find attached invoice 2026-0041 for £2,400 covering the August retainer. Payment is due by 14 August; bank details are on the invoice. PO 77821 is referenced on the PDF.</p>
-<p>Happy to answer any questions from AP.</p>
-<p>Thanks,<br>Alex</p>
-
-<h2>Email template: polite reminder</h2>
-<p><em>Subject: Reminder: invoice 2026-0041 due today</em></p>
-<p>Hi Sam,</p>
-<p>A quick reminder that invoice 2026-0041 (£2,400) is due today. I have re-attached it for convenience. If it is already scheduled, please ignore this note.</p>
-<p>Thanks,<br>Alex</p>
-
-<h2>Email template: seven days overdue</h2>
-<p><em>Subject: Overdue: invoice 2026-0041 (£2,400)</em></p>
-<p>Hi Sam,</p>
-<p>Invoice 2026-0041 for £2,400 was due on 14 August and appears unpaid on our side. Could you confirm whether it is with AP or if anything is missing for approval? Happy to resend in another format if needed.</p>
-<p>Thanks,<br>Alex</p>
-
-<h2>Email template: firm escalation</h2>
-<p><em>Subject: Action required: invoice 2026-0041 now 14 days overdue</em></p>
-<p>Hi Sam,</p>
-<p>Invoice 2026-0041 (£2,400) is now 14 days past due. Per our agreement, late balances may incur interest as stated on the invoice. Please confirm a payment date this week or connect me with the person who can.</p>
-<p>I have re-attached the PDF. Once paid, I will send a receipt referencing this invoice number.</p>
-<p>Thanks,<br>Alex</p>
-
-<h2>Escalating without burning the relationship</h2>
-<p>After 14 days overdue, reference your late-payment terms and ask for a specific payment date rather than a vague update. Escalate to the budget holder if your only contact is a project manager without payment authority. Remain factual: amounts, dates, attachments.</p>
-<p>If you supply ongoing work, state when work will pause. Surprises damage trust; clear conditions usually accelerate payment.</p>
-
-<h2>Portals, shared inboxes and international sends</h2>
-<ul>
-<li>Follow portal field requirements exactly (tax IDs, coding blocks).</li>
-<li>Do not rely on a Slack DM as the official send. Always email or portal.</li>
-<li>For international clients, mention currency and fee responsibility in the body as well as on the PDF.</li>
-</ul>
-
-
-<h2>Attachments, links, and security filters</h2>
-<p>Prefer attaching the PDF directly. Links to expiring downloads create support burden and sometimes trigger corporate security reviews. Keep file size reasonable: compressed logos beat multi-megabyte background images that bounce from mail servers.</p>
-<p>If you must use a portal link, still attach the PDF when the system allows it, or confirm the portal entry number in the email so everyone can cross-reference.</p>
-<h2>CC, BCC, and thread discipline</h2>
-<p>CC the project contact; avoid huge CC lists that encourage nobody to act. Do not BCC people who later need to reply-all with approval. Invisible stakeholders create invisible delays. Start a clean email for the first send rather than burying the invoice under a long project thread where AP never looks.</p>
-<p>When chasing, reply to your original send thread so history is visible, and re-attach the PDF every time. Assuming they still have the file is optimistic.</p>
-<h2>After-hours and time zones</h2>
-<p>Sending at the start of the client's business week often beats Friday evening drops that sit untouched. For international clients, aim for morning in their time zone. Timing will not fix a broken invoice, but it stops avoidable delay when everything else is correct.</p>
-
-<h2>Shared mailboxes and handoffs</h2>
-<p>When AP is a shared inbox, address the email to the mailbox and greet the team by role ("Hello Accounts Payable") while still CC'ing your champion. Ask for a ticket or reference number if they use one. Record that reference on your tracker so future chases cite it. Handoffs between AP staff are smoother when your subject line already contains the invoice number they search for.</p>
-<h2>After it is paid</h2>
-<p>Send a short thank-you and a receipt that references the invoice number. Mark your tracker paid the same day. For the difference between the two documents, see <a href="/blog/invoice-vs-receipt">invoice vs receipt</a>.</p>
-<p>Create the PDF first with our <a href="/invoice-generator">generator</a>, then use the templates above. Freelancers can pair this with the <a href="/blog/freelancer-invoice-guide">freelancer's invoice guide</a>; teams should align with the <a href="/blog/small-business-invoice-guide">small business invoicing guide</a>.</p>
 `,
   },
   {
@@ -3557,7 +1892,7 @@ jane@smithdesign.example</p>
 
 <h2>Mistakes 9–12: delivery and discipline</h2>
 <p>Format, recipient, timing, and follow-up are operational habits. Teams that batch send on Fridays with a shared tracker outperform heroic individuals who invoice from memory.</p>
-<p>Fix: adopt the send checklist in <a href="/blog/how-to-send-an-invoice">how to send an invoice</a> and the process tips in the <a href="/blog/small-business-invoice-guide">small business invoicing guide</a>.</p>
+<p>Fix: adopt the send checklist in how to send an invoice and the process tips in the small business invoicing guide.</p>
 
 <h2>Quick pre-send checklist</h2>
 <ul>
@@ -3605,7 +1940,7 @@ jane@smithdesign.example</p>
     date: "2026-05-13",
     updated: "2026-09-25",
     author: "Invoice Creator Editorial Team",
-    related: ["tax-invoice-vs-commercial-invoice", "tax-invoice-vs-retail-invoice"],
+    related: [],
     jurisdiction: "General",
     faqs: [
       {
@@ -3719,7 +2054,7 @@ jane@smithdesign.example</p>
 <h2>Cross-border first invoices</h2>
 <p>The first time you sell into a new country, pause before reusing your domestic tax invoice layout. Ask whether reverse charge, local registration, or marketplace collection rules apply. A correctly unpaid VAT line with reverse-charge wording is often safer than charging domestic tax to a foreign VAT-registered business by habit.</p>
 <p>Document the decision in the client file so the next invoice follows the same treatment.</p>
-<p>For country-specific detail, read our guides to <a href="/blog/australia-tax-invoice-requirements">tax invoice requirements in Australia</a> and <a href="/blog/zatca-e-invoicing-guide">Saudi ZATCA e-invoicing</a>.</p>
+<p>For country-specific detail, read our guides to tax invoice requirements in Australia and Saudi ZATCA e-invoicing.</p>
 
 <h2>Build the document carefully</h2>
 <p>Use the notes and tax fields in our <a href="/invoice-generator">free invoice generator</a> to capture registration numbers, rate breaks, and reverse-charge statements. Pair with a clear layout such as <a href="/invoice-templates/corporate">Corporate</a> when buyers are strict about reference fields.</p>
@@ -3735,13 +2070,7 @@ jane@smithdesign.example</p>
     date: "2026-05-06",
     updated: "2026-09-25",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "amc-invoice-format",
-      "bill-of-supply-gst",
-      "udyam-registration",
-      "gst-registration-india",
-      "singapore-gst-tax-invoice",
-    ],
+    related: [],
     jurisdiction: "GST jurisdictions (e.g. India)",
     faqs: [
       {
@@ -3853,7 +2182,7 @@ jane@smithdesign.example</p>
 <p>Goods returns should reference the original invoice on the credit note and reverse the same tax components. Ad-hoc refunds without tax documents create return mismatches.</p>
 <h2>Working with your tax professional</h2>
 <p>Bring sample PDFs to your accountant when you expand into inter-state trade, exports, or reverse-charge categories for the first time. Template changes are cheaper than amended filings. Use our <a href="/invoice-generator">invoice generator</a> for clear drafts, then confirm mandatory fields against current official guidance before you scale volume.</p>
-<p>Larger GST taxpayers must also report invoices to the IRP; see <a href="/blog/india-e-invoice-limit">the e-invoice limit under GST</a>. For goods moved without a sale, use a <a href="/blog/delivery-challan-format">delivery challan</a> instead of a tax invoice.</p>
+<p>Larger GST taxpayers must also report invoices to the IRP; see the e-invoice limit under GST. For goods moved without a sale, use a delivery challan instead of a tax invoice.</p>
 
 <h2>Create and cross-check</h2>
 <p>Use the notes and tax fields in our <a href="/invoice-generator">invoice generator</a> to capture registration IDs, rate lines, and reverse-charge statements. For general tax-invoice principles that apply across regimes, read the <a href="/blog/tax-invoice-guide">tax invoice guide</a>. Browse <a href="/invoice-templates">invoice templates</a> when you need a clearer AP-friendly layout.</p>
@@ -3869,13 +2198,7 @@ jane@smithdesign.example</p>
     date: "2026-04-29",
     updated: "2026-09-25",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "invoice-rounding-rules",
-      "cis-invoice-template",
-      "vat-registration-threshold-uk",
-      "south-africa-vat-invoice",
-      "sales-tax-vs-vat-vs-gst",
-    ],
+    related: [],
     jurisdiction: "VAT jurisdictions (e.g. UK / EU)",
     faqs: [
       {
@@ -3982,301 +2305,11 @@ jane@smithdesign.example</p>
 <p>Shipping and postage may follow special rules depending on whether they are incidental to goods. If unsure, separate them and seek advice rather than inventing a blended rate.</p>
 <h2>Year-end hygiene</h2>
 <p>Before year end, review open credit notes, orphaned invoices, and foreign customers billed with domestic VAT by mistake. Clean documents make accountant reviews faster and reduce surprise assessments. Retain evidence of VAT number checks for cross-border B2B where your process requires it.</p>
-<p>Across the EU, VAT invoices are steadily becoming structured e-invoices. See <a href="/blog/belgium-poland-e-invoicing-mandates">the Belgium and Poland (KSeF) mandates</a> and <a href="/blog/germany-e-invoicing-xrechnung-zugferd">the German XRechnung rules</a> for two current examples.</p>
+<p>Across the EU, VAT invoices are steadily becoming structured e-invoices. See the Belgium and Poland (KSeF) mandates and the German XRechnung rules for two current examples.</p>
 
 <h2>Build the document, then verify</h2>
 <p>Build the document in the <a href="/invoice-generator">invoice generator</a>, use an AP-friendly layout such as <a href="/invoice-templates/corporate">Corporate</a> or <a href="/invoice-templates/modern">Modern</a>, and confirm details with your accountant before you rely on a format for reclaim or return filing. See also our <a href="/about">About</a> page and <a href="/disclaimer">Disclaimer</a>.</p>
 <p>This article is general information, not tax advice. Rules change; your registration status and trade pattern determine what you must show.</p>
-`,
-  },
-  {
-    slug: "professional-invoice-design-tips",
-    title: "15 Professional Invoice Design Tips That Improve Payment Speed",
-    description:
-      "Typography, hierarchy, colour and whitespace choices that make an invoice easier to read, approve and pay, without sacrificing brand.",
-    category: "design-templates",
-    date: "2026-04-22",
-    updated: "2026-09-25",
-    author: "Invoice Creator Editorial Team",
-    related: ["letterhead-template", "best-fonts-for-invoices"],
-    faqs: [
-      {
-        q: "What font is best for a professional invoice?",
-        a: "Choose a clean, widely available sans serif, such as Arial, Helvetica, Inter or Roboto, or a restrained serif for premium brands. Body text around 9 to 11 points is usually readable in print. Pick a font with clear numerals, so 1, 7 and 0 cannot be confused, and use the same font across your quotations and invoices.",
-      },
-      {
-        q: "Should my invoice use my brand colors?",
-        a: "Yes, but sparingly. Use your main brand color for one accent, such as the header bar or the amount due label, and keep body text black or dark gray. That keeps the invoice recognizable without hurting legibility. Check that your color still prints well in grayscale and has enough contrast against white.",
-      },
-      {
-        q: "Where should the logo go on an invoice?",
-        a: 'Most invoices place the logo in the top left, with the word "Invoice", the number and the date on the right. That matches how readers scan a page and keeps reference details where accounts teams expect them. Centered logos can work in minimal layouts. Wherever it goes, keep it modest so the amount due remains the focal point.',
-      },
-      {
-        q: "How large should an invoice PDF file be?",
-        a: "Aim to keep a typical one or two-page invoice well under 1 MB. Small files send reliably, open quickly on phones and are less likely to be blocked by email or portal size limits. Oversized logos and background images are the usual cause of large files, so compress images before uploading them to your template.",
-      },
-      {
-        q: "Is it unprofessional to use a free invoice template?",
-        a: "No. Clients care about clarity, accuracy and consistency, not whether you paid for the design. A free template with your logo, correct legal details, clear line items and visible payment instructions looks professional. Problems come from mixing templates, cluttered layouts or missing information, not from the price of the tool.",
-      },
-      {
-        q: "Where should payment terms appear on an invoice?",
-        a: "Put the due date as a calendar date next to the amount due, then repeat the terms, such as Net 14, in the payment block or footer with your bank details and any late-payment terms. Keeping terms close to the total means the approver sees what to pay and when in one glance, without reading the small print.",
-      },
-      {
-        q: "How do I make an invoice accessible?",
-        a: "Use real text rather than an image of text, so screen readers and search tools can read it. Keep strong contrast: accessibility guidelines recommend at least 4.5:1 for normal text. Avoid relying on color alone to show status, use readable font sizes, and label sections clearly. Accessible invoices are also easier for automated accounts-payable tools to scan.",
-      },
-      {
-        q: "Should I add a thank-you message to my invoice?",
-        a: 'A short thank-you line in the notes or footer is a nice touch and costs no space. Keep it to one sentence, such as "Thank you for your business", and place it below the payment details, not above the total. It should never push key information like bank details or the due date onto a second page.',
-      },
-      {
-        q: "How should I mark an invoice as paid?",
-        a: "Keep the original invoice unchanged and record the payment date and method in your tracker. If the client wants proof, send a receipt or a copy of the invoice showing the amount paid and a zero balance due, clearly labeled as paid. Avoid large decorative paid stamps that cover numbers, because they can make copies hard to read.",
-      },
-      {
-        q: "Can I customize templates in the free invoice generator?",
-        a: "Yes. You can choose from the generator's templates, upload your logo and signature, pick one of eight currencies, and add tax, discount, shipping and notes. The layouts already follow the hierarchy principles in this guide, so the amount due and payment details stay prominent. Download a test PDF and review it on screen and in print before sending.",
-      },
-    ],
-    content: `
-<h2>Design for approval speed, not decoration</h2>
-<p>An invoice has one job: get understood and paid. Visual design should accelerate that job. When hierarchy is clear, accounts payable finds the amount, due date, PO, and bank details in seconds. When hierarchy is muddy, your brand look becomes expensive noise.</p>
-<p>The fifteen tips below are practical rules you can apply in any template, including those in our <a href="/invoice-templates">invoice templates</a> gallery. If you are still deciding on a layout, start with <a href="/blog/choose-invoice-template-by-client">how to choose an invoice template based on who pays you</a>.</p>
-
-<h2>Hierarchy first</h2>
-<ol>
-<li><strong>Make the amount due the largest number on the page.</strong> If the logo is bigger than the total, reverse the priority.</li>
-<li><strong>Put the due date directly beside or beneath the amount due.</strong> Approvers should not hunt through paragraphs for timing.</li>
-<li><strong>Keep the invoice number top-right (or another consistent corner)</strong> where AP teams look first when filing and searching.</li>
-<li><strong>Limit yourself to two type sizes for body content.</strong> Extra sizes feel "designed" but slow scanning.</li>
-<li><strong>Right-align every numeric column.</strong> Misaligned totals undermine trust in the maths.</li>
-</ol>
-
-<h2>Colour and brand</h2>
-<ol start="6">
-<li><strong>Use one accent colour</strong>, applied to the header bar and totals emphasis only, not to every label.</li>
-<li><strong>Ensure text stays legible when printed in greyscale.</strong> Many offices still print; light grey on white fails.</li>
-<li><strong>Keep the logo modest (often under ~60px tall in the PDF).</strong> It identifies you; it is not the hero.</li>
-<li><strong>Avoid background images behind text.</strong> Watermarks and photos reduce contrast and compress poorly.</li>
-<li><strong>Test contrast deliberately.</strong> Soft grey body text may look elegant on a retina screen and unreadable on a projector or cheap laser print.</li>
-</ol>
-
-<h2>Layout and tables</h2>
-<ol start="11">
-<li><strong>Give the item table room to breathe</strong> with comfortable row padding (around 10–12px equivalent). Cramped rows cause skipped lines.</li>
-<li><strong>Use subtle row separators instead of heavy grid borders.</strong> Thick boxes add visual weight without adding information.</li>
-<li><strong>Keep payment instructions in a bordered or clearly separated block</strong> so they are scannable even on page two.</li>
-<li><strong>Never let a table split awkwardly across pages.</strong> Keep a totals block with at least two line items, or force an earlier page break.</li>
-<li><strong>Leave a signature area only if clients actually require one.</strong> Empty signature blocks make documents look unfinished and waste space.</li>
-</ol>
-
-<h2>Typography details that matter</h2>
-<p>Choose a clean sans or a restrained serif and stick to it. Avoid novelty fonts for legal business names and bank details. Use tabular lining figures for money columns so digits align vertically. Keep line length for notes moderate. Long paragraphs at the bottom get skipped.</p>
-<p>Bold sparingly: client name, amount due, and section labels. If everything is bold, nothing is.</p>
-
-<h2>Mobile and PDF preview reality</h2>
-<p>Many clients first see your invoice as an email thumbnail or on a phone screen. High-contrast headers (as in <a href="/invoice-templates/dark">Dark</a> or <a href="/invoice-templates/creative">Creative</a>) can help recognition, but the body must still work in black-and-white print. Open your PDF at 50% zoom: can you still spot total, due date, and invoice number?</p>
-
-<h2>Matching layout to audience</h2>
-<table><thead><tr><th>Audience</th><th>Design emphasis</th><th>Starting template</th></tr></thead><tbody>
-<tr><td>Enterprise AP</td><td>Reference fields, quiet chrome</td><td><a href="/invoice-templates/corporate">Corporate</a></td></tr>
-<tr><td>Creatives</td><td>Typography, whitespace</td><td><a href="/invoice-templates/minimal">Minimal</a> / <a href="/invoice-templates/creative">Creative</a></td></tr>
-<tr><td>Premium services</td><td>Restrained serif, margins</td><td><a href="/invoice-templates/elegant">Elegant</a></td></tr>
-<tr><td>General small business</td><td>Familiar, trustworthy</td><td><a href="/invoice-templates/modern">Modern</a> / <a href="/invoice-templates/blue">Blue</a></td></tr>
-</tbody></table>
-<p>More selection help sits in <a href="/blog/best-invoice-templates">the 10 best invoice templates</a>.</p>
-
-<h2>Content design is still design</h2>
-<p>Visual polish cannot save vague line items or missing bank details. Pair these tips with solid content habits from <a href="/blog/how-to-create-an-invoice">how to create an invoice</a> and avoid the traps in <a href="/blog/common-invoice-mistakes">common invoice mistakes</a>. Clarity of words and clarity of layout reinforce each other.</p>
-
-<h2>A simple self-test before you send</h2>
-<ul>
-<li>Cover the page with your hand, then reveal only the top third. Can you name the supplier, invoice number, and client?</li>
-<li>Reveal the totals. Is the amount due obvious within a second?</li>
-<li>Reveal the footer. Can you pay without scrolling back up for missing IBAN digits?</li>
-</ul>
-<p>If any answer is no, adjust hierarchy before you adjust decoration.</p>
-
-
-<h2>Whitespace is a feature</h2>
-<p>Crowding every edge with stamps, badges, and social icons makes the amount due harder to find. Leave margins that survive printer edge loss. Separate sections with space and light rules rather than boxes inside boxes. If removing a decorative element does not reduce clarity, remove it.</p>
-<p>Clients equate visual calm with administrative competence. Busy invoices feel risky even when the numbers are correct, an unfair bias you can use in your favour by simplifying.</p>
-<h2>Localisation and long text</h2>
-<p>If you invoice in multiple languages or with long legal entity names, test the template with worst-case strings. Fixed-height header boxes that clip text look careless. Prefer layouts that wrap gracefully, such as <a href="/invoice-templates/modern">Modern</a> or <a href="/invoice-templates/corporate">Corporate</a>.</p>
-<p>Currency symbols and three-letter codes should be consistent. Mixing "$" without clarifying USD versus AUD is a design defect as much as a content defect.</p>
-<h2>Iterate with a real AP reader</h2>
-<p>Ask one friendly client finance contact what they look at first and what annoys them. You will learn more in ten minutes than from a month of solitary tweaking. Then lock the template and resist seasonal redesigns that force AP to relearn your layout.</p>
-<p>Good invoice design is boring on purpose. Boring gets paid.</p>
-
-<h2>Icons, QR codes, and payment links</h2>
-<p>A single payment-link QR code near the payment block can help consumer and small-business payers. Keep it secondary to readable bank details for clients who cannot scan. Do not scatter multiple QR codes or app-store badges across the page. They compete with the total and look promotional rather than financial.</p>
-<p>If a link is present, also print the URL in plain text for accessibility and printouts.</p>
-<h2>Apply the principles in minutes</h2>
-<p>These design principles are baked into our <a href="/invoice-templates">18 invoice templates</a>. Create your next document with the <a href="/invoice-generator">free invoice generator</a>, pick a layout that fits your buyer, and let structure, not ornament, carry the payment request.</p>
-`,
-  },
-  {
-    slug: "choose-invoice-template-by-client",
-    title: "How to Choose an Invoice Template Based on Who Pays You",
-    description:
-      "Match invoice layout to the buyer: freelancers, enterprise AP, hospitality, legal and consumers. A practical decision guide with examples, not a generic template list.",
-    category: "design-templates",
-    date: "2026-10-19",
-    author: "Invoice Creator Editorial Team",
-    faqs: [
-      {
-        q: "Can I use different invoice templates for different clients?",
-        a: "Yes, as long as each client sees the same template every time. Many businesses use a formal layout for corporate buyers and a lighter one for creative or consumer clients. Keep one numbering sequence across all templates and the same seller details, so your records stay consistent. Switching layouts for the same client is what causes confusion.",
-      },
-      {
-        q: "Which invoice template is best for a new freelancer?",
-        a: "A simple, clean layout like Minimal or Modern is a safe start. It looks professional, prints well and suits most clients, from small businesses to agencies. Focus first on clear line items, payment details and a visible due date. You can move to a more formal template later if you start billing enterprise clients that need PO and tax fields.",
-      },
-      {
-        q: "Does the template I choose affect whether my invoice is legally valid?",
-        a: "Generally no. Legal and tax requirements depend on what the invoice contains, such as names, numbers, dates, amounts and any required tax details, not on colors or layout. A plain template with every required field is better than a stylish one missing a tax number. If your country requires structured e-invoices, a visual template alone does not meet that rule.",
-      },
-      {
-        q: "What invoice template suits government or public-sector clients?",
-        a: "Choose a conservative, formal layout with plenty of room for reference fields, such as contract numbers, purchase orders and cost centers. Public bodies often have strict supplier rules and may require invoices through a specific portal or as structured e-invoices, especially in parts of Europe. Read the buyer's supplier guidance before your first invoice and match it exactly.",
-      },
-      {
-        q: "What should an invoice for homeowners or consumers look like?",
-        a: "Keep it friendly and plain: your business name and contact details, the job address, an itemized list of work and materials, and the total clearly marked. Consumers appreciate simple wording instead of accounting terms, clear payment options and any warranty notes. A familiar layout such as Blue or Modern works well and prints cleanly for household records.",
-      },
-      {
-        q: "Should I use a dark-background invoice template?",
-        a: "Dark templates can look striking on screen and suit tech or creative brands, but they use a lot of ink and can print poorly or become hard to read when scanned. If clients are likely to print your invoices, choose a light body with a dark header instead. Always test a grayscale print before using a dark design.",
-      },
-      {
-        q: "Which template works best for international clients?",
-        a: "Pick a layout with room for long addresses, tax IDs, currency codes and full bank details such as IBAN and SWIFT. Clean, structured templates like Corporate or Modern handle long text better than decorative ones. Show the currency code beside totals, and test the template with the longest company name and address you expect to use.",
-      },
-      {
-        q: "How do I find out what invoice format a client prefers?",
-        a: "Ask at kickoff. Many larger companies send a supplier onboarding pack listing invoice requirements, such as PO placement, tax details, file format and the accounts-payable email or portal. For smaller clients, ask your contact who approves invoices and what they need to see. One short question can save weeks of rejected invoices.",
-      },
-      {
-        q: "Should my invoice template match my quotes and proposals?",
-        a: "Yes. Using the same fonts, colors and logo on proposals, quotes and invoices makes your documents instantly recognizable and helps clients connect each invoice to the work they approved. Matching structure also helps: if the quote lists deliverables in a certain order, the invoice should follow it, which makes approval faster.",
-      },
-      {
-        q: "How do I switch invoice templates without confusing clients?",
-        a: "Change templates at a natural break, such as a new financial year or a new contract, and keep your invoice numbering sequence going. Keep your legal name, bank details and reference fields exactly the same. For regular clients, a one-line note saying your invoices have a new look reassures their accounts team that the invoice is genuine.",
-      },
-    ],
-    content: `
-<p>Most “best template” articles rank designs by colour. Buyers do not. Accounts payable, homeowners and brand clients each scan a PDF differently. Choosing a template by <em>who pays you</em> cuts revision emails and speeds approval.</p>
-
-<h2>Start with the reader, not your brand palette</h2>
-<p>Ask one question: will a stranger in accounts payable approve this, or will a founder who already knows your work? AP wants reference fields and quiet layout. Creative clients tolerate more personality if the total is still obvious within a second.</p>
-
-<h2>Buyer type → layout bias</h2>
-<table><thead><tr><th>Who pays</th><th>What they scan first</th><th>Template bias</th></tr></thead><tbody>
-<tr><td>Enterprise / procurement</td><td>PO, legal names, tax IDs</td><td><a href="/invoice-templates/corporate">Corporate</a>, <a href="/invoice-templates/slate">Slate</a></td></tr>
-<tr><td>SMB / trades clients</td><td>Familiar header, job address</td><td><a href="/invoice-templates/blue">Blue</a>, <a href="/invoice-templates/modern">Modern</a></td></tr>
-<tr><td>Design-led brands</td><td>Typography, whitespace</td><td><a href="/invoice-templates/minimal">Minimal</a>, <a href="/invoice-templates/nordic">Nordic</a></td></tr>
-<tr><td>Hospitality / events</td><td>Warmth + confirmation numbers</td><td><a href="/invoice-templates/sunset">Sunset</a>, <a href="/invoice-templates/elegant">Elegant</a></td></tr>
-<tr><td>Tech / engineering</td><td>Contrast, ticket references</td><td><a href="/invoice-templates/mono">Mono</a>, <a href="/invoice-templates/dark">Dark</a></td></tr>
-</tbody></table>
-
-<h2>A five-minute selection test</h2>
-<ol>
-<li>Export a sample PDF with your real legal name and a long client name.</li>
-<li>Print or view greyscale. Does the total still dominate?</li>
-<li>Cover everything except the top third. Can you name supplier, number and buyer?</li>
-<li>Ask: would this look odd next to the proposals you already send?</li>
-</ol>
-<p>If step 3 fails, change hierarchy before you change accent colour.</p>
-
-<h2>When to keep one template forever</h2>
-<p>Consistency helps returning clients recognise your documents. Switch templates only when the <em>buyer type</em> changes (for example, you start billing enterprises that require PO blocks). Seasonal redesigns force AP to relearn your layout for no gain.</p>
-
-<h2>Apply the choice</h2>
-<p>Browse the full <a href="/invoice-templates">template library</a>, open your pick in the <a href="/invoice-generator">generator</a>, and fill a real scenario from that template’s detail page. For visual polish after structure is right, read <a href="/blog/professional-invoice-design-tips">professional invoice design tips</a>.</p>
-`,
-  },
-  {
-    slug: "invoice-pdf-print-checklist",
-    title: "Invoice PDF Print Checklist: What Breaks on Paper (and How to Fix It)",
-    description:
-      "A practical checklist for invoice PDFs that must survive printers, scanners and greyscale: margins, colour, logos, totals and payment details.",
-    category: "design-templates",
-    date: "2026-10-19",
-    author: "Invoice Creator Editorial Team",
-    related: ["invoice-signature"],
-    faqs: [
-      {
-        q: "Should invoices be A4 or US Letter size?",
-        a: "Use the paper size your clients use. A4 (210 × 297 mm) is standard in most of the world, while US Letter (8.5 × 11 inches) is standard in the US and Canada. The sizes differ slightly, so a layout designed for one can clip or shrink on the other. Keep generous margins if clients may print on either size.",
-      },
-      {
-        q: "Why does my invoice print with edges cut off?",
-        a: "Most printers cannot print right to the edge of the page, so content placed in the outer few millimeters can be clipped. Printing at a different paper size than the PDF was designed for also causes cropping. Keep important details away from the edges, and in the print dialog, try Fit to page or confirm the paper size matches.",
-      },
-      {
-        q: "What resolution should my logo be for a printed invoice?",
-        a: "A common print guideline is around 300 pixels per inch at the size the logo appears. For example, a logo printed about 1 inch wide works best at roughly 300 pixels wide or more. Use a transparent PNG or a simple, high-contrast version of your logo, and avoid tiny images that will look blurry when stretched.",
-      },
-      {
-        q: "Why do colors on my printed invoice look different from the screen?",
-        a: "Screens display color with light (RGB), while printers mix ink or toner (CMYK), so bright on-screen colors often print duller or darker. Office printers also vary widely. Do not rely on precise color shades to communicate information. Choose an accent color that still looks acceptable when printed, and make sure everything important reads clearly in black and white.",
-      },
-      {
-        q: "Should fonts be embedded in my invoice PDF?",
-        a: "Yes. Embedded fonts make the PDF look the same on every computer and printer, even if the recipient does not have your font installed. Without embedding, the viewer may substitute a different font, which can shift text, break alignment or change how numbers look. Most good PDF generators embed fonts automatically, but check if text looks wrong.",
-      },
-      {
-        q: "What is PDF/A and do I need it for invoices?",
-        a: "PDF/A is an ISO standard version of PDF designed for long-term archiving, with fonts and other resources embedded so the file stays readable for years. It is not usually required for sending ordinary invoices, but some organizations and archiving systems prefer or require it. If you keep invoices for many years, saving archive copies as PDF/A can help.",
-      },
-      {
-        q: "Will a client's scanning software read my printed invoice correctly?",
-        a: 'It is more likely to if you use plain fonts, strong contrast, clear labels like "Invoice number" and "Total due", and avoid text over images or colored backgrounds. Many accounts teams use text recognition to capture invoice data from scans. Print a test copy, scan or photograph it, and check whether every number is still easy to read.',
-      },
-      {
-        q: "Should a printed invoice include page numbers?",
-        a: 'Yes, if the invoice runs longer than one page. Use "Page 1 of 2" so readers know if a page is missing, and repeat the invoice number and client name on every page. Keep the totals and payment details together on the final page. A single-page invoice does not need page numbers.',
-      },
-      {
-        q: "What should I include when mailing a printed invoice?",
-        a: "Send the printed invoice with a tear-off remittance slip or a note asking the client to quote the invoice number with payment. Include your return address and any payment instructions they need for check or bank transfer. Keep the PDF version on file, record the mailing date, and allow time for postal delivery before the due date.",
-      },
-      {
-        q: "How do I test-print an invoice from the free invoice generator?",
-        a: "Fill in your invoice, download the PDF, then open it in your PDF viewer and print it at actual size on your usual paper. Check margins, logo sharpness, totals and bank details in black and white. If anything looks wrong, adjust the template or logo in the generator, download again, and repeat before sending to a client.",
-      },
-    ],
-    content: `
-<p>Screen-perfect invoices often fail on paper: clipped logos, grey-on-grey totals, payment IBANs that wrap mid-digit. If any of your clients still print or scan, run this checklist before you send.</p>
-
-<h2>1. Margins and clip risk</h2>
-<p>Keep critical content inside a safe margin. Consumer printers crop edges. Put invoice number, totals and bank details away from the extreme footer edge. Our templates target A4 with print-safe spacing. Do not shrink margins to “fit more branding.”</p>
-
-<h2>2. Greyscale legibility</h2>
-<p>Print once in black and white. Accent bars should not be the only cue for hierarchy. Amount due must remain the darkest, largest number on the page. Neon or pastel text that looks fine on OLED often disappears on office printers.</p>
-
-<h2>3. Logo resolution</h2>
-<p>Upload a transparent PNG at useful resolution. A 200px-wide logo stretched across a header looks unprofessional on paper. If the logo is complex, prefer a simplified mark for invoices.</p>
-
-<h2>4. Tables that survive photocopying</h2>
-<p>Hairline rules can vanish when scanned. Ensure quantity, rate and amount columns remain aligned after a phone-photo of the printout. Avoid placing important numbers only in coloured chips.</p>
-
-<h2>5. Payment block completeness</h2>
-<p>Bank name, account name, IBAN/account number and payment reference should be readable without zoom. If you add a QR code, also print the URL or account digits, as scanners are not universal.</p>
-
-<h2>6. Long legal names</h2>
-<p>Test with worst-case strings (long LLC names, bilingual addresses). Fixed-height boxes that clip text look careless. Templates like <a href="/invoice-templates/corporate">Corporate</a> and <a href="/invoice-templates/modern">Modern</a> wrap more gracefully than decorative stacked headers when names are long.</p>
-
-<h2>Quick pass / fail</h2>
-<ul>
-<li>Pass: someone can pay from a paper copy alone.</li>
-<li>Fail: they must open the email again to find the IBAN or total.</li>
-</ul>
-<p>Generate a test PDF in the <a href="/invoice-generator">invoice generator</a>, print it, and only then send to a real client. Design tips that complement this checklist live in <a href="/blog/professional-invoice-design-tips">15 professional invoice design tips</a>.</p>
 `,
   },
 ];
@@ -4285,233 +2318,39 @@ export const POST_DRAFTS: PostDraft[] = [
   ...CORE_POSTS,
   ...INDUSTRY_POSTS_A,
   ...INDUSTRY_POSTS_B,
-  ...HOW_TO_POSTS_A,
   ...HOW_TO_POSTS_B,
   ...FREELANCING_POSTS,
   ...PAYMENTS_POSTS,
   ...TAX_POSTS,
   ...COMPARISON_FINANCE_POSTS,
-  ...EINVOICING_POSTS,
   ...FORMAT_TEMPLATE_POSTS,
   ...PLATFORM_SOFTWARE_POSTS,
   ...INDUSTRY_POSTS_C,
   ...FINANCE_ADVANCED_POSTS,
-  ...TAX_US_UK_2026_POSTS,
-  ...TAX_ASIA_2026_POSTS,
   ...EINVOICING_2027_POSTS,
   ...PAYMENTS_2026_POSTS,
-  ...FREELANCING_2026_POSTS,
-  ...FINANCE_2026_POSTS,
   ...BASICS_2026_POSTS,
-  ...GUIDES_2026_POSTS,
   ...DESIGN_INDUSTRY_2026_POSTS,
   ...AP_AUTOMATION_2026_POSTS,
-  ...FINANCE_TRENDS_2027_POSTS,
   ...TAX_COMPLIANCE_2026_POSTS,
   ...INDUSTRY_POSTS_D,
   ...FINANCE_METRICS_2026_POSTS,
   ...RECEIVABLES_2026_POSTS,
-  ...PROCUREMENT_TRADE_2026_POSTS,
-  ...INDUSTRY_POSTS_E,
   ...FREELANCE_CREATIVE_2026_POSTS,
-  ...TAX_COUNTRIES_2026_POSTS,
   ...TEMPLATES_2026_POSTS,
   ...BASICS_COMPARISONS_2026_POSTS,
-  ...SMALL_BUSINESS_FINANCE_2026_POSTS,
-  ...PAYMENTS_GUIDES_2026_POSTS,
-  ...TAX_US_UK_2026_B_POSTS,
-  ...TAX_ASIA_ME_2026_POSTS,
-  ...FREELANCING_GROWTH_2026_POSTS,
-  ...INDUSTRY_POSTS_F,
   ...TEMPLATES_BASICS_2026_B_POSTS,
-  ...COMPARISONS_2026_B_POSTS,
-  ...COMPARISONS_2026_C_POSTS,
-  ...ACCOUNTING_BASICS_2026_POSTS,
-  ...BUSINESS_GROWTH_2026_POSTS,
-  ...TAX_FILING_2026_POSTS,
-  ...TAX_PK_IN_2026_POSTS,
-  ...PAYMENTS_FREELANCE_2026_B_POSTS,
-  ...INDUSTRY_POSTS_G,
-  ...AI_FINANCE_2026_POSTS,
-  ...AI_GUIDES_2026_POSTS,
-  ...AI_PAYMENTS_TAX_2026_POSTS,
-  ...AI_FREELANCE_2026_POSTS,
-  ...US_TAX_2026_B_POSTS,
-  ...TRADE_TARIFFS_2026_POSTS,
-  ...UK_2026_B_POSTS,
-  ...TAX_GLOBAL_2026_B_POSTS,
-  ...PAYMENTS_2026_C_POSTS,
-  ...PAYMENTS_2026_D_POSTS,
-  ...FINANCE_METRICS_2026_B_POSTS,
-  ...COMPARISONS_2026_D_POSTS,
-  ...FREELANCE_TEMPLATES_2026_C_POSTS,
-  ...INDUSTRY_POSTS_H,
-  ...US_TAX_2026_C_POSTS,
-  ...UK_EU_TAX_2026_C_POSTS,
-  ...TAX_GCC_ASIA_2026_POSTS,
-  ...TAX_PK_IN_2026_B_POSTS,
-  ...BASICS_2026_C_POSTS,
-  ...PAYMENTS_2026_E_POSTS,
-  ...BUSINESS_FINANCE_2026_C_POSTS,
-  ...ACCOUNTING_GUIDES_2026_B_POSTS,
-  ...FREELANCING_2026_D_POSTS,
-  ...INDUSTRY_POSTS_I,
-  ...INDUSTRY_POSTS_J,
-  ...INDUSTRY_POSTS_K,
-  ...INDUSTRY_POSTS_L,
-  ...INDUSTRY_POSTS_M,
-  ...PRICING_GUIDES_2026_POSTS,
-  ...PRICING_GUIDES_2026_B_POSTS,
-  ...START_BUSINESS_2026_POSTS,
-  ...START_BUSINESS_2026_B_POSTS,
-  ...US_TAX_2026_D_POSTS,
   ...US_TAX_2026_E_POSTS,
-  ...UK_TAX_2026_D_POSTS,
-  ...PK_TAX_2026_C_POSTS,
-  ...INDIA_GST_2026_POSTS,
-  ...UAE_GLOBAL_TAX_2026_POSTS,
-  ...EINVOICING_2027_B_POSTS,
   ...PAYMENTS_2026_F_POSTS,
-  ...PAYMENTS_2026_G_POSTS,
-  ...ACCOUNTING_BASICS_2026_C_POSTS,
-  ...COMPARISONS_2026_E_POSTS,
-  ...COLLECTIONS_LEGAL_2026_POSTS,
-  ...INDUSTRY_POSTS_N,
-  ...INDUSTRY_POSTS_O,
-  ...INDUSTRY_POSTS_P,
-  ...PRICING_GUIDES_2026_C_POSTS,
-  ...PRICING_GUIDES_2026_D_POSTS,
-  ...START_BUSINESS_2026_C_POSTS,
-  ...START_BUSINESS_2026_D_POSTS,
-  ...FREELANCING_2026_E_POSTS,
-  ...US_LLC_2026_POSTS,
-  ...BUSINESS_FINANCE_2026_D_POSTS,
-  ...ACCOUNTING_2026_D_POSTS,
-  ...ACCOUNTING_2026_E_POSTS,
   ...INVOICING_BASICS_2026_D_POSTS,
-  ...EINVOICING_2027_C_POSTS,
-  ...PAYMENTS_2026_H_POSTS,
-  ...PAYMENTS_2026_I_POSTS,
-  ...UK_BUSINESS_2026_POSTS,
-  ...UK_BUSINESS_2026_B_POSTS,
-  ...PK_IN_2026_C_POSTS,
-  ...IN_GCC_2026_POSTS,
-  ...INDUSTRY_POSTS_Q,
-  ...INDUSTRY_POSTS_R,
-  ...INDUSTRY_POSTS_S,
-  ...INDUSTRY_POSTS_T,
-  ...INDUSTRY_POSTS_U,
-  ...INDUSTRY_POSTS_V,
   ...INVOICING_BASICS_2026_E_POSTS,
   ...INVOICING_BASICS_2026_F_POSTS,
   ...INVOICING_BASICS_2026_G_POSTS,
-  ...GUIDES_2026_C_POSTS,
-  ...GUIDES_2026_D_POSTS,
-  ...COMPARISONS_2026_F_POSTS,
-  ...COMPARISONS_2026_G_POSTS,
-  ...COMPARISONS_2026_H_POSTS,
-  ...PAYMENTS_2026_J_POSTS,
-  ...PAYMENTS_2026_K_POSTS,
-  ...PAYMENTS_2026_L_POSTS,
-  ...US_TAX_2026_F_POSTS,
-  ...US_TAX_2026_G_POSTS,
-  ...UK_EU_TAX_2026_D_POSTS,
-  ...TAX_GLOBAL_2026_C_POSTS,
-  ...BUSINESS_FINANCE_2026_E_POSTS,
-  ...BUSINESS_FINANCE_2026_F_POSTS,
-  ...START_BUSINESS_2026_E_POSTS,
-  ...START_BUSINESS_2026_F_POSTS,
   ...TEMPLATES_2026_C_POSTS,
-  ...TEMPLATES_2026_D_POSTS,
-  ...FREELANCING_2026_F_POSTS,
-  ...PRICING_GUIDES_2026_E_POSTS,
-  ...PRICING_GUIDES_2026_F_POSTS,
-  ...INDUSTRY_POSTS_W,
-  ...INDUSTRY_POSTS_X,
-  ...INDUSTRY_POSTS_Y,
-  ...INDUSTRY_POSTS_Z,
-  ...INDUSTRY_POSTS_AA,
-  ...INDUSTRY_POSTS_AB,
-  ...INDUSTRY_POSTS_AC,
-  ...INDUSTRY_POSTS_AD,
-  ...INVOICING_BASICS_2026_H_POSTS,
-  ...GUIDES_2026_E_POSTS,
-  ...COMPARISONS_2026_I_POSTS,
-  ...START_BUSINESS_2026_G_POSTS,
-  ...START_BUSINESS_2026_H_POSTS,
-  ...US_TAX_2026_H_POSTS,
-  ...BUSINESS_FINANCE_2026_G_POSTS,
-  ...PAYMENTS_2026_M_POSTS,
-  ...TAX_LIMITS_2027_POSTS,
-  ...PAYROLL_HR_2026_POSTS,
-  ...YEAR_END_2026_POSTS,
-  ...US_TAX_FORMS_2026_POSTS,
-  ...US_TAX_FORMS_2026_B_POSTS,
-  ...STATE_BUSINESS_TAX_2026_POSTS,
-  ...ENTITY_SETUP_2026_POSTS,
-  ...GIG_TAXES_2026_POSTS,
-  ...CREATOR_INCOME_2026_POSTS,
-  ...HR_DOCUMENTS_2026_POSTS,
-  ...BUSINESS_NAMING_2026_POSTS,
-  ...GOVERNMENT_CONTRACTING_2026_POSTS,
-  ...BUSINESS_AGREEMENTS_2026_POSTS,
-  ...BUSINESS_PLANNING_2026_POSTS,
-  ...START_BUSINESS_2026_I_POSTS,
-  ...LOCAL_MARKETING_2026_POSTS,
-  ...MARKETING_GROWTH_2026_POSTS,
-  ...SALES_METRICS_2026_POSTS,
-  ...PRICING_PROFIT_2026_POSTS,
-  ...FREELANCE_PRODUCTIVITY_2026_POSTS,
-  ...INTL_FREELANCERS_2026_POSTS,
-  ...INTL_TAX_2026_POSTS,
-  ...US_TAX_FORMS_2026_C_POSTS,
-  ...US_TAX_FORMS_2026_D_POSTS,
-  ...TAX_STRATEGIES_2026_POSTS,
-  ...TAX_CHANGES_2026_POSTS,
-  ...PAYMENTS_2026_N_POSTS,
-  ...BANKING_CARDS_2026_POSTS,
-  ...COST_ACCOUNTING_2026_POSTS,
-  ...FINANCIAL_STATEMENTS_2026_POSTS,
-  ...FRAUD_LEGAL_2026_POSTS,
-  ...CONTRACTS_IP_2026_POSTS,
-  ...MARKETING_2026_C_POSTS,
-  ...MARKETING_2026_D_POSTS,
-  ...MARKETING_TOOLS_2026_POSTS,
-  ...START_BUSINESS_2026_J_POSTS,
-  ...START_BUSINESS_2026_K_POSTS,
-  ...START_BUSINESS_2026_L_POSTS,
-  ...HR_POLICIES_2026_POSTS,
-  ...HR_COMPLIANCE_2026_POSTS,
   ...INVOICE_BASICS_2026_A_POSTS,
-  ...INVOICE_BASICS_2026_B_POSTS,
   ...INVOICE_BASICS_2026_C_POSTS,
   ...INVOICE_BASICS_2026_D_POSTS,
-  ...INVOICE_FORMATS_2026_A_POSTS,
-  ...INVOICE_FORMATS_2026_B_POSTS,
-  ...INVOICE_FORMATS_2026_C_POSTS,
   ...RECEIPT_FORMATS_2026_A_POSTS,
-  ...RECEIPT_FORMATS_2026_B_POSTS,
-  ...RECEIPT_FORMATS_2026_C_POSTS,
-  ...SHOP_BILLS_2026_A_POSTS,
-  ...SHOP_BILLS_2026_B_POSTS,
-  ...SHOP_BILLS_2026_C_POSTS,
-  ...SHOP_BILLS_2026_D_POSTS,
-  ...INDUSTRY_INVOICES_2026_W_POSTS,
-  ...INDUSTRY_INVOICES_2026_X_POSTS,
-  ...QUOTATIONS_2026_A_POSTS,
-  ...QUOTATIONS_2026_B_POSTS,
-  ...QUOTATIONS_2026_C_POSTS,
-  ...QUOTATIONS_2026_D_POSTS,
-  ...QUOTATIONS_2026_E_POSTS,
-  ...QUOTATIONS_2026_F_POSTS,
-  ...ORDERS_RECORDS_2026_A_POSTS,
-  ...ORDERS_RECORDS_2026_B_POSTS,
-  ...INVOICE_EMAILS_2026_A_POSTS,
-  ...INVOICE_EMAILS_2026_B_POSTS,
-  ...PAYMENT_TERMS_2026_A_POSTS,
-  ...PAYMENT_TERMS_2026_B_POSTS,
-  ...INVOICE_TOOLS_2026_A_POSTS,
-  ...INVOICE_TOOLS_2026_B_POSTS,
 ];
 
 /** Reading time is derived from content length so it cannot drift from the article. */

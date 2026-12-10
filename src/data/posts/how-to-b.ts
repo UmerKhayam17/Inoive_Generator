@@ -2,460 +2,6 @@ import type { PostDraft } from "../blog";
 
 export const HOW_TO_POSTS_B: PostDraft[] = [
   {
-    slug: "commercial-invoice-template",
-    title: "Commercial Invoice Template for Export: Fields, Example & Tips",
-    description:
-      "Free commercial invoice template guide for exports: every field customs expects, HS codes, Incoterms, a worked example and mistakes that delay shipments.",
-    category: "guides",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "customs-invoice",
-      "eori-number",
-      "tax-invoice-vs-commercial-invoice",
-      "tariff-surcharge-on-invoice",
-      "bill-of-lading-vs-commercial-invoice",
-      "letter-of-credit-invoice",
-      "proforma-invoice-guide",
-      "invoice-international-clients",
-      "tax-id-on-invoice",
-    ],
-    faqs: [
-      {
-        q: "What is a commercial invoice used for?",
-        a: "A commercial invoice is the main document customs authorities use to identify goods, check their value and origin, and calculate import duties and taxes. It also serves as the seller's bill to the buyer for the shipment.",
-      },
-      {
-        q: "Who prepares the commercial invoice, the exporter or the importer?",
-        a: "The exporter (seller or shipper) normally prepares and signs the commercial invoice. The importer, or their customs broker, then uses it to clear the goods at the destination.",
-      },
-      {
-        q: "Is a commercial invoice the same as a proforma invoice?",
-        a: "No. A proforma invoice is a preliminary quote-style document sent before the sale is final, while a commercial invoice records the actual shipment and is used for customs clearance. Some countries accept a proforma for samples or no-charge shipments, but check with your carrier or broker.",
-      },
-      {
-        q: "Do I need a commercial invoice for samples or gifts?",
-        a: "Usually yes. Even goods sent free of charge need a commercial or proforma invoice stating a realistic value for customs and a note such as 'sample, no commercial value'. Declaring zero value is generally not accepted.",
-      },
-      {
-        q: "How many copies of a commercial invoice do I need?",
-        a: "Requirements vary by carrier and destination. Many couriers ask for three signed copies attached to the package, or an electronic copy uploaded through their paperless trade system, so confirm with your carrier before shipping.",
-      },
-      {
-        q: "Do I still need a commercial invoice for low-value shipments to the US?",
-        a: "Usually yes. The US duty-free de minimis exemption for imports of 800 dollars or less has been suspended since 2025, so low-value parcels now go through formal or informal customs entry, which relies on accurate invoice data. US law also eliminates the exemption from July 2027. Rules have changed often, so confirm current requirements with your carrier or US Customs and Border Protection.",
-      },
-      {
-        q: "When do US exporters need to file Electronic Export Information?",
-        a: "Generally when the value of goods under a single Schedule B number exceeds 2,500 dollars, or when an export license is required regardless of value. The filing is made through the Automated Export System (AES) and is separate from your commercial invoice. Many shipments to Canada are exempt. Check the Census Bureau and trade.gov guidance for current rules and exemptions.",
-      },
-      {
-        q: "Does a commercial invoice need to be signed?",
-        a: "Often, yes. Many carriers and destination countries expect a signed declaration that the information is true and correct, and the signature makes the exporter accountable for it. When you use a carrier's paperless trade service, an uploaded or electronic signature is usually accepted. Requirements differ by carrier and country, so check before shipping.",
-      },
-      {
-        q: "What language and currency should a commercial invoice use?",
-        a: "English is widely accepted, but some countries require the invoice in, or translated into, their official language, so check with your broker. Use the currency of the actual sale and show its ISO code, such as USD or EUR, on every value. Customs converts the value into local currency at its own official exchange rate.",
-      },
-      {
-        q: "What is an EORI number and does it go on a commercial invoice?",
-        a: "An EORI (Economic Operators Registration and Identification) number identifies businesses that move goods into or out of the UK or the EU customs territory. UK exporters usually need one starting with GB, and EU importers need their own EU EORI. Showing the relevant EORI numbers on the commercial invoice helps the shipment clear customs without delay.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> A commercial invoice template is a pre-built layout for the export document that customs uses to identify, value and tax your goods. It must show the exporter and importer, a full description of each item with its HS code, country of origin, quantity, unit value and currency, the Incoterms of sale, package weights, and a signed declaration that the information is true. Fill it in for every international shipment and send it with the goods and to the buyer.</p>
-
-<p>This guide walks through every field a commercial invoice template needs, explains HS codes and Incoterms in plain English, and shows a fully worked example. You can build the document in our <a href="/invoice-generator">free invoice generator</a> by adding the customs details to your line descriptions and notes, then downloading a PDF to print and sign.</p>
-
-<h2>What is a commercial invoice?</h2>
-<p>A commercial invoice is the bill of sale for goods crossing a border. It does two jobs at once: it tells the buyer how much they owe, and it tells customs at the destination what is in the box, what it is worth, where it was made and who is responsible for it. Customs officers use those details to classify the goods, calculate duties and import taxes, and decide whether any restrictions apply.</p>
-<p>Because customs relies on it, a commercial invoice needs far more detail than a domestic invoice. "Assorted mugs, $1,800" is fine for a local client; at a border it can lead to a hold, a query from the broker or a reassessed value. If you are still at the quoting stage, you probably need a proforma first; our guide to <a href="/blog/proforma-invoice-guide">proforma vs commercial invoices</a> explains when to use each.</p>
-
-<h2>Fields every commercial invoice template should include</h2>
-<p>Exact requirements differ by country and carrier, but a strong commercial invoice template covers the following fields. Leave nothing blank that applies to your shipment.</p>
-<table><thead><tr><th>Field</th><th>What to enter</th><th>Why customs needs it</th></tr></thead><tbody>
-<tr><td>Exporter / shipper</td><td>Legal name, full address, phone, email, tax or export ID</td><td>Identifies who is responsible for the export</td></tr>
-<tr><td>Importer / buyer</td><td>Legal name, address, contact, importer tax ID where required</td><td>Identifies who pays duties and owns the goods</td></tr>
-<tr><td>Consignee (if different)</td><td>Name and delivery address of the recipient</td><td>Tells the carrier where goods actually go</td></tr>
-<tr><td>Invoice number and date</td><td>A unique number from your normal sequence and the issue date</td><td>Links the shipment to your accounting records</td></tr>
-<tr><td>Shipment references</td><td>Air waybill, bill of lading or tracking number, PO number</td><td>Matches the invoice to the physical consignment</td></tr>
-<tr><td>Goods description</td><td>Plain-language description: material, use, model</td><td>Supports correct classification</td></tr>
-<tr><td>HS code</td><td>Harmonized System tariff code for each item</td><td>Determines the duty rate</td></tr>
-<tr><td>Country of origin</td><td>Where each item was manufactured, not where it shipped from</td><td>Affects duty rates and trade-agreement eligibility</td></tr>
-<tr><td>Quantity, unit value, line total</td><td>Units, price per unit and extended value</td><td>Basis of the customs value</td></tr>
-<tr><td>Currency</td><td>ISO code such as USD, EUR, GBP or AED</td><td>Values are converted at the official customs rate</td></tr>
-<tr><td>Incoterms</td><td>Rule plus named place, e.g. "CIF Hamburg, Incoterms 2020"</td><td>Shows which costs are included in the price</td></tr>
-<tr><td>Weights and packages</td><td>Net and gross weight, number and type of packages</td><td>Must match the transport document</td></tr>
-<tr><td>Reason for export</td><td>Sale, sample, repair and return, gift</td><td>Changes how the shipment is treated</td></tr>
-<tr><td>Declaration and signature</td><td>Statement that details are true, signed and dated</td><td>Makes the exporter accountable for accuracy</td></tr>
-</tbody></table>
-<p>Tax registration numbers are a frequent gap. Our explainer on the <a href="/blog/tax-id-on-invoice">tax ID on an invoice</a> covers EINs, VAT numbers, TRNs and NTNs, and which ones belong on cross-border paperwork.</p>
-
-<h2>HS codes and country of origin explained</h2>
-<p>The Harmonized System is an international product classification maintained by the World Customs Organization. The first six digits are shared by participating countries; many countries add further digits for their own tariff schedules, so the full code used in your destination country may be eight or ten digits long. Putting at least the six-digit code on your commercial invoice template helps the importer's broker classify the goods quickly.</p>
-<p>Country of origin is where the goods were made or last substantially transformed, which is not always the country you ship from. A product assembled in Vietnam and shipped from a warehouse in the United States is generally of Vietnamese origin. If you want to claim a reduced duty rate under a trade agreement, you usually need a separate origin statement or certificate as well, so check the agreement's rules or ask a customs broker.</p>
-
-<h2>Incoterms: which costs are included in the price</h2>
-<p>Incoterms are standard trade rules published by the International Chamber of Commerce. Incoterms 2020 is the edition most contracts reference at the time of writing. The rule you choose tells customs and the buyer whether freight and insurance are included in the invoice value.</p>
-<ul>
-<li><strong>EXW (Ex Works):</strong> the buyer collects from your premises and handles almost everything.</li>
-<li><strong>FCA (Free Carrier):</strong> you hand the goods, cleared for export, to the buyer's carrier at a named place.</li>
-<li><strong>FOB (Free On Board):</strong> sea freight only; you deliver the goods onto the vessel at the port of shipment.</li>
-<li><strong>CIF (Cost, Insurance and Freight):</strong> sea freight; you pay main freight and minimum insurance to the destination port.</li>
-<li><strong>DAP (Delivered at Place):</strong> you deliver to a named destination, but the buyer pays import duties and taxes.</li>
-<li><strong>DDP (Delivered Duty Paid):</strong> you deliver and pay import duties and taxes too, which is the most work for the seller.</li>
-</ul>
-<p>Always write the rule, the named place and the edition, for example "FCA Chicago O'Hare, Incoterms 2020". A bare "FOB" with no place is a common cause of disputes about who pays for what.</p>
-
-<h2>Commercial invoice example (worked)</h2>
-<p>Here is a sample shipment from a US ceramics studio to a retailer in Germany, sold CIF Hamburg. The values are illustrative; use your own HS classification and prices.</p>
-<table><thead><tr><th>Description</th><th>HS code</th><th>Origin</th><th>Qty</th><th>Unit value (USD)</th><th>Total (USD)</th></tr></thead><tbody>
-<tr><td>Stoneware coffee mug, 12 oz, glazed</td><td>6912.00</td><td>United States</td><td>200</td><td>4.50</td><td>900.00</td></tr>
-<tr><td>Stoneware teapot, 1 L, glazed</td><td>6912.00</td><td>United States</td><td>50</td><td>18.00</td><td>900.00</td></tr>
-<tr><td colspan="5">Goods subtotal</td><td>1,800.00</td></tr>
-<tr><td colspan="5">Ocean freight to Hamburg</td><td>220.00</td></tr>
-<tr><td colspan="5">Cargo insurance</td><td>30.00</td></tr>
-<tr><td colspan="5"><strong>Total invoice value, CIF Hamburg, Incoterms 2020</strong></td><td><strong>2,050.00</strong></td></tr>
-</tbody></table>
-<p>Below the table, the invoice would show: 6 cartons, net weight 310 kg, gross weight 345 kg; reason for export "sale"; the bill of lading number; the buyer's EORI and VAT numbers; and a declaration such as "I declare that the information on this invoice is true and correct and that the goods originate in the United States." It is then signed and dated by the exporter.</p>
-<p>Notice that each line is specific about material, size and finish. That level of detail is the same discipline used on an <a href="/blog/itemized-invoice">itemized invoice</a>, and it is what keeps a broker from coming back with questions.</p>
-
-<h2>How to fill out a commercial invoice template in 7 steps</h2>
-<ol>
-<li><strong>Start from a clean, formal layout.</strong> The <a href="/invoice-templates/corporate">Corporate invoice template</a> or the <a href="/invoice-templates/classic">Classic template</a> keeps the many fields readable for customs officers.</li>
-<li><strong>Enter the parties.</strong> Exporter, importer and consignee with full legal names, addresses and tax or customs IDs.</li>
-<li><strong>Assign a number.</strong> Use the same sequence as your other invoices. If you need a format, the <a href="/tools/invoice-number-generator">invoice number generator</a> creates one, and our <a href="/blog/invoice-numbering-system">invoice numbering system guide</a> explains how to keep it gap-free.</li>
-<li><strong>List each product separately.</strong> One line per distinct product, with description, HS code, origin, quantity and unit value. Don't combine different items into one line.</li>
-<li><strong>State currency and Incoterms.</strong> Show the currency on every value and the Incoterms rule with its named place.</li>
-<li><strong>Add shipping details.</strong> Package count, net and gross weight, transport document number and reason for export.</li>
-<li><strong>Sign, export to PDF and distribute.</strong> Print and sign the declaration, attach copies to the shipment as your carrier requires, and email a copy to the buyer with your <a href="/blog/bank-details-on-invoice">bank details for international payment</a>.</li>
-</ol>
-
-<h2>Common commercial invoice mistakes</h2>
-<ul>
-<li><strong>Vague descriptions</strong> such as "parts", "gifts" or "merchandise" that cannot be classified.</li>
-<li><strong>Undervaluing goods</strong> to reduce duties. Customs can reassess the value, apply penalties and seize goods; declare the real transaction value.</li>
-<li><strong>Mismatched numbers</strong> between the invoice, packing list and bill of lading, especially weights and package counts.</li>
-<li><strong>Missing currency</strong>, which makes the value ambiguous.</li>
-<li><strong>Wrong origin</strong>, confusing the shipping country with the manufacturing country.</li>
-<li><strong>No signature</strong> on the declaration when the carrier or destination requires one.</li>
-</ul>
-<p>Getting paid across borders has its own pitfalls around currency and transfer fees. Our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a> covers those.</p>
-
-<h2>Commercial invoice vs packing list</h2>
-<p>A packing list describes how the goods are packed: carton numbers, contents per carton, dimensions and weights. It usually carries no prices. The commercial invoice carries the values. Customs and freight forwarders often want both, and the quantities and weights on the two documents must agree exactly. If you ship regularly, keep your commercial invoice template and packing list template side by side so you update both from the same order data.</p>
-<p>Rules change and vary by destination, so treat this as general guidance and confirm specific requirements with your carrier, freight forwarder or a licensed customs broker.</p>
-
-<p>A commercial invoice usually travels with a packing list. Our guide to <a href="/blog/packing-slip-vs-invoice">packing slips vs invoices</a> shows how the two documents differ.</p>
-
-<h2>Create your commercial invoice now</h2>
-<p>Open the <a href="/invoice-generator">invoice generator</a>, choose the Corporate or Classic layout, add your exporter, importer and customs details, and download a clean PDF commercial invoice ready to sign and ship.</p>
-`,
-  },
-  {
-    slug: "what-is-a-sales-invoice",
-    title: "What Is a Sales Invoice? Definition, Example & Free Template",
-    description:
-      "What is a sales invoice? Learn what it includes, how it differs from a purchase invoice, bill or receipt, and see a worked example you can copy in 2026.",
-    category: "invoicing-basics",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "retail-invoice-format",
-      "purchase-invoice-vs-sales-invoice",
-      "bill-of-sale-template",
-      "what-is-an-invoice",
-      "itemized-invoice",
-      "invoice-vs-bill",
-    ],
-    faqs: [
-      {
-        q: "Is a sales invoice the same as an invoice?",
-        a: "In everyday use, yes. 'Sales invoice' simply describes an invoice from the seller's point of view, as opposed to a purchase invoice, which is the same document recorded by the buyer.",
-      },
-      {
-        q: "Who issues a sales invoice?",
-        a: "The seller issues the sales invoice to the buyer after goods are delivered or services are performed, or at the agreed billing point in the contract.",
-      },
-      {
-        q: "What is the difference between a sales invoice and a sales receipt?",
-        a: "A sales invoice requests payment, usually with a due date in the future. A sales receipt confirms that payment has already been made, typically at the point of sale.",
-      },
-      {
-        q: "Is a sales invoice a source document in accounting?",
-        a: "Yes. A sales invoice is the source document for recording a credit sale. It supports the entry to accounts receivable and sales revenue, plus any sales tax collected.",
-      },
-      {
-        q: "Does a sales invoice need to show tax?",
-        a: "Only if you are registered to collect sales tax, VAT or GST on that sale. If you are registered, show the tax as a separate line with the rate and amount; check local rules with your tax authority or accountant.",
-      },
-      {
-        q: "What is the difference between a sales invoice and a sales order?",
-        a: "A sales order confirms what the seller has agreed to deliver after accepting the buyer's order, but it doesn't ask for payment. The sales invoice comes later, usually on or after delivery, and requests payment with a due date. Referencing the sales order or the buyer's PO number on the invoice helps both sides match the documents quickly.",
-      },
-      {
-        q: "Does a sales invoice need a signature or stamp?",
-        a: "Generally no. In most countries an invoice is valid without a signature or company stamp, provided it contains the required details. Some customers or industries still ask for a signed or stamped invoice, and customs paperwork often needs a signed declaration. If a buyer requests a signature, add one, but it rarely affects whether the invoice is legally valid.",
-      },
-      {
-        q: "Can I issue a sales invoice in a foreign currency?",
-        a: "Yes, if you and the customer agree. Show the currency code on the invoice and record the sale in your home currency in your books at the exchange rate your accountant recommends. Some VAT systems, including the UK's, require the VAT amount to also be shown in the local currency on a foreign-currency invoice, so check your tax authority's rules.",
-      },
-      {
-        q: "How long should I keep copies of sales invoices?",
-        a: "It depends on where you are registered. In the UK, limited companies generally keep records for six years from the end of the financial year, and sole traders for at least five years after the 31 January filing deadline. The IRS generally expects at least three years, longer in some cases. Check your own tax authority's guidance.",
-      },
-      {
-        q: "What happens if a customer never pays a sales invoice?",
-        a: "The invoice stays in accounts receivable until you collect it or decide it is unrecoverable. After reminders and collection efforts, you may write it off as a bad debt. Some systems let you reclaim tax you paid on it: for example, UK VAT bad debt relief generally applies once a debt is more than six months overdue. Check the conditions with your accountant.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> A sales invoice is the document a seller issues to a buyer to request payment for goods or services that have been supplied. It lists what was sold, the quantity and price, any tax, the total due, the payment terms and the due date. For the seller it records revenue and money owed; for the buyer, the same document is recorded as a purchase invoice.</p>
-
-<p>This article explains what a sales invoice must include, how it differs from similar documents, how it is recorded in your books, and walks through a worked example. When you are ready, you can create a sales invoice in minutes with our <a href="/invoice-generator">free invoice generator</a> and download it as a PDF.</p>
-
-<h2>Sales invoice meaning</h2>
-<p>"Sales invoice" is simply the seller's name for an invoice. The word "sales" tells you whose books it sits in: it is generated by your sales process and recorded in your sales ledger. When your customer receives it, they file it as a purchase invoice or a bill in their accounts payable. Our explainer on <a href="/blog/invoice-vs-bill">invoice vs bill</a> covers that two-sided view in more detail.</p>
-<p>A sales invoice is issued when you sell on credit, meaning the customer pays later. It creates a legal and accounting record that the customer owes you money, starts the clock on your payment terms, and is the evidence you rely on if a payment is disputed. If you are new to billing in general, start with <a href="/blog/what-is-an-invoice">what is an invoice</a>.</p>
-
-<h2>What a sales invoice includes</h2>
-<p>A complete sales invoice contains the following details. Some jurisdictions require more, especially where VAT or GST applies.</p>
-<ul>
-<li>The word "Invoice" (or "Tax Invoice" where your tax rules require it)</li>
-<li>A unique, sequential invoice number</li>
-<li>Invoice date and, where different, the date of supply</li>
-<li>Your business name, address, contact details and tax ID if registered</li>
-<li>The customer's legal name and billing address, plus PO number if they use one</li>
-<li>A line for each product or service: description, quantity, unit price and line total</li>
-<li>Subtotal, discounts, shipping, tax rate and tax amount</li>
-<li>Total amount due and currency</li>
-<li>Payment terms, due date and how to pay</li>
-</ul>
-<p>Line-level detail matters. A buyer approves an invoice faster when each line is specific, which is the idea behind an <a href="/blog/itemized-invoice">itemized invoice</a>.</p>
-
-<h2>Sales invoice example</h2>
-<p>Here is a sample sales invoice from a small kitchenware wholesaler to a US retail shop. The shop is in a jurisdiction with an 8% combined sales tax that, in this example, applies to the goods but not to the separately stated delivery charge. Whether shipping is taxable varies by state, so check your own rules.</p>
-<table><thead><tr><th>Description</th><th>Qty</th><th>Unit price</th><th>Amount</th></tr></thead><tbody>
-<tr><td>Bamboo cutting board, large (SKU BCB-40)</td><td>40</td><td>$12.50</td><td>$500.00</td></tr>
-<tr><td>Cast-iron skillet, 10 inch (SKU CIS-10)</td><td>10</td><td>$35.00</td><td>$350.00</td></tr>
-<tr><td colspan="3">Subtotal (taxable goods)</td><td>$850.00</td></tr>
-<tr><td colspan="3">Sales tax 8% on $850.00</td><td>$68.00</td></tr>
-<tr><td colspan="3">Delivery</td><td>$25.00</td></tr>
-<tr><td colspan="3"><strong>Total due</strong></td><td><strong>$943.00</strong></td></tr>
-</tbody></table>
-<p>Header details: Invoice INV-2026-0187, dated 22 October 2026, terms Net 30, due 21 November 2026, payable by ACH or card via the payment link. You can check rates and totals like this with our <a href="/tools/sales-tax-calculator">sales tax calculator</a>, and our guide to <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices in the US</a> explains how to show it correctly.</p>
-
-<h2>Sales invoice vs other sales documents</h2>
-<p>Several documents appear around a sale, and mixing them up causes confusion for customers and bookkeepers alike.</p>
-<table><thead><tr><th>Document</th><th>Issued by</th><th>When</th><th>Purpose</th></tr></thead><tbody>
-<tr><td>Quotation / estimate</td><td>Seller</td><td>Before the sale</td><td>Proposes a price</td></tr>
-<tr><td>Purchase order</td><td>Buyer</td><td>Before delivery</td><td>Authorizes the purchase</td></tr>
-<tr><td>Sales order</td><td>Seller</td><td>After the order is accepted</td><td>Confirms what will be delivered internally and to the buyer</td></tr>
-<tr><td>Sales invoice</td><td>Seller</td><td>On or after delivery</td><td>Requests payment</td></tr>
-<tr><td>Purchase invoice / bill</td><td>Recorded by buyer</td><td>When the invoice arrives</td><td>Records what the buyer owes</td></tr>
-<tr><td>Sales receipt</td><td>Seller</td><td>When payment is received</td><td>Confirms payment</td></tr>
-</tbody></table>
-<p>The relationship with the purchase order is covered in <a href="/blog/invoice-vs-purchase-order">invoice vs purchase order</a>, and the distinction with receipts in <a href="/blog/invoice-vs-receipt">invoice vs receipt</a>.</p>
-
-<h2>Types of sales invoice</h2>
-<h3>Credit sales invoice</h3>
-<p>The standard type: goods or services are supplied now and paid for later under terms such as Net 15 or Net 30. This is what most people mean by a sales invoice.</p>
-<h3>Cash sales invoice</h3>
-<p>Issued when the customer pays at the time of sale but still needs an invoice, for example a business buyer who needs a tax invoice to reclaim VAT. It is often marked "Paid" and shows the payment method.</p>
-<h3>Interim or progress invoice</h3>
-<p>Used for long projects, billing a portion of the contract value at agreed stages. See our <a href="/blog/milestone-payments">milestone payments guide</a> for how to structure these.</p>
-<h3>Final invoice</h3>
-<p>Closes out a project, showing the full contract value, less any deposits and progress payments already invoiced.</p>
-
-<h2>How a sales invoice is recorded in your books</h2>
-<p>Under accrual accounting, issuing the sales invoice above would typically be recorded as:</p>
-<ul>
-<li><strong>Debit</strong> accounts receivable: $943.00</li>
-<li><strong>Credit</strong> sales revenue: $850.00</li>
-<li><strong>Credit</strong> delivery income: $25.00</li>
-<li><strong>Credit</strong> sales tax payable: $68.00</li>
-</ul>
-<p>When the customer pays, you debit cash and credit accounts receivable. The sales tax is not your income; it is held for the tax authority. Our <a href="/blog/accounts-receivable-guide">accounts receivable guide</a> explains how to track open sales invoices until they are paid. If you use cash-basis accounting, you record revenue when payment arrives, but you should still issue and keep the invoice.</p>
-
-<h2>Sales invoice requirements when you charge tax</h2>
-<p>A basic sales invoice is enough when you are not registered for any sales tax, VAT or GST. Once you are registered, the invoice usually has to carry more detail, and in some countries it must be called a tax invoice. Typical additions are:</p>
-<ul>
-<li>Your tax registration number, and the customer's where they are also registered</li>
-<li>The date of supply, if it differs from the invoice date</li>
-<li>The tax rate applied to each line or group of lines</li>
-<li>The net amount, the tax amount and the gross total, each shown separately</li>
-<li>A note explaining any zero-rated, exempt or reverse-charge lines</li>
-</ul>
-<p>In the US, sales tax rules are set by states and local jurisdictions, so the rate and whether a product or service is taxable depend on where the sale is made. In VAT and GST countries, the national rules spell out the mandatory fields. In both cases, check your obligations with your tax authority or an accountant before you start charging tax.</p>
-
-<h2>Common sales invoice mistakes</h2>
-<p>Most sales invoices that go unpaid are not disputed; they are simply stuck. These are the errors that stall them most often:</p>
-<ul>
-<li><strong>Billing the wrong entity.</strong> Invoicing a person or a trading name instead of the legal company named on the purchase order.</li>
-<li><strong>Missing PO number.</strong> Many accounts payable systems reject any invoice without one.</li>
-<li><strong>No due date.</strong> "Net 30" alone leaves the customer to decide when 30 days starts.</li>
-<li><strong>Totals that don't add up.</strong> Hand-typed totals in a document template drift from the line items.</li>
-<li><strong>Duplicate or reused numbers.</strong> These cause confusion in both sets of books and raise questions in an audit.</li>
-<li><strong>No payment instructions.</strong> If the customer has to email you for bank details, you've added days to the payment cycle.</li>
-</ul>
-<p>A generator that calculates totals and keeps your details consistent removes most of these at the source. A two-minute review against the order before sending catches the rest.</p>
-
-<h2>How to create a sales invoice in 6 steps</h2>
-<ol>
-<li><strong>Pick a layout.</strong> The <a href="/invoice-templates/modern">Modern invoice template</a> suits most product businesses; you can browse all <a href="/invoice-templates">invoice templates</a> to match your brand.</li>
-<li><strong>Add your details and the customer's.</strong> Use the customer's legal entity name and include their PO number if they gave one.</li>
-<li><strong>Set the number and dates.</strong> Use the next number in your sequence, the invoice date and a due date that matches your <a href="/blog/invoice-payment-terms">invoice payment terms</a>.</li>
-<li><strong>List each item.</strong> Description, SKU if you have one, quantity and unit price.</li>
-<li><strong>Apply tax, discounts and delivery.</strong> Show tax separately with its rate.</li>
-<li><strong>Add payment instructions and send.</strong> Include bank details or a payment link, download the PDF and email it to the customer's accounts payable contact.</li>
-</ol>
-
-<h2>Create your sales invoice now</h2>
-<p>A clear sales invoice gets approved and paid faster. Open the <a href="/invoice-generator">invoice generator</a>, start from the Modern template, add your line items and download a professional PDF sales invoice in a few minutes.</p>
-`,
-  },
-  {
-    slug: "debit-note-vs-credit-note",
-    title: "Debit Note vs Credit Note: Differences, Examples & When to Use",
-    description:
-      "Debit note vs credit note explained: who issues each, how they change the amount owed and tax, accounting entries, and worked examples for buyers and sellers.",
-    category: "comparisons",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    related: ["goods-return-note-format", "credit-note-guide", "how-to-correct-an-invoice", "invoice-dispute"],
-    faqs: [
-      {
-        q: "What is the main difference between a debit note and a credit note?",
-        a: "A credit note reduces the amount a customer owes on an invoice, while a seller's debit note increases it. Both reference the original invoice instead of replacing it.",
-      },
-      {
-        q: "Who issues a debit note, the buyer or the seller?",
-        a: "Both conventions exist. In many GST and VAT systems the supplier issues a debit note to charge more, while in traditional commercial practice a buyer may send a debit note to request a credit for returned or faulty goods.",
-      },
-      {
-        q: "Is a debit note the same as an invoice?",
-        a: "Not quite. A seller's debit note works like a supplementary invoice for an additional amount linked to an earlier invoice. Some businesses simply issue a new invoice instead, which is often acceptable if it references the original.",
-      },
-      {
-        q: "Does a credit note reduce VAT or GST?",
-        a: "Generally yes. A valid credit note reduces both the net amount and the output tax on the original supply, and the customer reduces their input tax claim to match. Check your local rules for timing and required wording.",
-      },
-      {
-        q: "Should debit notes and credit notes have their own numbering?",
-        a: "Yes. Most businesses use a separate sequence for each, such as CN-0012 and DN-0004, and always show the original invoice number they adjust.",
-      },
-      {
-        q: "Can a seller issue a credit note without goods being returned?",
-        a: "Yes. Returns are only one reason. A seller can also issue a credit note for an overcharge, a pricing error, a post-sale discount, a cancelled service or a goodwill gesture after a complaint. The credit note should state the reason, reference the original invoice and, where tax was charged, show the tax being reduced along with the net amount.",
-      },
-      {
-        q: "Is there a deadline for issuing credit or debit notes under GST?",
-        a: "In India, yes. A credit note generally has to be declared in a return no later than 30 November following the end of the financial year of the supply, or the date the annual return is filed if earlier, and input tax credit on a debit note follows a similar window. Other countries set their own limits, so check your tax authority's current rules.",
-      },
-      {
-        q: "Can I just refund the customer instead of issuing a credit note?",
-        a: "You still need a document that explains the refund. The credit note records why the amount owed was reduced and adjusts sales and tax; the refund is simply the payment that settles that credit. Refunding money without a credit note leaves the original invoice showing as fully billed, which makes your books, tax return and the customer's records disagree.",
-      },
-      {
-        q: "How does a buyer record a debit note from a supplier?",
-        a: "A buyer receiving a seller's debit note records the extra cost: debit purchases or the relevant expense account, debit input tax if they can reclaim it, and credit accounts payable for the total. The entry is the mirror image of the seller's. Match it to the original invoice before approving, and query anything that wasn't agreed.",
-      },
-      {
-        q: "Is a debit memo the same as a debit note?",
-        a: "Often, yes. In the US, debit memo is a common name for a seller's document that increases what a customer owes, which works like a seller's debit note. Banks also use debit memo for charges taken from your account, which is a different thing. Check who issued the document and whether it adds to your balance or asks for a reduction.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> In a debit note vs credit note comparison, the key difference is direction: a credit note reduces the amount owed on an invoice, while a debit note increases it (when issued by the seller) or requests a reduction (when issued by the buyer). A seller issues a credit note for returns, overcharges or discounts, and a debit note for undercharges or extra costs. Both reference the original invoice rather than editing it.</p>
-
-<p>This comparison covers who issues each document, how each affects the balance and tax, the accounting entries and worked examples. If you only need the basics of credits, our dedicated <a href="/blog/credit-note-guide">credit note guide</a> goes deeper. To issue a replacement or follow-up invoice, use our <a href="/invoice-generator">free invoice generator</a>.</p>
-
-<h2>Debit note vs credit note at a glance</h2>
-<table><thead><tr><th></th><th>Credit note</th><th>Debit note</th></tr></thead><tbody>
-<tr><td>Effect on the customer's balance</td><td>Reduces what they owe</td><td>Increases what they owe (seller-issued)</td></tr>
-<tr><td>Usually issued by</td><td>Seller</td><td>Seller (GST/VAT practice) or buyer (traditional practice)</td></tr>
-<tr><td>Typical reasons</td><td>Returns, overcharge, damaged goods, post-sale discount, cancelled service</td><td>Undercharge, extra quantity shipped, price increase agreed after invoicing, added freight</td></tr>
-<tr><td>Effect on output tax</td><td>Reduces it</td><td>Increases it</td></tr>
-<tr><td>Seller's accounting</td><td>Debit sales returns, credit receivables</td><td>Debit receivables, credit sales</td></tr>
-<tr><td>References</td><td>Original invoice number and date</td><td>Original invoice number and date</td></tr>
-<tr><td>Numbering</td><td>Own sequence, e.g. CN-0012</td><td>Own sequence, e.g. DN-0004</td></tr>
-</tbody></table>
-
-<h2>What is a credit note?</h2>
-<p>A credit note is a document a seller issues to reduce or cancel an amount on an invoice already sent. Instead of editing or deleting the original invoice, which would break your audit trail, you issue a credit note that references it. The customer then pays the invoice total minus the credit, or holds the credit against future invoices, or receives a refund if they had already paid.</p>
-<p>Common triggers include returned goods, a pricing error in the customer's favor, a goodwill discount after a service problem, or a cancelled order. For the full field list, partial versus full credit notes and refund handling, see the credit note guide linked above.</p>
-
-<h2>What is a debit note? Two conventions</h2>
-<p>"Debit note" is used in two different ways, and knowing which one your counterparty means avoids a lot of confusion.</p>
-<h3>1. Seller's debit note (supplementary charge)</h3>
-<p>Here the seller issues a debit note to increase the amount owed on an earlier invoice. This is the standard meaning in many GST systems, including India's, where a supplier issues a debit note when the taxable value or tax charged on an invoice turns out to be lower than it should have been. It works like a supplementary invoice: it references the original, states the additional amount and the extra tax, and is due under the original or newly stated terms.</p>
-<h3>2. Buyer's debit note (request for credit)</h3>
-<p>In traditional commercial practice, a buyer returning goods or disputing a charge may send the seller a debit note. It tells the seller, "we are debiting your account in our books by this amount", and effectively asks the seller to issue a matching credit note. It does not by itself change the seller's invoice; the seller confirms with a credit note.</p>
-<p>When you receive a document titled "debit note", check who issued it and whether it adds to or asks to reduce the balance. If a buyer's debit note is the start of a disagreement, our guide on handling an <a href="/blog/invoice-dispute">invoice dispute</a> will help.</p>
-
-<h2>Worked example: one invoice, both adjustments</h2>
-<p>A furniture supplier issues Invoice INV-2026-0310 on 1 October 2026 to a hotel for 20 desk chairs at $250.00 each: $5,000.00 plus 10% tax of $500.00, total $5,500.00. Two things then happen.</p>
-<table><thead><tr><th>Document</th><th>Reason</th><th>Net</th><th>Tax 10%</th><th>Total</th></tr></thead><tbody>
-<tr><td>INV-2026-0310</td><td>20 chairs at $250.00</td><td>$5,000.00</td><td>$500.00</td><td>$5,500.00</td></tr>
-<tr><td>DN-0004 (seller)</td><td>Agreed upgrade to armrests on all 20 chairs at $15.00 each, not billed</td><td>+$300.00</td><td>+$30.00</td><td>+$330.00</td></tr>
-<tr><td>CN-0012 (seller)</td><td>2 chairs returned damaged at $250.00</td><td>−$500.00</td><td>−$50.00</td><td>−$550.00</td></tr>
-<tr><td colspan="2"><strong>Net position</strong></td><td><strong>$4,800.00</strong></td><td><strong>$480.00</strong></td><td><strong>$5,280.00</strong></td></tr>
-</tbody></table>
-<p>The hotel pays $5,280.00. The original invoice stays exactly as issued; the two adjustment documents explain the difference, and anyone reviewing the account later can follow every step. If the hotel had first sent its own buyer's debit note for the damaged chairs, the supplier would still respond with CN-0012.</p>
-
-<h2>Accounting entries for each</h2>
-<p>From the seller's side, using the example above:</p>
-<ul>
-<li><strong>Debit note DN-0004:</strong> debit accounts receivable $330.00; credit sales $300.00; credit tax payable $30.00.</li>
-<li><strong>Credit note CN-0012:</strong> debit sales returns and allowances $500.00; debit tax payable $50.00; credit accounts receivable $550.00.</li>
-</ul>
-<p>The buyer records the mirror image in accounts payable and adjusts any input tax claim. Keeping these adjustments separate from the original invoice makes your receivables easier to reconcile, which our <a href="/blog/accounts-receivable-guide">accounts receivable guide</a> explains in more depth.</p>
-
-<h2>Tax treatment of debit and credit notes</h2>
-<p>Under VAT and GST systems, both documents adjust the tax on the original supply, so they usually need to carry tax details: your tax registration number, the customer's where required, the original invoice reference, the net change and the tax change. Some systems set deadlines for issuing adjustments or require specific wording. See our <a href="/blog/vat-invoice-guide">VAT invoice guide</a> and <a href="/blog/gst-invoice-guide">GST invoice guide</a> for the fields that typically apply, and confirm the current rules with your tax authority or accountant, since they differ by country.</p>
-<p>In the US, where there is no VAT, credit and debit notes mostly matter for bookkeeping and for correcting any sales tax collected. Some businesses there simply issue a new invoice for undercharges instead of using the term "debit note".</p>
-
-<h2>When to use which (and when to do something else)</h2>
-<ul>
-<li><strong>Customer owes less:</strong> issue a credit note.</li>
-<li><strong>Customer owes more on the same supply:</strong> issue a debit note, or a supplementary invoice that references the original.</li>
-<li><strong>Brand-new, separate work:</strong> issue a normal new invoice, not a debit note.</li>
-<li><strong>Invoice issued in error and not yet sent or recorded:</strong> you may be able to void it instead; see <a href="/blog/how-to-void-an-invoice">how to void an invoice</a>.</li>
-<li><strong>Several errors on one invoice:</strong> a full credit note plus a corrected replacement invoice is often cleanest. Our guide on <a href="/blog/how-to-correct-an-invoice">how to correct an invoice</a> walks through each scenario.</li>
-</ul>
-
-<h2>What to put on a debit note or credit note</h2>
-<p>The two documents share almost the same structure. Each should show:</p>
-<ul>
-<li>A clear title: "Credit Note" or "Debit Note"</li>
-<li>Its own unique number and issue date</li>
-<li>Your business details and tax registration number, if registered</li>
-<li>The customer's legal name, address and tax number where required</li>
-<li>The original invoice number and date being adjusted</li>
-<li>The reason for the adjustment, in plain language</li>
-<li>The quantity, rate and net amount being added or removed</li>
-<li>The tax rate and the tax amount being added or removed</li>
-<li>The total adjustment and, ideally, the revised balance on the original invoice</li>
-</ul>
-<p>Showing the revised balance is optional, but it saves the customer's accounts payable team from working it out and makes a follow-up question less likely.</p>
-<h3>Mistakes to avoid</h3>
-<ul>
-<li><strong>Using a negative invoice instead of a credit note.</strong> Some systems accept it, but a properly titled credit note is clearer and is what many tax rules expect.</li>
-<li><strong>Issuing a debit note for unrelated new work.</strong> A debit note adjusts an existing supply; new work belongs on a new invoice.</li>
-<li><strong>Forgetting the tax adjustment.</strong> If the original invoice carried tax, the adjustment almost always needs to adjust tax too.</li>
-<li><strong>No reference to the original invoice.</strong> Without it, the customer can't match the adjustment and may pay the wrong amount.</li>
-<li><strong>Ignoring a buyer's debit note.</strong> If a customer sends one, respond quickly with a credit note or an explanation, or the balance will stay disputed in their books.</li>
-</ul>
-
-<h2>Numbering and record-keeping tips</h2>
-<p>Give credit notes and debit notes their own prefixes and sequences, never reuse an invoice number, and always quote the original invoice number and date on the adjustment. Our <a href="/blog/invoice-numbering-system">invoice numbering system guide</a> shows how to set up prefixes that keep invoices, credits and debits distinct. Store adjustments with the original invoice so the full history is in one place.</p>
-
-<h2>Create your corrected invoice now</h2>
-<p>If an adjustment means issuing a fresh invoice, open the <a href="/invoice-generator">invoice generator</a>, choose the clean <a href="/invoice-templates/minimal">Minimal invoice template</a>, reference the original invoice number in the notes and download your PDF.</p>
-`,
-  },
-  {
     slug: "invoice-due-date",
     title: "Invoice Due Date: How to Set It, Plus Invoice Date vs Due Date",
     description:
@@ -463,12 +9,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "invoice-date-vs-due-date",
-      "invoice-payment-terms",
-      "overdue-invoice",
-      "late-payment-fees",
-    ],
+    related: ["invoice-payment-terms", "overdue-invoice", "late-payment-fees"],
     faqs: [
       {
         q: "What is the difference between invoice date and due date?",
@@ -558,12 +99,12 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <li><strong>Industry norms.</strong> Net 30 is common in business-to-business work; freelancers often use Net 7 or Net 14; consumers are usually billed due on receipt.</li>
 <li><strong>Incentives.</strong> An <a href="/blog/early-payment-discount">early payment discount</a> such as 2/10 Net 30 can pull payments forward when cash is tight.</li>
 </ul>
-<p>Your due dates also drive your forecast. Our guide to <a href="/blog/cash-flow-management">cash flow management</a> shows how to plan around the dates customers actually pay.</p>
+<p>Your due dates also drive your forecast. Our guide to cash flow management shows how to plan around the dates customers actually pay.</p>
 
 <h2>Due dates for recurring, deposit and milestone invoices</h2>
 <p>Not every invoice follows the simple "invoice date plus 30 days" pattern. A few common variations:</p>
 <ul>
-<li><strong>Recurring invoices.</strong> For monthly retainers or subscriptions, issue on the same day each month and keep the same terms, so the customer's payment run picks them up predictably. Our <a href="/blog/recurring-invoices-guide">recurring invoices guide</a> covers scheduling.</li>
+<li><strong>Recurring invoices.</strong> For monthly retainers or subscriptions, issue on the same day each month and keep the same terms, so the customer's payment run picks them up predictably. Our recurring invoices guide covers scheduling.</li>
 <li><strong>Deposit invoices.</strong> These are usually due on receipt or within a few days, because work is scheduled only once the deposit arrives.</li>
 <li><strong>Milestone invoices.</strong> Each stage invoice gets its own due date, normally calculated from the date that stage is invoiced, not from the start of the project.</li>
 <li><strong>Consumer invoices.</strong> Individuals rarely run payment cycles, so "due on receipt" or a short Net 7 is typical.</li>
@@ -609,14 +150,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "cash-in-advance-payment-terms",
-      "artist-commission-invoice-template",
-      "florist-invoice-template",
-      "retainer-invoice",
-      "milestone-payments",
-      "proforma-invoice-guide",
-    ],
+    related: ["retainer-invoice", "milestone-payments"],
     faqs: [
       {
         q: "What is a deposit invoice?",
@@ -672,7 +206,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <li>The project is long, and you would otherwise carry weeks of unpaid labor.</li>
 <li>You are working with a new client with no payment history.</li>
 </ul>
-<p>Building trades often go further with staged billing. Our <a href="/blog/construction-invoice-guide">construction invoice guide</a> covers progress billing and retainage, which work alongside a deposit.</p>
+<p>Building trades often go further with staged billing. Our construction invoice guide covers progress billing and retainage, which work alongside a deposit.</p>
 <p>A deposit is less useful for small, quick jobs where the whole invoice will be paid within days, or for long-standing clients with a reliable payment record, where asking for money up front can feel like a vote of no confidence. In those cases, short payment terms and a clear due date usually achieve the same protection. If you do ask a regular client for a deposit for the first time, explain why: a large materials order or a reserved date is a reason most clients accept without question.</p>
 
 <h2>Deposit vs retainer vs milestone vs proforma</h2>
@@ -683,7 +217,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <tr><td>Milestone invoice</td><td>A percentage of the price billed when a defined stage is complete</td><td>Software, design, construction</td></tr>
 <tr><td>Proforma invoice</td><td>A preliminary invoice showing what will be billed, not a final tax invoice</td><td>Quotes, export pre-payment, budget approval</td></tr>
 </tbody></table>
-<p>See our guides to the <a href="/blog/retainer-invoice">retainer invoice</a> and <a href="/blog/milestone-payments">milestone payments</a> if those fit your work better. For pre-payment documents used in trade, our <a href="/blog/proforma-invoice-guide">proforma invoice guide</a> explains the difference from a commercial invoice.</p>
+<p>See our guides to the <a href="/blog/retainer-invoice">retainer invoice</a> and <a href="/blog/milestone-payments">milestone payments</a> if those fit your work better. For pre-payment documents used in trade, our proforma invoice guide explains the difference from a commercial invoice.</p>
 
 <h2>What to include on a deposit invoice</h2>
 <ul>
@@ -698,7 +232,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <li>Whether the deposit is refundable, and under what conditions</li>
 <li>Payment instructions, ideally with a <a href="/blog/add-payment-link-to-invoice">payment link</a> so the client can pay immediately</li>
 </ul>
-<p>The refund and cancellation terms belong in your contract first; the invoice simply restates them. Our <a href="/blog/freelance-contract-template">freelance contract template guide</a> lists the clauses worth including.</p>
+<p>The refund and cancellation terms belong in your contract first; the invoice simply restates them. Our freelance contract template guide lists the clauses worth including.</p>
 
 <h2>How much deposit to ask for</h2>
 <p>There is no universal rule. A practical approach is to cover your out-of-pocket costs plus enough to make cancellation meaningful. Ranges you will commonly see:</p>
@@ -777,15 +311,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "hospital-bill-format",
-      "rush-fee",
-      "superbill-template",
-      "reimbursable-expenses-invoice",
-      "invoice-examples",
-      "how-to-invoice-for-hourly-work",
-      "what-is-a-sales-invoice",
-    ],
+    related: ["reimbursable-expenses-invoice", "how-to-invoice-for-hourly-work"],
     faqs: [
       {
         q: "What does itemized invoice mean?",
@@ -844,7 +370,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <li><strong>Correct tax.</strong> Where some items are taxable and others aren't, separate lines make the tax calculation visible and checkable.</li>
 <li><strong>Easier partial approval.</strong> If one line is disputed, the client can pay the rest while it is resolved.</li>
 <li><strong>Better records.</strong> You can see what you actually sell and how much labor jobs really take.</li>
-<li><strong>Expectation in some sectors.</strong> Customers in healthcare, <a href="/blog/auto-repair-invoice-template">auto repair</a> and home services often ask for, and may be entitled to, an itemized bill.</li>
+<li><strong>Expectation in some sectors.</strong> Customers in healthcare, auto repair and home services often ask for, and may be entitled to, an itemized bill.</li>
 </ul>
 
 <h2>What each line item should show</h2>
@@ -870,7 +396,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <tr><td colspan="3">Sales tax 7% on taxable materials ($220.75)</td><td>$15.45</td><td></td></tr>
 <tr><td colspan="3"><strong>Total due</strong></td><td><strong>$448.70</strong></td><td></td></tr>
 </tbody></table>
-<p>The customer can see the labor time, every part, and exactly which amount was taxed. To double-check tax on mixed lines like these, use our <a href="/tools/sales-tax-calculator">sales tax calculator</a>, and see <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices in the US</a> for how to present it. Trade-specific layouts are covered in our <a href="/blog/handyman-invoice-template">handyman invoice template</a> guide.</p>
+<p>The customer can see the labor time, every part, and exactly which amount was taxed. To double-check tax on mixed lines like these, use our <a href="/tools/sales-tax-calculator">sales tax calculator</a>, and see <a href="/blog/sales-tax-on-invoices-us">sales tax on invoices in the US</a> for how to present it. Trade-specific layouts are covered in our handyman invoice template guide.</p>
 
 <h2>Itemized vs summary invoice</h2>
 <table><thead><tr><th></th><th>Itemized invoice</th><th>Summary (lump-sum) invoice</th></tr></thead><tbody>
@@ -879,7 +405,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <tr><td>Client questions</td><td>Fewer</td><td>More, unless the scope is well documented elsewhere</td></tr>
 <tr><td>Tax accuracy</td><td>Easy to verify</td><td>Harder when taxable status differs between parts</td></tr>
 </tbody></table>
-<p>A fixed-fee project can still be lightly itemized by phase, for example "Discovery", "Design" and "Build", which reassures the client without exposing your internal costs. For more scenarios, see our <a href="/blog/invoice-examples">invoice examples</a>.</p>
+<p>A fixed-fee project can still be lightly itemized by phase, for example "Discovery", "Design" and "Build", which reassures the client without exposing your internal costs. For more scenarios, see our invoice examples.</p>
 
 <h2>How detailed should an itemized invoice be?</h2>
 <p>Aim for the level of detail your customer needs to approve the bill, and no more. Some practical rules:</p>
@@ -921,7 +447,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <li><strong>Apply discounts and taxes.</strong> Show each one separately with its rate.</li>
 <li><strong>Review and send.</strong> Check every line against your job notes, then download the PDF and send it.</li>
 </ol>
-<p>An itemized sales invoice is still a sales invoice; if you want the bigger picture of how it fits into your books, read <a href="/blog/what-is-a-sales-invoice">what is a sales invoice</a>.</p>
+<p>An itemized sales invoice is still a sales invoice; if you want the bigger picture of how it fits into your books, read what is a sales invoice.</p>
 
 <h2>Create your itemized invoice now</h2>
 <p>Open the <a href="/invoice-generator">invoice generator</a>, pick the Classic template, add each product, service and fee as its own line, and download a clear itemized invoice your client can approve at a glance.</p>
@@ -935,15 +461,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     category: "invoicing-basics",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "account-statement-email-template",
-      "invoice-vs-statement",
-      "vendor-statement-reconciliation",
-      "consolidated-invoice",
-      "accounts-receivable-aging-report",
-      "overdue-invoice",
-      "credit-note-guide",
-    ],
+    related: ["accounts-receivable-aging-report", "overdue-invoice", "credit-note-guide"],
     faqs: [
       {
         q: "What is a statement of account?",
@@ -1060,7 +578,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <li><strong>Add the aging summary.</strong> Split the closing balance by how many days each open item is past its due date.</li>
 <li><strong>Send it with payment details.</strong> Attach copies of any overdue invoices so the customer can process them immediately.</li>
 </ol>
-<p>Most accounting software produces statements automatically from your invoices. If you invoice from a generator, a simple spreadsheet works well; reliable basic records, covered in our <a href="/blog/bookkeeping-basics">bookkeeping basics</a> guide, make it a five-minute job. Keep the invoice numbers on the statement identical to those on your invoices, using the format from the <a href="/tools/invoice-number-generator">invoice number generator</a> if you need one.</p>
+<p>Most accounting software produces statements automatically from your invoices. If you invoice from a generator, a simple spreadsheet works well; reliable basic records, covered in our bookkeeping basics guide, make it a five-minute job. Keep the invoice numbers on the statement identical to those on your invoices, using the format from the <a href="/tools/invoice-number-generator">invoice number generator</a> if you need one.</p>
 
 <h2>Reconciling differences and avoiding statement mistakes</h2>
 <p>When a customer receives your statement of account, their accounts payable team compares it line by line with their own supplier ledger. Differences usually come from one of a few causes:</p>
@@ -1095,168 +613,6 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 `,
   },
   {
-    slug: "blank-invoice-template",
-    title: "Blank Invoice Template: Free Printable Layout & How to Fill It",
-    description:
-      "Get a free blank invoice template you can print or fill in online. See the fields to include, how to complete it by hand, and print tips for clean results.",
-    category: "design-templates",
-    date: "2026-10-22",
-    author: "Invoice Creator Editorial Team",
-    related: [
-      "invoice-maker-vs-template",
-      "how-to-fill-out-an-invoice",
-      "invoice-pdf-print-checklist",
-      "best-invoice-templates",
-    ],
-    faqs: [
-      {
-        q: "What is a blank invoice template?",
-        a: "A blank invoice template is an invoice layout with labeled but empty fields for your business details, client details, line items and totals, ready to fill in by hand or on screen.",
-      },
-      {
-        q: "Is a handwritten invoice legal?",
-        a: "In most places, yes, as long as it contains the information your tax rules require and is legible. If you are registered for VAT or GST, check that your handwritten invoice includes every mandatory field.",
-      },
-      {
-        q: "Can I fill in a blank invoice template online?",
-        a: "Yes. An online invoice generator is essentially a fillable blank template that also calculates totals, so you avoid arithmetic mistakes and get a clean PDF.",
-      },
-      {
-        q: "What paper size should I print my invoice on?",
-        a: "Use US Letter in the United States and Canada and A4 in most other countries. Check that your PDF matches the paper size your clients use so nothing is cropped.",
-      },
-      {
-        q: "How do I number invoices on a blank template?",
-        a: "Write the next number in your sequence on every invoice and never reuse or skip numbers. Keep a log of issued numbers, or use an invoice number generator to set a consistent format.",
-      },
-      {
-        q: "Should I use carbonless invoice books for handwritten invoices?",
-        a: "They are a good option. Carbonless duplicate or triplicate books create a copy as you write, so the client gets the original and you keep a matching record. Many come pre-numbered, which helps you avoid skipped or repeated numbers. Office supply stores and printers sell generic books and can usually print your business details on custom ones.",
-      },
-      {
-        q: "How do I make a fillable PDF invoice template?",
-        a: "Create your layout in a word processor, export it to PDF, then open it in a PDF editor that can add form fields and place a text field in each blank. Some editors can add simple calculations, but behavior varies between PDF readers. If you want totals calculated reliably, an online invoice generator is often simpler than building a fillable form.",
-      },
-      {
-        q: "Can I scan a handwritten invoice and email it to a client?",
-        a: "Yes. Most phones can scan documents into a PDF, for example through the iPhone Notes app or the scan option in Google Drive on Android. Scan in good light, check that every number is readable and send the PDF rather than a photo. Keep the paper original or carbon copy, and file the scan with your records.",
-      },
-      {
-        q: "What should I do if I make a mistake writing a blank invoice?",
-        a: "If you haven't given it to the client, don't scribble over it or use correction fluid. Write VOID across the sheet, keep it in your book so the number stays accounted for, and start again on the next numbered invoice. If the client already has it, issue a credit note or a corrected invoice that references the original.",
-      },
-      {
-        q: "Should I put my Social Security number on a blank invoice template?",
-        a: "Avoid it if you can. Printing an SSN on every invoice exposes you to identity theft. US sole proprietors can apply for a free Employer Identification Number (EIN) from the IRS and use that on invoices and tax forms instead. Only pre-print a tax ID if your clients or tax rules require it to appear on the invoice.",
-      },
-    ],
-    content: `
-<p><strong>Quick answer:</strong> A blank invoice template is an empty, pre-formatted invoice with labeled spaces for your business details, client details, invoice number, dates, line items, totals and payment terms. You can print it and fill it in by hand, or fill it in on screen and download a PDF. A good printable template keeps the layout simple, leaves enough room for line items and works in black and white.</p>
-
-<p>Below you will find the fields every blank invoice should have, a layout you can copy, how to fill it in by hand without mistakes, and tips for printing. If you would rather fill in the blanks on screen and have the maths done for you, our <a href="/invoice-generator">free invoice generator</a> works like a fillable blank invoice that exports to PDF.</p>
-
-<h2>Who uses a blank invoice template?</h2>
-<p>Blank, printable invoices are still common where work happens away from a desk:</p>
-<ul>
-<li>Tradespeople and mobile service providers who write up the bill on site</li>
-<li>Market stall holders, craft sellers and event vendors</li>
-<li>Small businesses with poor connectivity at the point of sale</li>
-<li>Anyone who wants a paper backup when a device isn't available</li>
-</ul>
-<p>The trade-off is manual work. Every line total and tax amount is calculated by hand, and legibility depends on your handwriting. That is why many people use a printed blank invoice only as a fallback and a digital one as their main copy.</p>
-<p>A blank invoice template is also a good starting point if you have never invoiced before. Looking at an empty layout shows you every field you will need to gather, from your client's billing address to your bank details, before you sit down to bill. Once you know what goes where, you can decide whether to keep filling in paper copies, build your own file, or switch to a generator.</p>
-<p>Whichever route you choose, the rules don't change: each invoice needs a unique number, a clear due date, accurate totals and the information your tax rules require. A blank form makes it easy to forget one of these under time pressure, so it helps to keep a short checklist printed on the back of your invoice pad or saved next to your template file. Ticking through it takes seconds and catches the errors that would otherwise delay payment.</p>
-
-<h2>Fields every blank invoice template needs</h2>
-<table><thead><tr><th>Section</th><th>Fields</th><th>Tip</th></tr></thead><tbody>
-<tr><td>Header</td><td>The word "Invoice", your logo, business name, address, phone, email, tax ID</td><td>Pre-print these so you never write them by hand</td></tr>
-<tr><td>Invoice details</td><td>Invoice number, invoice date, due date, PO number</td><td>Leave a clearly boxed space for the number</td></tr>
-<tr><td>Bill to</td><td>Client name, company, address, email</td><td>Allow three to four lines</td></tr>
-<tr><td>Line items</td><td>Description, quantity, rate, amount</td><td>At least 8–10 rows with generous height</td></tr>
-<tr><td>Totals</td><td>Subtotal, discount, tax rate and amount, shipping, total due</td><td>Right-align so figures line up</td></tr>
-<tr><td>Payment</td><td>Terms, accepted methods, bank details or payment link</td><td>Pre-print your bank details</td></tr>
-<tr><td>Footer</td><td>Notes, thank-you message, signature</td><td>Keep it short</td></tr>
-</tbody></table>
-<p>If you are VAT or GST registered, add any extra mandatory fields your tax rules require, such as the customer's tax number or the date of supply.</p>
-
-<h2>How to fill out a blank invoice by hand</h2>
-<ol>
-<li><strong>Write the next invoice number.</strong> Never skip or repeat numbers. If you don't have a format yet, the <a href="/tools/invoice-number-generator">invoice number generator</a> can create one, such as INV-2026-0058.</li>
-<li><strong>Enter the dates.</strong> Invoice date and a real due date, written in full, for example "21 November 2026".</li>
-<li><strong>Complete the client details.</strong> Use the client's legal or trading name and full billing address.</li>
-<li><strong>Write each line item.</strong> One product or service per row, with quantity and rate.</li>
-<li><strong>Calculate line totals.</strong> Multiply quantity by rate for each line and write the result in the amount column.</li>
-<li><strong>Add the totals.</strong> Sum the lines, subtract any discount, add tax and shipping, and write the total due. Check the arithmetic twice.</li>
-<li><strong>Sign and copy.</strong> Give the client the original and keep a copy, using carbonless duplicate pads or a photo.</li>
-</ol>
-<p>Our full walkthrough on <a href="/blog/how-to-fill-out-an-invoice">how to fill out an invoice</a> covers each field in more depth.</p>
-
-<h2>Worked example: a filled-in blank invoice</h2>
-<p>A mobile bike mechanic completes a service at a customer's home. Local sales tax is 6% in this example and applies to the whole invoice; your rules may differ.</p>
-<table><thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead><tbody>
-<tr><td>Full bike service, including gears and brakes</td><td>3</td><td>$45.00</td><td>$135.00</td></tr>
-<tr><td>Replacement tire, 700x28c</td><td>2</td><td>$30.00</td><td>$60.00</td></tr>
-<tr><td>Inner tube, 700c</td><td>4</td><td>$15.00</td><td>$60.00</td></tr>
-<tr><td colspan="3">Subtotal</td><td>$255.00</td></tr>
-<tr><td colspan="3">Sales tax 6%</td><td>$15.30</td></tr>
-<tr><td colspan="3"><strong>Total due</strong></td><td><strong>$270.30</strong></td></tr>
-</tbody></table>
-<p>Three bikes serviced, two tires and four tubes: every figure can be checked at a glance. When you fill these out by hand, write the rate and amount columns neatly and right-aligned, because that is where mistakes hide.</p>
-
-<h2>Printable vs fillable vs generated</h2>
-<table><thead><tr><th>Option</th><th>Pros</th><th>Cons</th></tr></thead><tbody>
-<tr><td>Printed blank template</td><td>Works anywhere, no device needed</td><td>Manual maths, handwriting, physical storage</td></tr>
-<tr><td>Fillable document or spreadsheet</td><td>Free, editable, reusable</td><td>Formulas and numbering can break when copied</td></tr>
-<tr><td>Online invoice generator</td><td>Automatic totals, clean PDF, consistent design</td><td>Needs a browser</td></tr>
-</tbody></table>
-<p>If you prefer to keep a file on your computer, our guides on <a href="/blog/how-to-make-an-invoice-in-word">how to make an invoice in Word</a> and <a href="/blog/how-to-make-an-invoice-in-excel">how to make an invoice in Excel</a> show how to build a reusable blank template, including the formulas that keep totals correct.</p>
-
-<h2>Choosing a blank invoice design</h2>
-<p>For a blank, printable layout, plain beats decorative. Heavy color blocks waste ink and make handwriting hard to read. Good starting points:</p>
-<ul>
-<li><a href="/invoice-templates/minimal">Minimal</a>: lots of white space and thin rules, ideal for writing on.</li>
-<li><a href="/invoice-templates/mono">Mono</a>: black and white only, so it prints perfectly on any office printer.</li>
-<li>Classic and Nordic: traditional, structured tables that make columns easy to follow.</li>
-</ul>
-<p>You can compare every layout in our <a href="/invoice-templates">invoice template gallery</a>, and our roundup of the <a href="/blog/best-invoice-templates">best invoice templates</a> explains which designs suit which businesses. For more on readable layouts, see these <a href="/blog/professional-invoice-design-tips">professional invoice design tips</a>.</p>
-
-<h2>What to pre-print and what to leave blank</h2>
-<p>A blank invoice template works best when it is only partly blank. Anything that never changes should be printed, so you only write what is unique to each job:</p>
-<table><thead><tr><th>Pre-print</th><th>Leave blank</th></tr></thead><tbody>
-<tr><td>Business name, logo, address and contact details</td><td>Invoice number (or pre-number the pad)</td></tr>
-<tr><td>Tax ID or registration number</td><td>Invoice date and due date</td></tr>
-<tr><td>Column headings for description, quantity, rate and amount</td><td>Client name and address</td></tr>
-<tr><td>Bank details, payment link or QR code</td><td>Line items and totals</td></tr>
-<tr><td>Standard payment terms and late-fee policy</td><td>Notes specific to the job</td></tr>
-</tbody></table>
-<p>Pre-printing your payment details is especially useful: a customer who has the account number in front of them can pay the same day.</p>
-<h3>Keeping records of paper invoices</h3>
-<p>Paper invoices are easy to lose and hard to search. To keep your records usable:</p>
-<ul>
-<li>Use duplicate or triplicate carbonless pads so you always keep a copy.</li>
-<li>Photograph or scan every invoice the same day and store it in a dated folder.</li>
-<li>Log each invoice number, client, amount and due date in a simple spreadsheet so you can track what is unpaid.</li>
-<li>Keep voided sheets rather than throwing them away, marked "VOID", so your number sequence has no unexplained gaps.</li>
-<li>Store originals for as long as your tax authority requires.</li>
-</ul>
-
-<h2>Printing tips for a clean blank invoice</h2>
-<ul>
-<li><strong>Match the paper size.</strong> US Letter in North America, A4 almost everywhere else.</li>
-<li><strong>Print at 100% scale.</strong> "Fit to page" can shrink fields and misalign boxes.</li>
-<li><strong>Test in grayscale.</strong> Light gray lines may disappear on cheap printers.</li>
-<li><strong>Leave writing space.</strong> Rows at least 8–10 mm tall make handwriting legible.</li>
-<li><strong>Print in batches.</strong> Pre-number a pad so every sheet has a unique invoice number.</li>
-</ul>
-<p>Our <a href="/blog/invoice-pdf-print-checklist">invoice PDF print checklist</a> covers margins, fonts and color in more detail.</p>
-
-<p>If you want something you can fill in quickly, compare a <a href="/blog/simple-invoice-template">simple invoice template</a> with a <a href="/blog/invoice-template-pdf">printable invoice template PDF</a>.</p>
-
-<h2>Fill in your blank invoice online now</h2>
-<p>Skip the calculator and the handwriting. Open the <a href="/invoice-generator">invoice generator</a>, choose the Minimal or Mono layout, fill in the blanks and download a print-ready PDF in a couple of minutes.</p>
-`,
-  },
-  {
     slug: "how-to-correct-an-invoice",
     title: "How to Correct an Invoice Mistake: Credit Notes, Reissues & More",
     description:
@@ -1264,13 +620,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
     category: "guides",
     date: "2026-10-22",
     author: "Invoice Creator Editorial Team",
-    related: [
-      "apology-email-wrong-invoice",
-      "backdating-invoices",
-      "credit-note-guide",
-      "debit-note-vs-credit-note",
-      "how-to-void-an-invoice",
-    ],
+    related: ["credit-note-guide"],
     faqs: [
       {
         q: "Can I just edit an invoice I already sent?",
@@ -1332,7 +682,7 @@ export const HOW_TO_POSTS_B: PostDraft[] = [
 <tr><td>Wrong tax rate or missing tax number</td><td>Full credit note and reissue with correct tax details</td></tr>
 <tr><td>Cosmetic typo that doesn't affect amounts, tax or parties</td><td>Resend a corrected copy with a note; keep both versions</td></tr>
 </tbody></table>
-<p>For the void route, see our guide on <a href="/blog/how-to-void-an-invoice">how to void an invoice</a>. For the difference between the two adjustment documents, read <a href="/blog/debit-note-vs-credit-note">debit note vs credit note</a>.</p>
+<p>For the void route, see our guide on how to void an invoice. For the difference between the two adjustment documents, read debit note vs credit note.</p>
 
 <h2>Step-by-step: how to correct an invoice mistake</h2>
 <h3>Step 1: Identify exactly what is wrong</h3>

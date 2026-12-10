@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
+import { REMOVED_POST_CATEGORY } from "@/data/removedPosts";
 
 /**
  * Force HTTPS in production (behind proxies that set x-forwarded-proto).
@@ -14,12 +15,22 @@ export function middleware(request: NextRequest) {
     host.startsWith("10.") ||
     host.endsWith(".local");
 
-  if (isLocal) return NextResponse.next();
+  if (!isLocal) {
+    const proto = request.headers.get("x-forwarded-proto");
+    if (proto === "http") {
+      const url = request.nextUrl.clone();
+      url.protocol = "https:";
+      return NextResponse.redirect(url, 308);
+    }
+  }
 
-  const proto = request.headers.get("x-forwarded-proto");
-  if (proto === "http") {
+  // Retired blog posts permanently redirect to their former category.
+  const removed = /^\/blog\/([a-z0-9-]+)\/?$/.exec(request.nextUrl.pathname);
+  const category = removed ? REMOVED_POST_CATEGORY[removed[1]!] : undefined;
+  if (category) {
     const url = request.nextUrl.clone();
-    url.protocol = "https:";
+    url.pathname = `/blog/category/${category}`;
+    url.search = "";
     return NextResponse.redirect(url, 308);
   }
 

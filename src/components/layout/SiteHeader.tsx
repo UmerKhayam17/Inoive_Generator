@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, Search, X } from "lucide-react";
+import { FolderOpen, Menu, Search, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { BrandLogo } from "@/components/layout/BrandLogo";
@@ -70,6 +70,18 @@ export function SiteHeader() {
               <Search className="size-5" />
             </Link>
           </Button>
+          <Button
+            asChild
+            variant="ghost"
+            size="icon"
+            className="min-h-10 min-w-10 sm:min-h-11 sm:min-w-11"
+            aria-label="My documents"
+            title="My documents"
+          >
+            <Link href="/my-documents">
+              <FolderOpen className="size-5" />
+            </Link>
+          </Button>
           <ThemeToggle />
           <Button asChild className="ml-1 hidden md:inline-flex">
             <Link href="/invoice-generator">Create Invoice</Link>
@@ -107,6 +119,18 @@ export function SiteHeader() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link
+                href="/my-documents"
+                onClick={() => setOpen(false)}
+                className={cn(
+                  "block rounded-md px-3 py-3.5 text-base font-medium text-foreground hover:bg-muted",
+                  isActive("/my-documents") && "bg-muted",
+                )}
+              >
+                My documents
+              </Link>
+            </li>
             <li className="py-3">
               <Button asChild className="w-full min-h-11">
                 <Link href="/invoice-generator" onClick={() => setOpen(false)}>

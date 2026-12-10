@@ -2,18 +2,21 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import {
   AlertCircle,
+  ArrowRightLeft,
   Bold,
   Check,
   Download,
   Eye,
+  FilePlus,
+  FolderOpen,
+  Save,
   Italic,
   Loader2,
   Pencil,
   Plus,
-  RotateCcw,
   Trash2,
   Type,
   Upload,
@@ -31,6 +34,24 @@ import { InvoicePreview, PAGE_WIDTH } from "@/components/invoice/InvoicePreview"
 import { TEMPLATES, TEMPLATE_COUNT, templateLabel } from "@/data/templates";
 import { getLocale } from "@/data/locales";
 import { trackEvent } from "@/lib/analytics";
+import {
+  editorPath,
+  getDocument,
+  invoiceDataForQuote,
+  libraryAvailable,
+  listClients,
+  listDocuments,
+  listProducts,
+  newDocumentFromLibrary,
+  rememberClient,
+  rememberProducts,
+  requestPersistentStorage,
+  saveDocument,
+  setDocumentStatus,
+  type SavedClient,
+  type SavedDocument,
+  type SavedProduct,
+} from "@/lib/library";
 import { safeFileName } from "@/lib/pdf";
 import { cn } from "@/lib/utils";
 import {
@@ -39,6 +60,7 @@ import {
   computeTotals,
   createDefaultInvoice,
   createDefaultTypography,
+  docCopy,
   FONT_FAMILY_OPTIONS,
   HEADING_LEVELS,
   formatMoney,
@@ -47,6 +69,7 @@ import {
   saveDraft,
   uid,
   validateInvoice,
+  type DocumentType,
   type InvoiceData,
   type InvoiceFontFamily,
   type InvoiceHeadingLevel,
@@ -54,15 +77,55 @@ import {
   type Party,
 } from "@/lib/invoice";
 
-const MAX_IMAGE_BYTES = 1_500_000;
+/** Largest file we accept before downscaling (photos straight off a phone). */
+const MAX_UPLOAD_BYTES = 10_000_000;
+/** Largest stored image. Drafts live in localStorage (~5 MB for everything). */
+const MAX_STORED_IMAGE_CHARS = 1_200_000;
+/** Longest side after downscaling; plenty for an A4 page at 2x export scale. */
+const MAX_IMAGE_SIDE: Record<"logo" | "signature" | "watermarkImage", number> = {
+  logo: 600,
+  signature: 600,
+  watermarkImage: 1000,
+};
 
-function readImage(file: File): Promise<string> {
+function readAsDataUrl(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
     reader.onload = () => resolve(String(reader.result));
     reader.onerror = () => reject(new Error("Could not read that file."));
     reader.readAsDataURL(file);
   });
+}
+
+/**
+ * Reads an uploaded image and downscales raster files so logo + signature +
+ * watermark fit in the autosaved draft. SVGs are kept as-is (already small).
+ */
+async function readImage(file: File, maxSide: number): Promise<string> {
+  const original = await readAsDataUrl(file);
+  if (file.type === "image/svg+xml") return original;
+
+  const img = new Image();
+  await new Promise<void>((resolve, reject) => {
+    img.onload = () => resolve();
+    img.onerror = () => reject(new Error("Could not read that image."));
+    img.src = original;
+  });
+
+  const scale = Math.min(1, maxSide / Math.max(img.naturalWidth, img.naturalHeight));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
+  canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return original;
+  ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+
+  // JPEGs have no transparency, so keep them as JPEG; everything else as PNG.
+  const resized =
+    file.type === "image/jpeg"
+      ? canvas.toDataURL("image/jpeg", 0.9)
+      : canvas.toDataURL("image/png");
+  return resized.length < original.length ? resized : original;
 }
 
 function FieldError({ message }: { message?: string | undefined }) {
@@ -85,7 +148,10 @@ export function InvoiceGenerator({
     { label: "Invoice generator" },
   ],
   showBreadcrumbs = true,
+  documentType = "invoice",
 }: {
+  /** Invoice (default), quote, receipt or credit note. Changes labels, totals and storage. */
+  documentType?: DocumentType;
   localeSlug?: string | null;
   heading?: string;
   lead?: string;
@@ -95,27 +161,120 @@ export function InvoiceGenerator({
   showBreadcrumbs?: boolean;
 } = {}) {
   const locale = getLocale(localeSlug);
+  const copy = docCopy(documentType);
+  const router = useRouter();
+  const pathname = usePathname();
   const searchParams = useSearchParams();
-  const [data, setData] = useState<InvoiceData>(() => createDefaultInvoice(localeSlug));
+  /* "My documents" library: used for numbering, saved clients and saved products. */
+  const [libraryDocs, setLibraryDocs] = useState<SavedDocument[]>([]);
+  const [savedClients, setSavedClients] = useState<SavedClient[]>([]);
+  const [savedProducts, setSavedProducts] = useState<SavedProduct[]>([]);
+  const libraryErrorShownRef = useRef(false);
+  const pendingSaveRef = useRef<Promise<SavedDocument | null> | null>(null);
+  const [data, setData] = useState<InvoiceData>(() =>
+    createDefaultInvoice(localeSlug, documentType),
+  );
   const [hydrated, setHydrated] = useState(false);
   const [savedAt, setSavedAt] = useState<Date | null>(null);
+  const [saveFailed, setSaveFailed] = useState(false);
+  /** Skip the next autosave: set on load and on reset so untouched defaults are never stored. */
+  const skipNextSaveRef = useRef(true);
+  const saveErrorShownRef = useRef(false);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [showErrors, setShowErrors] = useState(false);
   const [exporting, setExporting] = useState(false);
   const [previewScale, setPreviewScale] = useState(0.72);
+  /** Unscaled invoice height; grows past one A4 page when there are many line items. */
+  const [documentHeight, setDocumentHeight] = useState(1123);
   const [mobileTab, setMobileTab] = useState<"edit" | "preview">("edit");
   const documentRef = useRef<HTMLDivElement>(null);
   const previewWrapRef = useRef<HTMLDivElement>(null);
 
-  /* restore autosaved draft + optional ?template= slug (once on mount) */
+  const refreshLibrary = useCallback(async () => {
+    if (!libraryAvailable()) return;
+    try {
+      const [docs, clients, products] = await Promise.all([
+        listDocuments(),
+        listClients(),
+        listProducts(),
+      ]);
+      setLibraryDocs(docs);
+      setSavedClients(clients);
+      setSavedProducts(products);
+    } catch {
+      /* library unavailable (e.g. blocked storage): the editor still works without it */
+    }
+  }, []);
+
   useEffect(() => {
-    const draft = loadDraft(localeSlug);
+    void refreshLibrary();
+  }, [refreshLibrary]);
+
+  /* open ?doc=<id> from My documents, otherwise restore the autosaved draft (once on mount) */
+  useEffect(() => {
+    let cancelled = false;
+    const docId = searchParams.get("doc");
+    if (!docId || !libraryAvailable()) {
+      restoreDraft();
+      setHydrated(true);
+      return;
+    }
+    getDocument(docId)
+      .then((doc) => {
+        if (cancelled) return;
+        if (!doc) {
+          toast.error("Document not found", {
+            description: "It may have been deleted. Showing your last draft instead.",
+          });
+          restoreDraft();
+          setHydrated(true);
+          return;
+        }
+        // Opened on the wrong page (e.g. a quote link on the invoice page): go to the right editor.
+        if (
+          doc.documentType !== documentType ||
+          (documentType === "invoice" && (doc.data.localeSlug ?? null) !== (localeSlug ?? null))
+        ) {
+          router.replace(editorPath(doc));
+          return;
+        }
+        setData({ ...doc.data, documentType, libraryId: doc.id });
+        toast.success(`Opened ${copy.title.toLowerCase()} ${doc.data.invoiceNumber}`);
+        setHydrated(true);
+      })
+      .catch(() => {
+        if (cancelled) return;
+        restoreDraft();
+        setHydrated(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+    // Intentionally run once on mount so the restore toast doesn't repeat.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  /* restore autosaved draft + optional ?template= slug */
+  function restoreDraft() {
+    const draft = loadDraft(localeSlug, documentType);
     const templateParam = searchParams.get("template");
     const knownTemplate =
       templateParam && TEMPLATES.some((t) => t.slug === templateParam)
         ? templateParam
         : null;
 
+    if (draft?.libraryId && libraryAvailable()) {
+      // If the linked record was deleted in My documents, unlink the draft so
+      // autosave doesn't silently re-create it.
+      const linkedId = draft.libraryId;
+      getDocument(linkedId)
+        .then((doc) => {
+          if (!doc) {
+            setData((prev) => (prev.libraryId === linkedId ? { ...prev, libraryId: null } : prev));
+          }
+        })
+        .catch(() => {});
+    }
     if (draft) {
       setData(
         knownTemplate
@@ -139,10 +298,7 @@ export function InvoiceGenerator({
         accentColor: accent,
       }));
     }
-    setHydrated(true);
-    // Intentionally run once on mount so draft toast doesn't repeat.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  }
 
   /* Scale the A4 preview to fill the available column width */
   useEffect(() => {
@@ -161,11 +317,53 @@ export function InvoiceGenerator({
     return () => ro.disconnect();
   }, [hydrated]);
 
+  /* Track the invoice's real height so long invoices are not clipped in the preview */
+  useEffect(() => {
+    const doc = documentRef.current;
+    if (!doc) return;
+    const update = () => {
+      // offsetHeight is the layout height, unaffected by the scale transform.
+      if (doc.offsetHeight > 0) setDocumentHeight(doc.offsetHeight);
+    };
+    update();
+    const ro = new ResizeObserver(update);
+    ro.observe(doc);
+    return () => ro.disconnect();
+  }, [hydrated]);
+
   /* autosave (debounced) */
   useEffect(() => {
     if (!hydrated) return;
+    if (skipNextSaveRef.current) {
+      skipNextSaveRef.current = false;
+      return;
+    }
     const id = window.setTimeout(() => {
-      if (saveDraft(data)) setSavedAt(new Date());
+      // Documents already in My documents stay in sync with every edit.
+      if (data.libraryId) {
+        saveDocument(data).catch((error: unknown) => {
+          if (libraryErrorShownRef.current) return;
+          libraryErrorShownRef.current = true;
+          toast.error("Couldn't update My documents", {
+            description: error instanceof Error ? error.message : "Your browser storage may be full.",
+          });
+        });
+      }
+      if (saveDraft(data)) {
+        setSavedAt(new Date());
+        setSaveFailed(false);
+        saveErrorShownRef.current = false;
+        return;
+      }
+      setSaveFailed(true);
+      if (!saveErrorShownRef.current) {
+        saveErrorShownRef.current = true;
+        toast.error("Draft not saved", {
+          description:
+            "This browser's storage is full or blocked. Remove an image or download the PDF before closing the page.",
+          duration: 10000,
+        });
+      }
     }, 600);
     return () => window.clearTimeout(id);
   }, [data, hydrated]);
@@ -212,6 +410,39 @@ export function InvoiceGenerator({
       ),
     }));
 
+  /** Picking a saved client from the suggestions fills in all of their details. */
+  const onClientNameChange = (value: string) => {
+    const match = savedClients.find((c) => c.name === value);
+    if (!match) {
+      patchParty("to", "name", value);
+      return;
+    }
+    setData((prev) => ({
+      ...prev,
+      to: {
+        name: match.name,
+        email: match.email,
+        address: match.address,
+        phone: match.phone,
+        taxId: match.taxId,
+        taxIdSecondary: match.taxIdSecondary,
+      },
+    }));
+  };
+
+  /** Picking a saved product/service fills in its last-used rate. */
+  const onItemDescriptionChange = (id: string, value: string) => {
+    const match = savedProducts.find((p) => p.description === value);
+    setData((prev) => ({
+      ...prev,
+      items: prev.items.map((item) =>
+        item.id === id
+          ? { ...item, description: value, ...(match ? { rate: match.rate } : {}) }
+          : item,
+      ),
+    }));
+  };
+
   const addItem = () =>
     setData((prev) => ({
       ...prev,
@@ -233,12 +464,19 @@ export function InvoiceGenerator({
       toast.error("That file isn't an image", { description: "Use a PNG, JPG or SVG file." });
       return;
     }
-    if (file.size > MAX_IMAGE_BYTES) {
-      toast.error("Image is too large", { description: "Please use a file under 1.5 MB." });
+    if (file.size > MAX_UPLOAD_BYTES) {
+      toast.error("Image is too large", { description: "Please use a file under 10 MB." });
       return;
     }
     try {
-      patch({ [kind]: await readImage(file) } as Partial<InvoiceData>);
+      const image = await readImage(file, MAX_IMAGE_SIDE[kind]);
+      if (image.length > MAX_STORED_IMAGE_CHARS) {
+        toast.error("Image is too large", {
+          description: "Try a smaller file, or export the SVG as a PNG first.",
+        });
+        return;
+      }
+      patch({ [kind]: image } as Partial<InvoiceData>);
       toast.success(
         kind === "logo"
           ? "Logo added"
@@ -251,12 +489,95 @@ export function InvoiceGenerator({
     }
   };
 
-  const resetAll = () => {
-    clearDraft(localeSlug);
-    setData(createDefaultInvoice(localeSlug));
+  /**
+   * Saves this document to My documents (creating the record on first save) and
+   * adds its client and line items to the saved clients / products lists.
+   */
+  const saveToLibrary = ({ quiet = false }: { quiet?: boolean } = {}) => {
+    // Coalesce overlapping saves (double click, Save + Download) so one record is created.
+    if (pendingSaveRef.current) return pendingSaveRef.current;
+    const pending = saveToLibraryNow(quiet).finally(() => {
+      pendingSaveRef.current = null;
+    });
+    pendingSaveRef.current = pending;
+    return pending;
+  };
+
+  const saveToLibraryNow = async (quiet: boolean): Promise<SavedDocument | null> => {
+    if (!libraryAvailable()) {
+      toast.error("Saving isn't available", {
+        description: "This browser blocks local storage. Download the PDF to keep a copy.",
+      });
+      return null;
+    }
+    try {
+      const record = await saveDocument(data);
+      if (!data.libraryId) setData((prev) => ({ ...prev, libraryId: record.id }));
+      await Promise.all([rememberClient(data.to), rememberProducts(data.items)]);
+      void requestPersistentStorage();
+      void refreshLibrary();
+      libraryErrorShownRef.current = false;
+      if (!quiet) {
+        toast.success("Saved to My documents", {
+          description: "Further edits save automatically.",
+          action: { label: "Open", onClick: () => router.push("/my-documents") },
+        });
+      }
+      return record;
+    } catch (error) {
+      toast.error("Could not save", {
+        description: error instanceof Error ? error.message : "Please try again.",
+      });
+      return null;
+    }
+  };
+
+  /** Starts a new document: next number, the user's business details and branding, empty client. */
+  const startNew = async () => {
+    const previous = data;
+    let docs = libraryDocs;
+    try {
+      if (libraryAvailable()) docs = await listDocuments();
+    } catch {
+      /* fall back to the last loaded list */
+    }
+    clearDraft(localeSlug, documentType);
+    skipNextSaveRef.current = true; // don't immediately save the empty document
+    setData(newDocumentFromLibrary(docs, documentType, localeSlug));
+    setSavedAt(null);
+    setSaveFailed(false);
     setErrors({});
     setShowErrors(false);
-    toast.success("Invoice reset", { description: "Your saved draft was cleared." });
+    if (searchParams.get("doc")) router.replace(pathname, { scroll: false });
+    toast.success(`New ${copy.title.toLowerCase()} started`, {
+      description: previous.libraryId
+        ? "The previous one is safe in My documents."
+        : "Save documents you want to keep to My documents.",
+      duration: 10000,
+      // New sits next to the PDF button on mobile; make a mis-tap recoverable.
+      action: { label: "Undo", onClick: () => setData(previous) },
+    });
+  };
+
+  /** Quotes only: create the invoice in My documents and open it in the invoice generator. */
+  const convertToInvoice = async () => {
+    const quoteRecord = await saveToLibrary({ quiet: true });
+    if (!quoteRecord) return;
+    try {
+      await setDocumentStatus(quoteRecord.id, "accepted");
+      const invoiceRecord = await saveDocument(
+        invoiceDataForQuote(quoteRecord.data, await listDocuments()),
+      );
+      trackEvent("quote_converted_to_invoice", { template: data.templateSlug });
+      toast.success("Invoice created from this quote", {
+        description: "The quote is marked accepted in My documents.",
+      });
+      router.push(editorPath(invoiceRecord));
+    } catch (error) {
+      toast.error("Could not create the invoice", {
+        description: error instanceof Error ? error.message : "Please try again.",
+      });
+    }
   };
 
   const download = async () => {
@@ -284,9 +605,24 @@ export function InvoiceGenerator({
     setExporting(true);
     try {
       const { exportInvoicePdf } = await import("@/lib/pdf");
-      await exportInvoicePdf(node, safeFileName(data.invoiceNumber, data.to.name));
-      trackEvent("invoice_pdf_download", { template: data.templateSlug, currency: data.currency });
-      toast.success("PDF downloaded", { description: "Check your downloads folder." });
+      await exportInvoicePdf(
+        node,
+        safeFileName(data.invoiceNumber, data.to.name, copy.fileStem),
+      );
+      trackEvent(`${documentType.replace("-", "_")}_pdf_download`, {
+        template: data.templateSlug,
+        currency: data.currency,
+      });
+      // Every downloaded document is kept in My documents automatically.
+      const saved = await saveToLibrary({ quiet: true });
+      toast.success("PDF downloaded", {
+        description: saved
+          ? "Also saved to My documents."
+          : "Check your downloads folder.",
+        ...(saved
+          ? { action: { label: "My documents", onClick: () => router.push("/my-documents") } }
+          : {}),
+      });
     } catch (error) {
       console.error(error);
       const message =
@@ -314,8 +650,19 @@ export function InvoiceGenerator({
             value={data[which].name}
             maxLength={120}
             aria-invalid={invalid(`${which}.name`)}
-            onChange={(e) => patchParty(which, "name", e.target.value)}
+            list={which === "to" && savedClients.length ? "saved-clients" : undefined}
+            autoComplete={which === "to" ? "off" : undefined}
+            onChange={(e) =>
+              which === "to"
+                ? onClientNameChange(e.target.value)
+                : patchParty(which, "name", e.target.value)
+            }
           />
+          {which === "to" && savedClients.length ? (
+            <p className="mt-1 text-xs text-muted-foreground">
+              Start typing to pick a saved client.
+            </p>
+          ) : null}
           {showErrors && <FieldError message={errors[`${which}.name`]} />}
         </div>
         <div data-invalid={invalid(`${which}.email`)}>
@@ -381,6 +728,22 @@ export function InvoiceGenerator({
     <div className="mx-auto w-full max-w-[96rem] overflow-x-hidden px-3 py-6 pb-[calc(6.25rem+env(safe-area-inset-bottom))] sm:px-6 sm:py-8 lg:px-8 lg:py-12 lg:pb-12">
       {showBreadcrumbs ? <Breadcrumbs items={crumbs} /> : null}
 
+      {/* Suggestions from My documents (saved clients and products/services) */}
+      <datalist id="saved-clients">
+        {savedClients.map((c) => (
+          <option key={c.id} value={c.name}>
+            {c.email || c.address.split("\n")[0] || ""}
+          </option>
+        ))}
+      </datalist>
+      <datalist id="saved-products">
+        {savedProducts.map((p) => (
+          <option key={p.id} value={p.description}>
+            {formatMoney(p.rate, data.currency)}
+          </option>
+        ))}
+      </datalist>
+
       <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end sm:justify-between">
         <div className="min-w-0">
           {titleAs === "h2" ? (
@@ -392,9 +755,20 @@ export function InvoiceGenerator({
             {lead}
           </p>
         </div>
-        <div className="hidden items-center gap-2 sm:flex">
+        <div className="hidden flex-wrap items-center justify-end gap-2 sm:flex">
           <span className="flex items-center gap-1.5 text-xs text-muted-foreground">
-            {savedAt ? (
+            {saveFailed ? (
+              <span className="flex items-center gap-1.5 font-medium text-destructive">
+                <AlertCircle className="size-3.5" aria-hidden="true" /> Draft not saved
+              </span>
+            ) : data.libraryId ? (
+              <>
+                <Check className="size-3.5 text-primary" aria-hidden="true" /> In My documents
+                {savedAt
+                  ? ` · saved ${savedAt.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`
+                  : ""}
+              </>
+            ) : savedAt ? (
               <>
                 <Check className="size-3.5 text-primary" aria-hidden="true" /> Draft saved{" "}
                 {savedAt.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}
@@ -403,9 +777,24 @@ export function InvoiceGenerator({
               "Autosave on"
             )}
           </span>
-          <Button variant="outline" size="sm" onClick={resetAll}>
-            <RotateCcw className="mr-1 size-3.5" aria-hidden="true" /> Reset
+          <Button asChild variant="ghost" size="sm">
+            <Link href="/my-documents">
+              <FolderOpen className="mr-1 size-3.5" aria-hidden="true" /> My documents
+            </Link>
           </Button>
+          {!data.libraryId ? (
+            <Button variant="outline" size="sm" onClick={() => void saveToLibrary()}>
+              <Save className="mr-1 size-3.5" aria-hidden="true" /> Save
+            </Button>
+          ) : null}
+          <Button variant="outline" size="sm" onClick={() => void startNew()}>
+            <FilePlus className="mr-1 size-3.5" aria-hidden="true" /> New
+          </Button>
+          {documentType === "quote" ? (
+            <Button variant="outline" size="sm" onClick={() => void convertToInvoice()}>
+              <ArrowRightLeft className="mr-1 size-3.5" aria-hidden="true" /> Convert to invoice
+            </Button>
+          ) : null}
           <Button size="sm" onClick={download} disabled={exporting}>
             {exporting ? (
               <Loader2 className="mr-1 size-3.5 animate-spin" aria-hidden="true" />
@@ -646,7 +1035,7 @@ export function InvoiceGenerator({
                 </div>
 
                 <div>
-                  <Label>Title size (Invoice heading)</Label>
+                  <Label>Title size ({copy.title} heading)</Label>
                   <div className="mt-2 grid grid-cols-3 gap-2">
                     {HEADING_LEVELS.map((level) => {
                       const active = typography.titleLevel === level.id;
@@ -746,7 +1135,7 @@ export function InvoiceGenerator({
                       lineHeight: 1.1,
                     }}
                   >
-                    Invoice
+                    {copy.title}
                   </span>
                   Preview sample: your PDF will use these settings.
                 </p>
@@ -795,7 +1184,7 @@ export function InvoiceGenerator({
                         </Button>
                       </>
                     ) : (
-                      <span className="text-xs text-muted-foreground">PNG, JPG or SVG · max 1.5 MB</span>
+                      <span className="text-xs text-muted-foreground">PNG, JPG or SVG · max 10 MB</span>
                     )}
                   </div>
                 </div>
@@ -806,11 +1195,11 @@ export function InvoiceGenerator({
           {/* Invoice meta */}
           <div className="rounded-xl border border-border bg-card p-5">
             <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-muted-foreground">
-              Invoice details
+              {copy.detailsHeading}
             </h2>
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
               <div data-invalid={invalid("invoiceNumber")}>
-                <Label htmlFor="invoice-number">Invoice number *</Label>
+                <Label htmlFor="invoice-number">{copy.numberField} *</Label>
                 <Input
                   id="invoice-number"
                   value={data.invoiceNumber}
@@ -820,17 +1209,24 @@ export function InvoiceGenerator({
                 />
                 {showErrors && <FieldError message={errors["invoiceNumber"]} />}
               </div>
-              <div>
-                <Label htmlFor="po-number">PO number</Label>
+              <div data-invalid={invalid("poNumber")}>
+                <Label htmlFor="po-number">
+                  {copy.referenceField}
+                  {copy.referenceRequired ? " *" : ""}
+                </Label>
                 <Input
                   id="po-number"
                   value={data.poNumber}
                   maxLength={40}
+                  aria-invalid={invalid("poNumber")}
                   onChange={(e) => patch({ poNumber: e.target.value })}
                 />
+                {showErrors && <FieldError message={errors["poNumber"]} />}
               </div>
               <div data-invalid={invalid("issueDate")}>
-                <Label htmlFor="issue-date">Issue date *</Label>
+                <Label htmlFor="issue-date">
+                  {documentType === "receipt" ? "Payment date" : "Issue date"} *
+                </Label>
                 <Input
                   id="issue-date"
                   type="date"
@@ -839,17 +1235,39 @@ export function InvoiceGenerator({
                 />
                 {showErrors && <FieldError message={errors["issueDate"]} />}
               </div>
-              <div data-invalid={invalid("dueDate")}>
-                <Label htmlFor="due-date">Due date *</Label>
-                <Input
-                  id="due-date"
-                  type="date"
-                  value={data.dueDate}
-                  aria-invalid={invalid("dueDate")}
-                  onChange={(e) => patch({ dueDate: e.target.value })}
-                />
-                {showErrors && <FieldError message={errors["dueDate"]} />}
-              </div>
+              {copy.dueField ? (
+                <div data-invalid={invalid("dueDate")}>
+                  <Label htmlFor="due-date">{copy.dueField} *</Label>
+                  <Input
+                    id="due-date"
+                    type="date"
+                    value={data.dueDate}
+                    aria-invalid={invalid("dueDate")}
+                    onChange={(e) => patch({ dueDate: e.target.value })}
+                  />
+                  {showErrors && <FieldError message={errors["dueDate"]} />}
+                </div>
+              ) : null}
+              {copy.showPaymentMethod ? (
+                <div>
+                  <Label htmlFor="payment-method">Payment method</Label>
+                  <Input
+                    id="payment-method"
+                    value={data.paymentMethod}
+                    maxLength={60}
+                    list="payment-methods"
+                    placeholder="Cash, bank transfer, card…"
+                    onChange={(e) => patch({ paymentMethod: e.target.value })}
+                  />
+                  <datalist id="payment-methods">
+                    {["Cash", "Bank transfer", "Card", "Cheque", "PayPal", "Mobile wallet"].map(
+                      (m) => (
+                        <option key={m} value={m} />
+                      ),
+                    )}
+                  </datalist>
+                </div>
+              ) : null}
               <div>
                 <Label htmlFor="currency">Currency</Label>
                 <select
@@ -870,7 +1288,7 @@ export function InvoiceGenerator({
 
           <div className="grid gap-6 sm:grid-cols-2">
             {partyFields("from", "From (your business)")}
-            {partyFields("to", "Bill to (client)")}
+            {partyFields("to", copy.toField)}
           </div>
 
           {/* Line items */}
@@ -901,10 +1319,16 @@ export function InvoiceGenerator({
                     </Label>
                     <Input
                       aria-label={`Item ${index + 1} description`}
-                      placeholder="Design work, consulting hours…"
+                      placeholder={
+                        savedProducts.length
+                          ? "Type or pick a saved item…"
+                          : "Design work, consulting hours…"
+                      }
                       value={item.description}
                       maxLength={300}
-                      onChange={(e) => patchItem(item.id, "description", e.target.value)}
+                      list={savedProducts.length ? "saved-products" : undefined}
+                      autoComplete="off"
+                      onChange={(e) => onItemDescriptionChange(item.id, e.target.value)}
                     />
                   </div>
                   <div className="grid grid-cols-2 gap-2 sm:contents">
@@ -1010,18 +1434,20 @@ export function InvoiceGenerator({
                 />
                 {showErrors && <FieldError message={errors["shipping"]} />}
               </div>
-              <div>
-                <Label htmlFor="amount-paid">Amount already paid</Label>
-                <Input
-                  id="amount-paid"
-                  type="number"
-                  min={0}
-                  step="0.01"
-                  value={data.amountPaid}
-                  onChange={(e) => patch({ amountPaid: Number(e.target.value) || 0 })}
-                />
-                {showErrors && <FieldError message={errors["amountPaid"]} />}
-              </div>
+              {copy.tracksPayments ? (
+                <div>
+                  <Label htmlFor="amount-paid">Amount already paid</Label>
+                  <Input
+                    id="amount-paid"
+                    type="number"
+                    min={0}
+                    step="0.01"
+                    value={data.amountPaid}
+                    onChange={(e) => patch({ amountPaid: Number(e.target.value) || 0 })}
+                  />
+                  {showErrors && <FieldError message={errors["amountPaid"]} />}
+                </div>
+              ) : null}
             </div>
 
             <dl className="mt-5 space-y-1.5 rounded-lg bg-muted/50 p-4 text-sm">
@@ -1040,7 +1466,7 @@ export function InvoiceGenerator({
                 <dd>{money(totals.taxAmount)}</dd>
               </div>
               <div className="flex justify-between border-t border-border pt-2 text-base font-bold">
-                <dt>Balance due</dt>
+                <dt>{copy.tracksPayments ? "Balance due" : copy.totalLabel}</dt>
                 <dd>{money(totals.balanceDue)}</dd>
               </div>
             </dl>
@@ -1063,7 +1489,7 @@ export function InvoiceGenerator({
                 />
               </div>
               <div>
-                <Label htmlFor="terms">Payment terms</Label>
+                <Label htmlFor="terms">{copy.termsField}</Label>
                 <Textarea
                   id="terms"
                   rows={3}
@@ -1187,6 +1613,21 @@ export function InvoiceGenerator({
             )}
           </div>
 
+          {documentType === "quote" ? (
+            <div className="rounded-xl border border-primary/30 bg-primary/5 p-5">
+              <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-muted-foreground">
+                Quote accepted?
+              </h2>
+              <p className="mt-2 text-sm text-muted-foreground">
+                Turn this quote into an invoice with the same client, line items, tax and branding.
+                You get the next invoice number and today&apos;s date; the quote is saved and marked accepted in My documents.
+              </p>
+              <Button className="mt-4 min-h-10" variant="outline" onClick={() => void convertToInvoice()}>
+                <ArrowRightLeft className="mr-1 size-4" aria-hidden="true" /> Convert to invoice
+              </Button>
+            </div>
+          ) : null}
+
           <AdSlot id="generator-below-form" format="rectangle" />
         </div>
 
@@ -1223,7 +1664,7 @@ export function InvoiceGenerator({
                 style={{
                   transform: `scale(${previewScale})`,
                   width: PAGE_WIDTH,
-                  height: 1123 * previewScale,
+                  height: Math.max(1123, documentHeight) * previewScale,
                 }}
               >
                 <div ref={documentRef} style={{ boxShadow: "0 18px 40px -18px rgba(17,24,39,0.28)" }}>
@@ -1255,17 +1696,35 @@ export function InvoiceGenerator({
             variant="outline"
             size="icon"
             className="min-h-11 min-w-11 shrink-0"
-            onClick={resetAll}
-            aria-label="Reset invoice"
+            onClick={() => void startNew()}
+            aria-label={`New ${copy.title.toLowerCase()}`}
           >
-            <RotateCcw className="size-4" aria-hidden="true" />
+            <FilePlus className="size-4" aria-hidden="true" />
           </Button>
+          {!data.libraryId ? (
+            <Button
+              variant="outline"
+              size="icon"
+              className="min-h-11 min-w-11 shrink-0"
+              onClick={() => void saveToLibrary()}
+              aria-label="Save to My documents"
+            >
+              <Save className="size-4" aria-hidden="true" />
+            </Button>
+          ) : null}
           <div className="min-w-0 flex-1">
             <p className="truncate text-sm font-semibold">
               {activeTemplateName} · {money(totals.balanceDue)}
             </p>
             <p className="truncate text-xs text-muted-foreground">
-              {savedAt ? "Draft saved" : "Autosave on"} · Total due
+              {saveFailed
+                ? "Draft not saved"
+                : data.libraryId
+                  ? "In My documents"
+                  : savedAt
+                    ? "Draft saved"
+                    : "Autosave on"}{" "}
+              · {copy.tracksPayments ? "Total due" : copy.totalLabel}
             </p>
           </div>
           <Button size="sm" onClick={download} disabled={exporting} className="min-h-11 shrink-0 px-4">

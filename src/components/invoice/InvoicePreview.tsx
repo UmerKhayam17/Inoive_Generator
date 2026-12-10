@@ -2,6 +2,7 @@ import type { CSSProperties } from "react";
 import { getLocale } from "@/data/locales";
 import {
   computeTotals,
+  docCopy,
   formatMoney,
   resolveTypographyStyles,
   type InvoiceData,
@@ -38,6 +39,7 @@ export function InvoicePreview({
   const t = tpl(data.templateSlug);
   const accent = data.accentColor?.trim() || t.accent;
   const totals = computeTotals(data);
+  const copy = docCopy(data.documentType);
   const ty = resolveTypographyStyles(data.typography, Boolean(t.serif));
   const locale = getLocale(data.localeSlug);
   const taxIdLabel = locale?.taxIdLabel ?? "Tax ID";
@@ -120,28 +122,38 @@ export function InvoicePreview({
   const meta = (
     <div style={{ display: "grid", gap: 6 }}>
       <div>
-        <p style={label}>Invoice #</p>
+        <p style={label}>{copy.numberLabel}</p>
         <p style={{ margin: 0, fontSize: ty.bodySize, fontWeight: titleFw(700), color: A.ink }}>
           {data.invoiceNumber || "—"}
         </p>
       </div>
       <div>
-        <p style={label}>Issued</p>
+        <p style={label}>{copy.issueLabel}</p>
         <p style={{ margin: 0, fontSize: ty.bodySize, color: A.ink, fontWeight: bodyFw(400) }}>
           {data.issueDate}
         </p>
       </div>
-      <div>
-        <p style={label}>Due</p>
-        <p style={{ margin: 0, fontSize: ty.bodySize, color: A.ink, fontWeight: bodyFw(400) }}>
-          {data.dueDate}
-        </p>
-      </div>
+      {copy.dueLabel ? (
+        <div>
+          <p style={label}>{copy.dueLabel}</p>
+          <p style={{ margin: 0, fontSize: ty.bodySize, color: A.ink, fontWeight: bodyFw(400) }}>
+            {data.dueDate}
+          </p>
+        </div>
+      ) : null}
       {data.poNumber ? (
         <div>
-          <p style={label}>PO number</p>
+          <p style={label}>{copy.referenceLabel}</p>
           <p style={{ margin: 0, fontSize: ty.bodySize, color: A.ink, fontWeight: bodyFw(400) }}>
             {data.poNumber}
+          </p>
+        </div>
+      ) : null}
+      {copy.showPaymentMethod && data.paymentMethod?.trim() ? (
+        <div>
+          <p style={label}>Paid by</p>
+          <p style={{ margin: 0, fontSize: ty.bodySize, color: A.ink, fontWeight: bodyFw(400) }}>
+            {data.paymentMethod}
           </p>
         </div>
       ) : null}
@@ -185,7 +197,7 @@ export function InvoicePreview({
                   textTransform: "uppercase",
                 }}
               >
-                Invoice
+                {copy.title}
               </p>
               <p style={{ margin: "4px 0 0", fontSize: ty.bodySize, opacity: 0.9, fontWeight: bodyFw(400) }}>
                 #{data.invoiceNumber || "—"}
@@ -236,7 +248,7 @@ export function InvoicePreview({
                   textTransform: "uppercase",
                 }}
               >
-                Invoice
+                {copy.title}
               </p>
               <div style={{ marginTop: 10 }}>{meta}</div>
             </div>
@@ -264,7 +276,7 @@ export function InvoicePreview({
                 textTransform: "uppercase",
               }}
             >
-              Invoice
+              {copy.title}
             </p>
             <p style={{ margin: "6px 0 0", fontSize: ty.bodySize, color: A.muted, fontWeight: bodyFw(400) }}>
               {data.from.name} · #{data.invoiceNumber || "—"}
@@ -309,7 +321,7 @@ export function InvoicePreview({
                     color: accent,
                   }}
                 >
-                  Invoice
+                  {copy.title}
                 </p>
                 <p
                   style={{
@@ -322,7 +334,9 @@ export function InvoicePreview({
                   #{data.invoiceNumber || "—"}
                 </p>
                 <p style={{ margin: "4px 0 0", fontSize: ty.smallSize, color: A.muted, fontWeight: bodyFw(400) }}>
-                  Due {data.dueDate || "—"}
+                  {copy.dueLabel
+                    ? `${copy.dueLabel} ${data.dueDate || "—"}`
+                    : `${copy.issueLabel} ${data.issueDate || "—"}`}
                 </p>
               </div>
             </div>
@@ -384,7 +398,7 @@ export function InvoicePreview({
                     textTransform: "uppercase",
                   }}
                 >
-                  Invoice
+                  {copy.title}
                 </p>
                 <p style={{ margin: "4px 0 0", fontSize: ty.bodySize, opacity: 0.95, fontWeight: bodyFw(400) }}>
                   #{data.invoiceNumber || "—"}
@@ -413,14 +427,14 @@ export function InvoicePreview({
                     textTransform: "uppercase",
                   }}
                 >
-                  Invoice
+                  {copy.title}
                 </p>
               </div>
               <div style={{ textAlign: "right", fontSize: ty.smallSize, color: A.muted }}>
                 <p style={{ margin: 0, fontWeight: titleFw(700), color: A.ink }}>{data.from.name}</p>
                 <p style={{ margin: "3px 0 0", fontWeight: bodyFw(400) }}>#{data.invoiceNumber || "—"}</p>
                 <p style={{ margin: "3px 0 0", fontWeight: bodyFw(400) }}>
-                  {data.issueDate} → {data.dueDate}
+                  {copy.dueLabel ? `${data.issueDate} → ${data.dueDate}` : data.issueDate}
                 </p>
               </div>
             </div>
@@ -547,9 +561,9 @@ export function InvoicePreview({
           background: t.slug === "creative" ? `${accent}10` : "transparent",
         }}
       >
-        {totalsRow("Total", money(totals.total), true)}
+        {totalsRow(copy.totalLabel, money(totals.total), true)}
       </div>
-      {(Number(data.amountPaid) || 0) > 0 && (
+      {copy.tracksPayments && (Number(data.amountPaid) || 0) > 0 && (
         <>
           {totalsRow("Amount paid", `−${money(Number(data.amountPaid) || 0)}`)}
           {totalsRow("Balance due", money(totals.balanceDue), true)}
@@ -709,16 +723,32 @@ export function InvoicePreview({
                 textTransform: "uppercase",
               }}
             >
-              Invoice
+              {copy.title}
             </p>
             <div style={{ marginTop: 18, fontSize: ty.smallSize, lineHeight: 1.6 }}>
-              <p style={{ margin: 0, opacity: 0.75 }}>Invoice #</p>
+              <p style={{ margin: 0, opacity: 0.75 }}>{copy.numberLabel}</p>
               <p style={{ margin: "0 0 12px", fontWeight: titleFw(700) }}>{data.invoiceNumber || "—"}</p>
-              <p style={{ margin: 0, opacity: 0.75 }}>Issued</p>
+              <p style={{ margin: 0, opacity: 0.75 }}>{copy.issueLabel}</p>
               <p style={{ margin: "0 0 12px", fontWeight: titleFw(700) }}>{data.issueDate}</p>
-              <p style={{ margin: 0, opacity: 0.75 }}>Due</p>
-              <p style={{ margin: "0 0 12px", fontWeight: titleFw(700) }}>{data.dueDate}</p>
-              <p style={{ margin: 0, opacity: 0.75 }}>Total</p>
+              {copy.dueLabel ? (
+                <>
+                  <p style={{ margin: 0, opacity: 0.75 }}>{copy.dueLabel}</p>
+                  <p style={{ margin: "0 0 12px", fontWeight: titleFw(700) }}>{data.dueDate}</p>
+                </>
+              ) : null}
+              {data.poNumber ? (
+                <>
+                  <p style={{ margin: 0, opacity: 0.75 }}>{copy.referenceLabel}</p>
+                  <p style={{ margin: "0 0 12px", fontWeight: titleFw(700) }}>{data.poNumber}</p>
+                </>
+              ) : null}
+              {copy.showPaymentMethod && data.paymentMethod?.trim() ? (
+                <>
+                  <p style={{ margin: 0, opacity: 0.75 }}>Paid by</p>
+                  <p style={{ margin: "0 0 12px", fontWeight: titleFw(700) }}>{data.paymentMethod}</p>
+                </>
+              ) : null}
+              <p style={{ margin: 0, opacity: 0.75 }}>{copy.totalLabel}</p>
               <p style={{ margin: 0, fontWeight: titleFw(800), fontSize: ty.sz(16) }}>
                 {money(totals.total)}
               </p>
@@ -727,7 +757,7 @@ export function InvoicePreview({
           <div style={{ flex: 1, padding: "32px 34px" }}>
             <div style={{ display: "flex", gap: 26, justifyContent: "space-between" }}>
               {partyBlock("From", data.from)}
-              {partyBlock("Bill to", data.to)}
+              {partyBlock(copy.toLabel, data.to)}
             </div>
             <div style={{ marginTop: 26 }}>{itemsTable}</div>
             <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 18 }}>
@@ -740,7 +770,7 @@ export function InvoicePreview({
         <div style={{ flex: 1, padding: "30px 40px 40px" }}>
           <div style={{ display: "flex", gap: 26, justifyContent: "space-between" }}>
             {partyBlock("From", data.from)}
-            {partyBlock("Bill to", data.to)}
+            {partyBlock(copy.toLabel, data.to)}
             {t.headerStyle !== "split" && t.headerStyle !== "corner" ? meta : null}
           </div>
 
@@ -753,7 +783,7 @@ export function InvoicePreview({
                 borderLeft: `5px solid ${accent}`,
               }}
             >
-              <p style={label}>Amount due</p>
+              <p style={label}>{copy.tracksPayments ? "Amount due" : copy.totalLabel}</p>
               <p
                 style={{
                   margin: "4px 0 0",

@@ -9,6 +9,11 @@ import {
   MapPinned,
   Hash,
   Percent,
+  ClipboardList,
+  Receipt,
+  FileMinus,
+  CalendarClock,
+  FolderOpen,
 } from "lucide-react";
 
 export interface ToolCard {
@@ -44,6 +49,56 @@ export const TOOLS: ToolCard[] = [
     group: "core",
   },
   {
+    slug: "my-documents",
+    name: "My Documents",
+    description:
+      "Every invoice, quote, receipt and credit note you save, with saved clients and items, paid and overdue tracking, and a backup file. Stored only in your browser.",
+    href: "/my-documents",
+    icon: FolderOpen,
+    available: true,
+    group: "core",
+  },
+  {
+    slug: "quotation-generator",
+    name: "Quotation Generator",
+    description:
+      "Price a job with a validity date, itemised lines, tax and terms. Download a PDF quote, then convert it to an invoice when the client accepts.",
+    href: "/tools/quotation-generator",
+    icon: ClipboardList,
+    available: true,
+    group: "core",
+  },
+  {
+    slug: "receipt-generator",
+    name: "Receipt Generator",
+    description:
+      "Confirm a payment you received with amount, date, payment method and the invoice it settles. Download a PDF receipt.",
+    href: "/tools/receipt-generator",
+    icon: Receipt,
+    available: true,
+    group: "core",
+  },
+  {
+    slug: "credit-note-generator",
+    name: "Credit Note Generator",
+    description:
+      "Correct an invoice you already sent: reference the original, credit the right amount and tax, and download a PDF credit note.",
+    href: "/tools/credit-note-generator",
+    icon: FileMinus,
+    available: true,
+    group: "core",
+  },
+  {
+    slug: "late-payment-interest-calculator",
+    name: "Late Payment Interest Calculator",
+    description:
+      "Work out interest on an overdue invoice: UK statutory interest with fixed compensation, or the rate in your own terms. Copy wording for your reminder.",
+    href: "/tools/late-payment-interest-calculator",
+    icon: CalendarClock,
+    available: true,
+    group: "helpers",
+  },
+  {
     slug: "invoice-number-generator",
     name: "Invoice Number Generator",
     description:
@@ -55,9 +110,9 @@ export const TOOLS: ToolCard[] = [
   },
   {
     slug: "sales-tax-calculator",
-    name: "Sales Tax Calculator",
+    name: "Sales Tax & VAT Calculator",
     description:
-      "Add or extract tax from an amount when you already know the rate. Educational, not filing advice.",
+      "Add VAT or sales tax to a net price, or remove it from a total that includes tax. UK, UAE and Pakistan rate shortcuts.",
     href: "/tools/sales-tax-calculator",
     icon: Percent,
     available: true,
