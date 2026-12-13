@@ -46,7 +46,7 @@ export function SiteFooter() {
             <ul className="mt-5 space-y-2 text-sm text-ink-foreground/70">
               <li className="flex items-start gap-2">
                 <Mail className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-                <a className="hover:text-ink-foreground" href={`mailto:${SITE.email}`}>
+                <a className="min-w-0 break-all hover:text-ink-foreground" href={`mailto:${SITE.email}`}>
                   {SITE.email}
                 </a>
               </li>

@@ -9,6 +9,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { BrandLogo } from "@/components/layout/BrandLogo";
 import { NAV_LINKS, SITE } from "@/data/site";
 import { cn } from "@/lib/utils";
+import { MobileToolsList, ToolsMenu } from "@/components/layout/ToolsMenu";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -44,7 +45,10 @@ export function SiteHeader() {
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
-          {NAV_LINKS.map((link) => (
+          {NAV_LINKS.map((link) =>
+            link.href === "/tools" ? (
+              <ToolsMenu key={link.href} active={isActive("/tools")} />
+            ) : (
             <Link
               key={link.href}
               href={link.href}
@@ -55,7 +59,8 @@ export function SiteHeader() {
             >
               {link.label}
             </Link>
-          ))}
+            ),
+          )}
         </nav>
 
         <div className="flex shrink-0 items-center gap-0.5 sm:gap-1">
@@ -105,7 +110,7 @@ export function SiteHeader() {
           className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-border bg-background lg:hidden sm:max-h-[calc(100dvh-6rem)]"
         >
           <ul className="mx-auto max-w-[96rem] px-3 py-2 sm:px-6">
-            {NAV_LINKS.map((link) => (
+            {NAV_LINKS.filter((link) => link.href !== "/tools").map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
@@ -119,17 +124,8 @@ export function SiteHeader() {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link
-                href="/my-documents"
-                onClick={() => setOpen(false)}
-                className={cn(
-                  "block rounded-md px-3 py-3.5 text-base font-medium text-foreground hover:bg-muted",
-                  isActive("/my-documents") && "bg-muted",
-                )}
-              >
-                My documents
-              </Link>
+            <li className="mt-2 border-t border-border pt-2">
+              <MobileToolsList onNavigate={() => setOpen(false)} />
             </li>
             <li className="py-3">
               <Button asChild className="w-full min-h-11">

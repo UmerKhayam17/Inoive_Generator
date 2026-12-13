@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { LatePaymentInterestCalculator } from "@/components/tools/LatePaymentInterestCalculator";
-import { SITE } from "@/data/site";
 import { EDITORIAL } from "@/data/editorial";
-import { absoluteUrl, canonicalFor, pageSocial } from "@/lib/seo";
+import { absoluteUrl, canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
 const PATH = "/tools/late-payment-interest-calculator";
-const TITLE = `Late Payment Interest Calculator (UK Statutory & Contract) | ${SITE.name}`;
+const TITLE = brandTitle(`Late Payment Interest Calculator (UK Statutory & Contract)`);
 const DESCRIPTION =
-  "Work out interest on an overdue invoice: UK statutory interest at 8% over base rate with £40–£100 compensation, or the rate in your own payment terms. Copy ready-made wording for your reminder.";
+  "Calculate interest on an overdue invoice: UK statutory interest (8% over base rate plus £40–£100 compensation) or your contract rate, with reminder wording.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

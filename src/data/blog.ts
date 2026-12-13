@@ -902,7 +902,7 @@ jane@smithdesign.example</p>
     slug: "invoice-numbering-system",
     title: "Invoice Numbering: How to Build a System That Never Breaks",
     description:
-      "Formats, examples and rules for invoice numbers that stay unique, sequential and audit-friendly, including multiple businesses, voided invoices and switching software.",
+      "Invoice number formats, examples and rules that keep numbers unique, sequential and audit-friendly, including voided invoices and switching software.",
     category: "guides",
     date: "2026-09-08",
     author: "Invoice Creator Editorial Team",

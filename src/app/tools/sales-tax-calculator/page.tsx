@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { SalesTaxCalculatorTool } from "@/components/tools/SalesTaxCalculator";
-import { SITE } from "@/data/site";
 import { EDITORIAL } from "@/data/editorial";
-import { absoluteUrl, canonicalFor, pageSocial } from "@/lib/seo";
+import { absoluteUrl, canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
-const TITLE = `Sales Tax & VAT Calculator: Add or Remove Tax | ${SITE.name}`;
+const TITLE = brandTitle(`Sales Tax & VAT Calculator: Add or Remove Tax`);
 const DESCRIPTION =
-  "Add VAT or sales tax to a net price, or remove it from a total that already includes tax. Shortcuts for UK, UAE and Pakistan standard rates, with the formula shown. Free, not tax advice.";
+  "Free sales tax and VAT calculator: add tax to a net price or remove it from a gross total. UK, UAE and Pakistan rate shortcuts, with the formula shown.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

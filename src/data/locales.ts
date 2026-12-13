@@ -380,7 +380,7 @@ export const LOCALES: InvoiceLocale[] = [
       "Payment due in 14 days. Sales tax rules vary by state. Confirm with your accountant or state tax authority. This invoice is not tax advice.",
     seoTitle: "Invoice Generator USA: Free USD Invoice with EIN & Sales Tax",
     seoDescription:
-      "Free invoice generator for the USA. Create a USD invoice with EIN / Tax ID fields, add sales tax when needed, and download a print-ready PDF. No signup, no watermark.",
+      "Free invoice generator for the USA: create a USD invoice with EIN / Tax ID fields, add sales tax, and download a print-ready PDF. No signup, no watermark.",
     keywords: [
       "invoice generator USA",
       "invoice generator USD",

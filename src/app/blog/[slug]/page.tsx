@@ -15,6 +15,7 @@ import {
   pageSocial,
   publisherOrg,
   siteLogoUrl,
+  brandTitle,
 } from "@/lib/seo";
 
 interface Heading {
@@ -38,7 +39,12 @@ function withAnchors(html: string): { html: string; headings: Heading[] } {
     headings.push({ id, text });
     return `<h2 id="${id}">${inner}</h2>`;
   });
-  return { html: out, headings };
+  // Wrap tables so wide ones scroll sideways inside the article on phones
+  // (styled by .prose-invoice .table-wrap) instead of being cut off.
+  const wrapped = out
+    .replace(/<table(\s|>)/g, '<div class="table-wrap"><table$1')
+    .replace(/<\/table>/g, "</table></div>");
+  return { html: wrapped, headings };
 }
 
 export function generateStaticParams() {
@@ -54,10 +60,7 @@ export async function generateMetadata({
   const post = getPost(slug);
   // Prefer a shorter SERP title when the editorial title is very long.
   const rawTitle = post?.title ?? "Article";
-  const title =
-    rawTitle.length > 55
-      ? `${rawTitle.slice(0, 52).replace(/\s+\S*$/, "")}… | ${SITE.name}`
-      : `${rawTitle} | ${SITE.name}`;
+  const title = brandTitle(rawTitle);
   const description = post?.description ?? "Invoicing guides for small businesses.";
   const url = canonicalFor(`/blog/${slug}`);
   const shareImage = absoluteUrl(`/blog/${slug}/opengraph-image`);
@@ -79,6 +82,15 @@ export async function generateMetadata({
     }),
   };
 }
+
+const BLOG_SIDEBAR_TOOLS = [
+  { href: "/invoice-generator", label: "Invoice generator" },
+  { href: "/tools/quotation-generator", label: "Quotation generator" },
+  { href: "/tools/time-card-calculator", label: "Time card calculator" },
+  { href: "/tools/profit-margin-calculator", label: "Profit margin calculator" },
+  { href: "/tools/gst-calculator", label: "GST calculator" },
+  { href: "/tools/rent-receipt-generator", label: "Rent receipt generator" },
+];
 
 export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -308,6 +320,20 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                     </Link>
                   </li>
                 ))}
+            </ul>
+          </div>
+          <div className="rounded-xl border border-border bg-card p-5">
+            <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-muted-foreground">
+              Free tools
+            </h2>
+            <ul className="mt-4 grid gap-3 text-sm">
+              {BLOG_SIDEBAR_TOOLS.map((t) => (
+                <li key={t.href}>
+                  <Link href={t.href} className="hover:text-primary">
+                    {t.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </aside>

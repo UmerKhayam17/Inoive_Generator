@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/layout/LegalPage";
 import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
-const TITLE = `Cookie Policy | ${SITE.name}`;
+const TITLE = brandTitle(`Cookie Policy`);
 const DESCRIPTION =
   "Which cookies Invoice Creator uses, why we use them, and how to control or disable them in your browser.";
 

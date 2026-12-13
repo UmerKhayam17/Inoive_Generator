@@ -13,10 +13,11 @@ import {
   siteLogoUrl,
   pageSocial,
   localeLanguageAlternates,
+  brandTitle,
 } from "@/lib/seo";
 
-const TITLE = `Create & Download a PDF Invoice: Live Preview | ${SITE.name}`;
-const DESCRIPTION = `Fill in your details, add line items and download a print-ready PDF invoice. Live calculations, logo and signature upload, ${TEMPLATE_COUNT} templates and automatic local autosave.`;
+const TITLE = brandTitle("Online Invoice Maker: Create & Download a PDF Invoice");
+const DESCRIPTION = `Online invoice maker: fill in your details and line items, see a live preview, and download a print-ready PDF invoice. ${TEMPLATE_COUNT} templates, logo upload, autosave.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

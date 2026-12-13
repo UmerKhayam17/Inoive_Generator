@@ -6,12 +6,11 @@ import { Button } from "@/components/ui/button";
 import { breadcrumbSchema } from "@/components/layout/Breadcrumbs";
 import { TemplatesIndustryBrowser } from "@/components/invoice/TemplatesIndustryBrowser";
 import { TEMPLATES } from "@/data/templates";
-import { SITE } from "@/data/site";
-import { absoluteUrl, canonicalFor, pageSocial } from "@/lib/seo";
+import { absoluteUrl, canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
-const TITLE = `${TEMPLATES.length} Free Professional Invoice Templates by Industry | ${SITE.name}`;
+const TITLE = brandTitle(`Free Invoice Templates: ${TEMPLATES.length} Professional Designs (PDF)`);
 const DESCRIPTION =
-  "Browse professional industry invoice templates: freelance, design, legal, hospitality, healthcare, SaaS and more. Each shows its style name and industry. Preview and download as PDF.";
+  "Free invoice templates for every industry: freelance, design, legal, construction, SaaS and more. Preview each design and download it as a PDF. No signup.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

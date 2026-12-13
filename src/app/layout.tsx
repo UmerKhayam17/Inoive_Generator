@@ -33,7 +33,6 @@ export const metadata: Metadata = {
     template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
-  keywords: ["free invoice generator", "invoice generator", "online invoice generator"],
   authors: [{ name: SITE.name }],
   openGraph: {
     type: "website",
@@ -55,9 +54,6 @@ export const metadata: Metadata = {
       { url: "/favicon-48.png", type: "image/png", sizes: "48x48" },
     ],
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
-  },
-  other: {
-    "google-adsense-account": ADSENSE_CLIENT,
   },
 };
 
@@ -81,14 +77,12 @@ const jsonLd = {
       description: SITE.description,
     },
     {
+      // Google retired the sitelinks search box (Nov 2024), so no SearchAction here.
       "@type": "WebSite",
       name: SITE.name,
+      alternateName: "Next Free Invoice Generator",
       url: SITE.url,
-      potentialAction: {
-        "@type": "SearchAction",
-        target: `${SITE.url}/search?q={search_term_string}`,
-        "query-input": "required name=search_term_string",
-      },
+      publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
     },
   ],
 };

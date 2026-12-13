@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DocumentToolPage, type ToolFaq } from "@/components/tools/DocumentToolPage";
-import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
 const PATH = "/tools/quotation-generator";
-const TITLE = `Free Quotation Generator: Create a PDF Quote | ${SITE.name}`;
+const TITLE = brandTitle(`Free Quotation Generator: Create a PDF Quote`);
 const DESCRIPTION =
-  "Create a professional quotation or price quote online and download it as a PDF. Validity date, itemised prices, tax and terms, then convert the accepted quote into an invoice. Free, no signup.";
+  "Free quotation generator: create a price quote with validity date, itemised prices, tax and terms, download the PDF, then convert it to an invoice. No signup.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

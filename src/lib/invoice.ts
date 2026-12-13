@@ -6,7 +6,33 @@ export interface LineItem {
   description: string;
   quantity: number;
   rate: number;
+  /** Optional per-line discount. 0 or missing means none. */
+  discount?: number;
+  /** "percent" (default) takes a % off this line; "amount" takes a fixed sum off it. */
+  discountType?: "percent" | "amount";
 }
+
+/** Quantity × rate, before any line discount. */
+export function lineGross(item: Pick<LineItem, "quantity" | "rate">): number {
+  return (Number(item.quantity) || 0) * (Number(item.rate) || 0);
+}
+
+/** How much this line's own discount takes off (never more than the line itself). */
+export function lineDiscount(item: LineItem): number {
+  const gross = lineGross(item);
+  const value = Math.max(Number(item.discount) || 0, 0);
+  if (!value || gross <= 0) return 0;
+  const off = item.discountType === "amount" ? value : (gross * Math.min(value, 100)) / 100;
+  return Math.min(off, gross);
+}
+
+/** The line's amount after its own discount: what the Amount column shows. */
+export function lineAmount(item: LineItem): number {
+  return lineGross(item) - lineDiscount(item);
+}
+
+/** True when any line has a discount, so the preview can show a Discount column. */
+export const hasLineDiscounts = (items: LineItem[]) => items.some((i) => lineDiscount(i) > 0);
 
 export interface Party {
   name: string;
@@ -474,6 +500,8 @@ function createInvoiceDefaults(locale: InvoiceLocale | undefined): InvoiceData {
 
 export interface Totals {
   subtotal: number;
+  /** Sum of all per-line discounts (already taken off the subtotal). */
+  lineDiscountTotal: number;
   discountAmount: number;
   taxAmount: number;
   shipping: number;
@@ -482,10 +510,10 @@ export interface Totals {
 }
 
 export function computeTotals(d: InvoiceData): Totals {
-  const subtotal = d.items.reduce(
-    (sum, i) => sum + (Number(i.quantity) || 0) * (Number(i.rate) || 0),
-    0,
-  );
+  // Line discounts come off each line first; the subtotal is the sum of the discounted lines.
+  // The document-level discount below then applies to that subtotal.
+  const lineDiscountTotal = d.items.reduce((sum, i) => sum + lineDiscount(i), 0);
+  const subtotal = d.items.reduce((sum, i) => sum + lineAmount(i), 0);
   const discountAmount =
     d.discountType === "percent" ? (subtotal * (Number(d.discount) || 0)) / 100 : Number(d.discount) || 0;
   const taxable = Math.max(subtotal - discountAmount, 0);
@@ -496,6 +524,7 @@ export function computeTotals(d: InvoiceData): Totals {
   const paid = docCopy(d.documentType).tracksPayments ? Number(d.amountPaid) || 0 : 0;
   return {
     subtotal,
+    lineDiscountTotal,
     discountAmount,
     taxAmount,
     shipping,
@@ -546,6 +575,12 @@ export const invoiceSchema = z
           description: z.string().trim().max(300),
           quantity: z.number().min(0, "Quantity cannot be negative."),
           rate: z.number().min(0, "Rate cannot be negative."),
+          discount: z.number().min(0, "Discount cannot be negative.").optional(),
+          discountType: z.enum(["percent", "amount"]).optional(),
+        })
+        .refine((i) => i.discountType === "amount" || !i.discount || i.discount <= 100, {
+          message: "A percentage discount can't be more than 100%.",
+          path: ["discount"],
         }),
       )
       .min(1, "Add at least one line item."),
@@ -674,7 +709,7 @@ export function loadDraft(
       typography: normalizeTypography(parsed.typography),
       items:
         Array.isArray(parsed.items) && parsed.items.length
-          ? parsed.items.map((i) => ({ id: i.id ?? uid(), description: i.description ?? "", quantity: Number(i.quantity) || 0, rate: Number(i.rate) || 0 }))
+          ? parsed.items.map((i) => ({ id: i.id ?? uid(), description: i.description ?? "", quantity: Number(i.quantity) || 0, rate: Number(i.rate) || 0, discount: Math.max(Number(i.discount) || 0, 0), discountType: i.discountType === "amount" ? "amount" : "percent" }))
           : base.items,
     };
   } catch {

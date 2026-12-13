@@ -58,6 +58,8 @@ import {
   CURRENCIES,
   clearDraft,
   computeTotals,
+  lineAmount,
+  lineGross,
   createDefaultInvoice,
   createDefaultTypography,
   docCopy,
@@ -375,6 +377,8 @@ export function InvoiceGenerator({
 
   const totals = useMemo(() => computeTotals(data), [data]);
   const money = (n: number) => formatMoney(n, data.currency);
+  const currencySymbol =
+    CURRENCIES.find((c) => c.code === data.currency)?.symbol.trim() || data.currency;
   const activeTemplate =
     TEMPLATES.find((t) => t.slug === data.templateSlug) ?? TEMPLATES[0]!;
   const activeTemplateName = templateLabel(activeTemplate);
@@ -400,14 +404,21 @@ export function InvoiceGenerator({
   const patchParty = (which: "from" | "to", field: keyof Party, value: string) =>
     setData((prev) => ({ ...prev, [which]: { ...prev[which], [field]: value } }));
 
-  const patchItem = (id: string, field: "description" | "quantity" | "rate", value: string) =>
+  const patchItem = (
+    id: string,
+    field: "description" | "quantity" | "rate" | "discount" | "discountType",
+    value: string,
+  ) =>
     setData((prev) => ({
       ...prev,
-      items: prev.items.map((item) =>
-        item.id === id
-          ? { ...item, [field]: field === "description" ? value : Number(value) || 0 }
-          : item,
-      ),
+      items: prev.items.map((item) => {
+        if (item.id !== id) return item;
+        if (field === "description") return { ...item, description: value };
+        if (field === "discountType") {
+          return { ...item, discountType: value === "amount" ? "amount" : "percent" };
+        }
+        return { ...item, [field]: Number(value) || 0 };
+      }),
     }));
 
   /** Picking a saved client from the suggestions fills in all of their details. */
@@ -1296,84 +1307,119 @@ export function InvoiceGenerator({
             <h2 className="text-sm font-bold uppercase tracking-[0.14em] text-muted-foreground">
               Line items
             </h2>
-            {/* Column headings on wider screens; phones show a label above each field instead. */}
-            <div
-              aria-hidden="true"
-              className="mt-4 hidden gap-2 text-xs font-medium text-muted-foreground sm:grid sm:grid-cols-[1fr_80px_110px_96px_40px]"
-            >
-              <span>Description</span>
-              <span>Qty</span>
-              <span>Rate</span>
-              <span className="text-right">Amount</span>
-              <span />
-            </div>
-            <div className="mt-4 grid gap-3 sm:mt-2">
-              {data.items.map((item, index) => (
-                <div
-                  key={item.id}
-                  className="grid gap-2 rounded-lg border border-border/70 bg-muted/20 p-3 sm:grid-cols-[1fr_80px_110px_96px_40px] sm:items-center sm:border-0 sm:bg-transparent sm:p-0"
-                >
-                  <div className="min-w-0">
-                    <Label className="mb-1 text-xs text-muted-foreground sm:sr-only">
-                      Description
-                    </Label>
-                    <Input
-                      aria-label={`Item ${index + 1} description`}
-                      placeholder={
-                        savedProducts.length
-                          ? "Type or pick a saved item…"
-                          : "Design work, consulting hours…"
-                      }
-                      value={item.description}
-                      maxLength={300}
-                      list={savedProducts.length ? "saved-products" : undefined}
-                      autoComplete="off"
-                      onChange={(e) => onItemDescriptionChange(item.id, e.target.value)}
-                    />
-                  </div>
-                  <div className="grid grid-cols-2 gap-2 sm:contents">
-                    <div>
-                      <Label className="mb-1 text-xs text-muted-foreground sm:sr-only">Qty</Label>
-                      <Input
-                        aria-label={`Item ${index + 1} quantity`}
-                        type="number"
-                        min={0}
-                        step="0.01"
-                        inputMode="decimal"
-                        value={item.quantity}
-                        onChange={(e) => patchItem(item.id, "quantity", e.target.value)}
-                      />
+            <p className="mt-1 text-xs text-muted-foreground">
+              Discount is optional: a % or a fixed amount off that line only.
+            </p>
+            <div className="mt-4 grid gap-3">
+              {data.items.map((item, index) => {
+                const gross = lineGross(item);
+                const net = lineAmount(item);
+                const discounted = net < gross;
+                // Field labels: always visible on phones; on wider screens only above the first item.
+                const labelClass = cn(
+                  "mb-1 text-xs text-muted-foreground",
+                  index > 0 && "sm:sr-only",
+                );
+                const discountError = errors[`items.${index}.discount`];
+                return (
+                  <div
+                    key={item.id}
+                    className="grid gap-2 rounded-lg border border-border/70 bg-muted/20 p-3"
+                  >
+                    <div className="flex items-end gap-2">
+                      <div className="min-w-0 flex-1">
+                        <Label className={labelClass}>Description</Label>
+                        <Input
+                          aria-label={`Item ${index + 1} description`}
+                          placeholder={
+                            savedProducts.length
+                              ? "Type or pick a saved item…"
+                              : "Design work, consulting hours…"
+                          }
+                          value={item.description}
+                          maxLength={300}
+                          list={savedProducts.length ? "saved-products" : undefined}
+                          autoComplete="off"
+                          onChange={(e) => onItemDescriptionChange(item.id, e.target.value)}
+                        />
+                      </div>
+                      <Button
+                        variant="ghost"
+                        size="icon"
+                        className="min-h-10 min-w-10 shrink-0"
+                        aria-label={`Remove item ${index + 1}`}
+                        onClick={() => removeItem(item.id)}
+                        disabled={data.items.length === 1}
+                      >
+                        <Trash2 className="size-4" aria-hidden="true" />
+                      </Button>
                     </div>
-                    <div>
-                      <Label className="mb-1 text-xs text-muted-foreground sm:sr-only">Rate</Label>
-                      <Input
-                        aria-label={`Item ${index + 1} rate`}
-                        type="number"
-                        min={0}
-                        step="0.01"
-                        inputMode="decimal"
-                        value={item.rate}
-                        onChange={(e) => patchItem(item.id, "rate", e.target.value)}
-                      />
+                    <div className="grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)_minmax(0,1.25fr)_minmax(0,1fr)] sm:items-end">
+                      <div>
+                        <Label className={labelClass}>Qty</Label>
+                        <Input
+                          aria-label={`Item ${index + 1} quantity`}
+                          type="number"
+                          min={0}
+                          step="0.01"
+                          inputMode="decimal"
+                          value={item.quantity}
+                          onChange={(e) => patchItem(item.id, "quantity", e.target.value)}
+                        />
+                      </div>
+                      <div>
+                        <Label className={labelClass}>Rate</Label>
+                        <Input
+                          aria-label={`Item ${index + 1} rate`}
+                          type="number"
+                          min={0}
+                          step="0.01"
+                          inputMode="decimal"
+                          value={item.rate}
+                          onChange={(e) => patchItem(item.id, "rate", e.target.value)}
+                        />
+                      </div>
+                      <div>
+                        <Label className={labelClass}>Discount</Label>
+                        <div className="flex">
+                          <Input
+                            aria-label={`Item ${index + 1} discount`}
+                            aria-invalid={Boolean(showErrors && discountError)}
+                            type="number"
+                            min={0}
+                            max={item.discountType === "amount" ? undefined : 100}
+                            step="0.01"
+                            inputMode="decimal"
+                            placeholder="0"
+                            className="min-w-0 rounded-r-none"
+                            value={item.discount ? item.discount : ""}
+                            onChange={(e) => patchItem(item.id, "discount", e.target.value)}
+                          />
+                          <select
+                            aria-label={`Item ${index + 1} discount type`}
+                            className="h-9 shrink-0 rounded-r-md border border-l-0 border-input bg-background px-1.5 text-sm"
+                            value={item.discountType === "amount" ? "amount" : "percent"}
+                            onChange={(e) => patchItem(item.id, "discountType", e.target.value)}
+                          >
+                            <option value="percent">%</option>
+                            <option value="amount">{currencySymbol}</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div className="flex min-h-9 flex-col items-end justify-center">
+                        <span className={cn(labelClass, "mb-0")}>Amount</span>
+                        {discounted ? (
+                          <span className="text-xs tabular-nums text-muted-foreground line-through">
+                            {money(gross)}
+                          </span>
+                        ) : null}
+                        <span className="text-sm font-semibold tabular-nums">{money(net)}</span>
+                      </div>
                     </div>
+                    {showErrors && discountError ? <FieldError message={discountError} /> : null}
                   </div>
-                  <div className="flex items-center justify-between gap-2 sm:contents">
-                    <p className="text-sm font-medium tabular-nums sm:truncate sm:text-right">
-                      {money((Number(item.quantity) || 0) * (Number(item.rate) || 0))}
-                    </p>
-                    <Button
-                      variant="ghost"
-                      size="icon"
-                      className="min-h-10 min-w-10"
-                      aria-label={`Remove item ${index + 1}`}
-                      onClick={() => removeItem(item.id)}
-                      disabled={data.items.length === 1}
-                    >
-                      <Trash2 className="size-4" aria-hidden="true" />
-                    </Button>
-                  </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
             {showErrors && <FieldError message={errors["items"]} />}
             <Button variant="outline" size="sm" className="mt-4 min-h-10" onClick={addItem}>
@@ -1398,7 +1444,7 @@ export function InvoiceGenerator({
                 {showErrors && <FieldError message={errors["taxRate"]} />}
               </div>
               <div data-invalid={invalid("discount")}>
-                <Label htmlFor="discount">Discount</Label>
+                <Label htmlFor="discount">Discount on total</Label>
                 <div className="flex gap-2">
                   <Input
                     id="discount"
@@ -1451,6 +1497,12 @@ export function InvoiceGenerator({
             </div>
 
             <dl className="mt-5 space-y-1.5 rounded-lg bg-muted/50 p-4 text-sm">
+              {totals.lineDiscountTotal > 0 && (
+                <div className="flex justify-between text-muted-foreground">
+                  <dt>Item discounts</dt>
+                  <dd>−{money(totals.lineDiscountTotal)}</dd>
+                </div>
+              )}
               <div className="flex justify-between text-muted-foreground">
                 <dt>Subtotal</dt>
                 <dd>{money(totals.subtotal)}</dd>

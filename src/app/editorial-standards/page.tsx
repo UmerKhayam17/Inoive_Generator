@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { EDITORIAL } from "@/data/editorial";
 import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
-const TITLE = `Editorial Standards | ${SITE.name}`;
+const TITLE = brandTitle(`Editorial Standards`);
 const DESCRIPTION = `How ${SITE.name} writes and maintains invoicing guides and tools: practical first, jurisdiction honesty, privacy, and maintenance over volume.`;
 
 export const metadata: Metadata = {

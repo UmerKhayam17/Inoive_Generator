@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { TEMPLATES } from "@/data/templates";
 import { TOOLS } from "@/data/tools";
 import { SITE } from "@/data/site";
-import { absoluteUrl, canonicalFor, pageSocial } from "@/lib/seo";
+import { absoluteUrl, canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
 const AVAILABLE = TOOLS.filter((t) => t.available);
 const CORE = AVAILABLE.filter((t) => t.group === "core");
@@ -14,8 +14,9 @@ const HELPERS = AVAILABLE.filter((t) => t.group === "helpers");
 const LOCALE = AVAILABLE.filter((t) => t.group === "locale");
 const LEARN = AVAILABLE.filter((t) => t.group === "learn");
 
-const TITLE = `Free Invoicing Tools for Small Businesses | ${SITE.name}`;
-const DESCRIPTION = `Free browser-based invoicing tools from ${SITE.name}: PDF invoice generator, invoice number helper, sales tax calculator, ${TEMPLATES.length} templates, and country layouts. No signup.`;
+const TITLE = brandTitle(`Free Invoicing Tools for Small Businesses`);
+const DESCRIPTION =
+  `Free invoicing tools: invoice, quote, receipt and credit note generators, plus time card, GST, VAT, profit margin and hourly rate calculators. No signup.`;
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

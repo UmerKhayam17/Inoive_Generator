@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { MyDocuments } from "@/components/library/MyDocuments";
-import { SITE } from "@/data/site";
-import { canonicalFor } from "@/lib/seo";
+import { canonicalFor, brandTitle } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: `My documents | ${SITE.name}` },
+  title: { absolute: brandTitle(`My documents`) },
   description:
     "Your saved invoices, quotes, receipts and credit notes, stored privately in this browser.",
   alternates: { canonical: canonicalFor("/my-documents") },

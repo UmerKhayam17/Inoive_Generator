@@ -12,7 +12,7 @@ import { getTemplateExtra } from "@/data/templateExtras";
 import { EDITORIAL } from "@/data/editorial";
 import { SITE } from "@/data/site";
 import { createDefaultInvoice } from "@/lib/invoice";
-import { absoluteUrl, digitalOffer, schemaImages, canonicalFor, pageSocial } from "@/lib/seo";
+import { absoluteUrl, digitalOffer, schemaImages, canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
 export function generateStaticParams() {
   return TEMPLATES.map((t) => ({ slug: t.slug }));
@@ -26,8 +26,8 @@ export async function generateMetadata({
   const { slug } = await params;
   const template = TEMPLATES.find((t) => t.slug === slug);
   const title = template
-    ? `${template.name} Invoice Template: ${template.industry} | ${SITE.name}`
-    : `Invoice Template | ${SITE.name}`;
+    ? brandTitle(`${template.name} Invoice Template: ${template.industry}`)
+    : brandTitle(`Invoice Template`);
   const description = template
     ? `Create a professional ${template.industry.toLowerCase()} invoice with our free ${template.name} Invoice Template. Customize your invoice and download it as a PDF.`
     : "Free invoice template with live preview and instant PDF download.";

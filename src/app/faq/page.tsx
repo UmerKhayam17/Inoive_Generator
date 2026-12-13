@@ -4,8 +4,7 @@ import { PageHeader } from "@/components/layout/PageHeader";
 import { AdSlot } from "@/components/layout/AdSlot";
 import { Button } from "@/components/ui/button";
 import { TEMPLATE_COUNT } from "@/data/templates";
-import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
 const ALL = [
   {
@@ -74,7 +73,7 @@ const ALL = [
   },
 ];
 
-const TITLE = `Invoice Generator FAQ | ${SITE.name}`;
+const TITLE = brandTitle(`Invoice Generator FAQ`);
 const DESCRIPTION =
   "Answers to the most common questions about our free invoice generator: pricing, signup, data storage, templates, currencies, tax and PDF downloads.";
 

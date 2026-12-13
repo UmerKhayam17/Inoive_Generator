@@ -7,7 +7,7 @@ import { breadcrumbSchema } from "@/components/layout/Breadcrumbs";
 import { PostCard } from "@/components/blog/PostCard";
 import { CATEGORIES, POSTS, getCategory, type Post } from "@/data/blog";
 import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
 export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ slug: c.slug }));
@@ -22,7 +22,7 @@ export async function generateMetadata({
   const category = getCategory(slug);
   const name = category?.name ?? "Category";
   const count = POSTS.filter((p) => p.category === slug).length;
-  const title = `${name}: Invoicing Articles (${count}) | ${SITE.name}`;
+  const title = brandTitle(`${name}: Invoicing Articles (${count})`);
   const description =
     category?.description ??
     `Every ${name.toLowerCase()} article on ${SITE.name}: ${count} practical guides on invoicing for freelancers and small businesses.`;

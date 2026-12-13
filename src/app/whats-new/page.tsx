@@ -3,9 +3,9 @@ import Link from "next/link";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { CHANGELOG, EDITORIAL } from "@/data/editorial";
 import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
-const TITLE = `What’s New: Product & Content Updates | ${SITE.name}`;
+const TITLE = brandTitle(`What’s New: Product & Content Updates`);
 const DESCRIPTION = `Changelog for ${SITE.name}: new tools, template improvements and content updates. Last reviewed ${EDITORIAL.lastReviewed}.`;
 
 export const metadata: Metadata = {

@@ -77,9 +77,9 @@ export default function ContactPage() {
                 </li>
                 <li className="flex gap-3">
                   <Mail className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
-                  <div>
+                  <div className="min-w-0">
                     <span className="block text-xs text-muted-foreground">Email</span>
-                    <a className="hover:underline" href={`mailto:${SITE.email}`}>
+                    <a className="break-all hover:underline" href={`mailto:${SITE.email}`}>
                       {SITE.email}
                     </a>
                   </div>

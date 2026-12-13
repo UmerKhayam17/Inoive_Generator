@@ -155,6 +155,26 @@ html {
     border-color: var(--color-border);
   }
 
+  /*
+   * Grid children default to min-width: auto, so one wide child (an A4 invoice
+   * preview, a table) stretches its whole column past the phone screen, and
+   * html { overflow-x: clip } then silently cuts it off. Letting grid children
+   * shrink makes wide content scroll inside its own box instead. :where() keeps
+   * specificity at zero so any explicit min-w-* utility still wins.
+   */
+  :where(.grid) > * {
+    min-width: 0;
+  }
+
+  /*
+   * Scroll containers must be the containing block for absolutely positioned
+   * children (e.g. sr-only labels in table headers). Otherwise those children
+   * escape the scroller, widen the page, and phones zoom the whole page out.
+   */
+  :where(.overflow-x-auto, .overflow-auto) {
+    position: relative;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);

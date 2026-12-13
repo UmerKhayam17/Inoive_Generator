@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/layout/LegalPage";
 import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
-const TITLE = `Disclaimer | ${SITE.name}`;
+const TITLE = brandTitle(`Disclaimer`);
 const DESCRIPTION =
   "Invoice Creator provides general information and a free invoice tool. It is not legal, tax or accounting advice. Read the full disclaimer.";
 

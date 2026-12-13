@@ -6,11 +6,10 @@ import { FixedGuideSidebar } from "@/components/layout/FixedGuideSidebar";
 import { AdSlot } from "@/components/layout/AdSlot";
 import { Button } from "@/components/ui/button";
 import { LOCALES } from "@/data/locales";
-import { SITE } from "@/data/site";
 import { TEMPLATE_COUNT, TEMPLATES } from "@/data/templates";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
-const TITLE = `User Guide: How to Create & Download Invoices | ${SITE.name}`;
+const TITLE = brandTitle(`User Guide: How to Create & Download Invoices`);
 const DESCRIPTION =
   "Complete Invoice Creator user manual: create invoices, edit details, choose templates, set typography, pick a country, upload logo and signature, and download a PDF.";
 
@@ -347,6 +346,11 @@ export default function UserGuidePage() {
                   <li>
                     Click <strong>Add line item</strong> for more rows
                   </li>
+                  <li>
+                    Optional <strong>Discount</strong> per row: a <strong>%</strong> or a fixed
+                    amount off that line only. The preview adds a Discount column and shows the
+                    total saving as <strong>Item discounts</strong>
+                  </li>
                   <li>Use the trash icon to remove a row (at least one row must remain)</li>
                   <li>At least one line needs a description before you can download a PDF</li>
                 </ul>
@@ -364,8 +368,8 @@ export default function UserGuidePage() {
                     etc.). Value from 0 to 100.
                   </li>
                   <li>
-                    <strong>Discount</strong>: choose <strong>%</strong> of subtotal or a fixed
-                    amount in your currency
+                    <strong>Discount on total</strong>: choose <strong>%</strong> of the subtotal
+                    or a fixed amount in your currency. It applies after any line discounts
                   </li>
                   <li>
                     <strong>Shipping / extra</strong>: optional flat amount
@@ -376,7 +380,7 @@ export default function UserGuidePage() {
                   </li>
                 </ul>
                 <p>
-                  Totals update live: subtotal → discount → tax on the remainder → plus shipping =
+                  Totals update live: line discounts → subtotal → discount on total → tax on the remainder → plus shipping =
                   total. <strong>Balance due</strong> = total minus amount already paid.
                 </p>
               </section>

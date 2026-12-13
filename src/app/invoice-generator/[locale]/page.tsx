@@ -16,6 +16,7 @@ import {
   siteLogoUrl,
   pageSocial,
   localeLanguageAlternates,
+  brandTitle,
 } from "@/lib/seo";
 import { getPost } from "@/data/blog";
 
@@ -43,7 +44,7 @@ export async function generateMetadata({
 
   if (!locale) {
     return {
-      title: { absolute: `Invoice generator | ${SITE.name}` },
+      title: { absolute: brandTitle(`Invoice generator`) },
       alternates: { canonical: url },
     };
   }

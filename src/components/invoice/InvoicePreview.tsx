@@ -6,6 +6,9 @@ import {
   formatMoney,
   resolveTypographyStyles,
   type InvoiceData,
+  hasLineDiscounts,
+  lineAmount,
+  lineDiscount,
 } from "@/lib/invoice";
 import { TEMPLATES, type InvoiceTemplate } from "@/data/templates";
 
@@ -443,6 +446,14 @@ export function InvoicePreview({
     }
   };
 
+  const showLineDiscounts = hasLineDiscounts(data.items);
+  const discountLabel = (item: (typeof data.items)[number]) =>
+    lineDiscount(item) <= 0
+      ? "—"
+      : item.discountType === "amount"
+        ? `−${money(lineDiscount(item))}`
+        : `${Number(item.discount)}%`;
+
   const itemsTable = (
     <table style={{ width: "100%", borderCollapse: "collapse", fontSize: ty.tableSize }}>
       <thead>
@@ -484,6 +495,19 @@ export function InvoicePreview({
           >
             Rate
           </th>
+          {showLineDiscounts ? (
+            <th
+              style={{
+                textAlign: "right",
+                padding: "9px 10px",
+                color: A.ink,
+                fontWeight: titleFw(700),
+                width: 84,
+              }}
+            >
+              Discount
+            </th>
+          ) : null}
           <th
             style={{
               textAlign: "right",
@@ -515,6 +539,11 @@ export function InvoicePreview({
             <td style={{ padding: "10px", textAlign: "right", color: A.muted, fontWeight: bodyFw(400) }}>
               {money(item.rate)}
             </td>
+            {showLineDiscounts ? (
+              <td style={{ padding: "10px", textAlign: "right", color: A.muted, fontWeight: bodyFw(400) }}>
+                {discountLabel(item)}
+              </td>
+            ) : null}
             <td
               style={{
                 padding: "10px",
@@ -523,7 +552,7 @@ export function InvoicePreview({
                 fontWeight: bodyFw(600),
               }}
             >
-              {money((Number(item.quantity) || 0) * (Number(item.rate) || 0))}
+              {money(lineAmount(item))}
             </td>
           </tr>
         ))}
@@ -549,8 +578,12 @@ export function InvoicePreview({
 
   const totalsPanel = (
     <div style={{ width: 268 }}>
+      {totals.lineDiscountTotal > 0 &&
+        totalsRow("Before discounts", money(totals.subtotal + totals.lineDiscountTotal))}
+      {totals.lineDiscountTotal > 0 &&
+        totalsRow("Item discounts", `−${money(totals.lineDiscountTotal)}`)}
       {totalsRow("Subtotal", money(totals.subtotal))}
-      {totals.discountAmount > 0 && totalsRow("Discount", `−${money(totals.discountAmount)}`)}
+      {totals.discountAmount > 0 && totalsRow(totals.lineDiscountTotal > 0 ? "Extra discount" : "Discount", `−${money(totals.discountAmount)}`)}
       {totalsRow(`Tax (${data.taxRate || 0}%)`, money(totals.taxAmount))}
       {totals.shipping > 0 && totalsRow("Shipping", money(totals.shipping))}
       <div

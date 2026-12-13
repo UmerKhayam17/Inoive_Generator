@@ -6,6 +6,19 @@ import { SITE } from "@/data/site";
  * Home uses a trailing slash to match the URL Next actually serves;
  * every other path has no trailing slash.
  */
+/** Longest title (in characters) we aim for so search results show it in full. */
+const MAX_TITLE = 60;
+
+/**
+ * Page title with the brand appended only when it still fits (~60 characters).
+ * Longer titles are kept whole without the brand: Google shows the keyword part,
+ * and we never cut a title off with an ellipsis.
+ */
+export function brandTitle(title: string): string {
+  const withBrand = `${title} | ${SITE.name}`;
+  return withBrand.length <= MAX_TITLE ? withBrand : title;
+}
+
 export function canonicalFor(path: string = "/"): string {
   const base = SITE.url.replace(/\/$/, "");
   if (!path || path === "/") {

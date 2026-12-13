@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DocumentToolPage, type ToolFaq } from "@/components/tools/DocumentToolPage";
-import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
 const PATH = "/tools/receipt-generator";
-const TITLE = `Free Receipt Generator: Make a Payment Receipt PDF | ${SITE.name}`;
+const TITLE = brandTitle(`Free Receipt Generator: Make a Payment Receipt PDF`);
 const DESCRIPTION =
-  "Create a payment receipt online and download it as a PDF. Add the amount received, payment date, payment method and the invoice it settles. Free, no signup, works on your phone.";
+  "Free receipt generator: make a payment receipt with amount, date, payment method and invoice reference, and download it as a PDF. No signup, works on phones.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

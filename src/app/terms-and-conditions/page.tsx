@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { LegalPage } from "@/components/layout/LegalPage";
 import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
-const TITLE = `Terms & Conditions | ${SITE.name}`;
+const TITLE = brandTitle(`Terms & Conditions`);
 const DESCRIPTION =
   "The terms that govern your use of the Invoice Creator free invoice generator, including acceptable use, intellectual property and liability.";
 

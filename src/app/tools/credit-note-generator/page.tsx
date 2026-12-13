@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DocumentToolPage, type ToolFaq } from "@/components/tools/DocumentToolPage";
-import { SITE } from "@/data/site";
-import { canonicalFor, pageSocial } from "@/lib/seo";
+import { canonicalFor, pageSocial, brandTitle } from "@/lib/seo";
 
 const PATH = "/tools/credit-note-generator";
-const TITLE = `Free Credit Note Generator: Correct an Invoice | ${SITE.name}`;
+const TITLE = brandTitle(`Free Credit Note Generator: Correct an Invoice`);
 const DESCRIPTION =
-  "Create a credit note that references the original invoice, shows what is credited and reverses the tax. Download a PDF for returns, overcharges, cancellations or discounts. Free, no signup.";
+  "Free credit note generator: reference the original invoice, show what is credited and reverse the tax. Download a PDF for refunds, returns and corrections.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

@@ -8,6 +8,14 @@ export interface Faq {
 
 export const HOME_FAQS: Faq[] = [
   {
+    q: "How do I make an invoice for free?",
+    a: "Open the free invoice generator, add your business and client details, list what you are charging for with quantities and rates, set tax and a due date, pick a template and click Download PDF. It takes about two minutes and needs no account.",
+  },
+  {
+    q: "What is the correct invoice format?",
+    a: "A professional invoice shows the word Invoice and a unique number, the issue and due dates, your details and your client's, an itemised list with quantity, rate and amount, a subtotal with tax shown separately, the total due, and how to pay. Every template here follows that format.",
+  },
+  {
     q: "Is this invoice generator really free?",
     a: "Yes. You can create and download unlimited invoices at no cost. There is no trial, no watermark on the PDF and no premium tier hidden behind the download button.",
   },
@@ -17,7 +25,7 @@ export const HOME_FAQS: Faq[] = [
   },
   {
     q: "Where is my invoice data stored?",
-    a: "Your invoice draft is saved in your own browser's local storage so you can return and continue later. Invoice content is never uploaded to our servers. Clearing your browser data removes it permanently. Analytics and advertising (if you consent) are separate from invoice data. See the Privacy Policy.",
+    a: "Your draft, and any document you save to My documents, is stored in your own browser on this device so you can return and continue later. Invoice content is never uploaded to our servers. Clearing your browser data removes it permanently. Analytics and advertising (if you consent) are separate from invoice data. See the Privacy Policy.",
   },
   {
     q: "Can I add my company logo and brand colour?",
@@ -29,15 +37,23 @@ export const HOME_FAQS: Faq[] = [
   },
   {
     q: "Can I add tax, discount and shipping?",
-    a: "Yes. Enter a percentage discount, a tax rate and a shipping amount, and the subtotal and grand total recalculate in real time.",
+    a: "Yes. Add a discount to any line (a percentage or a fixed amount) and a discount on the whole invoice, set a tax rate and a shipping amount, and every total recalculates as you type.",
+  },
+  {
+    q: "Can I make an invoice on my phone?",
+    a: "Yes. The invoice maker is built for phones as well as desktops: switch between Edit and Preview, and download the PDF from the bottom bar. Nothing needs to be installed.",
+  },
+  {
+    q: "Can I create a VAT or GST invoice?",
+    a: "Yes. Add your VAT, GST or other tax number, set the tax rate and the tax is shown separately on the invoice. The UK, UAE and Pakistan generators include the right tax ID labels; check your local rules for what a tax invoice must show.",
   },
   {
     q: "Which currencies are supported?",
     a: "You can invoice in USD, EUR, GBP, INR, AUD, CAD, AED and PKR. The chosen symbol is applied everywhere on the invoice, including the downloaded PDF.",
   },
   {
-    q: "Can I print the invoice instead of downloading it?",
-    a: "Yes. The print button opens your browser's print dialog with a print-optimised version of the invoice, so you can print or save to PDF directly.",
+    q: "Can I print the invoice?",
+    a: "Yes. Download the PDF and print it from your PDF viewer. The PDF is A4 and print-ready, so it prints exactly as it looks in the preview.",
   },
 ];
 
