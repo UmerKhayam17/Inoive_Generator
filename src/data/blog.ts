@@ -126,7 +126,8 @@ export type PostDraft = Omit<Post, "readingTime">;
 const CORE_POSTS: PostDraft[] = [
   {
     slug: "sales-tax-invoice-pakistan",
-    title: "Sales Tax Invoice in Pakistan: Required Fields, NTN, STRN and a Sample Layout",
+    title: "Sales Tax Invoice in Pakistan: Required Fields & Sample",
+
     description:
       "What a sales tax invoice in Pakistan should show (supplier and buyer NTN/STRN, value excluding tax, sales tax amount and more), with a sample layout and common mistakes.",
     category: "tax-compliance",
@@ -569,7 +570,8 @@ jane@smithdesign.example</p>
   },
   {
     slug: "invoice-international-clients",
-    title: "How to Invoice International Clients: Currency, Tax and Payment Tips",
+    title: "How to Invoice International Clients: Currency & Tax Tips",
+
     description:
       "Everything to get right when billing clients abroad: choosing the currency, exchange rates, cross-border tax, payment methods and the details banks need.",
     category: "guides",
@@ -786,7 +788,8 @@ jane@smithdesign.example</p>
   },
   {
     slug: "late-payment-fees",
-    title: "How to Charge Late Payment Fees on Invoices (Without Losing Clients)",
+    title: "How to Charge Late Payment Fees on Invoices",
+
     description:
       "When late fees are appropriate, how to calculate them, the wording to put on your invoice, and how to apply them fairly while keeping good client relationships.",
     category: "invoicing-basics",
@@ -1129,7 +1132,8 @@ jane@smithdesign.example</p>
   },
   {
     slug: "payment-reminder-emails",
-    title: "Payment Reminder Emails: 6 Templates From Friendly to Final Notice",
+    title: "Payment Reminder Emails: 6 Templates",
+
     description:
       "Copy-ready payment reminder emails for every stage: before the due date, on the due date, and overdue, plus timing, subject lines and tone tips.",
     category: "guides",
@@ -1344,7 +1348,8 @@ jane@smithdesign.example</p>
   },
   {
     slug: "what-is-an-invoice",
-    title: "What Is an Invoice? A Plain-English Definition for Small Businesses",
+    title: "What Is an Invoice? Definition for Small Businesses",
+
     description:
       "An invoice is a dated request for payment that records what you sold, to whom, and on what terms. Learn what every invoice must contain.",
     category: "invoicing-basics",
