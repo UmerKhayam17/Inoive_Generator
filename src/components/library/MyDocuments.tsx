@@ -57,6 +57,7 @@ const TYPE_FILTERS: { id: TypeFilter; label: string }[] = [
   { id: "all", label: "All" },
   { id: "invoice", label: "Invoices" },
   { id: "quote", label: "Quotes" },
+  { id: "purchase-order", label: "Purchase orders" },
   { id: "receipt", label: "Receipts" },
   { id: "credit-note", label: "Credit notes" },
 ];
@@ -64,6 +65,7 @@ const TYPE_FILTERS: { id: TypeFilter; label: string }[] = [
 const NEW_LINKS: { label: string; href: string }[] = [
   { label: "Invoice", href: "/invoice-generator" },
   { label: "Quote", href: "/tools/quotation-generator" },
+  { label: "PO", href: "/tools/purchase-order-generator" },
   { label: "Receipt", href: "/tools/receipt-generator" },
   { label: "Credit note", href: "/tools/credit-note-generator" },
 ];

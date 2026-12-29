@@ -74,6 +74,16 @@ export const TOOLS: ToolCard[] = [
     group: "core",
   },
   {
+    slug: "purchase-order-generator",
+    name: "Purchase Order Generator",
+    description:
+      "Create professional purchase order PDF documents for vendors with itemized products, quantities, delivery dates and payment terms. No signup.",
+    href: "/tools/purchase-order-generator",
+    icon: ClipboardList,
+    available: true,
+    group: "core",
+  },
+  {
     slug: "receipt-generator",
     name: "Receipt Generator",
     description:
@@ -248,6 +258,7 @@ const MENU: { id: ToolMenuSection["id"]; title: string; description: string; ite
     items: [
       ["invoice-generator", "Bill a client and get paid"],
       ["quotation-generator", "Price a job before you start"],
+      ["purchase-order-generator", "Create purchase orders for vendors"],
       ["receipt-generator", "Confirm a payment you received"],
       ["credit-note-generator", "Refund or correct an invoice"],
       ["rent-receipt-generator", "A year of rent receipts for HRA"],
