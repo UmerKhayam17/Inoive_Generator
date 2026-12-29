@@ -100,7 +100,10 @@ export async function exportInvoicePdf(element: HTMLElement, fileName: string) {
     const pageCanvasHeight = Math.floor((canvas.width * pageHeight) / pageWidth);
     let offset = 0;
     let first = true;
-    while (offset < canvas.height) {
+    // An A4 preview is 1123px high, a fraction more than a PDF page. Without this
+    // allowance that rounding pixel would become an extra, blank page.
+    const rounding = 4;
+    while (offset < canvas.height - rounding) {
       const slice = document.createElement("canvas");
       slice.width = canvas.width;
       slice.height = Math.min(pageCanvasHeight, canvas.height - offset);
