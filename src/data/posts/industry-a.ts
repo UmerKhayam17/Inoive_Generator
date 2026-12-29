@@ -144,7 +144,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li><strong>No due date or late-fee terms.</strong> If your contract allows <a href="/blog/late-payment-fees">late payment fees</a>, say so on the invoice.</li>
 <li><strong>Waiting until the end of a long job.</strong> Stage payments protect your cash flow and reduce your exposure if a client stops paying.</li>
 </ul>
-<p>If you work as a sole operator for a general contractor rather than for homeowners, your invoice looks more like a freelancer's. See the independent contractor invoice guide.</p>
+<p>If you work as a sole operator for a general contractor rather than for homeowners, your invoice looks more like a freelancer's. Read our <a href="/blog/freelancer-invoice-guide">freelancer invoice guide</a> to set terms and get paid faster.</p>
 
 <p>Specialist trades have their own line items. See our <a href="/blog/roofing-invoice-template">roofing</a> and <a href="/blog/painting-invoice-template">painting</a> invoice guides for worked examples.</p>
 
@@ -444,6 +444,8 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 <li>For one-off residential cleans, ask for payment on completion rather than offering net terms.</li>
 <li>Keep a short note of any issue the client raised and how you fixed it, in case the invoice is questioned.</li>
 </ul>
+<p>If you operate as an independent cleaner, check our <a href="/blog/freelancer-invoice-guide">freelance invoicing guide</a> for advice on deposits and unpaid bills.</p>
+
 <p>Outdoor maintenance businesses use a very similar recurring model. See our <a href="/blog/landscaping-invoice-template">landscaping invoice template</a> guide for a comparison.</p>
 
 <p>Offer exterior work too? The pressure washing invoice template covers per-square-foot pricing and add-ons.</p>
@@ -580,7 +582,7 @@ export const INDUSTRY_POSTS_A: PostDraft[] = [
 
 <h2>Consulting for clients in other countries</h2>
 <p>Cross-border consulting raises currency, tax and banking questions. Agree the invoice currency in advance, state who pays transfer fees, and include full international bank details. In the UK and EU, business-to-business services may fall under reverse-charge rules, which change what you must print on the invoice. Our guide to <a href="/blog/invoice-international-clients">invoicing international clients</a> covers the practicalities, and the <a href="/invoice-generator/uk">UK invoice generator</a> includes GBP and VAT number fields if you consult from the UK.</p>
-<p>If you work alone and bill US companies, they will usually ask for a W-9 before paying you. The independent contractor invoice guide explains what US clients expect from solo consultants.</p>
+<p>If you work alone and bill US companies, they will usually ask for a W-9 before paying you. Read our <a href="/blog/freelancer-invoice-guide">invoicing playbook for freelancers</a> to set deposits and rates before starting work.</p>
 
 <h2>Common consulting invoice mistakes</h2>
 <ul>
