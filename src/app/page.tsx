@@ -131,9 +131,9 @@ const FEATURES = [
 /** What visitors most often come to make, shown as big buttons in the hero. */
 const QUICK_START = [
   { href: "/invoice-generator", label: "Invoice", sub: "Bill a client", icon: FileText },
+  { href: "/tools/estimate-generator", label: "Estimate", sub: "Project cost breakdown", icon: ClipboardList },
   { href: "/tools/quotation-generator", label: "Quote", sub: "Price a job", icon: ClipboardList },
   { href: "/tools/receipt-generator", label: "Receipt", sub: "Confirm payment", icon: Receipt },
-  { href: "/tools/credit-note-generator", label: "Credit note", sub: "Refund or correct", icon: FileMinus },
 ];
 
 const QUICK_LINKS = [
