@@ -74,6 +74,16 @@ export const TOOLS: ToolCard[] = [
     group: "core",
   },
   {
+    slug: "estimate-generator",
+    name: "Estimate Generator",
+    description:
+      "Build and send project cost estimates to clients before billing, with validity periods, scope breakdown, and one-click conversion to final invoices.",
+    href: "/tools/estimate-generator",
+    icon: ClipboardList,
+    available: true,
+    group: "core",
+  },
+  {
     slug: "receipt-generator",
     name: "Receipt Generator",
     description:
@@ -248,6 +258,7 @@ const MENU: { id: ToolMenuSection["id"]; title: string; description: string; ite
     items: [
       ["invoice-generator", "Bill a client and get paid"],
       ["quotation-generator", "Price a job before you start"],
+      ["estimate-generator", "Send cost estimates before billing"],
       ["receipt-generator", "Confirm a payment you received"],
       ["credit-note-generator", "Refund or correct an invoice"],
       ["rent-receipt-generator", "A year of rent receipts for HRA"],
