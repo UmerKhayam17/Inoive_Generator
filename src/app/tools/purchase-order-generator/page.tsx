@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const FAQS: ToolFaq[] = [
   {
     q: "What is a purchase order (PO)?",
-    a: "A purchase order is a legally binding contract sent by a buyer to a vendor or supplier. It specifies the items, quantities, agreed prices, delivery date and shipping address before the vendor fulfills the order.",
+    a: "A purchase order is a document a buyer sends to a vendor or supplier to order goods or services. It usually becomes legally binding once the vendor accepts it. It specifies the items, quantities, agreed prices, delivery date and shipping address before the vendor fulfills the order.",
   },
   {
     q: "Why use a purchase order instead of just emailing an order?",
