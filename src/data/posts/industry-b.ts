@@ -728,6 +728,8 @@ export const INDUSTRY_POSTS_B: PostDraft[] = [
 <li><strong>Match the design to the event.</strong> Weddings and private events suit a refined layout such as the <a href="/invoice-templates/elegant">Elegant template</a>; corporate lunches suit something plainer.</li>
 </ul>
 
+<p>If you operate as an independent catering business, consult <a href="/blog/freelancer-invoice-guide">The Freelancer's Invoice Guide</a> for proven strategies on deposits and follow-ups.</p>
+
 <p>If you plan the whole event rather than just the food, the <a href="/blog/event-planner-invoice-template">event planner invoice template</a> covers retainers and vendor pass-through costs.</p>
 
 <h2>Create your catering invoice now</h2>
