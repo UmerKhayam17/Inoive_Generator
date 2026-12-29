@@ -59,6 +59,7 @@ const TYPE_FILTERS: { id: TypeFilter; label: string }[] = [
   { id: "quote", label: "Quotes" },
   { id: "receipt", label: "Receipts" },
   { id: "credit-note", label: "Credit notes" },
+  { id: "purchase-order", label: "Purchase orders" },
 ];
 
 const NEW_LINKS: { label: string; href: string }[] = [
@@ -66,6 +67,7 @@ const NEW_LINKS: { label: string; href: string }[] = [
   { label: "Quote", href: "/tools/quotation-generator" },
   { label: "Receipt", href: "/tools/receipt-generator" },
   { label: "Credit note", href: "/tools/credit-note-generator" },
+  { label: "PO", href: "/tools/purchase-order-generator" },
 ];
 
 const STATUS_STYLE: Record<DocumentStatus | "overdue", string> = {

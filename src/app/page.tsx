@@ -132,6 +132,7 @@ const FEATURES = [
 const QUICK_START = [
   { href: "/invoice-generator", label: "Invoice", sub: "Bill a client", icon: FileText },
   { href: "/tools/quotation-generator", label: "Quote", sub: "Price a job", icon: ClipboardList },
+  { href: "/tools/purchase-order-generator", label: "Purchase order", sub: "Order from vendor", icon: ClipboardList },
   { href: "/tools/receipt-generator", label: "Receipt", sub: "Confirm payment", icon: Receipt },
   { href: "/tools/credit-note-generator", label: "Credit note", sub: "Refund or correct", icon: FileMinus },
 ];

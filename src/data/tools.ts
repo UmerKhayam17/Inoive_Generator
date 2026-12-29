@@ -94,6 +94,16 @@ export const TOOLS: ToolCard[] = [
     group: "core",
   },
   {
+    slug: "purchase-order-generator",
+    name: "Purchase Order Generator",
+    description:
+      "Create professional purchase order PDF documents for vendor management with itemised lists, quantities, prices and payment terms.",
+    href: "/tools/purchase-order-generator",
+    icon: ClipboardList,
+    available: true,
+    group: "core",
+  },
+  {
     slug: "late-payment-interest-calculator",
     name: "Late Payment Interest Calculator",
     description:
@@ -250,6 +260,7 @@ const MENU: { id: ToolMenuSection["id"]; title: string; description: string; ite
       ["quotation-generator", "Price a job before you start"],
       ["receipt-generator", "Confirm a payment you received"],
       ["credit-note-generator", "Refund or correct an invoice"],
+      ["purchase-order-generator", "Order goods and services from vendors"],
       ["rent-receipt-generator", "A year of rent receipts for HRA"],
     ],
   },

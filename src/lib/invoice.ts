@@ -47,7 +47,7 @@ export interface Party {
 /* -------------------------------- document types ------------------------------- */
 
 /** The same editor, preview and PDF export power every document tool. */
-export type DocumentType = "invoice" | "quote" | "receipt" | "credit-note";
+export type DocumentType = "invoice" | "quote" | "receipt" | "credit-note" | "purchase-order";
 
 export interface DocumentCopy {
   /** Heading printed on the document, e.g. "Quotation" */
@@ -158,6 +158,26 @@ export const DOCUMENT_COPY: Record<DocumentType, DocumentCopy> = {
     termsField: "Terms",
     prefix: "CN",
     fileStem: "credit-note",
+  },
+  "purchase-order": {
+    title: "Purchase Order",
+    numberLabel: "PO #",
+    numberField: "PO number",
+    detailsHeading: "Purchase order details",
+    issueLabel: "Date",
+    dueLabel: "Delivery date",
+    dueField: "Delivery date",
+    referenceLabel: "Requisitioner",
+    referenceField: "Requisitioner / department",
+    referenceRequired: false,
+    toLabel: "Vendor / supplier",
+    toField: "Vendor (supplier)",
+    totalLabel: "PO total",
+    tracksPayments: false,
+    showPaymentMethod: false,
+    termsField: "Purchase terms",
+    prefix: "PO",
+    fileStem: "purchase-order",
   },
 };
 
@@ -428,6 +448,17 @@ const DOCUMENT_SAMPLES: Record<
     items: [{ description: "Credit for 2 hours billed in error", quantity: 2, rate: 85 }],
     notes: "Reason: hours invoiced twice on the original invoice.",
     terms: "This credit will be refunded to your original payment method or applied to your next invoice.",
+  },
+  "purchase-order": {
+    dueInDays: 14,
+    poNumber: "IT-Dept",
+    paymentMethod: "",
+    items: [
+      { description: "Office ergonomic chairs (Model X)", quantity: 5, rate: 250 },
+      { description: "Wireless mechanical keyboards", quantity: 5, rate: 120 },
+    ],
+    notes: "Please reference PO number on all shipping documents and invoices.",
+    terms: "Net 30. Delivery required to Loading Bay 2 during business hours.",
   },
 };
 
