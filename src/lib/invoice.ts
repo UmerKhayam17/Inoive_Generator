@@ -47,7 +47,7 @@ export interface Party {
 /* -------------------------------- document types ------------------------------- */
 
 /** The same editor, preview and PDF export power every document tool. */
-export type DocumentType = "invoice" | "quote" | "receipt" | "credit-note";
+export type DocumentType = "invoice" | "quote" | "receipt" | "credit-note" | "purchase-order";
 
 export interface DocumentCopy {
   /** Heading printed on the document, e.g. "Quotation" */
@@ -158,6 +158,26 @@ export const DOCUMENT_COPY: Record<DocumentType, DocumentCopy> = {
     termsField: "Terms",
     prefix: "CN",
     fileStem: "credit-note",
+  },
+  "purchase-order": {
+    title: "Purchase order",
+    numberLabel: "PO #",
+    numberField: "PO number",
+    detailsHeading: "PO details",
+    issueLabel: "Date",
+    dueLabel: "Delivery date",
+    dueField: "Delivery date",
+    referenceLabel: "Requisition #",
+    referenceField: "Requisition reference",
+    referenceRequired: false,
+    toLabel: "Vendor",
+    toField: "Vendor (seller)",
+    totalLabel: "PO total",
+    tracksPayments: false,
+    showPaymentMethod: false,
+    termsField: "PO terms",
+    prefix: "PO",
+    fileStem: "purchase-order",
   },
 };
 
@@ -428,6 +448,17 @@ const DOCUMENT_SAMPLES: Record<
     items: [{ description: "Credit for 2 hours billed in error", quantity: 2, rate: 85 }],
     notes: "Reason: hours invoiced twice on the original invoice.",
     terms: "This credit will be refunded to your original payment method or applied to your next invoice.",
+  },
+  "purchase-order": {
+    dueInDays: 14,
+    poNumber: "REQ-001",
+    paymentMethod: "",
+    items: [
+      { description: "Office ergonomic chairs", quantity: 4, rate: 250 },
+      { description: "Standing desk converters", quantity: 2, rate: 180 },
+    ],
+    notes: "Please reference this PO number on all shipping documents and invoices.",
+    terms: "Net 30 terms. Delivery required to warehouse bay 3.",
   },
 };
 

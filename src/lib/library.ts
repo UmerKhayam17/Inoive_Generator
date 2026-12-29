@@ -27,6 +27,7 @@ export const STATUS_OPTIONS: Record<DocumentType, DocumentStatus[]> = {
   quote: ["draft", "sent", "accepted", "declined"],
   receipt: ["issued"],
   "credit-note": ["draft", "issued"],
+  "purchase-order": ["draft", "sent", "accepted"],
 };
 
 export const STATUS_LABEL: Record<DocumentStatus, string> = {
@@ -206,9 +207,11 @@ export function editorPath(doc: Pick<SavedDocument, "id" | "documentType" | "dat
         ? "/tools/receipt-generator"
         : doc.documentType === "credit-note"
           ? "/tools/credit-note-generator"
-          : doc.data.localeSlug
-            ? `/invoice-generator/${doc.data.localeSlug}`
-            : "/invoice-generator";
+          : doc.documentType === "purchase-order"
+            ? "/tools/purchase-order-generator"
+            : doc.data.localeSlug
+              ? `/invoice-generator/${doc.data.localeSlug}`
+              : "/invoice-generator";
   return `${base}?doc=${encodeURIComponent(doc.id)}`;
 }
 
