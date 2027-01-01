@@ -47,6 +47,8 @@ function withAnchors(html: string): { html: string; headings: Heading[] } {
   return { html: wrapped, headings };
 }
 
+export const revalidate = 86400;
+
 export function generateStaticParams() {
   return POSTS.map((p) => ({ slug: p.slug }));
 }
