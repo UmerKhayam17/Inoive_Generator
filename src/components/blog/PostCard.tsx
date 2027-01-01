@@ -13,11 +13,11 @@ export function PostCard({ post }: { post: Post }) {
           {category.name}
         </Link>
       )}
-      <h3 className="mt-2 text-lg font-bold leading-snug">
+      <h2 className="mt-2 text-lg font-bold leading-snug">
         <Link href={`/blog/${post.slug}`} className="hover:text-primary">
           {post.title}
         </Link>
-      </h3>
+      </h2>
       <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
         {post.description}
       </p>
