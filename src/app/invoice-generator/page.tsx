@@ -94,6 +94,9 @@ export default function InvoiceGeneratorPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
       />
+      <div className="mx-auto max-w-[96rem] px-4 pt-8 sm:px-6 lg:px-8">
+        <h1 className="text-2xl font-extrabold sm:text-4xl">Online Invoice Maker & Free Invoice Generator</h1>
+      </div>
       <Suspense
         fallback={
           <div className="mx-auto max-w-[96rem] px-4 py-16 text-sm text-muted-foreground">
